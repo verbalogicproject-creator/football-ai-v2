@@ -6,7 +6,7 @@
  */
 
 import { Flame, Swords } from 'lucide-react'
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { Card, CardContent } from '@/components/ui/card'
 import type { Rivalry } from '@/types'
 
 interface RivalryDisplayProps {

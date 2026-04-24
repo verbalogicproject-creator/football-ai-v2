@@ -227,9 +227,9 @@ export function Trivia() {
                 const isCorrectAnswer = result && opt === result.correct_answer
                 const isWrong = isSelected && result && !result.correct
 
-                let bg = theme.colors.background.elevated
-                let border = 'transparent'
-                let textColor = theme.colors.text.primary
+                let bg: string = theme.colors.background.elevated
+                let border: string = 'transparent'
+                let textColor: string = theme.colors.text.primary
 
                 if (result) {
                   if (isCorrectAnswer) {
