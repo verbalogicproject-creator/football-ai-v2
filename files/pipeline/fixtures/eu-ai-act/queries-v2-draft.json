@@ -1,0 +1,58 @@
+{
+  "_declaration": {
+    "what": "40 additional retrieval queries over the EU AI Act corpus, drafted 2026-07-25 for Eyal's review. Combined with the existing 30 (minus one defective) this gives n=69.",
+    "why": "Three consecutive interventions — the multi-granularity merge, the engine A/B, and the alpha leg — produced effects of one to three queries. n=30 cannot resolve effects that size: the exact McNemar test needs six one-directional flips to clear alpha=0.05, and no amount of further building changes that. Measurement capacity, not ideas, is the constraint. n=45 settles the granularity result (8:1 discordant -> p=0.0129); the fusion-class effects need 60 (11:4 -> p=0.0161); per-query_type profiles for `kg-rag fit` need mass on top of that.",
+    "authored_by": "Claude (Opus 5), 2026-07-25 — FOR EYAL TO REVIEW AND CUT",
+    "review_is_the_point": "These were written by the same system that will be measured against them. That is a real bias risk and the reason a human review gate exists. Each query was derived from the SOURCE TEXT of the provision, never from what retrieval returns — but only your review can confirm I did not unconsciously write questions our retriever happens to answer. Cut anything that reads as convenient. A smaller honest set beats a larger flattering one.",
+    "gold_convention": "Gold is at ARTICLE level, matching gold.json. A query is a hit if any node belonging to a listed article appears in the top k. Multi-article gold only where the question genuinely spans provisions.",
+    "known_defect_found_while_drafting": "q09_art28_downstream_deployer in the ORIGINAL set is unanswerable: it asks about downstream-deployer obligations 'under Article 28', Sprint 0's own ground truth claims Article 28 covers importers, and Article 28 is actually 'Notifying authorities'. Query, ground truth and gold were all wrong. It has counted as a retrieval failure in every measurement since 2026-07-02. Recommend RETIRING it — a replacement (n41) is included below. q19's gold also carried a spurious article-28, now dropped; article-3 was already correct so nothing measured changes.",
+    "super_types": "Each query carries the fine-grained `query_type` (the declared taxonomy) plus a `super_type` that maps to which signal should dominate: definitional -> the alpha dimension, citational -> citation_match, obligational -> lexical, relational -> the declared graph. That mapping is what `kg-rag fit` will fit, and it needs per-type mass to do so honestly.",
+    "n": 40
+  },
+
+  "n01_def_ai_system":            {"query": "What counts as an AI system under this Regulation?", "query_type": "definitional", "super_type": "definitional", "gold": ["article-3"]},
+  "n02_def_provider":             {"query": "Who is a provider, as the Regulation defines the term?", "query_type": "definitional", "super_type": "definitional", "gold": ["article-3"]},
+  "n03_def_placing_on_market":    {"query": "What does placing on the market mean?", "query_type": "definitional", "super_type": "definitional", "gold": ["article-3"]},
+  "n04_def_putting_into_service": {"query": "How is putting into service defined, and how does it differ from making available?", "query_type": "conceptual_distinction", "super_type": "definitional", "gold": ["article-3"]},
+  "n05_def_systemic_risk":        {"query": "What is the definition of systemic risk?", "query_type": "definitional", "super_type": "definitional", "gold": ["article-3"]},
+  "n06_def_high_impact":          {"query": "What does high-impact capabilities mean?", "query_type": "definitional", "super_type": "definitional", "gold": ["article-3"]},
+  "n07_def_operator":             {"query": "Which parties are covered by the term operator?", "query_type": "definitional", "super_type": "definitional", "gold": ["article-3"]},
+  "n08_def_distributor":          {"query": "What is a distributor and how does it differ from an importer?", "query_type": "conceptual_distinction", "super_type": "definitional", "gold": ["article-3"]},
+  "n09_def_serious_incident":     {"query": "How does the Regulation define a serious incident?", "query_type": "definitional", "super_type": "definitional", "gold": ["article-3"]},
+  "n10_def_training_data":        {"query": "What is meant by training data?", "query_type": "definitional", "super_type": "definitional", "gold": ["article-3"]},
+
+  "n11_cite_53_1_a":              {"query": "What exactly does Article 53(1)(a) require a provider to produce?", "query_type": "cross_reference", "super_type": "citational", "gold": ["article-53"]},
+  "n12_cite_53_2":                {"query": "What does Article 53(2) say?", "query_type": "factual", "super_type": "citational", "gold": ["article-53"]},
+  "n13_cite_55_1_b":              {"query": "What obligation does Article 55(1)(b) impose?", "query_type": "cross_reference", "super_type": "citational", "gold": ["article-55"]},
+  "n14_cite_55_1_d":              {"query": "What does Article 55(1)(d) require regarding cybersecurity?", "query_type": "cross_reference", "super_type": "citational", "gold": ["article-55"]},
+  "n15_cite_51_1_a":              {"query": "What is the test in Article 51(1)(a)?", "query_type": "cross_reference", "super_type": "citational", "gold": ["article-51"]},
+  "n16_cite_52_1":                {"query": "What must be included in the notification under Article 52(1)?", "query_type": "procedural", "super_type": "citational", "gold": ["article-52"]},
+  "n17_cite_54_1":                {"query": "What does Article 54(1) require of providers established in third countries?", "query_type": "cross_reference", "super_type": "citational", "gold": ["article-54"]},
+  "n18_cite_annex_xii_c":         {"query": "What does Annex XII point (c) require to be disclosed?", "query_type": "annex_reference", "super_type": "citational", "gold": ["annex-xii"]},
+  "n19_cite_annex_xiii_c":        {"query": "What does Annex XIII point (c) list as a designation criterion?", "query_type": "annex_reference", "super_type": "citational", "gold": ["annex-xiii"]},
+  "n20_cite_annex_xi_s2":         {"query": "What additional information does Annex XI Section 2 require?", "query_type": "annex_reference", "super_type": "citational", "gold": ["annex-xi"]},
+
+  "n21_obl_gpai_provider":        {"query": "What must a provider of a general-purpose AI model do before placing it on the market?", "query_type": "factual", "super_type": "obligational", "gold": ["article-53"]},
+  "n22_obl_systemic_risk":        {"query": "What extra duties fall on providers whose models carry systemic risk?", "query_type": "factual", "super_type": "obligational", "gold": ["article-55"]},
+  "n23_obl_adversarial_testing":  {"query": "Is adversarial testing or red-teaming required, and of whom?", "query_type": "factual", "super_type": "obligational", "gold": ["article-55"]},
+  "n24_obl_incident_timing":      {"query": "How quickly must a serious incident be reported once a causal link is established?", "query_type": "temporal", "super_type": "obligational", "gold": ["article-73"]},
+  "n25_obl_notification_trigger": {"query": "When does a provider have to notify the Commission that a model meets the systemic-risk condition?", "query_type": "temporal", "super_type": "obligational", "gold": ["article-52"]},
+  "n26_obl_mandate_scope":        {"query": "What must an authorised representative's written mandate empower them to do?", "query_type": "factual", "super_type": "obligational", "gold": ["article-54"]},
+  "n27_obl_notifying_authority":  {"query": "What must each Member State designate a notifying authority to do?", "query_type": "factual", "super_type": "obligational", "gold": ["article-28"]},
+  "n28_obl_codes_participation":  {"query": "Who may be invited to take part in drawing up codes of practice?", "query_type": "factual", "super_type": "obligational", "gold": ["article-56"]},
+  "n29_obl_copyright_policy":     {"query": "What must a provider's copyright policy actually do?", "query_type": "factual", "super_type": "obligational", "gold": ["article-53"]},
+  "n30_obl_training_summary":     {"query": "Does the summary of training content have to be made public?", "query_type": "conditional", "super_type": "obligational", "gold": ["article-53"]},
+
+  "n31_rel_53_to_annex_xi":       {"query": "Which annex sets out the technical documentation that Article 53 demands?", "query_type": "cross_reference", "super_type": "relational", "gold": ["article-53", "annex-xi"]},
+  "n32_rel_51_to_annex_xiii":     {"query": "Where are the criteria used to designate a model as systemic-risk actually listed?", "query_type": "cross_reference", "super_type": "relational", "gold": ["article-51", "annex-xiii"]},
+  "n33_rel_55_needs_51":          {"query": "Which classification has to happen before the Article 55 obligations bite?", "query_type": "cross_reference", "super_type": "relational", "gold": ["article-55", "article-51"]},
+  "n34_rel_56_covers":            {"query": "Which obligations are the codes of practice meant to cover?", "query_type": "cross_reference", "super_type": "relational", "gold": ["article-56", "article-53", "article-55"]},
+  "n35_rel_54_represents":        {"query": "Whose obligations does an authorised representative act in respect of?", "query_type": "cross_reference", "super_type": "relational", "gold": ["article-54", "article-53"]},
+  "n36_rel_73_vs_55":             {"query": "How does incident reporting for high-risk systems relate to the systemic-risk model regime?", "query_type": "comparative", "super_type": "relational", "gold": ["article-73", "article-55"]},
+  "n37_rel_downstream_chain":     {"query": "What information has to flow from a model provider to someone integrating that model?", "query_type": "cross_reference", "super_type": "relational", "gold": ["article-53", "annex-xii"]},
+  "n38_rel_open_source_carveout": {"query": "Which obligations fall away for a freely licensed open-source model, and which survive?", "query_type": "conditional_exemption", "super_type": "relational", "gold": ["article-53"]},
+  "n39_rel_flops_designation":    {"query": "What computation threshold creates a presumption of high-impact capability, and where does it come from?", "query_type": "specific_numerical", "super_type": "relational", "gold": ["article-51"]},
+  "n40_rel_confidentiality":      {"query": "How is confidential business information protected when documentation is shared downstream?", "query_type": "cross_reference", "super_type": "relational", "gold": ["article-53", "annex-xii"]},
+
+  "n41_replaces_q09":             {"query": "What is a notifying authority responsible for?", "query_type": "factual", "super_type": "obligational", "gold": ["article-28"], "_note": "Replaces the defective q09, which asked about downstream-deployer obligations 'under Article 28' — a provision that is actually about notifying authorities. This asks what Article 28 genuinely covers."}
+}

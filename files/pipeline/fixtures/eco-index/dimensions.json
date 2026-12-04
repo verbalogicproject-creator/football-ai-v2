@@ -1,0 +1,172 @@
+{
+  "$schema_version": "eco-index/dimensions/1.0",
+  "$authored_at": "2026-07-02",
+  "$authored_by": "Eyal Nof (curated) + Claude Opus 4.7 (drafted from PB-14 semantic-embeddings + ctx-crystallization-2026-05-22)",
+  "$provenance": {
+    "transferred_from_pb14": 13,
+    "renamed_from_pb14": 3,
+    "authored_new_for_eco_index": 4,
+    "total": 20,
+    "source_playbooks": [
+      "/storage/emulated/0/Download/playbooks/KNOWLEDGE-semantic-embeddings.pb (PB-14, 2025-11-30, 56-dim reference)",
+      "/storage/emulated/0/Download/claude-projects/ctx-system-formalization/ctx-contextual-embeddings-crystalization.md (2026-05-22 v1.0)"
+    ],
+    "transfer_math": "20/56 = 36% direct-transfer + 3 renames = 43% total — matches PB-14 §5.4 40-70% transfer band for adjacent domains",
+    "expected_recall_band": "0.85-0.96 per PB-14 empirical + Eyal's prior KG work at similar corpus size (100-150 items)"
+  },
+  "$scoring_convention": {
+    "range": "[0.0, 1.0]",
+    "unset_value_meaning": "not scored — do NOT treat as 0.0; either score or omit dimension for the item",
+    "l2_normalization": "applied at vectorize step, not at scoring step",
+    "storage_layer": "scores.npz (npz2json-filtered at commit) + scores.jsonl (grep mirror)",
+    "scoring_agent": "Claude in-session (write IS the embed per ctx-crystallization §2.1)",
+    "no_neural_embedder": true,
+    "no_api_call_at_query_time": true
+  },
+  "dimensions": {
+    "implementation_complexity": {
+      "range": "0.0 = single-file script → 1.0 = multi-module architecture with substrate + adapters + hooks",
+      "definition": "How complex is this component's own internals? Measured by module count, layer depth, and cross-file coupling within the component. Not the composition depth of what uses it — that's `orchestration_depth`. This is what you'd inherit if you forked it.",
+      "high_score_examples": ["atlas-core (KIND-registry client + memory helpers + kernel-guard hooks + ecosystem-wide status/lock reporting)", "nlke-full (33 MCP tools + hybrid retrieval + topology + spatial primitives)", "declarum (protocol spec + storage + gates + transport + validation)"],
+      "low_score_examples": ["a single .md skill file", "a taste-skill:brutalist-skill CSS-preference skill", "a taste-skill:output-skill single-purpose behavior override"],
+      "transferred_from": "PB-14"
+    },
+    "learning_curve": {
+      "range": "0.0 = trivially adoptable → 1.0 = requires understanding of multiple prerequisite systems",
+      "definition": "How much prior context must a future-Claude session (or future-Eyal) hold before this component becomes useful? Measured by prerequisite-doc chain length + jargon density + cross-system references in its own docs.",
+      "high_score_examples": ["scientifix-council (requires understanding 5 agent roles + HOLDS/WEAK/DISCARD verdict semantics + Obscure Research Framework)", "atlas-substrate (requires understanding declare-before-emit + KIND validation + kg-factory backend + kernel-validate-then-act)", "cascade:cascade-plan (requires understanding 6-stage workflow + tier dispatch + telemetry)"],
+      "low_score_examples": ["init (initializes CLAUDE.md — obvious purpose from name)", "review (reviews a PR — obvious purpose from name)", "taste-skill:minimalist-skill (declares a design preference set)"],
+      "transferred_from": "PB-14"
+    },
+    "orchestration_depth": {
+      "range": "0.0 = single call, no downstream dispatch → 1.0 = deep multi-agent coordination across 3+ tiers",
+      "definition": "How many other components does this one activate / dispatch / coordinate at runtime? This is about what it USES, not what USES it. A component with high orchestration_depth is a coordinator; a component with low orchestration_depth is a leaf. Composition edges reflect this: coordinators have many outgoing `composes_on` / `mounts_into` edges.",
+      "high_score_examples": ["scientifix-council:scientifix (dispatches 5 agents in parallel + optional per-pack + synthesizes verdict)", "cascade:cascade-plan (6-stage workflow + tier triage + parallel executor dispatch across haiku/sonnet/opus/gemini)", "the-council:convene (Stage 1 parallel 4-persona + Stage 2 reactive Haiku)"],
+      "low_score_examples": ["declarum sag_catalog (one MCP tool, one DB read)", "gemini-stack search_docs (one Gemini call)", "a leaf skill that only edits a file"],
+      "transferred_from": "PB-14"
+    },
+    "state_management_needs": {
+      "range": "0.0 = fully stateless → 1.0 = requires persistent, versioned, crash-safe state substrate",
+      "definition": "Does this component maintain state across invocations? At what integrity level? Substrate-level state (Declarum events, atomic-ingest epochs, SAG replay) is at the top. Session-level state (points-dots session table, planning file) is mid. In-memory or per-invocation-only is bottom.",
+      "high_score_examples": ["declarum (SQLite event log + payload validation + WAL + gates + KIND catalog)", "atlas-substrate (SAG events + KIND registry + kernel-validate-then-act state)", "points-dots (SQLite session store with dots + points + fact persistence)"],
+      "low_score_examples": ["taste-skill:brandkit (stateless design generator)", "review (stateless PR review pass)", "vercel:knowledge-update (stateless knowledge injection)"],
+      "transferred_from": "PB-14"
+    },
+    "domain_expertise_required": {
+      "range": "0.0 = general-purpose → 1.0 = highly specialized to one vertical / regime / regulation",
+      "definition": "How narrow is the domain this component addresses? Ecosystem substrates (declarum, atlas-core) are 0.0 general. Verticals (atlas-vertical-wedding, atlas-vertical-restaurant-once-built) are 1.0 specialized. Middle: domain toolkits (kg-rag-toolkit, huggingface-skills) sit around 0.5-0.7.",
+      "high_score_examples": ["atlas-vertical-wedding (wedding-planner-specific KINDs + cartridge template + guest-invitation events)", "atlas-vertical-eu-compliance (would be — for Sprint 0's EU AI Act regime)", "vercel:next-cache-components (Next.js 16-specific PPR + cacheLife semantics)"],
+      "low_score_examples": ["declarum (substrate primitive — usable in ANY domain)", "atlas-core (KIND-registry + kernel-guard — usable in any domain)", "nlke-full hybrid_search (generic retrieval)"],
+      "transferred_from": "PB-14"
+    },
+    "modularity_composability": {
+      "range": "0.0 = monolithic, hard to extract → 1.0 = highly modular, each piece stands alone",
+      "definition": "Can this component be broken into pieces that are individually useful? Or is it tightly coupled internally such that only the whole thing is meaningful? High modularity means high fan-out potential — the parts get reused. Low modularity means high fan-in ceiling but low reuse.",
+      "high_score_examples": ["atlas-* family (atlas-core, atlas-scaffold, atlas-aria, atlas-benchmark, atlas-enrich, atlas-kb, atlas-substrate — each mountable independently)", "cascade:sonnet-delegate (standalone Sonnet delegation primitive)", "kg-rag-toolkit (gemini-search + scaffold-kg-rag-agent independently useful)"],
+      "low_score_examples": ["scientifix-council (5-agent parallel pattern is the atom; extracting 1 agent loses the point)", "the-council:convene (Stage 1 + Stage 2 tightly coupled)", "cascade:cascade-plan (all 6 stages are the atom)"],
+      "transferred_from": "PB-14"
+    },
+    "integration_pattern_strength": {
+      "range": "0.0 = single capability → 1.0 = integrates many capabilities into a coherent pattern",
+      "definition": "How many independent capabilities does this component bring together? Integration strength is different from orchestration_depth — orchestration is about runtime dispatch; integration is about design-time bundling. atlas-substrate integrates KIND validation + SAG emission + HTTP-proxy + replay — 4 independent capabilities into one plugin.",
+      "high_score_examples": ["atlas-substrate (4 capabilities: declare/emit/replay/validate)", "nlke-full (33 tools spanning retrieval + topology + spatial + validation + persistence)", "cascade:cascade-plan (planning + delegation + telemetry + resume + cost-tracking)"],
+      "low_score_examples": ["gemini-stack search_docs (one capability: web-grounded search)", "declarum sag_catalog (one capability: list KINDs)", "review (one capability: PR review pass)"],
+      "transferred_from": "PB-14"
+    },
+    "generative_template_potential": {
+      "range": "0.0 = one-off, non-reusable → 1.0 = highly reusable template that generates instances",
+      "definition": "Does this component produce/enable NEW instances of itself or related shapes? Templates and scaffolds score high. Leaf-node behaviors score low. atlas-scaffold generates Next.js apps — high. A single skill that edits a file — low. This is 'reusability of the pattern', not 'reusability of the component itself'.",
+      "high_score_examples": ["atlas-scaffold (generates Aria-integrated Next.js verticals via atlas-create CLI)", "kg-rag-toolkit:scaffold-kg-rag-agent (generates KG-RAG agents for new domains)", "atlas-kb:atlas-create-kb (scaffolds empty KB corpora)"],
+      "low_score_examples": ["declarum sag_query_state (one-off query, not a template)", "taste-skill:redesign-skill (applies a specific transformation, doesn't template)", "review (does a review pass, doesn't template)"],
+      "transferred_from": "PB-14"
+    },
+    "reliability_requirements": {
+      "range": "0.0 = best-effort, failure acceptable → 1.0 = mission-critical, must never silently fail",
+      "definition": "How costly is a silent failure of this component? Substrate-level failures cascade into every downstream — declarum silently accepting a malformed payload IS the failure mode declarum was designed to prevent. Substrate scores high. Cosmetic skills score low.",
+      "high_score_examples": ["declarum (silent stale fusion = every downstream retrieval poisoned)", "orchestrator/atomic_ingest.py (POSIX-rename atomicity = Amendment 5, closes Red Team's weakest-link finding)", "atlas-substrate (declare-before-emit = the anti-manipulation primitive at code layer)"],
+      "low_score_examples": ["taste-skill:soft-skill (design preference; silent failure = mildly-worse aesthetics)", "playground:playground (creates HTML explorers; silent failure = missing playground)", "review (silent failure = PR reviewed less thoroughly, human catches it)"],
+      "transferred_from": "PB-14"
+    },
+    "meta_learning_contribution": {
+      "range": "0.0 = no meta-contribution → 1.0 = generates meta-knowledge that changes future decisions",
+      "definition": "Does this component generate reusable knowledge that future-Claude / future-Eyal will consume in planning? Points-Dots sessions get persisted as retrievable facts — high meta-contribution. Declarum event replay reveals what happened — high. Cascade telemetry informs future model-tier choices — high. A one-shot design decision — low.",
+      "high_score_examples": ["points-dots (persists Dots + Points as retrievable facts via nlke-full)", "cascade:cascade-cost-report (per-project cost telemetry that informs future model choice)", "declarum sag_recent_breadcrumbs (surfaces recent decisions for future-you)"],
+      "low_score_examples": ["taste-skill:image-to-code-skill (image → code, doesn't produce meta-knowledge)", "vercel:deploy (one-off deployment)", "atlas-scaffold-vertical (scaffolds instance, doesn't produce meta-knowledge)"],
+      "transferred_from": "PB-14"
+    },
+    "knowledge_graph_enrichment": {
+      "range": "0.0 = no KG contribution → 1.0 = every invocation enriches a KG with declared facts/edges",
+      "definition": "Does this component add nodes/edges/KINDs to a knowledge graph as a side effect? atlas-substrate emit_sag adds events to declarum's event log. atlas-kb ingest adds chunks to aria-core's HybridFusion. Points-Dots persist_validated_fact adds facts to nlke-full's accumulated_facts. This is orthogonal to meta_learning_contribution — some components enrich KGs without generating meta-knowledge (e.g., pure ingest).",
+      "high_score_examples": ["atlas-kb:atlas-ingest-kb (ingests corpus into aria-core HybridFusion)", "atlas-substrate:atlas-emit-sag (emits every event into declarum log + kg-factory backend)", "points-dots persist_validated_fact (adds facts to nlke-full retrieval store)"],
+      "low_score_examples": ["taste-skill:brandkit (generates brand board, no KG)", "review (reviews PR, no KG contribution)", "init (initializes CLAUDE.md file, no KG)"],
+      "transferred_from": "PB-14"
+    },
+    "recursive_improvement_potential": {
+      "range": "0.0 = static, doesn't self-improve → 1.0 = enables recursive improvement of the ecosystem itself",
+      "definition": "Does this component enable the ecosystem to become better at reasoning about itself? Declarum's event log lets future-Claude replay 'what did I do' — that IS recursive improvement infrastructure. atlas-locks reports every locked decision so future decisions build on locked-in state. Points-Dots + fact persistence creates a corpus that future Points-Dots sessions retrieve. The eco-index itself will score high here.",
+      "high_score_examples": ["declarum (event log = the substrate for recursive replay + refinement)", "atlas-core:atlas-locks (locked-decisions registry accumulates state future decisions consume)", "mcp-eco-index (indexing your ecosystem enables reasoning about upgrading your ecosystem — recursive by design)"],
+      "low_score_examples": ["taste-skill:soft-skill (static design preferences)", "vercel:deployments-cicd (deploys, doesn't self-improve)", "atlas-scaffold-vertical (scaffolds, doesn't self-improve)"],
+      "transferred_from": "PB-14"
+    },
+    "cross_domain_transfer_ability": {
+      "range": "0.0 = tightly domain-specific → 1.0 = transfers across arbitrary domains with minimal rework",
+      "definition": "Would this component be useful in a domain other than the one it was built for? Declarum's declare-before-emit primitive transfers to game engines, regulatory KGs, therapy sessions — anywhere 'did X happen? yes/no' matters. atlas-vertical-wedding transfers to atlas-vertical-restaurant with heavy rework. atlas-vertical-wedding to declarum doesn't transfer at all — different layer.",
+      "high_score_examples": ["declarum (blue-square-WASD analogy: declare atom + logic once, works in any domain)", "atlas-core (KIND-registry client + kernel-guard hooks — cross-domain by construction)", "nlke-full hybrid_search (retrieval primitive, domain-agnostic)"],
+      "low_score_examples": ["atlas-vertical-wedding (wedding-planner-only)", "vercel:next-cache-components (Next.js-only)", "huggingface-skills:huggingface-vision-trainer (HF Vision Trainer-only)"],
+      "transferred_from": "PB-14"
+    },
+    "cost_per_query_optimization": {
+      "range": "0.0 = expensive per query (API calls, network, heavy compute) → 1.0 = $0 per query (local, cached, in-session)",
+      "definition": "How much does one invocation of this component cost? RENAMED from PB-14's `cost_optimization` (which measured a component's tendency to save cost) to measure runtime cost directly, so retrieval can rank $0-per-query components higher. This IS the $0 invariant per RAG SoT §5.1 / ctx-crystallization §5.1 — the named-attribute methodology has $0 per query cost; components that violate this are ranked lower.",
+      "high_score_examples": ["declarum sag_query_state (local SQLite read, $0)", "atlas-core:atlas-status (local git + filesystem probe, $0)", "the eco-index tools once built (compose on nlke-full which is local, $0)"],
+      "low_score_examples": ["gemini-stack search_docs (Gemini API call per query, non-zero cost)", "openai-cookbook-kg-rag search_kg (may call OpenAI, non-zero cost)", "cascade:cascade-plan when it dispatches Opus (Opus tokens per stage, non-zero cost)"],
+      "renamed_from_pb14": "cost_optimization"
+    },
+    "parallel_dispatch_potential": {
+      "range": "0.0 = must be sequential → 1.0 = fans out across N parallel agents/tools cleanly",
+      "definition": "Can this component's work be dispatched in parallel? RENAMED from PB-14's `parallelization_potential` to specifically measure the agent-fanout pattern that cascade-plan + scientifix-council + the-council use. High score means 'this component is a natural fit for parallel dispatch'. Low score means 'sequential by construction'.",
+      "high_score_examples": ["scientifix-council (5 agents dispatched in parallel by design)", "cascade:cascade-plan Stage 4 (Haiku/Sonnet/Opus/Gemini executors fan out)", "the-council:convene Stage 1 (4 personas dispatched in parallel)"],
+      "low_score_examples": ["declarum sag_emit_event (must be sequential — event order matters)", "orchestrator/atomic_ingest.py (POSIX-rename is sequential by definition)", "cascade:cascade-resume (sequential replay by design)"],
+      "renamed_from_pb14": "parallelization_potential"
+    },
+    "context_efficiency": {
+      "range": "0.0 = injects/consumes heavy Claude context → 1.0 = minimal context footprint",
+      "definition": "How much of Claude's context window does this component consume when active? RENAMED from PB-14's `token_efficiency`. Skills that inject 200 lines of prompt at trigger vs skills that inject 20 lines. This matters for the eco-index because when you compose multiple components, context accumulates. Low context efficiency = fewer components can be simultaneously active.",
+      "high_score_examples": ["init (small init prompt)", "review (moderate review prompt)", "declarum tool descriptions (each ~150 chars)"],
+      "low_score_examples": ["scientifix-council (injects 5-agent full descriptions + Obscure Research Framework)", "cascade:cascade-plan (injects full 6-stage workflow spec)", "the-council:convene (injects 5-persona role descriptions + Stage 2 reactive semantics)"],
+      "renamed_from_pb14": "token_efficiency"
+    },
+    "substrate_layer": {
+      "range": "0.0 = L1 substrate (declarum, atomic_ingest) → 1.0 = L9 multi-project orchestration (hive-mind class)",
+      "definition": "Which layer of your 11-layer thesis does this component sit at? L1 = substrate primitives (declarum, atomic_ingest). L2 = cognition (nlke-metacog, nlke-ml, tool_design_assistant). L3 = voice modality. L4 = context annotation (a=inline, b=folder, c=source AST). L5 = persona-template. L6 = code-analysis. L7 = RAG. L8 = orchestrator (glassbox-mux itself; the eco-index sits here too). L9 = multi-project (hive-mind, deferred). This IS the graph-boost signal per §4 hybrid retrieval — items cluster by layer.",
+      "high_score_examples": ["declarum (L1 substrate)", "orchestrator/atomic_ingest.py (L1)", "atlas-core (L1 shared substrate)"],
+      "low_score_examples": ["atlas-vertical-wedding (L5+ persona-template + vertical)", "atlas-scaffold (L4b folder-scaffolding)", "mcp-eco-index once built (L8 orchestrator)"],
+      "layer_mapping": {"0.00": "L1 substrate", "0.11": "L2 cognition", "0.22": "L3 voice", "0.33": "L4a inline ctx", "0.44": "L4b folder ctx", "0.55": "L4c source AST", "0.66": "L5 persona", "0.77": "L6 code-analysis", "0.88": "L7 RAG", "1.00": "L8 orchestrator (L9 hive-mind deferred)"},
+      "authored_new_for_eco_index": true
+    },
+    "declaration_completeness": {
+      "range": "0.0 = undeclared blob (no KIND, no provenance, no eval) → 1.0 = fully declared (KIND typed, provenance chain, reproducible eval harness)",
+      "definition": "How well-declared is this component per RAG SoT §11 declaration-engineering discipline? Full declaration means: (a) KIND-typed (references a KIND in ~/ngf-kernel/kinds/), (b) provenance chain (author + dates + parent docs), (c) eval harness (faithfulness number published + reproducible). This IS the tier-4 delivery gate — declaration_completeness < 0.5 = not client-shippable per the RAG SoT §11.4 external framing.",
+      "high_score_examples": ["declarum (full KIND catalog + declarum-protocol-1.0.md spec + JSON Schema + reference impl)", "RAG source-of-truth doc (Part 1 briefing + Part 2 standalone + §12 provenance + §14 reproducibility)", "atlas-substrate (KIND-declared events + kernel-validate-then-act + declare-before-emit gate)"],
+      "low_score_examples": ["mcp-of-knowledge-session-boot-2026-07-02.ngf.md (draft-for-refinement status, KIND session_boot not yet declared)", "glassbox-capabilities-for-nks-unification doc (single-document declaration, no eval harness)", "raw plugin READMEs without KIND typing"],
+      "gate_condition": "tier-4 client-shippable requires declaration_completeness >= 0.5",
+      "authored_new_for_eco_index": true
+    },
+    "evolution_state": {
+      "range": "0.0 = stub / placeholder → 0.25 = MVP working → 0.5 = production ready → 0.75 = mature + battle-tested → 1.0 = deprecated / superseded",
+      "definition": "Where is this component in its lifecycle? Stub = named but not implemented (`mcp-servers/ctx-ingest/` had this shape before Stage 1.1). MVP = works but rough edges (indexer with its 4 P0 gaps). Production = shipped + verified (declarum after commit 9bae2bb). Mature = >6 months of use, patterns settled (nlke-full at 33 tools, 88.5% recall benchmark). Deprecated = superseded by another component (would apply to anything replaced by mcp-eco-index).",
+      "high_score_examples": ["declarum (production; live in Claude Code, 41 KINDs, 10 studios)", "nlke-full (mature; 33 tools, Nov 2025-Jan 2026 refinement cycle, PB-14 88.5% benchmark)", "atlas-core (production; framework substrate)"],
+      "low_score_examples": ["mcp-servers/ctx-ingest/ pre-Stage-1.1 (stub — .gitkeep placeholder)", "mcp-eco-index at Sprint 0 Day 1 (stub)", "indexer_v5.2 with 4 P0 gaps (MVP)"],
+      "state_semantics": {"0.00": "stub", "0.25": "MVP", "0.50": "production", "0.75": "mature", "1.00": "deprecated"},
+      "authored_new_for_eco_index": true
+    },
+    "usage_recency": {
+      "range": "0.0 = never invoked / no evidence of use → 1.0 = invoked / committed / mentioned today",
+      "definition": "How recently has this component been used? Time-decay signal. Scored by: (a) SAG event count in last 30 days for this component's KIND, (b) git commits touching this component's directory in last 30 days, (c) mentions in recent handoff docs. Load-bearing for 'what did I do to X between Y and Z' and 'what should be upgraded next' queries — dormant components with high declaration_completeness are upgrade candidates; dormant components with low declaration_completeness are cut candidates.",
+      "high_score_examples": ["declarum (invoked this session; commit 9bae2bb still recent as of 2026-07-02)", "atlas-* (Sprint 0 active work, framework-source-of-truth revisions ongoing)", "points-dots (invoked in this very session)"],
+      "low_score_examples": ["preview-bridge (disconnected mid-session, no recent use)", "atlas-vertical-wedding beyond guest-invitation KIND (Day 6 stub, mostly unused since)", "the older Stage 1.1 prior-art components with mount paths broken (per recovery doc drift #1)"],
+      "measurement_source": "declarum SAG event count + git log per directory + mentions in ~/glassbox-os/docs/",
+      "authored_new_for_eco_index": true
+    }
+  }
+}

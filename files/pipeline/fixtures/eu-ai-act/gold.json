@@ -1,0 +1,98 @@
+{
+  "q01_art53_scope": [
+    "article-53"
+  ],
+  "q02_art53_1_a_annex_xi": [
+    "annex-xi",
+    "article-53"
+  ],
+  "q03_art53_1_b_annex_xii": [
+    "annex-xii",
+    "article-53"
+  ],
+  "q04_art53_1_c_copyright": [
+    "article-53"
+  ],
+  "q05_art53_1_d_training_summary": [
+    "article-53"
+  ],
+  "q06_art51_classification": [
+    "article-51"
+  ],
+  "q07_art55_systemic_risk_obligations": [
+    "article-55"
+  ],
+  "q08_art56_codes_of_practice": [
+    "article-56"
+  ],
+  "q09_art28_downstream_deployer": [
+    "article-28"
+  ],
+  "q10_art3_definitions_gpai": [
+    "article-3"
+  ],
+  "q11_annex_xi_technical_doc": [
+    "annex-xi"
+  ],
+  "q12_annex_xii_downstream_info": [
+    "annex-xii"
+  ],
+  "q13_annex_xiii_systemic_risk": [
+    "annex-xiii"
+  ],
+  "q14_flops_threshold": [
+    "article-51",
+    "annex-xiii"
+  ],
+  "q15_art52_notification_procedure": [
+    "article-52"
+  ],
+  "q16_art54_authorised_reps": [
+    "article-54"
+  ],
+  "q17_art73_serious_incident": [
+    "article-73"
+  ],
+  "q18_art53_effective_date": [
+    "article-53"
+  ],
+  "q19_provider_vs_deployer": [
+    "article-3"
+  ],
+  "q20_tdm_optout_reference": [
+    "article-53"
+  ],
+  "q21_openpath_confidentiality": [
+    "article-53",
+    "annex-xii"
+  ],
+  "q22_annex_xi_evaluation_results": [
+    "annex-xi"
+  ],
+  "q23_art53_exemption_open_source": [
+    "article-53"
+  ],
+  "q24_art51_high_impact_indicator": [
+    "article-51",
+    "annex-xiii"
+  ],
+  "q25_art55_incident_reporting": [
+    "article-55"
+  ],
+  "q26_art55_cybersecurity": [
+    "article-55"
+  ],
+  "q27_art56_code_participation": [
+    "article-56"
+  ],
+  "q28_provider_obligations_overview": [
+    "article-53"
+  ],
+  "q29_art3_deployer_definition": [
+    "article-3"
+  ],
+  "q30_art3_intended_purpose": [
+    "article-3"
+  ],
+  "_corrections_2026_07_25": "q19: dropped a spurious 'article-28'. Article 28 is 'Notifying authorities', not deployer obligations; article-3 was already present and is correct, so no measured result changes. q09_art28_downstream_deployer is DEFECTIVE and recommended for retirement: it asks about downstream-deployer obligations 'under Article 28', Sprint 0's own ground truth claims Article 28 covers importers, and the provision is actually about notifying authorities. Query, ground truth and gold were all wrong; it has counted as a retrieval failure in every measurement since 2026-07-02. Excluding it lifts BOTH arms equally (granularity delta @1 +0.2000 -> +0.2069), so no comparative claim moves. See queries-v2-draft.json for the replacement (n41)."
+}

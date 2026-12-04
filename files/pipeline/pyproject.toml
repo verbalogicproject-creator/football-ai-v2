@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kg-rag-pipeline"
+version = "0.3.0"
+description = "A declared knowledge-graph RAG pipeline with a deterministic, receipted admission gate"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Eyal Nof" }]
+keywords = ["rag", "knowledge-graph", "retrieval", "audit", "eu-ai-act", "provenance"]
+
+# Zero required runtime dependencies. The retrieval blend is stdlib arithmetic and the
+# admission gate is stdlib statistics; numpy is not used at all. This is not minimalism
+# for its own sake — an offline, dependency-free pipeline is auditable and installs on a
+# phone, and a compliance buyer's "no per-query call to an opaque service" requirement is
+# met by construction rather than by policy.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "build>=1.0"]
+server = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1"]
+
+[project.scripts]
+kg-rag = "kg_rag_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+# The vendored copies (declared_engine, mud_detection, declared_core, sqlite3_sag) are
+# added by `extract-repo` at ship time. declared_core appears exactly ONCE, top-level.
+include = ["kg_rag_pipeline*", "declared_engine*", "mud_detection*", "declared_core*", "sqlite3_sag*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.setuptools.package-data]
+kg_rag_pipeline = ["packs/football/*.sqlite", "packs/football/*.json", "pack_ui/*", "pack_ui/assets/*"]

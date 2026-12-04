@@ -1,0 +1,14 @@
+NLKE mud-detection
+Copyright 2026 Eyal Nof
+
+This product includes software developed by Eyal Nof.
+Licensed under the Apache License, Version 2.0.
+
+Vendored, byte-identical copies of the following Apache-2.0 packages are
+included at the top level so this repository installs and runs standalone:
+
+  - declared_core  (Eyal Nof)
+  - sqlite3_sag    (Eyal Nof)
+
+See VENDORED.json for the recorded tree hashes; `python tools/revendor.py check`
+verifies the copies have not been hand-edited.

@@ -1,0 +1,170 @@
+# Session Handoff: Soccer-AI PC Transfer
+**Date**: 2025-12-21
+**From**: Termux-Opus
+**Status**: Ready for PC transfer
+
+---
+
+## 1. Primary Request and Intent
+
+Prepare Soccer-AI for PC transfer and testing:
+- Create comprehensive documentation for PC Claude
+- Document all API contracts with TypeScript interfaces
+- Generate Google AI Studio prompt for $0 frontend scaffolding
+- Resolve frontend/ vs flask-frontend/ confusion
+
+---
+
+## 2. Key Technical Concepts
+
+### Architecture
+- **FastAPI Backend**: 50+ endpoints on port 8000, Swagger at /docs
+- **React Frontend**: Vite + TypeScript + TailwindCSS on port 5173
+- **Predictor**: Third Knowledge patterns achieving 62.9% accuracy
+
+### Third Knowledge Patterns (6 total)
+1. `close_matchup` - Power diff < 10
+2. `midtable_clash` - Both teams positions 8-15
+3. `defensive_matchup` - Both teams defensive style
+4. `parked_bus_risk` - Big favorite vs defensive underdog
+5. `derby_caution` - Historic rivalry match
+6. `top_vs_top` - Top 6 clash
+
+### Fan Persona System
+- 20 personas (one per Premier League team) + neutral analyst
+- Each has: emotional state, legends, moments, rivalries, vocabulary
+- Dynamic club colors for UI theming
+
+### Valid Club IDs
+```
+arsenal, chelsea, liverpool, manchester_united, manchester_city,
+tottenham, newcastle, west_ham, everton, brighton, aston_villa,
+wolves, crystal_palace, fulham, nottingham_forest, brentford,
+bournemouth, leicester, ipswich, southampton, analyst
+```
+
+### API Response Wrapper
+```typescript
+interface ApiResponse<T> {
+  success: boolean;
+  data: T | null;
+  meta?: { limit?: number; offset?: number; timestamp?: string; };
+  error?: { code: string; message: string; };
+}
+```
+
+---
+
+## 3. Files Created/Modified This Session
+
+| File | Status | Purpose |
+|------|--------|---------|
+| `soccer-AI/CLAUDE.md` | UPDATED | Complete project instructions, frontend clarification |
+| `soccer-AI/README.md` | CREATED | Quick start guide |
+| `soccer-AI/PC_HANDOFF_INSTRUCTIONS.ctx` | CREATED | Explicit DO/DON'T list for PC Claude |
+| `soccer-AI/docs/API_CONTRACTS.md` | CREATED | TypeScript interfaces for all 50+ endpoints |
+| `soccer-AI/docs/GOOGLE_AI_STUDIO_PROMPT.md` | CREATED | Gemini 2.0 Flash frontend generation prompt |
+| `soccer-AI/docs/SOCCER_AI_SYSTEM_ATLAS.md` | UPDATED | Added predictor integration, fixed to 20 personas |
+| `contexts/PARALLEL_BUILD_CHECKPOINT.ctx` | CREATED | Week 5/10 milestone tracking |
+
+---
+
+## 4. Critical Decisions Made
+
+1. **Frontend Directory Clarification**:
+   - `frontend/` = PRIMARY React app (build this)
+   - `flask-frontend/` = Testing proxy only (IGNORE)
+
+2. **Persona Count Fix**: 20 personas (not 18) - one per Premier League team
+
+3. **Frontend Generation Strategy**:
+   - Option A: Google AI Studio + Gemini 2.0 Flash (~10 min, $0)
+   - Option B: PC Claude manual build
+
+4. **Mock Data Pattern**: `USE_MOCK_DATA` toggle for standalone testing
+
+5. **UK Football Language**: Mandatory throughout UI
+   - YES: match, nil, pitch, fixture, kit, gaffer
+   - NO: soccer, zero, field, game, uniform, coach
+
+---
+
+## 5. Pending Tasks
+
+### Immediate (PC Transfer)
+- [ ] Copy `soccer-AI/` directory to PC
+- [ ] Start backend: `cd backend && uvicorn main:app --reload --port 8000`
+- [ ] Verify Swagger UI at http://localhost:8000/docs
+
+### Frontend Generation (Choose One)
+- [ ] **Option A**: Paste `docs/GOOGLE_AI_STUDIO_PROMPT.md` into Gemini 2.0 Flash
+- [ ] **Option B**: Have PC Claude build using handoff docs
+
+### Testing
+- [ ] Set `USE_MOCK_DATA = false` in generated frontend
+- [ ] Test chat with different club personas
+- [ ] Verify standings, fixtures, predictions pages
+
+### Timeline Checkpoints
+- [ ] **Week 5**: Go/no-go validation gate (CRITICAL)
+- [ ] **Week 10**: Final deadline
+
+---
+
+## 6. Current State
+
+### Soccer-AI Status: READY FOR PC TRANSFER
+- Backend: Complete (50+ endpoints, 62.9% prediction accuracy)
+- Frontend: Scaffolded, needs React build
+- Documentation: Comprehensive set created
+- API Contracts: Full TypeScript interfaces documented
+
+### Market Oracle Status: PARALLEL BUILD CONTINUES
+- 18,825 price records loaded
+- Separate track, not part of this handoff
+
+---
+
+## 7. Key Files Reference
+
+### For PC Claude
+```
+soccer-AI/
+├── CLAUDE.md                    # READ FIRST - Project instructions
+├── README.md                    # Quick start
+├── PC_HANDOFF_INSTRUCTIONS.ctx  # Explicit DO/DON'T list
+├── docs/
+│   ├── API_CONTRACTS.md         # All endpoint TypeScript interfaces
+│   ├── GOOGLE_AI_STUDIO_PROMPT.md  # Paste into Gemini for frontend
+│   ├── ARIEL_FULL_STORY.md      # Original vision (preserve this)
+│   └── SOCCER_AI_SYSTEM_ATLAS.md   # Architecture diagrams
+├── backend/                     # FastAPI (COMPLETE - don't modify heavily)
+└── frontend/                    # React (BUILD THIS)
+```
+
+---
+
+## 8. Vision Reminder
+
+From ARIEL_FULL_STORY.md:
+> "What if the AI wasn't neutral? What if it was a fan?"
+
+> "That lad on the tip of his toes, split second before Beckham's freekick. That's the feeling. That's always the feeling."
+
+**Core Identity**: "Fan at heart. Analyst in nature."
+
+This is NOT a stats bot. This is a fan companion that:
+- Celebrates victories with you
+- Mourns losses with you
+- Knows your rivals and hates them too
+- Speaks authentic UK football language
+
+---
+
+## 9. Resume Instructions
+
+To continue this work:
+1. Read `contexts/PARALLEL_BUILD_CHECKPOINT.ctx` for full project context
+2. Copy `soccer-AI/` to PC
+3. Follow `PC_HANDOFF_INSTRUCTIONS.ctx` for frontend build
+4. Remember: Week 5 is the critical go/no-go checkpoint

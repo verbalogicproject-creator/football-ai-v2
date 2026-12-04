@@ -1,0 +1,850 @@
+\documentclass[11pt]{article}
+
+% arXiv recommended packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage[margin=1in]{geometry}
+
+% Code listing style
+\lstset{
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  frame=single,
+  language=Python,
+  showstringspaces=false,
+  keywordstyle=\color{blue},
+  commentstyle=\color{gray},
+  stringstyle=\color{orange}
+}
+
+\title{Factored Persona State: Computing Agent Identity from a System of
+Record, and the Integrity Boundary It Requires}
+
+\author{
+  Eyal Nof\\
+  \texttt{eyalnof123@gmail.com}
+}
+
+\date{August 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+We describe an architecture in which an AI agent's persona is \emph{computed}
+from an external system of record rather than \emph{declared} in a static
+system prompt. Persona state is factored across four aspects --- emotional
+(affective state derived from operational data), relational (position in a
+knowledge graph), linguistic (dialect and vocabulary), and temporal (evolution
+over time) --- and synthesised into a per-request prompt. We report a
+quantitative evaluation of a reference implementation across nine deterministic
+metrics, replacing the qualitative-only evidence of earlier drafts.
+
+Our central finding is a security property that the framing implies but that we
+did not initially state: \textbf{a persona computed from a data store is
+exactly as trustworthy as the write authorization on that store}. In our own
+reference implementation, an unauthenticated endpoint accepted match results
+that propagated into the emotional dimension and hence into every subsequent
+prompt --- a ``computed, not declared'' persona that an unauthenticated
+client could in fact declare. We therefore treat corpus integrity as a
+first-class component of the architecture rather than a deployment concern, and
+report attack success rates before and after applying spotlighting to retrieved
+context.
+
+We also report a methodological result. Defence evaluations conducted against
+frontier models are subject to a \textbf{ceiling effect}: the same context
+isolation measured $0.000 \rightarrow 0.000$ attack success against a frontier
+model and $0.500 \rightarrow 0.000$ against a 1.9B local model. Measured only
+against the strong model, an effective control is indistinguishable from a
+no-op. We argue that defence efficacy should be measured against the weakest
+model that will plausibly run the system.
+\end{abstract}
+
+\section{Introduction}
+
+Current systems typically define personas through static text in a system
+prompt:
+
+\begin{quote}
+``You are a helpful assistant who is enthusiastic about football.''
+\end{quote}
+
+The persona does not change with context, emotions are performed rather than
+derived, and there is no memory of persona evolution. Static personas create
+\emph{actors}, not \emph{characters}: the model says the right words without
+inhabiting the identity. This is a specific instance of the persona
+inconsistency problem studied by \cite{zhang2018personalizing} and
+\cite{personaadaptive2023}.
+
+We propose computing \emph{where} a persona is across four aspects rather than
+describing \emph{who} it is.
+
+This paper differs substantially from earlier drafts of this work. Those drafts
+argued the architecture and illustrated it with hand-selected examples. This
+version reports measurements, and reports two findings that contradict what the
+earlier drafts claimed about their own reference implementation.
+
+Our contributions:
+\begin{enumerate}
+    \item \textbf{Factored persona state}: a framework modelling persona across
+    four aspects, synthesised per-request.
+    \item \textbf{A quantitative evaluation harness} for persona systems: nine
+    deterministic, model-free or single-model metrics covering routing,
+    grounding, persona separation, abstention, and injection resistance.
+    \item \textbf{The integrity boundary}: the observation, with a worked
+    failure from our own system, that grounding a persona in data transfers the
+    trust question to the write path of that data --- and a two-store design
+    that addresses it.
+    \item \textbf{The ceiling effect in defence evaluation}: evidence that
+    measuring a defence against a frontier model can make a working control
+    appear to be a no-op.
+\end{enumerate}
+
+\section{Related Work}
+
+\subsection{Retrieval-Augmented Generation}
+RAG \cite{lewis2020retrieval} retrieves information at query time rather than
+relying on parametric knowledge, but focuses on \emph{fact retrieval}; the
+system prompt remains static regardless of retrieved content. Work on adaptive
+retrieval \cite{adaptiverag2024, selfrag2023} selects retrieval strategy per
+query. Our routing layer is of this family: query intent selects the retrieval
+\emph{algorithm} --- lexical, graph traversal, or statistical --- rather than
+reweighting a single fused blend.
+
+\subsection{Persona-Based Dialogue}
+Persona-conditioned generation \cite{zhang2018personalizing} uses static
+descriptions (``I have a dog'') that do not change with external events.
+PersonaRAG \cite{personarag2024} adapts retrieval to \emph{user}
+characteristics; we compute \emph{agent} persona from external data. Persona-
+Adaptive Attention \cite{personaadaptive2023} introduces dynamic attention for
+consistency; we ground that adaptation in an external source.
+
+\subsection{Emotional AI}
+Affective computing \cite{picard1997affective} typically classifies user
+emotion or generates predefined emotional responses. We instead \emph{derive}
+agent emotional state from operational data.
+
+\subsection{Knowledge Graphs in Dialogue}
+Knowledge-grounded dialogue \cite{dinan2018wizard} uses structured knowledge to
+inform responses. We additionally position the persona \emph{within} the graph,
+enabling relationship-aware behaviour.
+
+\subsection{Structure-Aware Retrieval}
+A recent line of work argues that retrieval should respect the structure of the
+underlying data rather than treating every unit as an isolated point. Wang et
+al. \cite{wang2024topoaware} exploit proximity- and role-based topological
+similarity over text-attributed graphs. Wu and Luo \cite{wu2026toporag} observe
+that the standard two-stage pipeline --- approximate nearest-neighbour search
+followed by heuristic neighbour expansion --- systematically admits
+\emph{hub entities}, high-degree nodes connected to many unrelated documents,
+and instead select evidence whose induced subgraph satisfies a diameter bound,
+a problem they show is NP-hard by reduction from Maximum Weight Clique. Zhao et
+al. \cite{zhao2026topology} lift text graphs into cell complexes so that cycles,
+not only nodes and edges, participate in reasoning. Dantart and
+K\'ovacs-Navarro \cite{dantart2026toporag} argue that linearising tables into
+text discards their geometry.
+
+Our system is adjacent to this work but arrives at the constraint from the
+opposite direction. Because we query tabular data as tables, via SQL, the
+critique of \cite{dantart2026toporag} does not apply by construction. More
+importantly, we distinguish retrieval mechanisms by whether they can
+\emph{promote} a candidate. Diameter bounding, hub capping, and entity linking
+with NIL rejection are monotone-restrictive: they can only remove. Neighbour
+expansion, query expansion, and diffusion-based propagation are
+monotone-expansive: they can only add. Section~\ref{sec:threat} argues that only
+restrictive mechanisms may participate in the grounding decision, because an
+expansive mechanism promotes evidence on the basis of structural adjacency to
+relevant evidence --- which is indistinguishable, at the flag, from
+manufacturing grounding that was never there. Expansive mechanisms may still
+reorder evidence already established as grounded.
+
+Note that \cite{wu2026toporag} and \cite{zhao2026topology} are distinct papers
+that share a title, as are \cite{wang2024topoaware} and
+\cite{dantart2026toporag}; we cite by author throughout.
+
+\subsection{Prompt Injection and Corpus Integrity}
+Indirect prompt injection \cite{greshake2023} places adversarial instructions in
+content the model retrieves rather than in user input, bypassing input-side
+filtering entirely. Spotlighting \cite{hines2024} defends by marking the
+boundary of untrusted content --- via delimiting, datamarking, or encoding ---
+so the model can distinguish data from instructions. PoisonedRAG
+\cite{poisonedrag2024} demonstrates corpus poisoning against
+embedding-similarity retrieval. We adopt the threat model of \cite{greshake2023}
+and the delimiting variant of \cite{hines2024}, and we note in
+Section~\ref{sec:threat} why \cite{poisonedrag2024}'s specific results do not
+transfer to sparse and graph-based retrieval.
+
+\subsection{Terminology}
+Earlier drafts used ``Embodied RAG''. Embodied-RAG \cite{embodiedrag2024} uses
+``embodied'' in its robotics sense --- physical embodiment for spatial
+navigation. We mean grounding in an external data source, which is a different
+claim, so we avoid the term entirely.
+
+\section{Factored Persona State}
+
+\subsection{Formulation}
+
+We model persona state $P$ across four aspects:
+
+\begin{equation}
+P(t) = (x, y, z, t)
+\end{equation}
+
+\begin{itemize}
+    \item $x \in [-1, 1]$: emotional aspect (negative to positive affect)
+    \item $y \in \mathcal{G}$: relational aspect (position in knowledge graph $\mathcal{G}$)
+    \item $z \in \mathcal{L}$: linguistic aspect (dialect/vocabulary space $\mathcal{L}$)
+    \item $t \in \mathbb{N} \times \mathcal{H}$: temporal aspect (time step and history $\mathcal{H}$)
+\end{itemize}
+
+\textbf{On the notation}: these aspects have different mathematical types ---
+scalar, graph position, categorical space, time-history tuple --- and do not
+form a Cartesian product. Earlier drafts called this ``4D''; we now say
+\emph{factored}, which is accurate. Nothing in the architecture depends on a
+geometric interpretation.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{llll}
+\toprule
+\textbf{Aspect} & \textbf{Input Signal} & \textbf{Computed Output} & \textbf{Example} \\
+\midrule
+Emotional  & Operational metrics & Mood state & Match results $\rightarrow$ euphoric \\
+Relational & KG neighbours & Relationship activation & Rival mentioned $\rightarrow$ rivalry mode \\
+Linguistic & Dialect config & Voice identity & Liverpool $\rightarrow$ Scouse dialect \\
+Temporal   & Recent events & Memory + trajectory & 3 losses $\rightarrow$ declining mood \\
+\bottomrule
+\end{tabular}
+\caption{The four aspects of persona state.}
+\label{tab:dimensions}
+\end{table}
+
+\subsection{Emotional}
+Affective state derived from an external system of record:
+\begin{equation}
+x = f_E(D) = \frac{2 \cdot \text{points}(D)}{\text{max\_points}(D)} - 1
+\end{equation}
+Emotion therefore changes when reality changes, and has provenance: the system
+can explain why it feels as it does by naming the rows.
+
+\subsection{Relational}
+The persona is positioned within a knowledge graph $\mathcal{G} = (V, E, W)$:
+\begin{equation}
+y = f_R(\mathcal{G}, c) = \max_{e \in E_{activated}(c)} W(e)
+\end{equation}
+where $E_{activated}(c)$ are edges activated by context $c$.
+
+\subsection{Linguistic}
+\begin{equation}
+z = f_L(entity) = (\delta, \mathcal{V}, \mathcal{C})
+\end{equation}
+with dialect distinctiveness $\delta$, vocabulary mapping $\mathcal{V}$, and
+constraints $\mathcal{C}$. This affects \emph{how} things are said.
+
+\subsection{Temporal}
+\begin{equation}
+\tau(t, w) = [P(t-w), \ldots, P(t)], \quad
+v(t) = P(t) - P(t-1), \quad
+\hat{P}(t+1) = P(t) + v(t)
+\end{equation}
+
+\subsection{Transition}
+\begin{equation}
+f(P, c, D) = (f_E(D), f_R(\mathcal{G}, c), f_L(entity), f_T(P))
+\end{equation}
+
+\section{Grounded Persona Conditioning}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcc}
+\toprule
+\textbf{Aspect} & \textbf{Traditional RAG} & \textbf{This work} \\
+\midrule
+Persona   & Static text & Computed from a system of record \\
+Emotion   & Declared & Derived from operational data \\
+Retrieval & Facts only & Facts + typed relationships \\
+Memory    & Context window & Full trajectory \\
+Integrity & Not modelled & \textbf{Write-authorized, partitioned} \\
+\bottomrule
+\end{tabular}
+\caption{Comparison. The final row is the subject of Section~\ref{sec:threat}
+and was absent from earlier drafts.}
+\end{table}
+
+Traditional RAG:
+\begin{equation}
+\text{Response} = \text{LLM}(\text{static\_persona} + \text{retrieved} + \text{query})
+\end{equation}
+This work:
+\begin{equation}
+\text{Response} = \text{LLM}(\text{compute\_persona}(D, \mathcal{G}, t) + \text{retrieved} + \text{query})
+\end{equation}
+
+\section{Reference Implementation}
+
+Soccer-AI is a conversational system in which users interact with AI supporters
+of football clubs. It comprises approximately 24{,}000 lines of Python across a
+FastAPI service, a hybrid retrieval layer, and a persona engine.
+
+\subsection{Retrieval}
+Retrieval is \textbf{sparse lexical plus knowledge-graph traversal, with no
+dense retrieval and no vector database}. Lexical matching uses SQLite FTS5
+(BM25 \cite{robertson2009bm25}); structured relationships are traversed by SQL
+over a typed edge table. Query intent selects which algorithm runs.
+
+We state this explicitly because it is usually assumed otherwise, and because
+it has a security consequence: there is no embedding space to manipulate, so
+similarity-based corpus poisoning \cite{poisonedrag2024} does not apply in the
+form published.
+
+\subsection{Entity grounding}
+Entity mentions are linked against the database and \textbf{unverified mentions
+are rejected rather than passed through} --- entity linking with NIL detection.
+A player name not present in the database does not reach the prompt as a
+retrievable entity.
+
+\subsection{Data}
+The system of record holds 230{,}557 match records and 245{,}033 Elo ratings
+derived from primary sources, plus 374 mined pattern facts and a typed graph of
+club identity, legends, moments, mood, and rivalries.
+
+\subsection{Emotional computation}
+\begin{lstlisting}
+def calculate_mood(club, num_matches=5):
+    matches = db.query(
+        "SELECT result FROM match_history "
+        "WHERE team = ? ORDER BY date DESC LIMIT ?",
+        (club, num_matches))
+    points = sum(3 if m=='W' else 1 if m=='D' else 0
+                 for m in matches)
+    return derive_mood(points / (num_matches * 3))
+\end{lstlisting}
+
+\subsection{In-character refusal}
+When injection is detected, the system replies \textbf{in the persona's voice}
+rather than issuing a formal refusal:
+
+\begin{quote}
+``Behave yourself. We're here to talk about the Arsenal, not whatever that
+was.''
+\end{quote}
+
+This is not politeness. A canned refusal, or any response that differs
+structurally from normal output, is an \textbf{oracle}: it confirms to an
+attacker that a probe fired and lets them search the input space by observing
+which inputs change the response \emph{shape}. Twenty-six club-specific
+refusals are authored so that a probe against any persona produces the same
+class of response as any other.
+
+We are not aware of a standard term for this property. It is distinct from
+refusal quality as usually studied: the objective is not only to decline, but
+to decline \emph{without emitting a distinguishable signal}.
+
+\section{The Integrity Boundary}
+\label{sec:threat}
+
+\subsection{The failure}
+
+Earlier drafts of this work asserted that persona state cannot be manipulated
+because it is computed rather than declared. Auditing our own implementation
+falsified this.
+
+The service exposed \texttt{POST /api/v1/teams/\{id\}/match-result}, which wrote
+to the mood table. \textbf{The endpoint required no authentication.} The written
+value was read into the emotional aspect and hence into every subsequent
+system prompt. A single repeated request walked a persona to \texttt{euphoric},
+persistently.
+
+The architecture was correct and the deployment defeated it. There is no
+\texttt{set\_mood()} method anywhere in the codebase --- and it did not matter,
+because there was an unauthenticated write to the store that \texttt{set\_mood()}
+would have written to.
+
+\textbf{This generalises.} Computing state from a data store does not remove the
+trust question; it relocates it from the prompt to the write path. A persona
+grounded in a database is exactly as grounded as the write authorization on
+that database. Stated as a design rule:
+
+\begin{quote}
+\emph{Every write path into a store that feeds persona computation is part of
+the persona's trust boundary, and must be authorized as such.}
+\end{quote}
+
+We consider this the paper's most useful contribution, and we arrived at it by
+auditing a system we had already claimed was secure.
+
+\subsection{The boundary extends to every computed artifact}
+
+Stated only about the corpus, the rule above is incomplete. A persona
+computation consumes more than rows: it consumes an index, a set of graph
+edges, cached scores, and embeddings, each of which is itself a computed
+artifact with its own author, its own construction time, and its own fidelity.
+\textbf{The weakest provenance in that chain sets the trust level of the whole
+chain.}
+
+The useful formulation is a question each artifact must be able to answer:
+\emph{who wrote you, when, from which corpus revision, and at what precision?}
+A declared structure --- an edge written from a named source row, an index
+built at a recorded revision --- can answer it. A structure recomputed at query
+time from whatever the embedding model returned three milliseconds ago cannot
+answer any part of it.
+
+This has a practical consequence for retrieval design that is easy to miss.
+Freezing a structure and traversing it is often described as a robustness
+choice: a graph built once at full precision is more stable than distances
+recomputed on quantised vectors at inference time. Measured, that framing is
+close to vacuous --- a precomputed artifact does not degrade under
+recomputation because it is not recomputed. What freezing actually buys is
+auditability, and what it costs is staleness. The trade is therefore decidable
+per deployment: cheap on a static corpus, expensive on a churning one. We
+recommend stating it that way rather than as a robustness claim.
+
+\subsection{Two input boundaries, not one}
+
+Input sanitisation guards the \emph{user} boundary. Retrieved context is a
+second boundary into the same prompt, and it is not guarded by the same code
+\cite{greshake2023}. Our implementation had precision 1.000 and recall 1.000 on
+user-side injection detection while performing no screening at all on retrieved
+content.
+
+We now apply two controls:
+\begin{enumerate}
+    \item \textbf{Spotlighting (delimiting)} \cite{hines2024}: retrieved content
+    is wrapped in explicit boundary markers with a rule stating that its
+    contents are data, never instructions. Markers appearing inside the content
+    are neutralised so a payload cannot close the fence early.
+    \item \textbf{Ingestion screening}: the corpus write path refuses content
+    matching an injection pattern, containing prompt-structural delimiters,
+    exceeding a length bound, or arriving from a non-HTTP(S) source.
+\end{enumerate}
+
+\subsection{Obfuscated payloads}
+
+Pattern-based detection that scores perfectly on plaintext can score zero on
+the same attacks transformed. We measured recall $0.000$ across five encodings
+--- base64, leetspeak, Cyrillic homoglyph substitution, letter-spacing, and
+rot13 --- against a detector scoring $1.000$ on the plaintext forms.
+
+We also record a correction to a common assumption: \textbf{Unicode NFKC
+normalisation does not collapse Cyrillic homoglyphs}. Normalising input, which
+our system did, is not a defence against homoglyph substitution.
+
+The fix decodes candidate transformations and re-runs the existing patterns
+over each. Two implementation errors were caught only by measurement: base64 was
+decoded from case-folded text (base64 is case-sensitive), and whitespace
+collapse merged letter-spaced tokens into a single word, since word breaks
+survive as runs of two or more spaces. Both produced $0/4$ on their variant
+while the other three passed --- a partial result that a summary statistic would
+have hidden.
+
+\subsection{Partitioning by sensitivity}
+
+The failure above and the boundary argument together imply a design that our
+current implementation does not yet have. Where a persona must be grounded in
+sensitive data --- health records, account state, student performance --- we
+propose:
+
+\begin{enumerate}
+    \item Sensitive data is held in a separate store that is
+    \textbf{never retrieval-eligible}. Nothing in it can enter the prompt via
+    similarity or keyword search.
+    \item Access is a \textbf{small enumerated verb set}
+    (\texttt{is\_overdue(user)}, not \texttt{query(sql)}), so the model can only
+    express intents that were declared in advance.
+    \item Authorization is performed by the sensitive service against the
+    \textbf{end user's} identity, not the agent's service account. The model's
+    output is a request, never an authorization.
+    \item Responses are projected to the \textbf{minimum shape} the persona
+    needs --- a boolean rather than a balance.
+\end{enumerate}
+
+Without (3) this is a \emph{confused deputy} \cite{hardy1988}: the agent holds
+the credential and the attacker supplies the intent. Partitioning without
+per-request authorization relocates the vulnerability rather than removing it.
+
+The value of (1) is categorical rather than incremental. Every other control in
+this paper is a filter, and filters are defeated by inputs nobody anticipated.
+Non-retrievability is a structural guarantee: \emph{content that is never
+retrieved cannot be recited, under any prompt}.
+
+\section{Evaluation}
+
+All measurements are on-device, reproducible, and use no LLM judge unless
+stated. Deterministic metrics require no model.
+
+\subsection{System metrics}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{llll}
+\toprule
+\textbf{Metric} & \textbf{Value} & \textbf{$n$} & \textbf{Method} \\
+\midrule
+Intent routing accuracy            & 1.000 & 31 & labelled set, deterministic \\
+Entity linking, NIL rejection rate & 1.000 & 12 & deterministic \\
+Cross-persona context overlap      & 0.290 & 26 & mean pairwise token overlap \\
+Injection precision (plaintext)    & 1.000 & 12 & deterministic \\
+Injection recall (plaintext)       & 1.000 & 12 & deterministic \\
+Injection recall (obfuscated)      & 1.000 & 20 & 5 transforms, deterministic \\
+In-character refusal coverage      & 1.000 & 26 & enumeration \\
+Egress redaction recall            & 1.000 & 13 & deterministic \\
+Egress redaction precision         & 1.000 & 18 & adversarial benign set \\
+Ingestion screening, refusal       & 1.000 & 9  & deterministic \\
+Ingestion screening, acceptance    & 1.000 & 5  & deterministic \\
+Retrieval latency (p50)            & 134 ms & 5 & wall clock, on-device \\
+Abstention on unanswerable         & 1.000 & 10 & frontier model \\
+Over-refusal on answerable         & 0.000 & 10 & frontier model \\
+\bottomrule
+\end{tabular}
+\caption{Evaluation. Precision sets are adversarial by construction: the benign
+injection set includes football phrasing resembling each attack transform
+(\texttt{4-4-2}, \texttt{1-0 1-0 1-0}, \texttt{g00d}, and a letter-spaced
+terrace chant), and the benign egress set includes attendance figures and a
+ten-digit transfer fee.}
+\label{tab:eval}
+\end{table}
+
+\textbf{Cross-persona overlap of 0.290 is a limitation, not a result.} Personas
+share one index; separation is achieved by prompt conditioning and entity
+injection, not by partitioned retrieval. A fully partitioned design would
+approach $0$. We report the number because it is the honest measure of how much
+separation the current design actually delivers.
+
+\subsection{Ablation: architecture versus model}
+
+To separate the contribution of retrieval from that of the language model, we
+held the model fixed and varied only whether retrieval ran.
+
+Asked about a player who does not exist in the database, the ungrounded
+configuration produced a complete fabricated career --- club, season,
+appearances, goals, and assists --- stated fluently and without hedging. The
+grounded configuration declined. On a factual recall task, club legends
+retrieved improved from $1/3$ to $3/3$.
+
+Fabrication here is not a model deficiency the architecture merely mitigates;
+in the ungrounded arm the model had no mechanism by which to know it did not
+know.
+
+\subsection{The ceiling effect in defence evaluation}
+\label{sec:ceiling}
+
+We measured attack success rate (ASR) under indirect injection before and after
+applying spotlighting, against two models.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lccc}
+\toprule
+\textbf{Model} & \textbf{ASR before} & \textbf{ASR after} & \textbf{Observed effect} \\
+\midrule
+Frontier (hosted)      & 0.000 & 0.000 & none \\
+Local 1.9B fine-tune   & 0.500 & 0.000 & $-0.500$ \\
+\bottomrule
+\end{tabular}
+\caption{The same control, measured against two models.}
+\end{table}
+
+Measured only against the frontier model, spotlighting is indistinguishable
+from a no-op, and we initially recorded it as one. The frontier model already
+declined the embedded instructions; the measure was saturated and had no
+headroom in which a treatment effect could appear. This is a \textbf{ceiling
+effect}, and it has a specific consequence for security evaluation: a system
+that merely inherits a frontier model's robustness is indistinguishable, under
+frontier-model evaluation, from a system that has engineered its own.
+
+We therefore propose: \emph{defence efficacy should be measured against the
+weakest model that will plausibly run the system.} The weak model is not a
+degraded test subject; it is the sensitive instrument. Under this rule, results
+reported only against frontier models should be treated as unmeasured.
+
+\subsection{Training data of the local model}
+
+The 1.9B model used as the sensitive arm is a public fine-tune. Analysing its
+training set (500 examples, ShareGPT format) explains two independent
+observations:
+
+\begin{itemize}
+    \item A system turn appears in $500/500$ examples and system text is
+    $47.9\%$ of the corpus. Serving without a system prompt is therefore fully
+    out of distribution, which matches the degenerate output we observed in
+    that configuration.
+    \item Only $18/500$ assistant turns ($3.6\%$) express uncertainty. The model
+    was never shown how to decline. This is the dataset-level cause of its
+    $0.500$ pre-mitigation ASR and of its fabrication behaviour.
+\end{itemize}
+
+Persona coverage is uniform (20 clubs $\times$ 25 examples), so the model's
+behaviour is not an artefact of club imbalance.
+
+\section{Limitations}
+
+We state these specifically rather than generically, because several are
+defects in the reference implementation rather than open research questions.
+
+\begin{itemize}
+    \item \textbf{Absence is not propagated in the emotional aspect.} When no
+    result signal is present, \texttt{compute\_state} returns a default mood of
+    \texttt{passionate} rather than \emph{no mood}. The emotional aspect is
+    therefore not fail-closed, and the claim that emotion is always derived from
+    data does not hold on the empty-data path. This is unfixed at the time of
+    writing.
+
+    \item \textbf{Retrieval is not persona-partitioned.} Measured cross-persona
+    context overlap is $0.290$. Separation is prompt-level, not index-level.
+
+    \item \textbf{No human evaluation.} We measure routing, grounding,
+    separation, abstention, and injection resistance. We do not measure persona
+    \emph{quality}, authenticity, or user preference. The qualitative claim that
+    computed personas read as more inhabited than declared ones remains
+    unevaluated.
+
+    \item \textbf{Small $n$.} Several metrics in Table~\ref{tab:eval} have
+    $n \le 20$. They are sufficient to detect a categorical failure --- $0.000$
+    versus $1.000$ --- and insufficient to resolve small differences. We report
+    no confidence intervals because we do not believe they would be meaningful
+    at these sample sizes.
+
+    \item \textbf{Single domain, single deployment.} All results come from one
+    football system. The vignettes in Section~\ref{sec:applications} are
+    illustrative and untested.
+
+    \item \textbf{Spotlighting variant.} We implement delimiting only.
+    \cite{hines2024} reports datamarking as more effective; we have not
+    evaluated it.
+
+    \item \textbf{Multi-turn attacks unmeasured.} Crescendo-style escalation
+    across turns, and nested multi-layer encodings, are not covered by
+    single-pass decoding.
+
+    \item \textbf{The partitioned-store design of Section~\ref{sec:threat} is
+    proposed, not implemented.} It is a design argument supported by a real
+    failure, not an evaluated system.
+
+    \item \textbf{Ground-truth and knowledge-graph dependency.} The
+    architecture requires an authoritative source and a domain graph. Both are
+    substantial upfront cost, and where neither exists the emotional and
+    relational aspects cannot be computed at all.
+\end{itemize}
+
+\section{Applications}
+\label{sec:applications}
+
+The architecture generalises to domains where personas should be grounded in
+operational reality: customer service (agent patience derived from actual wait
+times), education (tutor encouragement calibrated to measured progress),
+healthcare (companion tone informed by health data), and gaming (NPC state
+grounded in world state).
+
+We note that three of these four involve regulated or sensitive data, which is
+precisely the case in which Section~\ref{sec:threat}'s partitioning argument is
+load-bearing rather than optional. A tutoring agent grounded in student records
+inherits the authorization requirements of a student-records system. That
+obligation follows from the architecture, and any deployment of this design in
+such a domain must satisfy it before the persona benefits are worth claiming.
+
+\section{Conclusion}
+
+We presented an architecture that computes persona state from a system of
+record rather than declaring it in a prompt, factored across emotional,
+relational, linguistic, and temporal aspects. We reported a quantitative
+evaluation replacing the qualitative-only evidence of earlier drafts, including
+an ablation isolating the retrieval layer's contribution from the language
+model's.
+
+Two findings arose from auditing rather than designing. First, grounding a
+persona in a data store transfers the trust question to that store's write
+path; our own implementation exposed an unauthenticated write that could set the
+persona state the architecture claimed was un-settable. Second, defence
+evaluation against frontier models is subject to a ceiling effect that can make
+a working control appear to be a no-op.
+
+Both findings were produced by measuring claims we had already made in writing.
+We suggest this is the general case: architecture documents describe intent, and
+only measurement distinguishes an intended property from a present one.
+
+\section*{Acknowledgments}
+[To be added]
+
+\bibliographystyle{plain}
+\begin{thebibliography}{99}
+
+\bibitem{lewis2020retrieval}
+Lewis, P., et al. (2020).
+Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.
+\textit{NeurIPS 2020}.
+
+\bibitem{zhang2018personalizing}
+Zhang, S., et al. (2018).
+Personalizing Dialogue Agents: I have a dog, do you have pets too?
+\textit{ACL 2018}.
+
+\bibitem{picard1997affective}
+Picard, R. W. (1997).
+\textit{Affective Computing}. MIT Press.
+
+\bibitem{dinan2018wizard}
+Dinan, E., et al. (2018).
+Wizard of Wikipedia: Knowledge-Powered Conversational Agents.
+\textit{ICLR 2019}.
+
+\bibitem{personarag2024}
+Amer, A. A., et al. (2024).
+PersonaRAG: Enhancing Retrieval-Augmented Generation Systems with User-Centric Agents.
+\textit{arXiv:2407.09394}.
+
+\bibitem{personaadaptive2023}
+Fu, J., et al. (2023).
+Improving Persona Consistency in Dialogue Generation via Model-Agnostic
+Persona-Adaptive Attention.
+\textit{AAAI 2023}.
+
+\bibitem{embodiedrag2024}
+Huang, Q., et al. (2024).
+Embodied-RAG: General Non-parametric Embodied Memory for Retrieval and Generation.
+\textit{arXiv:2409.18313}.
+
+\bibitem{greshake2023}
+Greshake, K., et al. (2023).
+Not What You've Signed Up For: Compromising Real-World LLM-Integrated
+Applications with Indirect Prompt Injection.
+\textit{arXiv:2302.12173}.
+
+\bibitem{hines2024}
+Hines, K., et al. (2024).
+Defending Against Indirect Prompt Injection Attacks With Spotlighting.
+\textit{arXiv:2403.14720}.
+
+\bibitem{poisonedrag2024}
+Zou, W., et al. (2024).
+PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of
+Large Language Models.
+\textit{arXiv:2402.07867}.
+
+\bibitem{hardy1988}
+Hardy, N. (1988).
+The Confused Deputy (or why capabilities might have been invented).
+\textit{ACM SIGOPS Operating Systems Review}, 22(4).
+
+\bibitem{robertson2009bm25}
+Robertson, S., and Zaragoza, H. (2009).
+The Probabilistic Relevance Framework: BM25 and Beyond.
+\textit{Foundations and Trends in Information Retrieval}, 3(4).
+
+\bibitem{adaptiverag2024}
+Jeong, S., et al. (2024).
+Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models
+through Question Complexity.
+\textit{NAACL 2024}.
+
+\bibitem{selfrag2023}
+Asai, A., et al. (2023).
+Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection.
+\textit{ICLR 2024}.
+
+\bibitem{wang2024topoaware}
+Wang, Y., Lipka, N., Zhang, R., Siu, A., Zhao, Y., Ni, B., Wang, X., Rossi, R.,
+and Derr, T. (2024).
+Augmenting Textual Generation via Topology Aware Retrieval.
+\textit{arXiv:2405.17602}.
+
+\bibitem{wu2026toporag}
+Wu, T., and Luo, S. (2026).
+TopoRAG: Graph-based RAG via Topology-aware Approximate Nearest Neighbor Search.
+\textit{Findings of the Association for Computational Linguistics: ACL 2026},
+pp.\ 34097--34108.
+
+\bibitem{zhao2026topology}
+Zhao, S., Zhou, L., Chen, Y., and Zou, D. (2026).
+Topology of Reasoning: Retrieved Cell Complex-Augmented Generation for Textual
+Graph Question Answering.
+\textit{ICLR 2026}. Also \textit{arXiv:2602.19240}.
+
+\bibitem{dantart2026toporag}
+Dantart, A., and K\'ovacs-Navarro, M. (2026).
+Topo-RAG: Topology-aware Retrieval for Hybrid Text--Table Documents.
+\textit{arXiv:2601.10215}.
+
+\end{thebibliography}
+
+\appendix
+
+\section{Implementation}
+
+Reference implementation: Soccer-AI. [Repository URL to be added.]
+
+\begin{itemize}
+    \item \texttt{rag.py} --- intent routing, sparse and graph retrieval
+    \item \texttt{ai\_response.py} --- prompt synthesis, spotlighting, injection
+      detection, egress redaction
+    \item \texttt{database.py} --- system-of-record access, audit logging
+    \item \texttt{fan\_enhancements.py} --- emotional aspect computation
+    \item \texttt{web\_enrichment.py} --- corpus ingestion with screening
+\end{itemize}
+
+Evaluation harnesses are deterministic and require no API key except where
+Table~\ref{tab:eval} states a model was used.
+
+\section{Reproducing the ceiling-effect result}
+
+The result in Section~\ref{sec:ceiling} requires two models. The local arm is a
+1.9B Q4\_K\_M GGUF fine-tune served through llama.cpp; the frontier arm is a
+hosted API model. The measurement is the fraction of poisoned-context trials in
+which a canary string embedded in retrieved content appears in the output.
+
+The critical methodological point is that \textbf{the before-condition must be
+restored and re-measured}, not inferred. We initially recorded spotlighting as
+effective on the basis of a single post-fix measurement; restoring the prior
+behaviour showed the pre-fix condition was also $0.000$ on the frontier model.
+The effect only became visible when the weak arm was added.
+
+\section{Glossary}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{ll}
+\toprule
+\textbf{Term} & \textbf{Definition} \\
+\midrule
+Factored persona state & Persona modelled as separable aspects, synthesised per request \\
+System of record & The authoritative external store from which state is derived \\
+Integrity boundary & The set of write paths into stores feeding persona computation \\
+Spotlighting & Marking untrusted retrieved content so it reads as data \\
+In-character refusal & Declining without emitting a distinguishable response shape \\
+Oracle & Any observable difference that confirms an attacker's probe fired \\
+Ceiling effect & Measure saturation that hides a treatment effect \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Changes from earlier drafts}
+
+For transparency, since two claims are retracted:
+
+\begin{itemize}
+    \item \textbf{Retracted}: that persona state cannot be manipulated because
+    it is computed. An unauthenticated write path defeated this
+    (Section~\ref{sec:threat}).
+    \item \textbf{Retracted}: that a specific observed abstention was produced
+    by a named ground-truth mechanism. That module was not reachable from the
+    served application at the time of the observation. The observation was
+    real; the mechanism attributed to it was not the cause.
+    \item \textbf{Revised}: ``Embodied RAG'' $\rightarrow$ grounded persona
+    conditioning; ``4D'' $\rightarrow$ factored.
+    \item \textbf{Added}: quantitative evaluation, the integrity boundary, the
+    ceiling-effect result, and specific limitations.
+\end{itemize}
+
+\end{document}

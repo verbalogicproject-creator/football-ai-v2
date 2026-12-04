@@ -1,0 +1,135 @@
+[
+  {
+    "source": "article-53",
+    "target": "annex-xi",
+    "relation": "requires_technical_doc_per",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-53",
+    "target": "annex-xii",
+    "relation": "requires_downstream_info_per",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-53",
+    "target": "article-56",
+    "relation": "compliance_via_code_of_practice",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-51",
+    "target": "annex-xiii",
+    "relation": "classification_criteria_per",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-51",
+    "target": "article-52",
+    "relation": "notification_procedure_per",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-55",
+    "target": "article-51",
+    "relation": "applies_when_classified_per",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-55",
+    "target": "article-53",
+    "relation": "additive_to",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-52",
+    "target": "article-51",
+    "relation": "notification_when_triggered_by",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-54",
+    "target": "article-53",
+    "relation": "represents_provider_for",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-56",
+    "target": "article-53",
+    "relation": "code_of_practice_for",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-56",
+    "target": "article-55",
+    "relation": "code_of_practice_for",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-53",
+    "target": "article-3",
+    "relation": "definitions_from",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-51",
+    "target": "article-3",
+    "relation": "definitions_from",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-55",
+    "target": "article-3",
+    "relation": "definitions_from",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-28",
+    "target": "article-3",
+    "relation": "definitions_from",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-73",
+    "target": "article-55",
+    "relation": "aligned_incident_reporting_with",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "annex-xi",
+    "target": "annex-xii",
+    "relation": "sister_annex",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "annex-xii",
+    "target": "annex-xi",
+    "relation": "sister_annex",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  },
+  {
+    "source": "article-28",
+    "target": "article-53",
+    "relation": "downstream_of",
+    "confidence": 1.0,
+    "declared_by": "Eyal Nof (Sprint 0, 2026-07-02)"
+  }
+]

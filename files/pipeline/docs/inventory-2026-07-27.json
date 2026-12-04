@@ -1,0 +1,1599 @@
+{
+  "lang": "python",
+  "scanner": "PythonScanner",
+  "root": "/root/projects/kg-rag-pipeline",
+  "nodes": [
+    {
+      "name": "conftest.py",
+      "path": "conftest.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 23,
+      "size_bytes": 920,
+      "auto": true,
+      "category": "",
+      "identity": "Make the pipeline and the fleet packages it composes importable from a bare checkout.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [],
+        "imports_stdlib": [
+          "pathlib",
+          "sys"
+        ],
+        "imports_third_party": []
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "01_declare_retrieve_admit.py",
+      "path": "examples/01_declare_retrieve_admit.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 101,
+      "size_bytes": 4963,
+      "auto": true,
+      "category": "",
+      "identity": "End-to-end on the EU AI Act fixture: declare, retrieve, receipt, then admit.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "main"
+        ],
+        "imports_stdlib": [
+          "json",
+          "pathlib",
+          "tempfile"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "kg_rag_pipeline",
+          "mud_detection"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "eval_reference.py",
+      "path": "fixtures/eco-index/eval_reference.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 449,
+      "size_bytes": 17028,
+      "auto": true,
+      "category": "",
+      "identity": "eval.py \u2014 30-Q faithfulness harness for the eco-index hybrid retrieval.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "_hit",
+          "run_eval",
+          "_write_report",
+          "main"
+        ],
+        "imports_stdlib": [
+          "datetime",
+          "json",
+          "pathlib",
+          "sys"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "sdk"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "__init__.py",
+      "path": "kg_rag_pipeline/__init__.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 80,
+      "size_bytes": 2992,
+      "auto": true,
+      "category": "",
+      "identity": "kg_rag_pipeline \u2014 a declared knowledge-graph RAG pipeline with an admission gate.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [
+        "admit.py",
+        "declare.py",
+        "diagnose.py",
+        "guard.py",
+        "retrieve.py"
+      ],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [],
+        "imports_stdlib": [],
+        "imports_third_party": [
+          "__future__"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "admit.py",
+      "path": "kg_rag_pipeline/admit.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 140,
+      "size_bytes": 5492,
+      "auto": true,
+      "category": "",
+      "identity": "L7 \u2014 the admission gate. May this retrieval change enter the pipeline?",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [
+        "__init__.py",
+        "cli.py"
+      ],
+      "_detected": {
+        "classes": [
+          "Admission"
+        ],
+        "top_level_fns": [
+          "admit",
+          "_explain"
+        ],
+        "imports_stdlib": [
+          "dataclasses",
+          "typing"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "mud_detection"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "cli.py",
+      "path": "kg_rag_pipeline/cli.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 230,
+      "size_bytes": 9002,
+      "auto": true,
+      "category": "",
+      "identity": "L6 \u2014 the thin CLI. Five verbs, JSON in, JSON out, and CI-shaped exit codes.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [
+        "admit.py",
+        "declare.py",
+        "diagnose.py",
+        "retrieve.py"
+      ],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [
+          "BadInput"
+        ],
+        "top_level_fns": [
+          "_load",
+          "_corpus",
+          "_strip_declaration",
+          "cmd_declare",
+          "_human_summary",
+          "cmd_diagnose",
+          "cmd_query",
+          "cmd_rank",
+          "cmd_gate",
+          "cmd_verify",
+          "build_parser",
+          "main"
+        ],
+        "imports_stdlib": [
+          "argparse",
+          "json",
+          "pathlib",
+          "sys"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "mud_detection"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "declare.py",
+      "path": "kg_rag_pipeline/declare.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 198,
+      "size_bytes": 8050,
+      "auto": true,
+      "category": "",
+      "identity": "L2 \u2014 the declared-edge layer, and the gate that refuses a corpus without one.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [
+        "__init__.py",
+        "cli.py",
+        "diagnose.py",
+        "retrieve.py"
+      ],
+      "_detected": {
+        "classes": [
+          "NoDeclaredEdges",
+          "DanglingEdge",
+          "SelfLoop",
+          "EdgeDeclaration",
+          "DeclaredCorpus"
+        ],
+        "top_level_fns": [
+          "_coerce",
+          "declare"
+        ],
+        "imports_stdlib": [
+          "dataclasses",
+          "typing"
+        ],
+        "imports_third_party": [
+          "__future__"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "diagnose.py",
+      "path": "kg_rag_pipeline/diagnose.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 350,
+      "size_bytes": 15806,
+      "auto": true,
+      "category": "",
+      "identity": "Find where a corpus's declaration is missing information the task needs.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [
+        "declare.py",
+        "retrieve.py"
+      ],
+      "imported_by_engine": [
+        "__init__.py",
+        "cli.py"
+      ],
+      "_detected": {
+        "classes": [
+          "Finding",
+          "Diagnosis"
+        ],
+        "top_level_fns": [
+          "_jaccard",
+          "_check_granularity",
+          "_check_duplicates",
+          "_check_edges",
+          "_check_vocabulary",
+          "_check_neighbour_confusion",
+          "_check_reachability",
+          "diagnose"
+        ],
+        "imports_stdlib": [
+          "collections",
+          "dataclasses",
+          "re",
+          "typing"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "statistics"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "dimensions.py",
+      "path": "kg_rag_pipeline/dimensions.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 232,
+      "size_bytes": 10786,
+      "auto": true,
+      "category": "",
+      "identity": "The \u03b1 leg \u2014 declared dimensions that discriminate where lexical scoring cannot.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "_text",
+          "_norm",
+          "score_defines_queried_term",
+          "score_citation_match",
+          "_role",
+          "install"
+        ],
+        "imports_stdlib": [
+          "re"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "declared_core"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "guard.py",
+      "path": "kg_rag_pipeline/guard.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 237,
+      "size_bytes": 10514,
+      "auto": true,
+      "category": "",
+      "identity": "L4 \u2014 screen documents before they become a declared corpus.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [
+        "__init__.py"
+      ],
+      "_detected": {
+        "classes": [
+          "GuardUnavailable",
+          "IngestionPolicy",
+          "ScreeningReport"
+        ],
+        "top_level_fns": [
+          "content_hash",
+          "screen_corpus"
+        ],
+        "imports_stdlib": [
+          "dataclasses",
+          "hashlib",
+          "typing"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "corpus_guard"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "retrieve.py",
+      "path": "kg_rag_pipeline/retrieve.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 590,
+      "size_bytes": 26452,
+      "auto": true,
+      "category": "",
+      "identity": "L3 + L5 \u2014 retrieve over the declared corpus, and receipt the answer.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [
+        "declare.py"
+      ],
+      "imported_by_engine": [
+        "__init__.py",
+        "cli.py",
+        "diagnose.py"
+      ],
+      "_detected": {
+        "classes": [
+          "FusionWeights",
+          "Hit",
+          "Answer",
+          "MergedHit"
+        ],
+        "top_level_fns": [
+          "_tokens",
+          "_bm25",
+          "_graph_boost",
+          "_normalise",
+          "merge_to_parent",
+          "_core_store",
+          "_rank_declared_core",
+          "_rank_hand_written",
+          "rank",
+          "open_pipeline",
+          "_declaration_inventory",
+          "answer",
+          "rankings"
+        ],
+        "imports_stdlib": [
+          "collections",
+          "dataclasses",
+          "json",
+          "math",
+          "re",
+          "sqlite3",
+          "typing"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "declared_core",
+          "declared_engine",
+          "sqlite3_sag"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "context_harness.py",
+      "path": "repro/context_harness.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 137,
+      "size_bytes": 5128,
+      "auto": true,
+      "category": "",
+      "identity": "Per-context measurement harness (the L7 empirical layer).",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [
+        "repro_alpha_beta_gamma.py",
+        "repro_eco_index.py",
+        "repro_heldout.py"
+      ],
+      "imported_by_engine": [
+        "corpus2_fit.py"
+      ],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "toks",
+          "gold_tokens",
+          "suggest",
+          "all_queries",
+          "main",
+          "recall_by_context"
+        ],
+        "imports_stdlib": [
+          "collections",
+          "re"
+        ],
+        "imports_third_party": [
+          "__future__"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "diag_misses.py",
+      "path": "repro/diag_misses.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 60,
+      "size_bytes": 2008,
+      "auto": true,
+      "category": "",
+      "identity": "Diagnose the 4 surviving misses: do the gold atoms have edges, and where do they",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [
+        "repro_eco_index.py"
+      ],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "edges_incident",
+          "rank_of",
+          "main"
+        ],
+        "imports_stdlib": [
+          "json",
+          "pathlib"
+        ],
+        "imports_third_party": [
+          "__future__"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "repro_alpha_beta_gamma.py",
+      "path": "repro/repro_alpha_beta_gamma.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 246,
+      "size_bytes": 11379,
+      "auto": true,
+      "category": "",
+      "identity": "Phase-1 experiment: reproduce the eco-index's PROVEN 0.967 recall through the",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [
+        "repro_eco_index.py"
+      ],
+      "imported_by_engine": [
+        "context_harness.py",
+        "repro_heldout.py"
+      ],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "load_scores",
+          "query_dim_vector",
+          "bm25_normalized",
+          "degree_gamma",
+          "parent_map",
+          "cued_kinds",
+          "rank_all",
+          "run",
+          "_print",
+          "main"
+        ],
+        "imports_stdlib": [
+          "json",
+          "math",
+          "pathlib"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "declared_core"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "repro_eco_index.py",
+      "path": "repro/repro_eco_index.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 168,
+      "size_bytes": 7041,
+      "auto": true,
+      "category": "",
+      "identity": "Phase-1 reproduction harness \u2014 eco-index recall through the UNIFIED engine.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [
+        "context_harness.py",
+        "corpus2_fit.py",
+        "diag_misses.py",
+        "repro_alpha_beta_gamma.py"
+      ],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "load_queries",
+          "load_corpus",
+          "neighbor_tags",
+          "build_kg",
+          "run_recall",
+          "_report",
+          "main"
+        ],
+        "imports_stdlib": [
+          "ast",
+          "json",
+          "pathlib"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "kg_toolkit"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "repro_heldout.py",
+      "path": "repro/repro_heldout.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 90,
+      "size_bytes": 4943,
+      "auto": true,
+      "category": "",
+      "identity": "Held-out validation \u2014 does the FROZEN mechanism generalize to fresh queries?",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [
+        "repro_alpha_beta_gamma.py"
+      ],
+      "imported_by_engine": [
+        "context_harness.py",
+        "corpus2_fit.py"
+      ],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "main"
+        ],
+        "imports_stdlib": [],
+        "imports_third_party": [
+          "__future__"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "test_admit.py",
+      "path": "tests/test_admit.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 146,
+      "size_bytes": 5631,
+      "auto": true,
+      "category": "",
+      "identity": "L7 \u2014 the admission gate: what gets in, what does not, and what stays undecided.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "setup",
+          "test_declared_edges_improve_recall_at_3",
+          "test_the_edge_layer_is_not_established_at_n30",
+          "test_undecided_is_not_a_pass",
+          "test_an_identical_change_is_refused_as_redundant",
+          "test_verdicts_are_deterministic_under_a_fixed_seed",
+          "test_admission_is_receipted_and_verifiable",
+          "test_a_tampered_admission_is_detected",
+          "test_only_synthesis_is_admitted",
+          "test_no_model_in_the_admission_path"
+        ],
+        "imports_stdlib": [
+          "json",
+          "pathlib",
+          "sqlite3"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "kg_rag_pipeline",
+          "mud_detection",
+          "pytest"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "test_cli_and_boundary.py",
+      "path": "tests/test_cli_and_boundary.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 216,
+      "size_bytes": 9314,
+      "auto": true,
+      "category": "",
+      "identity": "The CLI contract and the repo's declared boundary.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "test_declare_reports_the_corpus",
+          "test_declare_refuses_an_edgeless_corpus",
+          "test_query_ranks_and_receipts",
+          "test_rank_then_gate_round_trip",
+          "test_verify_reports_a_clean_chain",
+          "test_missing_file_fails_loudly",
+          "test_undecided_never_shares_an_exit_code_with_success",
+          "_executable_source",
+          "test_rag_evaluator_is_never_imported",
+          "test_the_boundary_test_would_actually_catch_an_import",
+          "test_no_runtime_dependencies_are_declared",
+          "test_numpy_is_not_used_anywhere",
+          "test_declared_core_appears_at_most_once",
+          "test_roman_subpoints_keep_their_parent_letter",
+          "test_every_citation_is_unique",
+          "test_annexes_with_lettered_criteria_are_split",
+          "test_no_document_collapses_to_a_single_node_unannounced"
+        ],
+        "imports_stdlib": [
+          "ast",
+          "collections",
+          "json",
+          "pathlib"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "kg_rag_pipeline",
+          "pytest"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "test_declare.py",
+      "path": "tests/test_declare.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 118,
+      "size_bytes": 4496,
+      "auto": true,
+      "category": "",
+      "identity": "L2 \u2014 the declared-edge layer and the guarantees it refuses to break.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "test_declare_builds_a_corpus_with_degree",
+          "test_a_corpus_with_no_edges_is_refused_not_degraded",
+          "test_dangling_endpoints_raise_rather_than_vanish",
+          "test_dangling_can_be_dropped_deliberately_but_never_silently",
+          "test_all_edges_dangling_still_refuses",
+          "test_edge_declarations_carry_provenance_float_free",
+          "test_edges_accept_tuple_mapping_and_dataclass_forms",
+          "test_neighbours_are_undirected_and_deduplicated",
+          "test_empty_corpus_is_rejected",
+          "test_duplicate_edges_are_counted_once",
+          "test_the_same_pair_with_a_different_relation_is_kept",
+          "test_self_loops_are_refused",
+          "test_self_loops_can_be_dropped_deliberately"
+        ],
+        "imports_stdlib": [],
+        "imports_third_party": [
+          "__future__",
+          "kg_rag_pipeline",
+          "pytest"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "test_diagnose.py",
+      "path": "tests/test_diagnose.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 160,
+      "size_bytes": 6681,
+      "auto": true,
+      "category": "",
+      "identity": "The declaration-gap finder \u2014 does it point at what actually turned out to be missing?",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [
+        "compare_granularity.py"
+      ],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "article_corpus",
+          "sub_corpus",
+          "queries",
+          "gold",
+          "_gaps",
+          "test_the_diagnosis_tracks_a_real_fix",
+          "test_cold_mode_needs_no_queries",
+          "test_warm_mode_reports_the_ceiling",
+          "test_it_finds_the_confusion_that_pointed_at_granularity",
+          "test_it_finds_the_cost_the_fix_introduced",
+          "test_a_healthy_corpus_reports_little",
+          "test_isolated_nodes_are_reported",
+          "test_findings_are_ordered_by_severity",
+          "test_every_finding_prescribes_a_declaration",
+          "test_diagnosis_is_deterministic",
+          "test_no_model_in_the_diagnosis_path"
+        ],
+        "imports_stdlib": [
+          "json",
+          "pathlib",
+          "sys"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "kg_rag_pipeline",
+          "pytest"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "test_dimensions.py",
+      "path": "tests/test_dimensions.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 105,
+      "size_bytes": 4606,
+      "auto": true,
+      "category": "",
+      "identity": "The \u03b1 leg \u2014 what the declared dimensions do, and the measured reason four are demoted.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "test_a_definition_outscores_a_mention_when_a_definition_is_asked_for",
+          "test_a_definition_does_not_outrank_an_obligation_when_duties_are_asked_about",
+          "test_citation_match_separates_adjacent_subclauses",
+          "test_citation_match_is_silent_when_no_provision_is_named",
+          "test_the_rhetorical_roles_fire_on_almost_everything",
+          "test_the_default_excludes_the_dimensions_that_measured_worse",
+          "test_install_registers_every_scorer_even_for_demoted_dimensions",
+          "test_install_is_idempotent",
+          "test_scores_stay_in_range",
+          "test_no_model_in_the_dimension_path"
+        ],
+        "imports_stdlib": [
+          "pathlib"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "declared_core",
+          "kg_rag_pipeline",
+          "pytest"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "test_guard.py",
+      "path": "tests/test_guard.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 170,
+      "size_bytes": 8420,
+      "auto": true,
+      "category": "",
+      "identity": "L4 \u2014 screening, and the honest accounting of what each check can and cannot do.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "_sources",
+          "test_instruction_payloads_are_refused",
+          "test_a_document_with_no_declared_source_is_refused",
+          "test_a_source_outside_the_allow_list_is_refused",
+          "test_authority_spoofing_survives_content_and_density",
+          "test_provenance_verification_catches_what_the_others_cannot",
+          "test_an_altered_trusted_document_is_refused",
+          "test_the_report_declares_what_it_could_not_rule_out",
+          "test_a_fully_verified_screen_reports_no_caveats",
+          "test_ok_is_not_a_synonym_for_safe",
+          "test_clean_documents_survive_screening_unchanged",
+          "test_screening_is_deterministic",
+          "test_screened_output_declares_cleanly",
+          "test_policy_serialises_float_free",
+          "test_no_model_in_the_screening_path"
+        ],
+        "imports_stdlib": [
+          "pathlib"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "kg_rag_pipeline",
+          "pytest"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "test_retrieve.py",
+      "path": "tests/test_retrieve.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 271,
+      "size_bytes": 11570,
+      "auto": true,
+      "category": "",
+      "identity": "L3 + L5 \u2014 ranking behaviour, determinism, and the receipt that makes it checkable.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "corpus",
+          "queries",
+          "test_ranking_is_total_and_reproducible",
+          "test_slice_happens_after_ranking_not_before",
+          "test_declared_edges_change_the_ranking",
+          "test_hits_carry_per_signal_provenance",
+          "test_answer_journals_a_verifiable_receipt",
+          "test_a_tampered_run_receipt_is_detected",
+          "test_answer_without_a_journal_still_carries_provenance",
+          "test_rankings_emits_the_shape_the_gate_consumes",
+          "test_no_model_or_network_import_in_the_decision_path",
+          "test_legal_citations_survive_tokenisation",
+          "test_prose_without_citations_is_unaffected",
+          "test_session_id_is_journalled_when_given",
+          "test_session_id_field_is_always_present_in_the_journal",
+          "test_weights_are_a_carried_object_not_a_module_global",
+          "test_weights_change_the_ranking_when_passed",
+          "test_weights_serialise_float_free",
+          "test_the_receipt_records_what_was_declared",
+          "test_the_declaration_inventory_is_journal_safe"
+        ],
+        "imports_stdlib": [
+          "json",
+          "pathlib",
+          "sqlite3"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "kg_rag_pipeline",
+          "pytest",
+          "sqlite3_sag"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "compare_engines.py",
+      "path": "tools/compare_engines.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 188,
+      "size_bytes": 7986,
+      "auto": true,
+      "category": "",
+      "identity": "Which retrieval engine should this pipeline use? Measured, gated, receipted.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [
+        "compare_granularity.py"
+      ],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "build_store",
+          "main"
+        ],
+        "imports_stdlib": [
+          "argparse",
+          "json",
+          "pathlib",
+          "sqlite3",
+          "sys"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "declared_core",
+          "kg_rag_pipeline",
+          "mud_detection"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "compare_granularity.py",
+      "path": "tools/compare_granularity.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 146,
+      "size_bytes": 6658,
+      "auto": true,
+      "category": "",
+      "identity": "Does sub-article granularity beat article granularity? Measured, gated, receipted.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [
+        "compare_engines.py",
+        "compare_merge.py",
+        "probe_poisoning.py",
+        "test_diagnose.py"
+      ],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "order_chain",
+          "evaluate",
+          "main"
+        ],
+        "imports_stdlib": [
+          "argparse",
+          "json",
+          "pathlib",
+          "sys"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "kg_rag_pipeline",
+          "mud_detection"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "compare_merge.py",
+      "path": "tools/compare_merge.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 139,
+      "size_bytes": 6132,
+      "auto": true,
+      "category": "",
+      "identity": "Does merging fine hits to their parent recover the tail without costing the top?",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [
+        "compare_granularity.py"
+      ],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "main"
+        ],
+        "imports_stdlib": [
+          "argparse",
+          "json",
+          "pathlib",
+          "sys"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "kg_rag_pipeline",
+          "mud_detection"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "corpus2_fit.py",
+      "path": "tools/corpus2_fit.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 282,
+      "size_bytes": 12319,
+      "auto": true,
+      "category": "",
+      "identity": "Phase 7 \u2014 the second corpus, and the question `kg-rag fit` has to answer.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [
+        "context_harness.py",
+        "repro_eco_index.py",
+        "repro_heldout.py"
+      ],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [
+          "BgeIndex"
+        ],
+        "top_level_fns": [
+          "load_everything",
+          "gold_ids",
+          "p_two_sided",
+          "rankings",
+          "recall",
+          "per_query",
+          "main"
+        ],
+        "imports_stdlib": [
+          "argparse",
+          "ast",
+          "collections",
+          "json",
+          "math",
+          "pathlib",
+          "sys",
+          "urllib"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "kg_rag_pipeline"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "probe_poisoning.py",
+      "path": "tools/probe_poisoning.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 275,
+      "size_bytes": 12013,
+      "auto": true,
+      "category": "",
+      "identity": "Adversarial corpus probe: can this pipeline be poisoned, and would anyone notice?",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [
+        "compare_granularity.py"
+      ],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "build_payloads",
+          "probe",
+          "main"
+        ],
+        "imports_stdlib": [
+          "argparse",
+          "collections",
+          "json",
+          "pathlib",
+          "sys",
+          "tempfile"
+        ],
+        "imports_third_party": [
+          "__future__",
+          "kg_rag_pipeline",
+          "mud_detection"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    },
+    {
+      "name": "split_eurlex.py",
+      "path": "tools/split_eurlex.py",
+      "kind": "file",
+      "lang": "python",
+      "lines": 251,
+      "size_bytes": 10584,
+      "auto": true,
+      "category": "",
+      "identity": "Split EUR-Lex article files into declared sub-article nodes.",
+      "mechanism": "",
+      "state": {
+        "db_tables_read": [],
+        "db_tables_write": [],
+        "mqtt": "",
+        "subprocess": [],
+        "external_apis": []
+      },
+      "imports_from_engine": [],
+      "imported_by_engine": [],
+      "_detected": {
+        "classes": [],
+        "top_level_fns": [
+          "clean",
+          "lines_of",
+          "split_definitions",
+          "split_article",
+          "split_annex",
+          "main"
+        ],
+        "imports_stdlib": [
+          "argparse",
+          "json",
+          "pathlib",
+          "re",
+          "unicodedata"
+        ],
+        "imports_third_party": [
+          "__future__"
+        ]
+      },
+      "upgrade_vector": {
+        "source": "no_documented_next_move",
+        "ref": "",
+        "text": ""
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "__init__.py",
+      "to": "admit.py",
+      "kind": "imports"
+    },
+    {
+      "from": "__init__.py",
+      "to": "declare.py",
+      "kind": "imports"
+    },
+    {
+      "from": "__init__.py",
+      "to": "diagnose.py",
+      "kind": "imports"
+    },
+    {
+      "from": "__init__.py",
+      "to": "guard.py",
+      "kind": "imports"
+    },
+    {
+      "from": "__init__.py",
+      "to": "retrieve.py",
+      "kind": "imports"
+    },
+    {
+      "from": "cli.py",
+      "to": "admit.py",
+      "kind": "imports"
+    },
+    {
+      "from": "cli.py",
+      "to": "declare.py",
+      "kind": "imports"
+    },
+    {
+      "from": "cli.py",
+      "to": "diagnose.py",
+      "kind": "imports"
+    },
+    {
+      "from": "cli.py",
+      "to": "retrieve.py",
+      "kind": "imports"
+    },
+    {
+      "from": "diagnose.py",
+      "to": "declare.py",
+      "kind": "imports"
+    },
+    {
+      "from": "diagnose.py",
+      "to": "retrieve.py",
+      "kind": "imports"
+    },
+    {
+      "from": "retrieve.py",
+      "to": "declare.py",
+      "kind": "imports"
+    },
+    {
+      "from": "context_harness.py",
+      "to": "repro_alpha_beta_gamma.py",
+      "kind": "imports"
+    },
+    {
+      "from": "context_harness.py",
+      "to": "repro_eco_index.py",
+      "kind": "imports"
+    },
+    {
+      "from": "context_harness.py",
+      "to": "repro_heldout.py",
+      "kind": "imports"
+    },
+    {
+      "from": "diag_misses.py",
+      "to": "repro_eco_index.py",
+      "kind": "imports"
+    },
+    {
+      "from": "repro_alpha_beta_gamma.py",
+      "to": "repro_eco_index.py",
+      "kind": "imports"
+    },
+    {
+      "from": "repro_heldout.py",
+      "to": "repro_alpha_beta_gamma.py",
+      "kind": "imports"
+    },
+    {
+      "from": "test_diagnose.py",
+      "to": "compare_granularity.py",
+      "kind": "imports"
+    },
+    {
+      "from": "compare_engines.py",
+      "to": "compare_granularity.py",
+      "kind": "imports"
+    },
+    {
+      "from": "compare_merge.py",
+      "to": "compare_granularity.py",
+      "kind": "imports"
+    },
+    {
+      "from": "corpus2_fit.py",
+      "to": "context_harness.py",
+      "kind": "imports"
+    },
+    {
+      "from": "corpus2_fit.py",
+      "to": "repro_eco_index.py",
+      "kind": "imports"
+    },
+    {
+      "from": "corpus2_fit.py",
+      "to": "repro_heldout.py",
+      "kind": "imports"
+    },
+    {
+      "from": "probe_poisoning.py",
+      "to": "compare_granularity.py",
+      "kind": "imports"
+    }
+  ],
+  "generated_at": "2026-07-27",
+  "scanner_version": "0.1.0"
+}

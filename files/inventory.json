@@ -1,0 +1,1034 @@
+[
+  {
+    "path": "pipeline/CLAUDE.md",
+    "source": "/root/kg-rag/kg-rag-pipeline/CLAUDE.md",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "bb0b2c2fad8b364d46d459354ca5baf0b81d1acd2735baafde1c085345d260c1"
+  },
+  {
+    "path": "pipeline/CODEBASE-REPORT.md",
+    "source": "/root/kg-rag/kg-rag-pipeline/CODEBASE-REPORT.md",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "21e0a4c48fc0c1b86f86e2d507dc103b14588827c21908dcd964af4b681ad1a4"
+  },
+  {
+    "path": "pipeline/LICENSE",
+    "source": "/root/kg-rag/kg-rag-pipeline/LICENSE",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "086f5479e67e866233e67686e2b24169dea67784a898108b31d1aab2419acd09"
+  },
+  {
+    "path": "pipeline/PLAYBOOK-SELECTION-SOT.ngf.md",
+    "source": "/root/kg-rag/kg-rag-pipeline/PLAYBOOK-SELECTION-SOT.ngf.md",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "8203b3d2d0edf980a3ebf7096ebd35d324593cca1a85e0c3cd761742fba49770"
+  },
+  {
+    "path": "pipeline/README.md",
+    "source": "/root/kg-rag/kg-rag-pipeline/README.md",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "a6a0c94ff1f0bff3b32c9f2cd73117fb8fe1d1c376e71422b40cf0e88436793c"
+  },
+  {
+    "path": "pipeline/conftest.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/conftest.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "6f219e347fff2de18aa58933cd6929b08bfe536fbeef1029e63f70fa2e2eb904"
+  },
+  {
+    "path": "pipeline/pyproject.toml",
+    "source": "/root/kg-rag/kg-rag-pipeline/pyproject.toml",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "825d27f7291fa18437c06959a612c942f6d8d84f00ed2c0eb0e7eee2157f2c30"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/briefing.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/briefing.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "9172a2fb3086c0f3ce0244ddf3846e7aece3ee0dc61a224a9248bbba349cef29"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/football.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/football.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "65eac5e9b0107b4aecee3017f0a4e9535d9c7f4a79a74a1da286f5a7c7638b8c"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/football_data.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/football_data.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "6cab4f8f7d5750e0cd06cd0dbaf0fae32c3a8e5cf1eb6b00b9e5302d7c1a3f07"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/pack_server.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/pack_server.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "1ccc77076fc21d05058740ab48b6e845520ec403df0c499045e01c20700c1a83"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/pack_store.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/pack_store.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "68dc57e49f7aa3c6789c8604ebf019641b2d5deae6296996afae46f15da0b42c"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/__init__.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/__init__.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "4423ab76b7c72477104e0e379bf704f3c627807871af656bfaa5e9c6c8a57b16"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/admit.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/admit.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "c74f397d92c7102d5ea3f884745242faba0d51466f75d1f44d366af91e17e96b"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/cli.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/cli.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "d245c34bb884e53b3d7cffedebc4992229b3b57417492c945c9c93b761a1d5ce"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/declare.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/declare.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "a7f6e5e635d929715cd00820e4280f02d8bf02a94045e41b1366c228bf7100ce"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/diagnose.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/diagnose.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "9e25abb4dd6121db1fb591cc45a9ee2d9e2f7b680aee2752d05517351af64d18"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/dimensions.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/dimensions.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "f276c3e2974c7686b0c090caadaa92d31ae89b7b108f69d378f7ac88b54e2438"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/guard.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/guard.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "7971b56a34fdc4196cc43e7f17ec1f42d1de950108356a44ec621f3cc847961d"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/retrieve.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/retrieve.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "390ee19652eb284018e09e16f0a99139d090be561a37d97785ae8711797a88f0"
+  },
+  {
+    "path": "pipeline/tests/test_football_data.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/tests/test_football_data.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "9b288917c1aa0a3185fd6f0a8960d55396038e8fc91b68b6c09149b5de8078f1"
+  },
+  {
+    "path": "pipeline/tests/test_football_pack.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/tests/test_football_pack.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "a81f45d77ef045f6177bc780bb75405624a66491bf031be0d716b1d608b0275a"
+  },
+  {
+    "path": "pipeline/tests/test_admit.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/tests/test_admit.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "565efe8e5d4e7e131008412863e21be2e3d6d7b7a0b4aad5e1a22dfeb45c6b9c"
+  },
+  {
+    "path": "pipeline/tests/test_cli_and_boundary.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/tests/test_cli_and_boundary.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "7c90be56020572d2648f43583c26090eaf2b0ce7be6fe700a85ca71451b961e1"
+  },
+  {
+    "path": "pipeline/tests/test_declare.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/tests/test_declare.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "f1304a038c6537d2c7f6f6de824153fec74615b41ea462566cab1983f1408d02"
+  },
+  {
+    "path": "pipeline/tests/test_diagnose.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/tests/test_diagnose.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "907daeccd57a9c1f08a422131a7dcebb5f28afdf3f3ab1117033294bc7606443"
+  },
+  {
+    "path": "pipeline/tests/test_dimensions.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/tests/test_dimensions.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "b0db91d186d7f3c64387cbd647a9216380d7acfeb7ad79a9bf0f1132ff56f29f"
+  },
+  {
+    "path": "pipeline/tests/test_guard.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/tests/test_guard.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "aa40bcfeefcdff74a139a610c2f92267d78982b4e7c2ed0b2beca351441327a4"
+  },
+  {
+    "path": "pipeline/tests/test_retrieve.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/tests/test_retrieve.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "93f4f43678db212aee3c1cc4929f90d95f44dcefd93082c0ce7592d0c3c40c43"
+  },
+  {
+    "path": "pipeline/docs/alpha-leg-2026-07-25.md",
+    "source": "/root/kg-rag/kg-rag-pipeline/docs/alpha-leg-2026-07-25.md",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "48ef461db995a9adbda044e781d9e1902ff7100967d791b0b85f6becf941eb0e"
+  },
+  {
+    "path": "pipeline/docs/design-law.md",
+    "source": "/root/kg-rag/kg-rag-pipeline/docs/design-law.md",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "82367a1534f4b0e206657f0f93147928c3fb6939388ec483d5b4fa900406266c"
+  },
+  {
+    "path": "pipeline/docs/engine-decision-2026-07-25.md",
+    "source": "/root/kg-rag/kg-rag-pipeline/docs/engine-decision-2026-07-25.md",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "4e8fa1bc9d52cf3363bf03f0d0dc5dd54ac22057703c220272aeb77224f26fe4"
+  },
+  {
+    "path": "pipeline/docs/granularity-experiment-2026-07-25.md",
+    "source": "/root/kg-rag/kg-rag-pipeline/docs/granularity-experiment-2026-07-25.md",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "9bd5d9def6dcdd0b22971a7e6e77c79a320a2ebbfbbd833b212fd196d5df5a05"
+  },
+  {
+    "path": "pipeline/docs/inventory-2026-07-27.json",
+    "source": "/root/kg-rag/kg-rag-pipeline/docs/inventory-2026-07-27.json",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "dab58e1cbaaff5476b0cc52dcede03062c462bf22fabf52f9bd823f8a73a814e"
+  },
+  {
+    "path": "pipeline/docs/security-probe-2026-07-25.md",
+    "source": "/root/kg-rag/kg-rag-pipeline/docs/security-probe-2026-07-25.md",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "abca1239e103703b2731bae9fd6030c26fcfc2a4d97bc7b888bb7e156213c7a3"
+  },
+  {
+    "path": "pipeline/examples/01_declare_retrieve_admit.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/examples/01_declare_retrieve_admit.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "9fccbf4b0393319f9e27827ffde1a678365ea383d47fbf3f4b8dbfb002935697"
+  },
+  {
+    "path": "pipeline/repro/context_harness.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/repro/context_harness.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "33869e19609fd4161a3dc13416df4dacdef9da9d5a5158ad79b38ab7b46882a6"
+  },
+  {
+    "path": "pipeline/repro/diag_misses.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/repro/diag_misses.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "b3460d721f7d4c8896596e0bb129187adda0c8f6aa18c13897891593a9163daa"
+  },
+  {
+    "path": "pipeline/repro/repro_alpha_beta_gamma.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/repro/repro_alpha_beta_gamma.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "7fc8b77619eec20e5edc4a8ef2a53b136e13a22196a7e52e30178783e8eb4db5"
+  },
+  {
+    "path": "pipeline/repro/repro_eco_index.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/repro/repro_eco_index.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "1efcd5c2ab544f745771a3cc27313499ec53f4d8dafb605ca13e2787f05c5015"
+  },
+  {
+    "path": "pipeline/repro/repro_heldout.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/repro/repro_heldout.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "4b774ce648a85baf1e067f030c1c9a8817a10af911e2bd66ba1283ff626b297d"
+  },
+  {
+    "path": "pipeline/tools/compare_engines.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/tools/compare_engines.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "7837796fdeea52dda6a020a26c993d0282b0493290b2db869c5347d8f69113b6"
+  },
+  {
+    "path": "pipeline/tools/compare_granularity.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/tools/compare_granularity.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "0e05ead27aff2a827378a0045d97367dccda5c7910818a6fba10cefe0faf48e2"
+  },
+  {
+    "path": "pipeline/tools/compare_merge.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/tools/compare_merge.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "41f5ecfef0d2d5b69c85ebac16006ebb7ce4c595b5261daadbff52aaea97ca45"
+  },
+  {
+    "path": "pipeline/tools/corpus2_fit.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/tools/corpus2_fit.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "94c7162d5ad27848ab1b736360a46de75960e1c6f309808a6598f561e31a4e8c"
+  },
+  {
+    "path": "pipeline/tools/probe_poisoning.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/tools/probe_poisoning.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "5a7076c2a19733b09dfad784528f509c2f7918f1a68c161559b18c0960b93492"
+  },
+  {
+    "path": "pipeline/tools/split_eurlex.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/tools/split_eurlex.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "ed294b8965bea1e6a252d442b0040aadde6a665e82ea33f988bd21d6a28007e9"
+  },
+  {
+    "path": "pipeline/mud_detection/__init__.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/mud_detection/__init__.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "76dd712df7704969fd4993c1b7efecb06ff217811bc866f1b6805913680ed326"
+  },
+  {
+    "path": "pipeline/mud_detection/cli.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/mud_detection/cli.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "16a22ce8cd4261e023c766b885425c763c045486df5ad2e19047024afe37e909"
+  },
+  {
+    "path": "pipeline/mud_detection/correlate.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/mud_detection/correlate.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "fe69afa2d85884d6d002d77c9af9d0e2005cac8a1de30008719fd59d510635a4"
+  },
+  {
+    "path": "pipeline/mud_detection/diversity.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/mud_detection/diversity.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "10fd86aeebe7898d49903f2226d99bd26555e11ba953ac70ffb3c27e40c3965d"
+  },
+  {
+    "path": "pipeline/mud_detection/gate.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/mud_detection/gate.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "b14efc205bc6475ae231b96024f9639b8f8166e1218f260414eb80cbd98aaaca"
+  },
+  {
+    "path": "pipeline/mud_detection/interference.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/mud_detection/interference.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "c2e1f04cb38d685445ca122b60d517188c494b27a4125f1d79683abb0081c210"
+  },
+  {
+    "path": "pipeline/mud_detection/measure.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/mud_detection/measure.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "e7589b18eed02fb679c1c473961614f74be0bd280f28b9af38055453b5167c69"
+  },
+  {
+    "path": "pipeline/mud_detection/py.typed",
+    "source": "/root/kg-rag/NLKE-mud-detection/mud_detection/py.typed",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "pipeline/mud_detection/receipt.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/mud_detection/receipt.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "8a53b10a3b0f57a30759d1d5d6244dec661c995aa5ff7b4df945c513bb0c2cc7"
+  },
+  {
+    "path": "pipeline/mud_detection/screen.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/mud_detection/screen.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "961c3348361d1f105198603407b462f40041fdd92f736f79f715e8a71cf451ab"
+  },
+  {
+    "path": "pipeline/mud_detection/signals.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/mud_detection/signals.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "2eebe5462d877693525717ed5cfaa07cb7a0a9e2d50136d1ecbb879457a575b6"
+  },
+  {
+    "path": "pipeline/mud_detection/stats.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/mud_detection/stats.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "22758df1d5b32eeecbc172057f4b7ba3eef37ece7996d8b31c9269edde5734ef"
+  },
+  {
+    "path": "pipeline/mud_detection/NOTICE",
+    "source": "/root/kg-rag/NLKE-mud-detection/NOTICE",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "a920754fd6f5e6d6be9ef669d155d8e7a632adf93f7638ad2bdf7669377c0489"
+  },
+  {
+    "path": "pipeline/mud_detection/LICENSE",
+    "source": "/root/kg-rag/NLKE-mud-detection/LICENSE",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "086f5479e67e866233e67686e2b24169dea67784a898108b31d1aab2419acd09"
+  },
+  {
+    "path": "pipeline/sqlite3_sag/__init__.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/sqlite3_sag/__init__.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "de4f103a482f55d4a173c315db9ddeb11128b69c14f9b152ccf4bb2b4f397c67"
+  },
+  {
+    "path": "pipeline/sqlite3_sag/__main__.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/sqlite3_sag/__main__.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "1bb828cc4f34bcb080ae9c4e4df2aa228d2cf496eff8822f5705c3b88c5e766a"
+  },
+  {
+    "path": "pipeline/sqlite3_sag/chain.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/sqlite3_sag/chain.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "3f007b54a28e3d8b13023a4a606032319868bd6329e5ba48344ac9fb4b0cb77b"
+  },
+  {
+    "path": "pipeline/sqlite3_sag/cli.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/sqlite3_sag/cli.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "9d577dfcdfd38cd51dbc415dc13eb28cd6c6fb860f31c44dd5a9461ca2b99f00"
+  },
+  {
+    "path": "pipeline/sqlite3_sag/conformance.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/sqlite3_sag/conformance.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "7552a4a543aec77d3e063166b1764e15e1edde186f82b0408ce09b5265e1a4dd"
+  },
+  {
+    "path": "pipeline/sqlite3_sag/ingest.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/sqlite3_sag/ingest.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "3a5330fb72e0478c9a7a5873bdd73cd2667fef47effe7f241b15af9cd79a4383"
+  },
+  {
+    "path": "pipeline/sqlite3_sag/payload.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/sqlite3_sag/payload.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "e3a5dc4af996602b0fe90ab3649721c9cdac08ced0d28007d799fe94d51faf57"
+  },
+  {
+    "path": "pipeline/sqlite3_sag/py.typed",
+    "source": "/root/kg-rag/NLKE-mud-detection/sqlite3_sag/py.typed",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "pipeline/sqlite3_sag/query.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/sqlite3_sag/query.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "6dd90bb69aa5292e7996882e34adda948edc2de191f3bc4fd76967d4b4965753"
+  },
+  {
+    "path": "pipeline/sqlite3_sag/schema.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/sqlite3_sag/schema.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "2333378deb9b5ddefa955ef8b188378f7fde4d3633d20ecc25f1073c194b80ae"
+  },
+  {
+    "path": "pipeline/sqlite3_sag/store.py",
+    "source": "/root/kg-rag/NLKE-mud-detection/sqlite3_sag/store.py",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "5922e955c63fa1cf69ff393e66277fca2f7bd9557053c99c22af381daa3d5d5f"
+  },
+  {
+    "path": "pipeline/sqlite3_sag/NOTICE",
+    "source": "/root/kg-rag/NLKE-mud-detection/NOTICE",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "a920754fd6f5e6d6be9ef669d155d8e7a632adf93f7638ad2bdf7669377c0489"
+  },
+  {
+    "path": "pipeline/sqlite3_sag/LICENSE",
+    "source": "/root/kg-rag/NLKE-mud-detection/LICENSE",
+    "commit": "e659b6d4c3bcea873db03827b2d86e1dede3e7b3",
+    "sha256": "086f5479e67e866233e67686e2b24169dea67784a898108b31d1aab2419acd09"
+  },
+  {
+    "path": "pipeline/declared_core/__init__.py",
+    "source": "/root/kg-rag/declared_core/declared_core/__init__.py",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "c329dc0508ebaad0ab9ea98c4b60e806e337d88a88643fd42988c4cefb39701c"
+  },
+  {
+    "path": "pipeline/declared_core/cli.py",
+    "source": "/root/kg-rag/declared_core/declared_core/cli.py",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "8b8eb1a96efec79de8ec69dce5e9e07b4aa9b40a4f017046fd1600f549589a54"
+  },
+  {
+    "path": "pipeline/declared_core/demo.py",
+    "source": "/root/kg-rag/declared_core/declared_core/demo.py",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "7c5278e129b2debfdb702415220249997c6659f05263e41e0ea8ebb9b9fc8cd3"
+  },
+  {
+    "path": "pipeline/declared_core/schema.py",
+    "source": "/root/kg-rag/declared_core/declared_core/schema.py",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "de19ac0a1a7d966b9e72616a3ab703d30088408b03ea06bdee5ae3bcf270105e"
+  },
+  {
+    "path": "pipeline/declared_core/store.py",
+    "source": "/root/kg-rag/declared_core/declared_core/store.py",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "4cae82a935ac157d85ea43e98a8d969412c7a8c5900eeaa755f8707c318ba533"
+  },
+  {
+    "path": "pipeline/declared_core/NOTICE",
+    "source": "/root/kg-rag/declared_core/NOTICE",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "e356b5c7587c011a0ce129b83812c3bba40f7bb7d4d1f6ba715d693ae15a675d"
+  },
+  {
+    "path": "pipeline/declared_core/LICENSE",
+    "source": "/root/kg-rag/declared_core/LICENSE",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "086f5479e67e866233e67686e2b24169dea67784a898108b31d1aab2419acd09"
+  },
+  {
+    "path": "pipeline/declared_core/dimensions/__init__.py",
+    "source": "/root/kg-rag/declared_core/declared_core/dimensions/__init__.py",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "bda7ce06793c094ada7998b1ab2689f6a6cbd3f5d15e184eeea9b4e038823dc2"
+  },
+  {
+    "path": "pipeline/declared_core/dimensions/schema.py",
+    "source": "/root/kg-rag/declared_core/declared_core/dimensions/schema.py",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "a7a1e46207ba41e78e98b0be3d75f505f788baac30300e0e7f079afe0fdfa283"
+  },
+  {
+    "path": "pipeline/declared_core/dimensions/scorer.py",
+    "source": "/root/kg-rag/declared_core/declared_core/dimensions/scorer.py",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "e957bf39d6fbc4e669dccd54d654991bb18276b3bd3afe748d5f9d01a887943c"
+  },
+  {
+    "path": "pipeline/declared_core/retrieval/__init__.py",
+    "source": "/root/kg-rag/declared_core/declared_core/retrieval/__init__.py",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "a26224ca19278584694b9e68b0247965734091eed6a3f6c194be3f8250d53278"
+  },
+  {
+    "path": "pipeline/declared_core/retrieval/bm25.py",
+    "source": "/root/kg-rag/declared_core/declared_core/retrieval/bm25.py",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "dc4a0fdbe298ff0ae6e7b8df841ea76b868650dde3e31fdeb1808ba63350ac9a"
+  },
+  {
+    "path": "pipeline/declared_core/retrieval/dense.py",
+    "source": "/root/kg-rag/declared_core/declared_core/retrieval/dense.py",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "cf694bfe925135fc6df94e1e41ea6e9917bcc6f26cc3c3b5b8a0b4eaab61d05d"
+  },
+  {
+    "path": "pipeline/declared_core/retrieval/fusion.py",
+    "source": "/root/kg-rag/declared_core/declared_core/retrieval/fusion.py",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "8e2f8377af33ddba19e288dc57ad325b94f3131f17179c9c7638606adcf927e0"
+  },
+  {
+    "path": "pipeline/declared_core/retrieval/intent.py",
+    "source": "/root/kg-rag/declared_core/declared_core/retrieval/intent.py",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "4edf6dfd865f16dd62ae414f180f35ab2e4bbf5771b743e12758dbe8a5cb28cf"
+  },
+  {
+    "path": "pipeline/declared_core/retrieval/rrf.py",
+    "source": "/root/kg-rag/declared_core/declared_core/retrieval/rrf.py",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "db9cfcd4b11147de27ad8a874af8a9c18b8d55985a3bfc0541e9e4994afc1e93"
+  },
+  {
+    "path": "pipeline/declared_core/retrieval/structural.py",
+    "source": "/root/kg-rag/declared_core/declared_core/retrieval/structural.py",
+    "commit": "88de0f7efa4277fe8c0d004b60f134b801b02115",
+    "sha256": "41a69de790106447c138ac7aeaf2d8df5639c450596dba70f1af148511fbc59b"
+  },
+  {
+    "path": "pipeline/fixtures/eco-index/dimensions.json",
+    "source": "/root/kg-rag/kg-rag-pipeline/fixtures/eco-index/dimensions.json",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "9eb5cbaa75b88d3281f5a59e80e7735a06a9dd5c6299ec736056f7145bec90c5"
+  },
+  {
+    "path": "pipeline/fixtures/eco-index/edges.jsonl",
+    "source": "/root/kg-rag/kg-rag-pipeline/fixtures/eco-index/edges.jsonl",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "702477eb76daf31f76deb6f0f513c9cdd6198d1d33e26a0ddfdbf6b17da1a645"
+  },
+  {
+    "path": "pipeline/fixtures/eco-index/eval_reference.py",
+    "source": "/root/kg-rag/kg-rag-pipeline/fixtures/eco-index/eval_reference.py",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "bfd15af708e87c612b2223867eaf074cf785630e2b550badc0d714b55b0c327b"
+  },
+  {
+    "path": "pipeline/fixtures/eco-index/items.jsonl",
+    "source": "/root/kg-rag/kg-rag-pipeline/fixtures/eco-index/items.jsonl",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "7f9cb799ac9c4bc1ccd6044f22df824c621f5f18637b3ef7fa72dca432c43d2b"
+  },
+  {
+    "path": "pipeline/fixtures/eco-index/scores.jsonl",
+    "source": "/root/kg-rag/kg-rag-pipeline/fixtures/eco-index/scores.jsonl",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "c8e6afa83b7224fea55fb444aec686564cc8e684fd7a12438aa8d5c15ffb2e0b"
+  },
+  {
+    "path": "pipeline/fixtures/eu-ai-act-subarticle/node_meta.json",
+    "source": "/root/kg-rag/kg-rag-pipeline/fixtures/eu-ai-act-subarticle/node_meta.json",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "2fa1f9be488fcf07d510956f2c1d668476597dbbb6a50f6b6dd938b1b254856c"
+  },
+  {
+    "path": "pipeline/fixtures/eu-ai-act-subarticle/nodes.json",
+    "source": "/root/kg-rag/kg-rag-pipeline/fixtures/eu-ai-act-subarticle/nodes.json",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "1da6cddfa69d8e9c04cec34875d052578e38ac7f78f5c88a43ad1d3fdd560d3e"
+  },
+  {
+    "path": "pipeline/fixtures/eu-ai-act/PROVENANCE.md",
+    "source": "/root/kg-rag/kg-rag-pipeline/fixtures/eu-ai-act/PROVENANCE.md",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "e0808d1addf9b48e7d1507e4ce9fade66de0bacbaef96dea486ffffccb28e011"
+  },
+  {
+    "path": "pipeline/fixtures/eu-ai-act/edges.json",
+    "source": "/root/kg-rag/kg-rag-pipeline/fixtures/eu-ai-act/edges.json",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "3c06690f9a6c8bc8d4e6388b18c8f293a62bcd021d88d3df10a70e9b63cbe64e"
+  },
+  {
+    "path": "pipeline/fixtures/eu-ai-act/gold.json",
+    "source": "/root/kg-rag/kg-rag-pipeline/fixtures/eu-ai-act/gold.json",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "81a533db6de34c1610dd14197937221c218604184248caa2bd6e77029f68f808"
+  },
+  {
+    "path": "pipeline/fixtures/eu-ai-act/nodes.json",
+    "source": "/root/kg-rag/kg-rag-pipeline/fixtures/eu-ai-act/nodes.json",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "565cecda029b8805d84ff5e6a93ca2bb893a22c26051c7ff084dc1751eb70f98"
+  },
+  {
+    "path": "pipeline/fixtures/eu-ai-act/queries-v2-draft.json",
+    "source": "/root/kg-rag/kg-rag-pipeline/fixtures/eu-ai-act/queries-v2-draft.json",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "05b799d8ca9e06c8ed4b6c73c15bb7425381bf7a00d7632d8e618617919e251c"
+  },
+  {
+    "path": "pipeline/fixtures/eu-ai-act/queries.json",
+    "source": "/root/kg-rag/kg-rag-pipeline/fixtures/eu-ai-act/queries.json",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "8dbdeab39a3ce0159cdc902330c481a034d22b8ab76001d273fdf62faee9697d"
+  },
+  {
+    "path": "pipeline/tests/data/briefing_eval.tsv",
+    "source": "/root/kg-rag/kg-rag-pipeline/tests/data/briefing_eval.tsv",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "310cb13f043dea0c3f917257056116fc85973d02c2758a6d552b817e4616792f"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/pack_ui/index.html",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/pack_ui/index.html",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "b9b6553ac093f56e1a0f9dd22163dee10c90af3feec8ca68e58e7a355a7aa695"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/packs/football/manifest.json",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/packs/football/manifest.json",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "00a4699661fbfbc539d7cecd6e4d94fc2ba4b9a48af712f250ec5fe0848c4096"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/packs/football/v1.sqlite",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/packs/football/v1.sqlite",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "3019c75ddd31ebe45de11ef422695c83b627a1ee7e9eac4a15efdcb605287b03"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/pack_ui/assets/index-BCglFoeP.css",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/pack_ui/assets/index-BCglFoeP.css",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "bded1b732d874c98980c9b9b89293545f2138a66b9bd5f58d97327876a9337d5"
+  },
+  {
+    "path": "pipeline/kg_rag_pipeline/pack_ui/assets/index-D9pHzZAf.js",
+    "source": "/root/kg-rag/kg-rag-pipeline/kg_rag_pipeline/pack_ui/assets/index-D9pHzZAf.js",
+    "commit": "f42a7e5285e1a2ba91b26da6850e444e1ac9cb9f",
+    "sha256": "b62ad83186b8f8d967899312c2cab03e3a774e4130c8e66d925997f96f70130e"
+  },
+  {
+    "path": "research/4D_PERSONA_IMPLEMENTATION.ctx",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/4D_PERSONA_IMPLEMENTATION.ctx",
+    "commit": null,
+    "sha256": "3f41d4890f07e0b5856beb86aef8b1302ddb5aa46eeec4773541ca5a76e53948"
+  },
+  {
+    "path": "research/API_CONTRACTS.md",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/API_CONTRACTS.md",
+    "commit": null,
+    "sha256": "ef452c29b98f888ae508383d948561242f69c533d5c07bc8f27b0e1ad948d79d"
+  },
+  {
+    "path": "research/API_DOCUMENTATION.md",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/API_DOCUMENTATION.md",
+    "commit": null,
+    "sha256": "feb84ad2277911609ff67285ae518c24d2408b8ad19f7f40d60dc5cf89c0005c"
+  },
+  {
+    "path": "research/ARIEL_DEMO_BRIEFING.md",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/ARIEL_DEMO_BRIEFING.md",
+    "commit": null,
+    "sha256": "7410092365abbbb122183bd8f3b421907a3a6d83457091cdb87b62a7effdd1f2"
+  },
+  {
+    "path": "research/ARIEL_FULL_STORY.md",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/ARIEL_FULL_STORY.md",
+    "commit": null,
+    "sha256": "031ad181b0885d3138f9f0b8fdc79e033112e8b86ff87fe2c9d95ceed8c51de6"
+  },
+  {
+    "path": "research/BLOG-embodied-rag.md",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/BLOG-embodied-rag.md",
+    "commit": null,
+    "sha256": "52241afdb08146a4442d59a2f05b7ab3fe9ce7b01123c3132632083b3ba416d3"
+  },
+  {
+    "path": "research/DOMAIN_TEMPLATE_PLAYBOOKS.ctx",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/DOMAIN_TEMPLATE_PLAYBOOKS.ctx",
+    "commit": null,
+    "sha256": "9fb4f621bbe609f3e40a0b20d9d149c54bb0c50ba5fad632574a22e8a8a72291"
+  },
+  {
+    "path": "research/FOOTBALL_AI_EXPANSION_ROADMAP.ctx",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/FOOTBALL_AI_EXPANSION_ROADMAP.ctx",
+    "commit": null,
+    "sha256": "9df270c0920bbc7fa6650a3208e663e380b3f09b9d695b816489a08e78b29b04"
+  },
+  {
+    "path": "research/FRONTEND_UPGRADE_PLAN.ctx",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/FRONTEND_UPGRADE_PLAN.ctx",
+    "commit": null,
+    "sha256": "ff3e5690f9f4c450517d95bcd73f3bf9c8a62104ef0373a905f110afbba3b179"
+  },
+  {
+    "path": "research/GOOGLE_AI_STUDIO_PROMPT.md",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/GOOGLE_AI_STUDIO_PROMPT.md",
+    "commit": null,
+    "sha256": "cd2c7f7bfacd93d743234d0d41a3d72038cfad8596104077af3e3f5c9ce44766"
+  },
+  {
+    "path": "research/KG_RAG_IMPLEMENTATION_PLAN.ctx",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/KG_RAG_IMPLEMENTATION_PLAN.ctx",
+    "commit": null,
+    "sha256": "58daca45d59d6a4ce45e1b13181b431b8c5015563bd7e4cdfa51c80dab1d28e0"
+  },
+  {
+    "path": "research/MANUAL_TESTING_CHECKLIST.ctx",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/MANUAL_TESTING_CHECKLIST.ctx",
+    "commit": null,
+    "sha256": "1db80760fdaa6c3bbe0a65521afcc9f12a8ee6c8c5c2bb906815e0e587348d59"
+  },
+  {
+    "path": "research/PARALLEL_BUILD_CHECKPOINT.ctx",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/PARALLEL_BUILD_CHECKPOINT.ctx",
+    "commit": null,
+    "sha256": "7f0628571271b8dc1a13302e19dd1ee949b2fafa3d3da026648f128dbb2d4c19"
+  },
+  {
+    "path": "research/PORTFOLIO_PROFESSIONAL.md",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/PORTFOLIO_PROFESSIONAL.md",
+    "commit": null,
+    "sha256": "b18f0b1bbb1ea53cbd79373355579afd97901a4db6ade3058a6ef00857dae8de"
+  },
+  {
+    "path": "research/PRIVATE_DOCUMENTATION.md",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/PRIVATE_DOCUMENTATION.md",
+    "commit": null,
+    "sha256": "2ab918905f577d56c6b7da943810e278b63599dbe832999d2544df4e438c9f45"
+  },
+  {
+    "path": "research/REMAINING_PHASES_PRESERVED.ctx",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/REMAINING_PHASES_PRESERVED.ctx",
+    "commit": null,
+    "sha256": "2843db65edb37e2333a2a73438be88a272ba89f9cc39ce92e5058ad584fb9078"
+  },
+  {
+    "path": "research/RETROSPECTIVE_ANALYSIS.ctx",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/RETROSPECTIVE_ANALYSIS.ctx",
+    "commit": null,
+    "sha256": "9f421a0f153f2bfe1ccf0b9a458913c76d145e1391c9b6c35bbe463831d352be"
+  },
+  {
+    "path": "research/SECURITY_ESCALATION_DESIGN.ctx",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/SECURITY_ESCALATION_DESIGN.ctx",
+    "commit": null,
+    "sha256": "4011dd4b22e435b00a0daf3852149bbed8d7a4e787b31db405131a85ecc39c40"
+  },
+  {
+    "path": "research/SOCCER_AI_SYSTEM_ATLAS.md",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/SOCCER_AI_SYSTEM_ATLAS.md",
+    "commit": null,
+    "sha256": "1716dd14d39881d883686821cf8a639638e648153daa9cf18d7bf91cf3713024"
+  },
+  {
+    "path": "research/UNIFIED_IMPLEMENTATION_PLAN.ctx",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/UNIFIED_IMPLEMENTATION_PLAN.ctx",
+    "commit": null,
+    "sha256": "11808a1156dbba00ebbcdb76ec95958d8b593661eef1513d2dbf15c9bba3e414"
+  },
+  {
+    "path": "research/USER_GUIDE.md",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/USER_GUIDE.md",
+    "commit": null,
+    "sha256": "c0199fc914feb3f882e6ddd1fc8b45c2da899ed3b6fa4f33b2b4a5b48ecd6445"
+  },
+  {
+    "path": "research/architecture/4D-PERSONA-ARCHITECTURE.md",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/architecture/4D-PERSONA-ARCHITECTURE.md",
+    "commit": null,
+    "sha256": "54f4fc3965192efe02e7264c9b47ded4fc1df92b5813377b918f8d71c2d79802"
+  },
+  {
+    "path": "research/arxiv/4d-persona-architecture-v2.pdf",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/arxiv/4d-persona-architecture-v2.pdf",
+    "commit": null,
+    "sha256": "8c3bfe9d85d494bc6a0ab769e8f59f16127dbd6e7f0ec72e1712137abfddbde5"
+  },
+  {
+    "path": "research/arxiv/4d-persona-architecture-v2.tex",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/arxiv/4d-persona-architecture-v2.tex",
+    "commit": null,
+    "sha256": "243783cf1ed9c19c8a306aabe65465107a972509c86bd939b784fb5733c0329b"
+  },
+  {
+    "path": "research/arxiv/4d-persona-architecture.tex",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/arxiv/4d-persona-architecture.tex",
+    "commit": null,
+    "sha256": "24e9c22b2359d1f38b744c2c30beb9984e0c86416b424e9dfb8d6b23b525fe64"
+  },
+  {
+    "path": "research/arxiv/README.md",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/arxiv/README.md",
+    "commit": null,
+    "sha256": "d0bb325a79f31c4ddefdd9a6d4220f5ded55ccdf5c057b9dee8a42d0cd1f6213"
+  },
+  {
+    "path": "research/arxiv/4d-persona-architecture-v3.tex",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/docs-football-ai/arxiv/4d-persona-architecture-v3.tex",
+    "commit": null,
+    "sha256": "cda73abd79578127199ed1e6f248fd7e4494a3632dae9073037b1bb3bbeb7c2c"
+  },
+  {
+    "path": "workspace/projects/default.sqlite",
+    "source": "/root/kg-rag/football-workspace/projects/default.sqlite",
+    "commit": null,
+    "sha256": "e602e0145c6026940700d9240893d5eec5777d68d845f4fc4269f89821a6b97a"
+  },
+  {
+    "path": "workspace/football/v1.sqlite",
+    "source": "/root/kg-rag/football-workspace/football/v1.sqlite",
+    "commit": null,
+    "sha256": "3019c75ddd31ebe45de11ef422695c83b627a1ee7e9eac4a15efdcb605287b03"
+  },
+  {
+    "path": "workspace/football/manifest.json",
+    "source": "/root/kg-rag/football-workspace/football/manifest.json",
+    "commit": null,
+    "sha256": "00a4699661fbfbc539d7cecd6e4d94fc2ba4b9a48af712f250ec5fe0848c4096"
+  },
+  {
+    "path": "data/schema.sql",
+    "source": "/storage/emulated/0/Download/football-ai/schema.sql",
+    "commit": null,
+    "sha256": "55708324dd17f51c3db3cdacb1a7a8279aceb9d65c6158143593f68d9ab0e8fb"
+  },
+  {
+    "path": "data/schema.sql.txt",
+    "source": "/storage/emulated/0/Download/football-ai/schema.sql.txt",
+    "commit": null,
+    "sha256": "55708324dd17f51c3db3cdacb1a7a8279aceb9d65c6158143593f68d9ab0e8fb"
+  },
+  {
+    "path": "data/soccer_ai.db",
+    "source": "/storage/emulated/0/Download/football-ai/soccer_ai.db",
+    "commit": null,
+    "sha256": "8c1dbe4eff23947cfe48a4ab37c38d9f6cb0f1cea38513c48a5a1b866467b9b4"
+  },
+  {
+    "path": "data/soccer_ai_architecture_kg.db",
+    "source": "/storage/emulated/0/Download/football-ai/soccer_ai_architecture_kg.db",
+    "commit": null,
+    "sha256": "4858858f578f2cac0da12d18a10204c02d79728522173c5a50ecc86757b19d3c"
+  },
+  {
+    "path": "data/soccer_ai_kg.db",
+    "source": "/storage/emulated/0/Download/football-ai/soccer_ai_kg.db",
+    "commit": null,
+    "sha256": "c017bd2dedf8013d6ade6c9735f213f1422b788cfd9ba78a554e7408a5a2c984"
+  },
+  {
+    "path": "data/archive.zip",
+    "source": "/storage/emulated/0/Download/archive.zip",
+    "commit": null,
+    "sha256": "69db743a5fd26fcc04ab870e95837116e4f55a64f78cba32f4241cfd4d49b3a0"
+  },
+  {
+    "path": "pipeline/declared_engine/receipt.py",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!projects/declared-engine-ship/declared_engine/receipt.py",
+    "commit": null,
+    "sha256": "61ceff5786b21b9df8a5a58106627b350d690431fe8ae222b682076269e682f2"
+  },
+  {
+    "path": "pipeline/declared_engine/pack.py",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!projects/declared-engine-ship/declared_engine/pack.py",
+    "commit": null,
+    "sha256": "08790ca61e9f7525dedae0a1a31594e3745ac69461f24381e53834533a2c58e1"
+  },
+  {
+    "path": "pipeline/declared_engine/__init__.py",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!projects/declared-engine-ship/declared_engine/__init__.py",
+    "commit": null,
+    "sha256": "f604aa4f54533ccdd95f21b7c59f5cb061e95f5b73bd07be921f0dc82895e6d5"
+  },
+  {
+    "path": "pipeline/declared_engine/answer.py",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!projects/declared-engine-ship/declared_engine/answer.py",
+    "commit": null,
+    "sha256": "e38a23174db11a94b76422dca004d741d1aab8a0508bb145b21242d2b3bacd9e"
+  },
+  {
+    "path": "pipeline/declared_engine/engine.py",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!projects/declared-engine-ship/declared_engine/engine.py",
+    "commit": null,
+    "sha256": "54b8370a9e55ad950f5494e7bb3eb1f6974979adba57c0eb5a54e563e1a62462"
+  },
+  {
+    "path": "pipeline/declared_engine/ingest.py",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!projects/declared-engine-ship/declared_engine/ingest.py",
+    "commit": null,
+    "sha256": "042f982399be4f30dbde49348faffcd83c791b33be0dcee37471a5e985fdabad"
+  },
+  {
+    "path": "pipeline/declared_engine/run.py",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!projects/declared-engine-ship/declared_engine/run.py",
+    "commit": null,
+    "sha256": "c86161e1ba727c7095754c9cc84f294fbd84dff9c846c0ef7bc783f6a4551627"
+  },
+  {
+    "path": "pipeline/declared_engine/retrieve.py",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!projects/declared-engine-ship/declared_engine/retrieve.py",
+    "commit": null,
+    "sha256": "9ec8e4b9f884d8f3529e24bef1f5f6b96e595d6d03cfdc11cebe17fef4ebe54a"
+  },
+  {
+    "path": "pipeline/declared_engine/LICENSE",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!projects/declared-engine-ship/LICENSE",
+    "commit": null,
+    "sha256": "086f5479e67e866233e67686e2b24169dea67784a898108b31d1aab2419acd09"
+  },
+  {
+    "path": "pipeline/declared_engine/NOTICE",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!projects/declared-engine-ship/NOTICE",
+    "commit": null,
+    "sha256": "97797820ed33941a1cd993fc1207c0800061fa803a9cbb213f022dd3f9f52d7d"
+  },
+  {
+    "path": "legacy/reasoning-graph/kgs/soccer_ai.db",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/kgs/soccer_ai.db",
+    "commit": null,
+    "sha256": "85e45d270257917143bf4187640e1512fe57c769b4eb6231d967fe6c771e1c45"
+  },
+  {
+    "path": "legacy/reasoning-graph/kgs/soccer_ai.db-wal",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/kgs/soccer_ai.db-wal",
+    "commit": null,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "legacy/reasoning-graph/kgs/soccer_ai_kg.db",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/kgs/soccer_ai_kg.db",
+    "commit": null,
+    "sha256": "c59dc8646a40963fd7bbeb6925be319a4b1b5a56448e36933a17371424052b06"
+  },
+  {
+    "path": "legacy/reasoning-graph/kgs/soccer_ai_kg.db-wal",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/kgs/soccer_ai_kg.db-wal",
+    "commit": null,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "legacy/reasoning-graph/systems/eco-system/contexts/SOCCER_KG_CONCEPT.ctx",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/systems/eco-system/contexts/SOCCER_KG_CONCEPT.ctx",
+    "commit": null,
+    "sha256": "5846edc34b37a3b4f9f4254c9074bb15f75c1afb90387fbeb014ccf598ae6d8a"
+  },
+  {
+    "path": "legacy/reasoning-graph/systems/eco-system/contexts/SESSION_HANDOFF_SOCCER_KG_MVP.ctx",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/systems/eco-system/contexts/SESSION_HANDOFF_SOCCER_KG_MVP.ctx",
+    "commit": null,
+    "sha256": "96297461965ca216d98f22662067b56a9fbd6913be3654f7ac5416d88d892e9a"
+  },
+  {
+    "path": "legacy/reasoning-graph/systems/eco-system/contexts/SESSION_HANDOFF_SOCCER_AI_PC_TRANSFER.ctx",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/systems/eco-system/contexts/SESSION_HANDOFF_SOCCER_AI_PC_TRANSFER.ctx",
+    "commit": null,
+    "sha256": "d2aab00ca408884100326d95d46b24bde191bdd82ed596f0259261caa5b43e36"
+  },
+  {
+    "path": "legacy/reasoning-graph/systems/eco-system/extra/node-ai/tools/wikipedia_football_parser.py",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/systems/eco-system/extra/node-ai/tools/wikipedia_football_parser.py",
+    "commit": null,
+    "sha256": "1dd109f20f980ee91ce61ae1fbecfd6ac15f9056bdce7d5166e12b08a58240d4"
+  },
+  {
+    "path": "legacy/reasoning-graph/systems/eco-system/extra/node-ai/flags/KGs/soccer_ai.db-wal",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/systems/eco-system/extra/node-ai/flags/KGs/soccer_ai.db-wal",
+    "commit": null,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "legacy/reasoning-graph/systems/eco-system/extra/node-ai/flags/KGs/soccer_ai.db",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/systems/eco-system/extra/node-ai/flags/KGs/soccer_ai.db",
+    "commit": null,
+    "sha256": "85e45d270257917143bf4187640e1512fe57c769b4eb6231d967fe6c771e1c45"
+  },
+  {
+    "path": "legacy/reasoning-graph/systems/eco-system/extra/node-ai/flags/KGs/soccer_ai_kg.db",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/systems/eco-system/extra/node-ai/flags/KGs/soccer_ai_kg.db",
+    "commit": null,
+    "sha256": "c59dc8646a40963fd7bbeb6925be319a4b1b5a56448e36933a17371424052b06"
+  },
+  {
+    "path": "legacy/reasoning-graph/systems/eco-system/extra/node-ai/flags/KGs/soccer_ai_kg.db-wal",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/systems/eco-system/extra/node-ai/flags/KGs/soccer_ai_kg.db-wal",
+    "commit": null,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "legacy/reasoning-graph/systems/eco-system/extra/node-ai/eco-system/contexts/SESSION_HANDOFF_SOCCER_AI_PC_TRANSFER.ctx",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/systems/eco-system/extra/node-ai/eco-system/contexts/SESSION_HANDOFF_SOCCER_AI_PC_TRANSFER.ctx",
+    "commit": null,
+    "sha256": "d2aab00ca408884100326d95d46b24bde191bdd82ed596f0259261caa5b43e36"
+  },
+  {
+    "path": "legacy/reasoning-graph/systems/eco-system/extra/node-ai/eco-system/contexts/SESSION_HANDOFF_SOCCER_KG_MVP.ctx",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/systems/eco-system/extra/node-ai/eco-system/contexts/SESSION_HANDOFF_SOCCER_KG_MVP.ctx",
+    "commit": null,
+    "sha256": "96297461965ca216d98f22662067b56a9fbd6913be3654f7ac5416d88d892e9a"
+  },
+  {
+    "path": "legacy/reasoning-graph/systems/eco-system/extra/node-ai/eco-system/contexts/SOCCER_KG_CONCEPT.ctx",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/systems/eco-system/extra/node-ai/eco-system/contexts/SOCCER_KG_CONCEPT.ctx",
+    "commit": null,
+    "sha256": "5846edc34b37a3b4f9f4254c9074bb15f75c1afb90387fbeb014ccf598ae6d8a"
+  },
+  {
+    "path": "legacy/reasoning-graph/systems/eco-system/extra/node-ai-unified/tools/wikipedia_football_parser.py",
+    "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/systems/eco-system/extra/node-ai-unified/tools/wikipedia_football_parser.py",
+    "commit": null,
+    "sha256": "1dd109f20f980ee91ce61ae1fbecfd6ac15f9056bdce7d5166e12b08a58240d4"
+  }
+]

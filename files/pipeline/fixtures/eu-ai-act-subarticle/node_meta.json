@@ -1,0 +1,842 @@
+{
+  "annex-xi-s1-1": {
+    "parent": "annex-xi",
+    "citation": "Annex XI Section 1 §1",
+    "title": "Technical documentation referred to in Article 53(1), point (a) — technical documentation for providers of general-purpose AI models"
+  },
+  "annex-xi-s1-a": {
+    "parent": "annex-xi",
+    "citation": "Annex XI Section 1 (a)",
+    "title": "Technical documentation referred to in Article 53(1), point (a) — technical documentation for providers of general-purpose AI models"
+  },
+  "annex-xi-s1-b": {
+    "parent": "annex-xi",
+    "citation": "Annex XI Section 1 (b)",
+    "title": "Technical documentation referred to in Article 53(1), point (a) — technical documentation for providers of general-purpose AI models"
+  },
+  "annex-xi-s1-c": {
+    "parent": "annex-xi",
+    "citation": "Annex XI Section 1 (c)",
+    "title": "Technical documentation referred to in Article 53(1), point (a) — technical documentation for providers of general-purpose AI models"
+  },
+  "annex-xi-s1-d": {
+    "parent": "annex-xi",
+    "citation": "Annex XI Section 1 (d)",
+    "title": "Technical documentation referred to in Article 53(1), point (a) — technical documentation for providers of general-purpose AI models"
+  },
+  "annex-xi-s1-e": {
+    "parent": "annex-xi",
+    "citation": "Annex XI Section 1 (e)",
+    "title": "Technical documentation referred to in Article 53(1), point (a) — technical documentation for providers of general-purpose AI models"
+  },
+  "annex-xi-s1-f": {
+    "parent": "annex-xi",
+    "citation": "Annex XI Section 1 (f)",
+    "title": "Technical documentation referred to in Article 53(1), point (a) — technical documentation for providers of general-purpose AI models"
+  },
+  "annex-xi-s1-2": {
+    "parent": "annex-xi",
+    "citation": "Annex XI Section 1 §2",
+    "title": "Technical documentation referred to in Article 53(1), point (a) — technical documentation for providers of general-purpose AI models"
+  },
+  "annex-xi-s2-1": {
+    "parent": "annex-xi",
+    "citation": "Annex XI Section 2 §1",
+    "title": "Technical documentation referred to in Article 53(1), point (a) — technical documentation for providers of general-purpose AI models"
+  },
+  "annex-xi-s2-2": {
+    "parent": "annex-xi",
+    "citation": "Annex XI Section 2 §2",
+    "title": "Technical documentation referred to in Article 53(1), point (a) — technical documentation for providers of general-purpose AI models"
+  },
+  "annex-xi-s2-3": {
+    "parent": "annex-xi",
+    "citation": "Annex XI Section 2 §3",
+    "title": "Technical documentation referred to in Article 53(1), point (a) — technical documentation for providers of general-purpose AI models"
+  },
+  "annex-xii-s0-1": {
+    "parent": "annex-xii",
+    "citation": "Annex XII §1",
+    "title": "Transparency information referred to in Article 53(1), point (b) — technical documentation for providers of general-purpose AI models to downstream providers that integrate the model into their AI system"
+  },
+  "annex-xii-s0-a": {
+    "parent": "annex-xii",
+    "citation": "Annex XII (a)",
+    "title": "Transparency information referred to in Article 53(1), point (b) — technical documentation for providers of general-purpose AI models to downstream providers that integrate the model into their AI system"
+  },
+  "annex-xii-s0-b": {
+    "parent": "annex-xii",
+    "citation": "Annex XII (b)",
+    "title": "Transparency information referred to in Article 53(1), point (b) — technical documentation for providers of general-purpose AI models to downstream providers that integrate the model into their AI system"
+  },
+  "annex-xii-s0-c": {
+    "parent": "annex-xii",
+    "citation": "Annex XII (c)",
+    "title": "Transparency information referred to in Article 53(1), point (b) — technical documentation for providers of general-purpose AI models to downstream providers that integrate the model into their AI system"
+  },
+  "annex-xii-s0-d": {
+    "parent": "annex-xii",
+    "citation": "Annex XII (d)",
+    "title": "Transparency information referred to in Article 53(1), point (b) — technical documentation for providers of general-purpose AI models to downstream providers that integrate the model into their AI system"
+  },
+  "annex-xii-s0-e": {
+    "parent": "annex-xii",
+    "citation": "Annex XII (e)",
+    "title": "Transparency information referred to in Article 53(1), point (b) — technical documentation for providers of general-purpose AI models to downstream providers that integrate the model into their AI system"
+  },
+  "annex-xii-s0-f": {
+    "parent": "annex-xii",
+    "citation": "Annex XII (f)",
+    "title": "Transparency information referred to in Article 53(1), point (b) — technical documentation for providers of general-purpose AI models to downstream providers that integrate the model into their AI system"
+  },
+  "annex-xii-s0-g": {
+    "parent": "annex-xii",
+    "citation": "Annex XII (g)",
+    "title": "Transparency information referred to in Article 53(1), point (b) — technical documentation for providers of general-purpose AI models to downstream providers that integrate the model into their AI system"
+  },
+  "annex-xii-s0-h": {
+    "parent": "annex-xii",
+    "citation": "Annex XII (h)",
+    "title": "Transparency information referred to in Article 53(1), point (b) — technical documentation for providers of general-purpose AI models to downstream providers that integrate the model into their AI system"
+  },
+  "annex-xii-s0-2": {
+    "parent": "annex-xii",
+    "citation": "Annex XII §2",
+    "title": "Transparency information referred to in Article 53(1), point (b) — technical documentation for providers of general-purpose AI models to downstream providers that integrate the model into their AI system"
+  },
+  "annex-xiii-s0-a": {
+    "parent": "annex-xiii",
+    "citation": "Annex XIII (a)",
+    "title": "Criteria for the designation of general-purpose AI models with systemic risk referred to in Article 51"
+  },
+  "annex-xiii-s0-b": {
+    "parent": "annex-xiii",
+    "citation": "Annex XIII (b)",
+    "title": "Criteria for the designation of general-purpose AI models with systemic risk referred to in Article 51"
+  },
+  "annex-xiii-s0-c": {
+    "parent": "annex-xiii",
+    "citation": "Annex XIII (c)",
+    "title": "Criteria for the designation of general-purpose AI models with systemic risk referred to in Article 51"
+  },
+  "annex-xiii-s0-d": {
+    "parent": "annex-xiii",
+    "citation": "Annex XIII (d)",
+    "title": "Criteria for the designation of general-purpose AI models with systemic risk referred to in Article 51"
+  },
+  "annex-xiii-s0-e": {
+    "parent": "annex-xiii",
+    "citation": "Annex XIII (e)",
+    "title": "Criteria for the designation of general-purpose AI models with systemic risk referred to in Article 51"
+  },
+  "annex-xiii-s0-f": {
+    "parent": "annex-xiii",
+    "citation": "Annex XIII (f)",
+    "title": "Criteria for the designation of general-purpose AI models with systemic risk referred to in Article 51"
+  },
+  "annex-xiii-s0-g": {
+    "parent": "annex-xiii",
+    "citation": "Annex XIII (g)",
+    "title": "Criteria for the designation of general-purpose AI models with systemic risk referred to in Article 51"
+  },
+  "article-28-1": {
+    "parent": "article-28",
+    "citation": "Article 28(1)",
+    "title": "Notifying authorities"
+  },
+  "article-28-2": {
+    "parent": "article-28",
+    "citation": "Article 28(2)",
+    "title": "Notifying authorities"
+  },
+  "article-28-3": {
+    "parent": "article-28",
+    "citation": "Article 28(3)",
+    "title": "Notifying authorities"
+  },
+  "article-28-4": {
+    "parent": "article-28",
+    "citation": "Article 28(4)",
+    "title": "Notifying authorities"
+  },
+  "article-28-5": {
+    "parent": "article-28",
+    "citation": "Article 28(5)",
+    "title": "Notifying authorities"
+  },
+  "article-28-6": {
+    "parent": "article-28",
+    "citation": "Article 28(6)",
+    "title": "Notifying authorities"
+  },
+  "article-28-7": {
+    "parent": "article-28",
+    "citation": "Article 28(7)",
+    "title": "Notifying authorities"
+  },
+  "article-3-def-1": {
+    "parent": "article-3",
+    "citation": "Article 3(1)",
+    "title": "AI system"
+  },
+  "article-3-def-2": {
+    "parent": "article-3",
+    "citation": "Article 3(2)",
+    "title": "risk"
+  },
+  "article-3-def-3": {
+    "parent": "article-3",
+    "citation": "Article 3(3)",
+    "title": "provider"
+  },
+  "article-3-def-4": {
+    "parent": "article-3",
+    "citation": "Article 3(4)",
+    "title": "deployer"
+  },
+  "article-3-def-5": {
+    "parent": "article-3",
+    "citation": "Article 3(5)",
+    "title": "authorised representative"
+  },
+  "article-3-def-6": {
+    "parent": "article-3",
+    "citation": "Article 3(6)",
+    "title": "importer"
+  },
+  "article-3-def-7": {
+    "parent": "article-3",
+    "citation": "Article 3(7)",
+    "title": "distributor"
+  },
+  "article-3-def-8": {
+    "parent": "article-3",
+    "citation": "Article 3(8)",
+    "title": "operator"
+  },
+  "article-3-def-9": {
+    "parent": "article-3",
+    "citation": "Article 3(9)",
+    "title": "placing on the market"
+  },
+  "article-3-def-10": {
+    "parent": "article-3",
+    "citation": "Article 3(10)",
+    "title": "making available on the market"
+  },
+  "article-3-def-11": {
+    "parent": "article-3",
+    "citation": "Article 3(11)",
+    "title": "putting into service"
+  },
+  "article-3-def-12": {
+    "parent": "article-3",
+    "citation": "Article 3(12)",
+    "title": "intended purpose"
+  },
+  "article-3-def-13": {
+    "parent": "article-3",
+    "citation": "Article 3(13)",
+    "title": "reasonably foreseeable misuse"
+  },
+  "article-3-def-14": {
+    "parent": "article-3",
+    "citation": "Article 3(14)",
+    "title": "safety component"
+  },
+  "article-3-def-15": {
+    "parent": "article-3",
+    "citation": "Article 3(15)",
+    "title": "instructions for use"
+  },
+  "article-3-def-16": {
+    "parent": "article-3",
+    "citation": "Article 3(16)",
+    "title": "recall of an AI system"
+  },
+  "article-3-def-17": {
+    "parent": "article-3",
+    "citation": "Article 3(17)",
+    "title": "withdrawal of an AI system"
+  },
+  "article-3-def-18": {
+    "parent": "article-3",
+    "citation": "Article 3(18)",
+    "title": "performance of an AI system"
+  },
+  "article-3-def-19": {
+    "parent": "article-3",
+    "citation": "Article 3(19)",
+    "title": "notifying authority"
+  },
+  "article-3-def-20": {
+    "parent": "article-3",
+    "citation": "Article 3(20)",
+    "title": "conformity assessment"
+  },
+  "article-3-def-21": {
+    "parent": "article-3",
+    "citation": "Article 3(21)",
+    "title": "conformity assessment body"
+  },
+  "article-3-def-22": {
+    "parent": "article-3",
+    "citation": "Article 3(22)",
+    "title": "notified body"
+  },
+  "article-3-def-23": {
+    "parent": "article-3",
+    "citation": "Article 3(23)",
+    "title": "substantial modification"
+  },
+  "article-3-def-24": {
+    "parent": "article-3",
+    "citation": "Article 3(24)",
+    "title": "CE marking"
+  },
+  "article-3-def-25": {
+    "parent": "article-3",
+    "citation": "Article 3(25)",
+    "title": "post-market monitoring system"
+  },
+  "article-3-def-26": {
+    "parent": "article-3",
+    "citation": "Article 3(26)",
+    "title": "market surveillance authority"
+  },
+  "article-3-def-27": {
+    "parent": "article-3",
+    "citation": "Article 3(27)",
+    "title": "harmonised standard"
+  },
+  "article-3-def-28": {
+    "parent": "article-3",
+    "citation": "Article 3(28)",
+    "title": "common specification"
+  },
+  "article-3-def-29": {
+    "parent": "article-3",
+    "citation": "Article 3(29)",
+    "title": "training data"
+  },
+  "article-3-def-30": {
+    "parent": "article-3",
+    "citation": "Article 3(30)",
+    "title": "validation data"
+  },
+  "article-3-def-31": {
+    "parent": "article-3",
+    "citation": "Article 3(31)",
+    "title": "validation data set"
+  },
+  "article-3-def-32": {
+    "parent": "article-3",
+    "citation": "Article 3(32)",
+    "title": "testing data"
+  },
+  "article-3-def-33": {
+    "parent": "article-3",
+    "citation": "Article 3(33)",
+    "title": "input data"
+  },
+  "article-3-def-34": {
+    "parent": "article-3",
+    "citation": "Article 3(34)",
+    "title": "biometric data"
+  },
+  "article-3-def-35": {
+    "parent": "article-3",
+    "citation": "Article 3(35)",
+    "title": "biometric identification"
+  },
+  "article-3-def-36": {
+    "parent": "article-3",
+    "citation": "Article 3(36)",
+    "title": "biometric verification"
+  },
+  "article-3-def-37": {
+    "parent": "article-3",
+    "citation": "Article 3(37)",
+    "title": "special categories of personal data"
+  },
+  "article-3-def-38": {
+    "parent": "article-3",
+    "citation": "Article 3(38)",
+    "title": "sensitive operational data"
+  },
+  "article-3-def-39": {
+    "parent": "article-3",
+    "citation": "Article 3(39)",
+    "title": "emotion recognition system"
+  },
+  "article-3-def-40": {
+    "parent": "article-3",
+    "citation": "Article 3(40)",
+    "title": "biometric categorisation system"
+  },
+  "article-3-def-41": {
+    "parent": "article-3",
+    "citation": "Article 3(41)",
+    "title": "remote biometric identification system"
+  },
+  "article-3-def-42": {
+    "parent": "article-3",
+    "citation": "Article 3(42)",
+    "title": "real-time remote biometric identification system"
+  },
+  "article-3-def-43": {
+    "parent": "article-3",
+    "citation": "Article 3(43)",
+    "title": "post-remote biometric identification system"
+  },
+  "article-3-def-44": {
+    "parent": "article-3",
+    "citation": "Article 3(44)",
+    "title": "publicly accessible space"
+  },
+  "article-3-def-45": {
+    "parent": "article-3",
+    "citation": "Article 3(45)",
+    "title": "law enforcement authority"
+  },
+  "article-3-def-46": {
+    "parent": "article-3",
+    "citation": "Article 3(46)",
+    "title": "law enforcement"
+  },
+  "article-3-def-47": {
+    "parent": "article-3",
+    "citation": "Article 3(47)",
+    "title": "AI Office"
+  },
+  "article-3-def-48": {
+    "parent": "article-3",
+    "citation": "Article 3(48)",
+    "title": "national competent authority"
+  },
+  "article-3-def-49": {
+    "parent": "article-3",
+    "citation": "Article 3(49)",
+    "title": "serious incident"
+  },
+  "article-3-def-50": {
+    "parent": "article-3",
+    "citation": "Article 3(50)",
+    "title": "personal data"
+  },
+  "article-3-def-51": {
+    "parent": "article-3",
+    "citation": "Article 3(51)",
+    "title": "non-personal data"
+  },
+  "article-3-def-52": {
+    "parent": "article-3",
+    "citation": "Article 3(52)",
+    "title": "profiling"
+  },
+  "article-3-def-53": {
+    "parent": "article-3",
+    "citation": "Article 3(53)",
+    "title": "real-world testing plan"
+  },
+  "article-3-def-54": {
+    "parent": "article-3",
+    "citation": "Article 3(54)",
+    "title": "sandbox plan"
+  },
+  "article-3-def-55": {
+    "parent": "article-3",
+    "citation": "Article 3(55)",
+    "title": "AI regulatory sandbox"
+  },
+  "article-3-def-56": {
+    "parent": "article-3",
+    "citation": "Article 3(56)",
+    "title": "AI literacy"
+  },
+  "article-3-def-57": {
+    "parent": "article-3",
+    "citation": "Article 3(57)",
+    "title": "testing in real-world conditions"
+  },
+  "article-3-def-58": {
+    "parent": "article-3",
+    "citation": "Article 3(58)",
+    "title": "subject"
+  },
+  "article-3-def-59": {
+    "parent": "article-3",
+    "citation": "Article 3(59)",
+    "title": "informed consent"
+  },
+  "article-3-def-60": {
+    "parent": "article-3",
+    "citation": "Article 3(60)",
+    "title": "deep fake"
+  },
+  "article-3-def-61": {
+    "parent": "article-3",
+    "citation": "Article 3(61)",
+    "title": "widespread infringement"
+  },
+  "article-3-def-62": {
+    "parent": "article-3",
+    "citation": "Article 3(62)",
+    "title": "critical infrastructure"
+  },
+  "article-3-def-63": {
+    "parent": "article-3",
+    "citation": "Article 3(63)",
+    "title": "general-purpose AI model"
+  },
+  "article-3-def-64": {
+    "parent": "article-3",
+    "citation": "Article 3(64)",
+    "title": "high-impact capabilities"
+  },
+  "article-3-def-65": {
+    "parent": "article-3",
+    "citation": "Article 3(65)",
+    "title": "systemic risk"
+  },
+  "article-3-def-66": {
+    "parent": "article-3",
+    "citation": "Article 3(66)",
+    "title": "general-purpose AI system"
+  },
+  "article-3-def-67": {
+    "parent": "article-3",
+    "citation": "Article 3(67)",
+    "title": "floating-point operation"
+  },
+  "article-3-def-68": {
+    "parent": "article-3",
+    "citation": "Article 3(68)",
+    "title": "downstream provider"
+  },
+  "article-51-1": {
+    "parent": "article-51",
+    "citation": "Article 51(1)",
+    "title": "Classification of general-purpose AI models as general-purpose AI models with systemic risk"
+  },
+  "article-51-1a": {
+    "parent": "article-51",
+    "citation": "Article 51(1)(a)",
+    "title": "Classification of general-purpose AI models as general-purpose AI models with systemic risk"
+  },
+  "article-51-1b": {
+    "parent": "article-51",
+    "citation": "Article 51(1)(b)",
+    "title": "Classification of general-purpose AI models as general-purpose AI models with systemic risk"
+  },
+  "article-51-2": {
+    "parent": "article-51",
+    "citation": "Article 51(2)",
+    "title": "Classification of general-purpose AI models as general-purpose AI models with systemic risk"
+  },
+  "article-51-3": {
+    "parent": "article-51",
+    "citation": "Article 51(3)",
+    "title": "Classification of general-purpose AI models as general-purpose AI models with systemic risk"
+  },
+  "article-52-1": {
+    "parent": "article-52",
+    "citation": "Article 52(1)",
+    "title": "Procedure"
+  },
+  "article-52-2": {
+    "parent": "article-52",
+    "citation": "Article 52(2)",
+    "title": "Procedure"
+  },
+  "article-52-3": {
+    "parent": "article-52",
+    "citation": "Article 52(3)",
+    "title": "Procedure"
+  },
+  "article-52-4": {
+    "parent": "article-52",
+    "citation": "Article 52(4)",
+    "title": "Procedure"
+  },
+  "article-52-5": {
+    "parent": "article-52",
+    "citation": "Article 52(5)",
+    "title": "Procedure"
+  },
+  "article-52-6": {
+    "parent": "article-52",
+    "citation": "Article 52(6)",
+    "title": "Procedure"
+  },
+  "article-53-1": {
+    "parent": "article-53",
+    "citation": "Article 53(1)",
+    "title": "Obligations for providers of general-purpose AI models"
+  },
+  "article-53-1a": {
+    "parent": "article-53",
+    "citation": "Article 53(1)(a)",
+    "title": "Obligations for providers of general-purpose AI models"
+  },
+  "article-53-1b": {
+    "parent": "article-53",
+    "citation": "Article 53(1)(b)",
+    "title": "Obligations for providers of general-purpose AI models"
+  },
+  "article-53-1bi": {
+    "parent": "article-53",
+    "citation": "Article 53(1)(b)(i)",
+    "title": "Obligations for providers of general-purpose AI models"
+  },
+  "article-53-1bii": {
+    "parent": "article-53",
+    "citation": "Article 53(1)(b)(ii)",
+    "title": "Obligations for providers of general-purpose AI models"
+  },
+  "article-53-1c": {
+    "parent": "article-53",
+    "citation": "Article 53(1)(c)",
+    "title": "Obligations for providers of general-purpose AI models"
+  },
+  "article-53-1d": {
+    "parent": "article-53",
+    "citation": "Article 53(1)(d)",
+    "title": "Obligations for providers of general-purpose AI models"
+  },
+  "article-53-2": {
+    "parent": "article-53",
+    "citation": "Article 53(2)",
+    "title": "Obligations for providers of general-purpose AI models"
+  },
+  "article-53-3": {
+    "parent": "article-53",
+    "citation": "Article 53(3)",
+    "title": "Obligations for providers of general-purpose AI models"
+  },
+  "article-53-4": {
+    "parent": "article-53",
+    "citation": "Article 53(4)",
+    "title": "Obligations for providers of general-purpose AI models"
+  },
+  "article-53-5": {
+    "parent": "article-53",
+    "citation": "Article 53(5)",
+    "title": "Obligations for providers of general-purpose AI models"
+  },
+  "article-53-6": {
+    "parent": "article-53",
+    "citation": "Article 53(6)",
+    "title": "Obligations for providers of general-purpose AI models"
+  },
+  "article-53-7": {
+    "parent": "article-53",
+    "citation": "Article 53(7)",
+    "title": "Obligations for providers of general-purpose AI models"
+  },
+  "article-54-1": {
+    "parent": "article-54",
+    "citation": "Article 54(1)",
+    "title": "Authorised representatives of providers of general-purpose AI models"
+  },
+  "article-54-2": {
+    "parent": "article-54",
+    "citation": "Article 54(2)",
+    "title": "Authorised representatives of providers of general-purpose AI models"
+  },
+  "article-54-3": {
+    "parent": "article-54",
+    "citation": "Article 54(3)",
+    "title": "Authorised representatives of providers of general-purpose AI models"
+  },
+  "article-54-3a": {
+    "parent": "article-54",
+    "citation": "Article 54(3)(a)",
+    "title": "Authorised representatives of providers of general-purpose AI models"
+  },
+  "article-54-3b": {
+    "parent": "article-54",
+    "citation": "Article 54(3)(b)",
+    "title": "Authorised representatives of providers of general-purpose AI models"
+  },
+  "article-54-3c": {
+    "parent": "article-54",
+    "citation": "Article 54(3)(c)",
+    "title": "Authorised representatives of providers of general-purpose AI models"
+  },
+  "article-54-3d": {
+    "parent": "article-54",
+    "citation": "Article 54(3)(d)",
+    "title": "Authorised representatives of providers of general-purpose AI models"
+  },
+  "article-54-4": {
+    "parent": "article-54",
+    "citation": "Article 54(4)",
+    "title": "Authorised representatives of providers of general-purpose AI models"
+  },
+  "article-54-5": {
+    "parent": "article-54",
+    "citation": "Article 54(5)",
+    "title": "Authorised representatives of providers of general-purpose AI models"
+  },
+  "article-54-6": {
+    "parent": "article-54",
+    "citation": "Article 54(6)",
+    "title": "Authorised representatives of providers of general-purpose AI models"
+  },
+  "article-55-1": {
+    "parent": "article-55",
+    "citation": "Article 55(1)",
+    "title": "Obligations of providers of general-purpose AI models with systemic risk"
+  },
+  "article-55-1a": {
+    "parent": "article-55",
+    "citation": "Article 55(1)(a)",
+    "title": "Obligations of providers of general-purpose AI models with systemic risk"
+  },
+  "article-55-1b": {
+    "parent": "article-55",
+    "citation": "Article 55(1)(b)",
+    "title": "Obligations of providers of general-purpose AI models with systemic risk"
+  },
+  "article-55-1c": {
+    "parent": "article-55",
+    "citation": "Article 55(1)(c)",
+    "title": "Obligations of providers of general-purpose AI models with systemic risk"
+  },
+  "article-55-1d": {
+    "parent": "article-55",
+    "citation": "Article 55(1)(d)",
+    "title": "Obligations of providers of general-purpose AI models with systemic risk"
+  },
+  "article-55-2": {
+    "parent": "article-55",
+    "citation": "Article 55(2)",
+    "title": "Obligations of providers of general-purpose AI models with systemic risk"
+  },
+  "article-55-3": {
+    "parent": "article-55",
+    "citation": "Article 55(3)",
+    "title": "Obligations of providers of general-purpose AI models with systemic risk"
+  },
+  "article-56-1": {
+    "parent": "article-56",
+    "citation": "Article 56(1)",
+    "title": "Codes of practice"
+  },
+  "article-56-2": {
+    "parent": "article-56",
+    "citation": "Article 56(2)",
+    "title": "Codes of practice"
+  },
+  "article-56-2a": {
+    "parent": "article-56",
+    "citation": "Article 56(2)(a)",
+    "title": "Codes of practice"
+  },
+  "article-56-2b": {
+    "parent": "article-56",
+    "citation": "Article 56(2)(b)",
+    "title": "Codes of practice"
+  },
+  "article-56-2c": {
+    "parent": "article-56",
+    "citation": "Article 56(2)(c)",
+    "title": "Codes of practice"
+  },
+  "article-56-2d": {
+    "parent": "article-56",
+    "citation": "Article 56(2)(d)",
+    "title": "Codes of practice"
+  },
+  "article-56-3": {
+    "parent": "article-56",
+    "citation": "Article 56(3)",
+    "title": "Codes of practice"
+  },
+  "article-56-4": {
+    "parent": "article-56",
+    "citation": "Article 56(4)",
+    "title": "Codes of practice"
+  },
+  "article-56-5": {
+    "parent": "article-56",
+    "citation": "Article 56(5)",
+    "title": "Codes of practice"
+  },
+  "article-56-6": {
+    "parent": "article-56",
+    "citation": "Article 56(6)",
+    "title": "Codes of practice"
+  },
+  "article-56-7": {
+    "parent": "article-56",
+    "citation": "Article 56(7)",
+    "title": "Codes of practice"
+  },
+  "article-56-8": {
+    "parent": "article-56",
+    "citation": "Article 56(8)",
+    "title": "Codes of practice"
+  },
+  "article-56-9": {
+    "parent": "article-56",
+    "citation": "Article 56(9)",
+    "title": "Codes of practice"
+  },
+  "article-73-1": {
+    "parent": "article-73",
+    "citation": "Article 73(1)",
+    "title": "Reporting of serious incidents"
+  },
+  "article-73-2": {
+    "parent": "article-73",
+    "citation": "Article 73(2)",
+    "title": "Reporting of serious incidents"
+  },
+  "article-73-3": {
+    "parent": "article-73",
+    "citation": "Article 73(3)",
+    "title": "Reporting of serious incidents"
+  },
+  "article-73-4": {
+    "parent": "article-73",
+    "citation": "Article 73(4)",
+    "title": "Reporting of serious incidents"
+  },
+  "article-73-5": {
+    "parent": "article-73",
+    "citation": "Article 73(5)",
+    "title": "Reporting of serious incidents"
+  },
+  "article-73-6": {
+    "parent": "article-73",
+    "citation": "Article 73(6)",
+    "title": "Reporting of serious incidents"
+  },
+  "article-73-7": {
+    "parent": "article-73",
+    "citation": "Article 73(7)",
+    "title": "Reporting of serious incidents"
+  },
+  "article-73-8": {
+    "parent": "article-73",
+    "citation": "Article 73(8)",
+    "title": "Reporting of serious incidents"
+  },
+  "article-73-9": {
+    "parent": "article-73",
+    "citation": "Article 73(9)",
+    "title": "Reporting of serious incidents"
+  },
+  "article-73-10": {
+    "parent": "article-73",
+    "citation": "Article 73(10)",
+    "title": "Reporting of serious incidents"
+  },
+  "article-73-11": {
+    "parent": "article-73",
+    "citation": "Article 73(11)",
+    "title": "Reporting of serious incidents"
+  }
+}

@@ -1,0 +1,20 @@
+# Football-AI
+
+The original React application lives in src. The offline football pack uses src/pack and the backend in files/pipeline. The immutable recovery snapshot and its source checksums are indexed in files/inventory.json. files/legacy contains recovered parser source and handoffs. The original complete persona_bridge.py, live_football_provider.py, unified graph and behavioral suite are still unverified.
+
+## Restore the football pack
+
+Use Python 3.12, uv, Node 22 and npm. From the repository root:
+
+```sh
+uv venv --python 3.12 .venv
+uv pip install --python .venv/bin/python -r files/requirements.lock ./files/pipeline
+npm ci
+npm run build
+npm run build:pack
+mkdir -p .runtime
+cp -R files/workspace .runtime/match-workspace
+.venv/bin/kg-rag serve --workspace .runtime/match-workspace
+```
+
+Open http://127.0.0.1:8000. Ask who Arsenal play next and inspect the source. Copy the workspace once per restore. For a new empty project install the football pack with the kg-rag pack install command. Set FOOTBALL_DATA_API in the server environment for manual syncs. The original React development server uses VITE_API_URL for its original API contracts.

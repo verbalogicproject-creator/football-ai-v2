@@ -1,0 +1,25 @@
+declared-engine
+Copyright 2026 Eyal Nof
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+This product includes software developed by Eyal Nof.
+
+declared-engine is the unified declared hybrid-RAG engine: the shared
+substrate two shipped instances (declared-grep, declared-context) both
+proved, extracted and generalized into one engine (ingest -> hybrid retrieve
+-> pack -> per-answer audit receipt). The RunReceipt / refuse-to-pretend
+composition layer is original to this project.
+
+The retrieval engine `declared_core` (BM25 + structural expansion + optional
+dense, RRF fusion) is vendored (a byte-identical in-repo copy; see
+VENDORED.json) and is authored by Eyal Nof under Apache-2.0.
+
+The audit journal `sqlite3_sag` (the tamper-evident, SQLite-native hash-chain
+journal `declared_engine.Engine` chains every answer's RunReceipt into) is
+likewise vendored (a byte-identical in-repo copy; see VENDORED.json) and is
+authored by Eyal Nof under Apache-2.0.

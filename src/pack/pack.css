@@ -1,0 +1,215 @@
+:root {
+  font:
+    16px/1.5 system-ui,
+    sans-serif;
+  color: #172e29;
+  background: #f3f2ea;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+main,
+footer {
+  max-width: 900px;
+  margin: auto;
+  padding: 24px;
+}
+header {
+  border-top: 6px solid #12745c;
+  padding: 24px 0 8px;
+}
+header span,
+dt {
+  font: 600 12px/1.6 monospace;
+  letter-spacing: 0.08em;
+}
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  line-height: 1.14;
+}
+h1 {
+  font-size: clamp(38px, 7vw, 76px);
+  margin: 8px 0;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #82978c;
+}
+button,
+select,
+input {
+  font: inherit;
+}
+button,
+summary,
+a {
+  cursor: pointer;
+}
+button {
+  padding: 8px 14px;
+  background: white;
+  border: 1px solid #879d90;
+  border-radius: 4px;
+  color: #173b30;
+  margin: 3px;
+}
+button:disabled {
+  opacity: 0.5;
+}
+nav button[aria-pressed="true"],
+form button {
+  background: #18553f;
+  color: white;
+}
+label {
+  display: block;
+  margin: 12px 0;
+}
+input:not([type="checkbox"]),
+select {
+  display: block;
+  width: 100%;
+  padding: 9px;
+  color: inherit;
+  background: white;
+  border: 1px solid #81958b;
+  border-radius: 4px;
+}
+fieldset {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  min-width: 0;
+}
+.starter {
+  color: #115a40;
+  text-align: left;
+}
+section,
+article {
+  padding: 16px 0;
+}
+article {
+  border-top: 1px solid #b6c5b8;
+  margin: 16px 0;
+}
+dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 8px;
+}
+dl div {
+  padding: 6px;
+  background: white;
+  overflow-wrap: anywhere;
+}
+dd {
+  margin: 0;
+}
+.marked {
+  outline: 2px solid #19764c;
+}
+.graph {
+  height: 330px;
+  background: #fff;
+  border: 1px solid #b6c5b8;
+}
+footer {
+  border-top: 1px solid #b6c5b8;
+}
+footer form {
+  display: flex;
+  align-items: end;
+  gap: 8px;
+}
+footer label {
+  margin: 0;
+}
+[role="alert"] {
+  color: #962d19;
+}
+
+.graph .react-flow__controls-button {
+  margin: 0;
+  padding: 4px;
+  border-radius: 0;
+  color: #173b30;
+}
+@media (max-width: 460px) {
+  nav button {
+    padding: 7px 10px;
+    margin: 2px;
+  }
+}
+.brief-card {
+  background: #fff;
+  border: 1px solid #b6c5b8;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.brief-fixture {
+  padding: 18px 20px;
+  color: #f3f2ea;
+  background: #173f33;
+}
+.brief-fixture span,
+.brief-fact strong {
+  display: block;
+  font:
+    600 0.78rem/1.4 system-ui,
+    sans-serif;
+  letter-spacing: 0.03em;
+}
+.brief-fixture h3 {
+  margin: 0.5rem 0;
+  font-size: clamp(1.45rem, 4vw, 2.2rem);
+}
+.brief-fixture h3 button,
+.brief-fact button {
+  background: none;
+  color: inherit;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.brief-fixture time,
+.brief-card small {
+  font-size: 0.82rem;
+}
+.brief-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+}
+.brief-fact {
+  padding: 14px 18px;
+  border-bottom: 1px solid #d7dfd6;
+}
+.brief-fact strong {
+  margin-bottom: 6px;
+  color: #325749;
+}
+.brief-card small,
+.brief-card > p {
+  display: block;
+  padding: 8px 16px;
+  overflow-wrap: anywhere;
+}
+.brief-actions {
+  padding: 8px 12px 14px;
+}
+.brief-history {
+  margin: 12px 0;
+}
+.brief-history > div {
+  padding: 12px 0;
+  border-bottom: 1px solid #b6c5b8;
+}

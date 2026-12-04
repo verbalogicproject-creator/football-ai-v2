@@ -1,0 +1,223 @@
+# Session Handoff: Soccer KG MVP Development
+
+**Created**: December 18, 2024
+**Purpose**: Restore context after dinner + Claude Code restart
+**Status**: Ready to begin MVP development
+
+---
+
+## Context Restoration Command
+
+When returning, say:
+> "Read contexts/SESSION_HANDOFF_SOCCER_KG_MVP.ctx and let's continue building the Soccer KG MVP"
+
+---
+
+## What Happened Today (December 18, 2024)
+
+### Morning/Afternoon: Upwork & Portfolio Setup
+1. ✅ Created Upwork account (profile: Eyal Nof, Haifa, Israel)
+2. ✅ Set rate at $50/hour
+3. ✅ Profile bio written (professional, no AI mention)
+4. ✅ Skills added (React, TypeScript, Python, FastAPI, etc.)
+5. ✅ Decided to postpone buying connects until Week 2
+
+### Portfolio Pieces Analysis
+1. ✅ **Greenleaf Coffee** (rebranded from Aurora Brew)
+   - Location: `/storage/emulated/0/Download/full-original-system/scaffolder/frontend-generator/generated-websites/greenleaf/`
+   - CLAUDE.md created
+   - 4 screenshots taken (main, menu, gallery, contact)
+   - Ready for Upwork portfolio
+
+2. ⏸️ **Pixel & Motion Creative Studio** - Skipped (user not satisfied with quality)
+3. ⏸️ **Team Todo** - Skipped (needs real backend, mock data only)
+4. ⏸️ **Gemini Translator** - Reserved for Language Platform discussion later
+
+### Key Decision: Build New Portfolio Piece from Scratch
+- User installed 16 Claude Code plugins
+- User's standards have risen ("they were cooler when I didn't know a lot")
+- Decision: Build together (Claude Code only), no Gemini AI Studio
+- Choice: **Soccer KG MVP** as the project
+
+---
+
+## The Soccer KG MVP Concept
+
+### Vision
+A living knowledge graph for soccer that:
+- Daily agent swarm extracts news from ESPN, BBC Sport, etc.
+- Stores structured entities (players, teams, games, injuries, transfers)
+- Powers conversational chatbot with AI integration
+- Users ask natural language questions, get factual answers
+
+### Key Architecture
+```
+News Sources → Agent Swarm (Haiku) → Knowledge Graph (SQLite+FTS5)
+                                            ↓
+                           FastAPI REST API → React Chatbot Frontend
+                                            ↓
+                                   AI Layer (Haiku) for natural responses
+```
+
+### Technical Stack
+- **Database**: SQLite + FTS5 (start), PostgreSQL (scale)
+- **Backend**: FastAPI (Python)
+- **Frontend**: React + TypeScript + Tailwind
+- **AI**: Claude Haiku for response generation
+- **Agents**: Haiku swarm for daily extraction
+- **Hosting**: Vercel or similar
+
+### Cost Estimates
+- Daily agent run: ~$0.50/day
+- AI queries (1000/day): ~$1/day
+- Hosting: $5-20/month
+- **Total**: ~$50-80/month at scale
+
+---
+
+## Strategic Decisions Made
+
+### "2 Birds 1 Stone" Approach
+- Build as **real product** (not fake portfolio piece)
+- MVP becomes portfolio showcase AND potential business
+- Same effort, double value
+
+### AI Integration Confirmed
+- Use Haiku API for natural language responses
+- Transforms raw data into conversational experience
+- Cost-effective (~$0.001 per query)
+
+### Platform Potential Recognized
+- Soccer is first instance
+- Architecture is domain-agnostic
+- Future domains: Basketball, F1, Movies, Crypto, Politics
+- B2B white-label potential for:
+  - Movie theatres
+  - Sports clubs
+  - TV channels
+  - News outlets
+
+---
+
+## Plugins Installed (16 total)
+
+**Most relevant for this project**:
+- `frontend-design` - Frontend design assistance
+- `supabase` - Database integration (alternative to raw SQLite)
+- `vercel` - Deployment
+- `hookify` - React hooks assistance
+- `playwright` - Browser testing
+
+**All plugins**:
+firebase, frontend-design, github, gitlab, greptile, hookify,
+laravel-boost, learning-output-style, playwright, plugin-dev,
+ralph-wiggum, security-guidance, serena, slack, supabase, vercel
+
+---
+
+## Files to Reference
+
+### Soccer KG Concept (detailed)
+`/storage/emulated/0/Download/synthesis-rules/contexts/SOCCER_KG_CONCEPT.ctx`
+- Full architecture diagrams
+- Entity schemas (Player, Team, Game, Injury, Transfer)
+- Example queries and responses
+- Implementation phases
+- Business model ideas
+
+### Existing Infrastructure to Adapt
+- `python_apps_kg.db` - Database pattern
+- `api_server.py` - API server pattern
+- `tools/agent_orchestrator.py` - Agent swarm pattern
+
+### Portfolio Reference
+- Greenleaf Coffee: `/storage/emulated/0/Download/full-original-system/scaffolder/frontend-generator/generated-websites/greenleaf/`
+
+---
+
+## Next Steps (When Returning)
+
+### Phase 1: Architecture Design (First Session Back)
+1. [ ] Design soccer entity schema (finalize from concept doc)
+2. [ ] Design API endpoints
+3. [ ] Plan agent extraction patterns
+4. [ ] Choose between SQLite vs Supabase
+
+### Phase 2: Backend MVP
+1. [ ] Create soccer_kg.db schema
+2. [ ] Build FastAPI endpoints
+3. [ ] Create single news extraction agent (ESPN)
+4. [ ] Test with sample data
+
+### Phase 3: Frontend MVP
+1. [ ] Build React chatbot interface
+2. [ ] Implement query → API → AI → response flow
+3. [ ] Add player/team profile views
+4. [ ] Style with Tailwind
+
+### Phase 4: AI Integration
+1. [ ] Integrate Haiku for response generation
+2. [ ] Create prompt templates for different query types
+3. [ ] Test natural language understanding
+
+### Phase 5: Automation
+1. [ ] Set up daily agent cron job
+2. [ ] Test 7-day continuous updates
+3. [ ] Monitor and validate data quality
+
+---
+
+## User Context
+
+### Who You Are
+- Eyal Nof, Haifa, Israel
+- Currently working as janitor, transitioning to developer
+- 6000+ hours learning, not beginner
+- Philosophy: Quality over quantity, serious clients only
+
+### Your Strengths
+- React/TypeScript frontend: Locked in
+- Python backend: Now up to par
+- Documentation as learning (IA approach)
+- Scaffolder system for rapid development
+- Understanding of agent orchestration
+
+### Your Goal
+- Leave janitor job through legitimate technical work
+- Build portfolio that proves capability
+- Soccer KG as flagship project + potential business
+
+---
+
+## Important Reminders
+
+1. **Don't mention AI to clients** - Sell the product, not the process
+2. **Quality over speed** - One excellent piece > four mediocre ones
+3. **This is a real product** - Not just portfolio, potential business
+4. **Platform thinking** - Soccer first, other domains later
+5. **Plugins are loaded** - Use frontend-design, supabase, vercel, hookify
+
+---
+
+## Conversation Tone
+
+- Direct, no fluff
+- Professional objectivity
+- Extended thinking for complex decisions
+- Web development specialist persona (React, TypeScript, Tailwind, Architecture)
+
+---
+
+## Ready State
+
+When user returns:
+1. They've eaten dinner
+2. Claude Code has been restarted (plugins loaded)
+3. Ready to begin Soccer KG MVP architecture design
+4. Start with entity schema and API design
+
+---
+
+**End of Session Handoff**
+
+*Enjoy dinner. When you return, we build.* ⚽🚀
