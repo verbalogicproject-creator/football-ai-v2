@@ -1,0 +1,2173 @@
+{
+  "observed": "2026-12-04T16:42:09.855976+00:00",
+  "revisions": {
+    "Football-ai": "1bf78e0374d3f37c303fab735a79be23705e4985",
+    "wiki-source": "79802227c43341dfe6bb2babb8cb2eaf6455e3da",
+    "pack-verify": "73c9a1280b5aa0bfe4f9bd22c505f1a4ba27ea7f"
+  },
+  "dataset": {
+    "manifest": {
+      "name": "football",
+      "version": 1,
+      "snapshot": "v1.sqlite",
+      "origin": "soccer_ai_architecture_kg.db",
+      "starter": "What was the score when Arsenal hosted Chelsea on March 16, 2025?"
+    },
+    "snapshot_sha256": "3019c75ddd31ebe45de11ef422695c83b627a1ee7e9eac4a15efdcb605287b03",
+    "editions": [
+      {
+        "club_id": 1044,
+        "job_id": "a1f6ddf067074794aea9e2bfd50aa94a",
+        "claims": 16,
+        "sha256": "27805db0557b81b8f8682d88180be1642f05d635f6152548b32350461ecded4f"
+      },
+      {
+        "club_id": 62,
+        "job_id": "a6b1b4b91da04e8f8a00bba32e4f50bc",
+        "claims": 16,
+        "sha256": "760a2f6c142f3cd5c8d75c4aed7a511d824f3ec6ff2315034bc6cfe84fc64d95"
+      },
+      {
+        "club_id": 64,
+        "job_id": "6f8d1c221fa34eff8945a9db31f2f0cb",
+        "claims": 18,
+        "sha256": "0296226c6cf92859c43cb5649411b2a532608e5185699739d2ff3548c83f5a0a"
+      }
+    ]
+  },
+  "checks": {
+    "install": {
+      "status": "passed",
+      "wheel": "kg_rag_pipeline-0.3.0-py3-none-any.whl",
+      "sha256": "047750c102ea4c0717a1e4f6d3ab00e1f3270adbf8aa0d174f84924335e79304",
+      "installs": [
+        {
+          "fixtures": 2,
+          "editions": 3,
+          "claims": 50
+        },
+        {
+          "fixtures": 2,
+          "editions": 3,
+          "claims": 50
+        }
+      ],
+      "response": "Steve Fletcher for me. Fletcher played 628 league games for us across two spells.",
+      "mode": "offline",
+      "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-0"
+    },
+    "wiki_source": {
+      "tests_passed": 8,
+      "live_wikipedia_only_export_schema": 1,
+      "mcp_revision": 1382265153
+    },
+    "backend": {
+      "passed": 134,
+      "skipped": [
+        "proprietary corpus guard unavailable",
+        "opt-in live league-import smoke disabled in offline suite"
+      ]
+    },
+    "browser": {
+      "passed": 8,
+      "history_check": "Selected Premier League and all three clubs. Opened the Fletcher volley, the dated Guardian recollection, and the 1986 final. Reloaded Bournemouth after switching clubs."
+    },
+    "verification_mcp": {
+      "status": "passed",
+      "observed_at": "2026-12-04T16:39:16.039Z",
+      "project": "history-check-e70c9b09319b",
+      "club": "PL-2026-64",
+      "conversation": "53973f1509944a3380766b8c4dff2446",
+      "mode": "offline",
+      "response": "Kenny Dalglish for me. Dalglish made 515 appearances for us as a forward.",
+      "opened": [
+        "history-6f8d1c221fa34eff8945a9db31f2f0cb-0"
+      ]
+    }
+  },
+  "transports": {
+    "project": "history-check-e70c9b09319b",
+    "observed": "2026-12-04T16:38:37.097385+00:00",
+    "cases": [
+      {
+        "club": "PL-2026-1044",
+        "transport": "instant",
+        "question": "Who’s our greatest ever?",
+        "expected": {
+          "slot": "player",
+          "entity": "wp:en:5096713",
+          "wording": [
+            "Steve Fletcher",
+            "628"
+          ],
+          "passages": [
+            [
+              1382265153,
+              "628 league matches"
+            ]
+          ]
+        },
+        "response": "Steve Fletcher for me. Fletcher played 628 league games for us across two spells.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "player"
+        },
+        "sources": [
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-0",
+            "citation": {
+              "title": "Steve Fletcher",
+              "pageid": 5096713,
+              "language": "en",
+              "revision": 1382265153,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1382265153#Career",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:23:34.625160+00:00",
+              "section": "Career",
+              "passage": "He holds the Bournemouth club record for most league appearances, having played 628 league matches for the club across two spells.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "instant",
+        "question": "What made him special?",
+        "expected": {
+          "slot": "player",
+          "entity": "wp:en:5096713",
+          "wording": [
+            "volley",
+            "Lincoln"
+          ],
+          "passages": [
+            [
+              1341463309,
+              "Steve Fletcher with a volley"
+            ]
+          ]
+        },
+        "response": "That volley against Lincoln City is the one I picture. Steve Fletcher put us ahead in the play-off final.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "player",
+          "fixture": {
+            "id": "wp:en:52260178",
+            "label": "Lincoln City play-off final"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-1",
+            "citation": {
+              "title": "2003 Football League Third Division play-off final",
+              "pageid": 52260178,
+              "language": "en",
+              "revision": 1341463309,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1341463309",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:22:26.937160+00:00",
+              "section": "Lead",
+              "passage": "In the 29th minute, Bournemouth took the lead through Steve Fletcher with a volley past Alan Marriott, the Lincoln goalkeeper.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "instant",
+        "question": "What’s our greatest win?",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:52260178",
+          "wording": [
+            "5–2",
+            "Lincoln City",
+            "24 May 2003",
+            "Second Division"
+          ],
+          "passages": [
+            [
+              1341463309,
+              "5–2 to Bournemouth"
+            ],
+            [
+              1341463309,
+              "gain promotion"
+            ]
+          ]
+        },
+        "response": "My pick is the Lincoln City play-off final on 24 May 2003. We beat Lincoln City 5–2 to go up to the Second Division.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:52260178",
+            "label": "Lincoln City play-off final"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-7",
+            "citation": {
+              "title": "2003 Football League Third Division play-off final",
+              "pageid": 52260178,
+              "language": "en",
+              "revision": 1341463309,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1341463309",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:22:26.937160+00:00",
+              "section": "Lead",
+              "passage": "The 2003 Football League Third Division play-off final was an association football match which was played on 24 May 2003 at the Millennium Stadium, Cardiff, Wales, between Bournemouth and Lincoln City to determine the fourth and final team to gain promotion from the Football League Third Division to the Second Division.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          },
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-6",
+            "citation": {
+              "title": "2003 Football League Third Division play-off final",
+              "pageid": 52260178,
+              "language": "en",
+              "revision": 1341463309,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1341463309",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:22:26.937160+00:00",
+              "section": "Lead",
+              "passage": "to make the score 5–2 to Bournemouth, the final score.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "instant",
+        "question": "Was he playing that day?",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:52260178",
+          "wording": [
+            "Yes",
+            "volley"
+          ],
+          "passages": [
+            [
+              1341463309,
+              "Steve Fletcher with a volley"
+            ]
+          ]
+        },
+        "response": "Yes. Fletcher scored the opening goal with a volley against Lincoln City.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:52260178",
+            "label": "Lincoln City play-off final"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-15",
+            "citation": {
+              "title": "2003 Football League Third Division play-off final",
+              "pageid": 52260178,
+              "language": "en",
+              "revision": 1341463309,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1341463309",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:22:26.937160+00:00",
+              "section": "Lead",
+              "passage": "In the 29th minute, Bournemouth took the lead through Steve Fletcher with a volley past Alan Marriott, the Lincoln goalkeeper.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "instant",
+        "question": "Was that our biggest winning margin?",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:52260178",
+          "wording": [
+            "whole period"
+          ],
+          "passages": []
+        },
+        "response": "I can pick a win that mattered to me, but I haven’t got a record covering that whole period to say which winning margin was our biggest.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:52260178",
+            "label": "Lincoln City play-off final"
+          }
+        },
+        "sources": [],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "instant",
+        "question": "Which defeat still hurts?",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:29279791",
+          "wording": [
+            "Grimsby Town",
+            "2–1",
+            "golden goal",
+            "19 April 1998"
+          ],
+          "passages": [
+            [
+              1355794513,
+              "winning golden goal"
+            ]
+          ]
+        },
+        "response": "The one that still hurts is the Grimsby Town trophy final on 19 April 1998. Grimsby Town beat us 2–1 at Wembley. Wayne Burnett’s golden goal ended the trophy final on the spot.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:29279791",
+            "label": "Grimsby Town trophy final"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-9",
+            "citation": {
+              "title": "1998 Football League Trophy final",
+              "pageid": 29279791,
+              "language": "en",
+              "revision": 1355794513,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1355794513",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:22:25.177161+00:00",
+              "section": "Lead",
+              "passage": "The match was played at Wembley on 19 April 1998, and was contested by Bournemouth and Grimsby Town. The match was won by Grimsby Town, with Wayne Burnett scoring the winning golden goal in the 2–1 victory during extra-time.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "instant",
+        "question": "What do we sing?",
+        "expected": {
+          "slot": "tradition",
+          "entity": "history:latchem",
+          "wording": [
+            "No one’s heard of us",
+            "Latchem"
+          ],
+          "passages": [
+            [
+              "The Guardian · Tom Latchem",
+              "sung on the terraces"
+            ]
+          ]
+        },
+        "response": "No one’s heard of us. Tom Latchem remembers us teasing ourselves about how few people had heard of Bournemouth. It was our twist on Millwall’s chant.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "tradition",
+          "fixture": {
+            "id": "wp:en:29279791",
+            "label": "Grimsby Town trophy final"
+          },
+          "tradition": {
+            "id": "history:latchem",
+            "label": "No one’s heard of us"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-11",
+            "citation": {
+              "publisher": "The Guardian · Tom Latchem",
+              "title": "Now you have heard of Bournemouth, and we diehard fans really do care",
+              "url": "https://www.theguardian.com/commentisfree/2015/apr/29/bournemouth-football-premier-league-fans-prize",
+              "checked": "2026-12-04T16:34:39.771375+00:00",
+              "type": "primary",
+              "published": "2015-04-29",
+              "passage": "AFC Bournemouth fans have sung on the terraces for as long as I can remember – sending up Millwall’s famous “No one likes us …” chant.",
+              "sha256": "88974ca0f1789d9baa05032b66309d21423e6bac2323dad878dfae78faa69760",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "instant",
+        "question": "When would I hear it?",
+        "expected": {
+          "slot": "tradition",
+          "entity": "history:latchem",
+          "wording": [
+            "terraces",
+            "2015"
+          ],
+          "passages": [
+            [
+              "The Guardian · Tom Latchem",
+              "sung on the terraces"
+            ]
+          ]
+        },
+        "response": "On the terraces, as Bournemouth supporter Tom Latchem remembered them in 2015.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "tradition",
+          "fixture": {
+            "id": "wp:en:29279791",
+            "label": "Grimsby Town trophy final"
+          },
+          "tradition": {
+            "id": "history:latchem",
+            "label": "No one’s heard of us"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-12",
+            "citation": {
+              "publisher": "The Guardian · Tom Latchem",
+              "title": "Now you have heard of Bournemouth, and we diehard fans really do care",
+              "url": "https://www.theguardian.com/commentisfree/2015/apr/29/bournemouth-football-premier-league-fans-prize",
+              "checked": "2026-12-04T16:34:39.771375+00:00",
+              "type": "primary",
+              "published": "2015-04-29",
+              "passage": "AFC Bournemouth fans have sung on the terraces for as long as I can remember – sending up Millwall’s famous “No one likes us …” chant.",
+              "sha256": "88974ca0f1789d9baa05032b66309d21423e6bac2323dad878dfae78faa69760",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "instant",
+        "question": "Do we sing the Moonlit Pier Waltz?",
+        "expected": {
+          "slot": null,
+          "entity": null,
+          "wording": [
+            "haven’t got",
+            "chant"
+          ],
+          "passages": []
+        },
+        "response": "I haven’t got a supporter account that documents that chant or when we sing it.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "tradition",
+          "fixture": {
+            "id": "wp:en:29279791",
+            "label": "Grimsby Town trophy final"
+          },
+          "tradition": {
+            "id": "history:latchem",
+            "label": "No one’s heard of us"
+          }
+        },
+        "sources": [],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-64",
+        "transport": "instant",
+        "question": "Who’s our greatest ever?",
+        "expected": {
+          "slot": "player",
+          "entity": "wp:en:16919",
+          "wording": [
+            "Kenny Dalglish"
+          ],
+          "passages": [
+            [
+              1387189973,
+              "515 for Liverpool"
+            ]
+          ]
+        },
+        "response": "Kenny Dalglish for me. Dalglish made 515 appearances for us as a forward.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:16919",
+            "label": "Kenny Dalglish"
+          },
+          "topic": "player"
+        },
+        "sources": [
+          {
+            "ref": "history-6f8d1c221fa34eff8945a9db31f2f0cb-0",
+            "citation": {
+              "title": "Kenny Dalglish",
+              "pageid": 16919,
+              "language": "en",
+              "revision": 1387189973,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387189973",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:22:46.237160+00:00",
+              "section": "Lead",
+              "passage": "he made 338 appearances for Celtic and 515 for Liverpool, playing as a forward",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-64",
+        "transport": "instant",
+        "question": "Tell me about the 1986 Merseyside derby final",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:9184715",
+          "wording": [
+            "10 May 1986",
+            "3–1",
+            "Double"
+          ],
+          "passages": [
+            [
+              1388204050,
+              "completing the Double"
+            ],
+            [
+              1388204050,
+              "10 May 1986"
+            ]
+          ]
+        },
+        "response": "My pick is the 1986 Merseyside derby FA Cup final on 10 May 1986. We beat Everton 3–1 to complete the Double. They led at half-time before Rush scored twice.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:16919",
+            "label": "Kenny Dalglish"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:9184715",
+            "label": "1986 Merseyside derby FA Cup final"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-6f8d1c221fa34eff8945a9db31f2f0cb-9",
+            "citation": {
+              "title": "1986 FA Cup final",
+              "pageid": 9184715,
+              "language": "en",
+              "revision": 1388204050,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:23:16.085160+00:00",
+              "section": "Lead",
+              "passage": "The 1986 FA Cup final was the 105th final of the FA Cup. It took place on 10 May 1986 at Wembley Stadium and was a Merseyside derby between Everton and Liverpool.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          },
+          {
+            "ref": "history-6f8d1c221fa34eff8945a9db31f2f0cb-8",
+            "citation": {
+              "title": "1986 FA Cup final",
+              "pageid": 9184715,
+              "language": "en",
+              "revision": 1388204050,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050#Summary",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:23:16.085160+00:00",
+              "section": "Summary",
+              "passage": "Liverpool won the match 3–1, thus completing the Double in Kenny Dalglish’s first season as a player manager. Everton led at half-time through Gary Lineker, before the second half saw Ian Rush score two goals and Craig Johnston one.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-64",
+        "transport": "instant",
+        "question": "Was he playing that day?",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:9184715",
+          "wording": [
+            "Kenny Dalglish",
+            "haven’t got evidence",
+            "1986"
+          ],
+          "passages": []
+        },
+        "response": "I haven’t got evidence for whether Kenny Dalglish played in the 1986 Merseyside derby FA Cup final.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:16919",
+            "label": "Kenny Dalglish"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:9184715",
+            "label": "1986 Merseyside derby FA Cup final"
+          }
+        },
+        "sources": [],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-62",
+        "transport": "instant",
+        "question": "Who’s our greatest ever?",
+        "expected": {
+          "slot": "player",
+          "entity": "wp:en:848417",
+          "wording": [
+            "Dixie Dean",
+            "60"
+          ],
+          "passages": [
+            [
+              1386183975,
+              "60 league goals"
+            ]
+          ]
+        },
+        "response": "Dixie Dean for me. Dean scored 60 league goals in 39 games when we won the title in 1927–28.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:848417",
+            "label": "Dixie Dean"
+          },
+          "topic": "player"
+        },
+        "sources": [
+          {
+            "ref": "history-a6b1b4b91da04e8f8a00bba32e4f50bc-0",
+            "citation": {
+              "title": "Dixie Dean",
+              "pageid": 848417,
+              "language": "en",
+              "revision": 1386183975,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386183975",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:23:55.777160+00:00",
+              "section": "Lead",
+              "passage": "In Everton's league championship-winning season of 1927–28, Dean scored a record 60 league goals (out of the team's 102), having played in 39 of Everton's 42 games.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-62",
+        "transport": "instant",
+        "question": "Tell me about the 1986 Merseyside derby final",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:9184715",
+          "wording": [
+            "10 May 1986",
+            "3–1",
+            "led Liverpool"
+          ],
+          "passages": [
+            [
+              1388204050,
+              "Everton led at half-time"
+            ],
+            [
+              1388204050,
+              "10 May 1986"
+            ]
+          ]
+        },
+        "response": "The one that still hurts is the 1986 Merseyside derby FA Cup final on 10 May 1986. We led Liverpool at half-time through Lineker and lost the final 3–1. That lead is the bit that still gets me.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:848417",
+            "label": "Dixie Dean"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:9184715",
+            "label": "1986 Merseyside derby FA Cup final"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-a6b1b4b91da04e8f8a00bba32e4f50bc-9",
+            "citation": {
+              "title": "1986 FA Cup final",
+              "pageid": 9184715,
+              "language": "en",
+              "revision": 1388204050,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:23:16.085160+00:00",
+              "section": "Lead",
+              "passage": "The 1986 FA Cup final was the 105th final of the FA Cup. It took place on 10 May 1986 at Wembley Stadium and was a Merseyside derby between Everton and Liverpool.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          },
+          {
+            "ref": "history-a6b1b4b91da04e8f8a00bba32e4f50bc-8",
+            "citation": {
+              "title": "1986 FA Cup final",
+              "pageid": 9184715,
+              "language": "en",
+              "revision": 1388204050,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050#Summary",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:23:16.085160+00:00",
+              "section": "Summary",
+              "passage": "Liverpool won the match 3–1, thus completing the Double in Kenny Dalglish’s first season as a player manager. Everton led at half-time through Gary Lineker, before the second half saw Ian Rush score two goals and Craig Johnston one.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "stream",
+        "question": "Who’s our greatest ever?",
+        "expected": {
+          "slot": "player",
+          "entity": "wp:en:5096713",
+          "wording": [
+            "Steve Fletcher",
+            "628"
+          ],
+          "passages": [
+            [
+              1382265153,
+              "628 league matches"
+            ]
+          ]
+        },
+        "response": "Steve Fletcher for me. Fletcher played 628 league games for us across two spells.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "player"
+        },
+        "sources": [
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-0",
+            "citation": {
+              "title": "Steve Fletcher",
+              "pageid": 5096713,
+              "language": "en",
+              "revision": 1382265153,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1382265153#Career",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:23:34.625160+00:00",
+              "section": "Career",
+              "passage": "He holds the Bournemouth club record for most league appearances, having played 628 league matches for the club across two spells.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "stream",
+        "question": "What made him special?",
+        "expected": {
+          "slot": "player",
+          "entity": "wp:en:5096713",
+          "wording": [
+            "volley",
+            "Lincoln"
+          ],
+          "passages": [
+            [
+              1341463309,
+              "Steve Fletcher with a volley"
+            ]
+          ]
+        },
+        "response": "That volley against Lincoln City is the one I picture. Steve Fletcher put us ahead in the play-off final.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "player",
+          "fixture": {
+            "id": "wp:en:52260178",
+            "label": "Lincoln City play-off final"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-1",
+            "citation": {
+              "title": "2003 Football League Third Division play-off final",
+              "pageid": 52260178,
+              "language": "en",
+              "revision": 1341463309,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1341463309",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:22:26.937160+00:00",
+              "section": "Lead",
+              "passage": "In the 29th minute, Bournemouth took the lead through Steve Fletcher with a volley past Alan Marriott, the Lincoln goalkeeper.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "stream",
+        "question": "What’s our greatest win?",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:52260178",
+          "wording": [
+            "5–2",
+            "Lincoln City",
+            "24 May 2003",
+            "Second Division"
+          ],
+          "passages": [
+            [
+              1341463309,
+              "5–2 to Bournemouth"
+            ],
+            [
+              1341463309,
+              "gain promotion"
+            ]
+          ]
+        },
+        "response": "My pick is the Lincoln City play-off final on 24 May 2003. We beat Lincoln City 5–2 to go up to the Second Division.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:52260178",
+            "label": "Lincoln City play-off final"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-7",
+            "citation": {
+              "title": "2003 Football League Third Division play-off final",
+              "pageid": 52260178,
+              "language": "en",
+              "revision": 1341463309,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1341463309",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:22:26.937160+00:00",
+              "section": "Lead",
+              "passage": "The 2003 Football League Third Division play-off final was an association football match which was played on 24 May 2003 at the Millennium Stadium, Cardiff, Wales, between Bournemouth and Lincoln City to determine the fourth and final team to gain promotion from the Football League Third Division to the Second Division.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          },
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-6",
+            "citation": {
+              "title": "2003 Football League Third Division play-off final",
+              "pageid": 52260178,
+              "language": "en",
+              "revision": 1341463309,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1341463309",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:22:26.937160+00:00",
+              "section": "Lead",
+              "passage": "to make the score 5–2 to Bournemouth, the final score.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "stream",
+        "question": "Was he playing that day?",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:52260178",
+          "wording": [
+            "Yes",
+            "volley"
+          ],
+          "passages": [
+            [
+              1341463309,
+              "Steve Fletcher with a volley"
+            ]
+          ]
+        },
+        "response": "Yes. Fletcher scored the opening goal with a volley against Lincoln City.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:52260178",
+            "label": "Lincoln City play-off final"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-15",
+            "citation": {
+              "title": "2003 Football League Third Division play-off final",
+              "pageid": 52260178,
+              "language": "en",
+              "revision": 1341463309,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1341463309",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:22:26.937160+00:00",
+              "section": "Lead",
+              "passage": "In the 29th minute, Bournemouth took the lead through Steve Fletcher with a volley past Alan Marriott, the Lincoln goalkeeper.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "stream",
+        "question": "Was that our biggest winning margin?",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:52260178",
+          "wording": [
+            "whole period"
+          ],
+          "passages": []
+        },
+        "response": "I can pick a win that mattered to me, but I haven’t got a record covering that whole period to say which winning margin was our biggest.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:52260178",
+            "label": "Lincoln City play-off final"
+          }
+        },
+        "sources": [],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "stream",
+        "question": "Which defeat still hurts?",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:29279791",
+          "wording": [
+            "Grimsby Town",
+            "2–1",
+            "golden goal",
+            "19 April 1998"
+          ],
+          "passages": [
+            [
+              1355794513,
+              "winning golden goal"
+            ]
+          ]
+        },
+        "response": "The one that still hurts is the Grimsby Town trophy final on 19 April 1998. Grimsby Town beat us 2–1 at Wembley. Wayne Burnett’s golden goal ended the trophy final on the spot.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:29279791",
+            "label": "Grimsby Town trophy final"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-9",
+            "citation": {
+              "title": "1998 Football League Trophy final",
+              "pageid": 29279791,
+              "language": "en",
+              "revision": 1355794513,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1355794513",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:22:25.177161+00:00",
+              "section": "Lead",
+              "passage": "The match was played at Wembley on 19 April 1998, and was contested by Bournemouth and Grimsby Town. The match was won by Grimsby Town, with Wayne Burnett scoring the winning golden goal in the 2–1 victory during extra-time.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "stream",
+        "question": "What do we sing?",
+        "expected": {
+          "slot": "tradition",
+          "entity": "history:latchem",
+          "wording": [
+            "No one’s heard of us",
+            "Latchem"
+          ],
+          "passages": [
+            [
+              "The Guardian · Tom Latchem",
+              "sung on the terraces"
+            ]
+          ]
+        },
+        "response": "No one’s heard of us. Tom Latchem remembers us teasing ourselves about how few people had heard of Bournemouth. It was our twist on Millwall’s chant.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "tradition",
+          "fixture": {
+            "id": "wp:en:29279791",
+            "label": "Grimsby Town trophy final"
+          },
+          "tradition": {
+            "id": "history:latchem",
+            "label": "No one’s heard of us"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-11",
+            "citation": {
+              "publisher": "The Guardian · Tom Latchem",
+              "title": "Now you have heard of Bournemouth, and we diehard fans really do care",
+              "url": "https://www.theguardian.com/commentisfree/2015/apr/29/bournemouth-football-premier-league-fans-prize",
+              "checked": "2026-12-04T16:34:39.771375+00:00",
+              "type": "primary",
+              "published": "2015-04-29",
+              "passage": "AFC Bournemouth fans have sung on the terraces for as long as I can remember – sending up Millwall’s famous “No one likes us …” chant.",
+              "sha256": "88974ca0f1789d9baa05032b66309d21423e6bac2323dad878dfae78faa69760",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "stream",
+        "question": "When would I hear it?",
+        "expected": {
+          "slot": "tradition",
+          "entity": "history:latchem",
+          "wording": [
+            "terraces",
+            "2015"
+          ],
+          "passages": [
+            [
+              "The Guardian · Tom Latchem",
+              "sung on the terraces"
+            ]
+          ]
+        },
+        "response": "On the terraces, as Bournemouth supporter Tom Latchem remembered them in 2015.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "tradition",
+          "fixture": {
+            "id": "wp:en:29279791",
+            "label": "Grimsby Town trophy final"
+          },
+          "tradition": {
+            "id": "history:latchem",
+            "label": "No one’s heard of us"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-12",
+            "citation": {
+              "publisher": "The Guardian · Tom Latchem",
+              "title": "Now you have heard of Bournemouth, and we diehard fans really do care",
+              "url": "https://www.theguardian.com/commentisfree/2015/apr/29/bournemouth-football-premier-league-fans-prize",
+              "checked": "2026-12-04T16:34:39.771375+00:00",
+              "type": "primary",
+              "published": "2015-04-29",
+              "passage": "AFC Bournemouth fans have sung on the terraces for as long as I can remember – sending up Millwall’s famous “No one likes us …” chant.",
+              "sha256": "88974ca0f1789d9baa05032b66309d21423e6bac2323dad878dfae78faa69760",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-1044",
+        "transport": "stream",
+        "question": "Do we sing the Moonlit Pier Waltz?",
+        "expected": {
+          "slot": null,
+          "entity": null,
+          "wording": [
+            "haven’t got",
+            "chant"
+          ],
+          "passages": []
+        },
+        "response": "I haven’t got a supporter account that documents that chant or when we sing it.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:5096713",
+            "label": "Steve Fletcher"
+          },
+          "topic": "tradition",
+          "fixture": {
+            "id": "wp:en:29279791",
+            "label": "Grimsby Town trophy final"
+          },
+          "tradition": {
+            "id": "history:latchem",
+            "label": "No one’s heard of us"
+          }
+        },
+        "sources": [],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-64",
+        "transport": "stream",
+        "question": "Who’s our greatest ever?",
+        "expected": {
+          "slot": "player",
+          "entity": "wp:en:16919",
+          "wording": [
+            "Kenny Dalglish"
+          ],
+          "passages": [
+            [
+              1387189973,
+              "515 for Liverpool"
+            ]
+          ]
+        },
+        "response": "Kenny Dalglish for me. Dalglish made 515 appearances for us as a forward.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:16919",
+            "label": "Kenny Dalglish"
+          },
+          "topic": "player"
+        },
+        "sources": [
+          {
+            "ref": "history-6f8d1c221fa34eff8945a9db31f2f0cb-0",
+            "citation": {
+              "title": "Kenny Dalglish",
+              "pageid": 16919,
+              "language": "en",
+              "revision": 1387189973,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387189973",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:22:46.237160+00:00",
+              "section": "Lead",
+              "passage": "he made 338 appearances for Celtic and 515 for Liverpool, playing as a forward",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-64",
+        "transport": "stream",
+        "question": "Tell me about the 1986 Merseyside derby final",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:9184715",
+          "wording": [
+            "10 May 1986",
+            "3–1",
+            "Double"
+          ],
+          "passages": [
+            [
+              1388204050,
+              "completing the Double"
+            ],
+            [
+              1388204050,
+              "10 May 1986"
+            ]
+          ]
+        },
+        "response": "My pick is the 1986 Merseyside derby FA Cup final on 10 May 1986. We beat Everton 3–1 to complete the Double. They led at half-time before Rush scored twice.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:16919",
+            "label": "Kenny Dalglish"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:9184715",
+            "label": "1986 Merseyside derby FA Cup final"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-6f8d1c221fa34eff8945a9db31f2f0cb-9",
+            "citation": {
+              "title": "1986 FA Cup final",
+              "pageid": 9184715,
+              "language": "en",
+              "revision": 1388204050,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:23:16.085160+00:00",
+              "section": "Lead",
+              "passage": "The 1986 FA Cup final was the 105th final of the FA Cup. It took place on 10 May 1986 at Wembley Stadium and was a Merseyside derby between Everton and Liverpool.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          },
+          {
+            "ref": "history-6f8d1c221fa34eff8945a9db31f2f0cb-8",
+            "citation": {
+              "title": "1986 FA Cup final",
+              "pageid": 9184715,
+              "language": "en",
+              "revision": 1388204050,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050#Summary",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:23:16.085160+00:00",
+              "section": "Summary",
+              "passage": "Liverpool won the match 3–1, thus completing the Double in Kenny Dalglish’s first season as a player manager. Everton led at half-time through Gary Lineker, before the second half saw Ian Rush score two goals and Craig Johnston one.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-64",
+        "transport": "stream",
+        "question": "Was he playing that day?",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:9184715",
+          "wording": [
+            "Kenny Dalglish",
+            "haven’t got evidence",
+            "1986"
+          ],
+          "passages": []
+        },
+        "response": "I haven’t got evidence for whether Kenny Dalglish played in the 1986 Merseyside derby FA Cup final.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:16919",
+            "label": "Kenny Dalglish"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:9184715",
+            "label": "1986 Merseyside derby FA Cup final"
+          }
+        },
+        "sources": [],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-62",
+        "transport": "stream",
+        "question": "Who’s our greatest ever?",
+        "expected": {
+          "slot": "player",
+          "entity": "wp:en:848417",
+          "wording": [
+            "Dixie Dean",
+            "60"
+          ],
+          "passages": [
+            [
+              1386183975,
+              "60 league goals"
+            ]
+          ]
+        },
+        "response": "Dixie Dean for me. Dean scored 60 league goals in 39 games when we won the title in 1927–28.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:848417",
+            "label": "Dixie Dean"
+          },
+          "topic": "player"
+        },
+        "sources": [
+          {
+            "ref": "history-a6b1b4b91da04e8f8a00bba32e4f50bc-0",
+            "citation": {
+              "title": "Dixie Dean",
+              "pageid": 848417,
+              "language": "en",
+              "revision": 1386183975,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386183975",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:23:55.777160+00:00",
+              "section": "Lead",
+              "passage": "In Everton's league championship-winning season of 1927–28, Dean scored a record 60 league goals (out of the team's 102), having played in 39 of Everton's 42 games.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-62",
+        "transport": "stream",
+        "question": "Tell me about the 1986 Merseyside derby final",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:9184715",
+          "wording": [
+            "10 May 1986",
+            "3–1",
+            "led Liverpool"
+          ],
+          "passages": [
+            [
+              1388204050,
+              "Everton led at half-time"
+            ],
+            [
+              1388204050,
+              "10 May 1986"
+            ]
+          ]
+        },
+        "response": "The one that still hurts is the 1986 Merseyside derby FA Cup final on 10 May 1986. We led Liverpool at half-time through Lineker and lost the final 3–1. That lead is the bit that still gets me.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:848417",
+            "label": "Dixie Dean"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:9184715",
+            "label": "1986 Merseyside derby FA Cup final"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-a6b1b4b91da04e8f8a00bba32e4f50bc-9",
+            "citation": {
+              "title": "1986 FA Cup final",
+              "pageid": 9184715,
+              "language": "en",
+              "revision": 1388204050,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:23:16.085160+00:00",
+              "section": "Lead",
+              "passage": "The 1986 FA Cup final was the 105th final of the FA Cup. It took place on 10 May 1986 at Wembley Stadium and was a Merseyside derby between Everton and Liverpool.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          },
+          {
+            "ref": "history-a6b1b4b91da04e8f8a00bba32e4f50bc-8",
+            "citation": {
+              "title": "1986 FA Cup final",
+              "pageid": 9184715,
+              "language": "en",
+              "revision": 1388204050,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050#Summary",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:23:16.085160+00:00",
+              "section": "Summary",
+              "passage": "Liverpool won the match 3–1, thus completing the Double in Kenny Dalglish’s first season as a player manager. Everton led at half-time through Gary Lineker, before the second half saw Ian Rush score two goals and Craig Johnston one.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-64",
+        "transport": "instant",
+        "question": "Who’s our greatest ever?",
+        "expected": {
+          "slot": "player",
+          "entity": "wp:en:16919",
+          "wording": [
+            "Kenny Dalglish"
+          ],
+          "passages": [
+            [
+              1387189973,
+              "515 for Liverpool"
+            ]
+          ]
+        },
+        "response": "Kenny Dalglish for me. Kenny made 515 appearances as a forward for Liverpool.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:16919",
+            "label": "Kenny Dalglish"
+          },
+          "topic": "player"
+        },
+        "sources": [
+          {
+            "ref": "wiki-bundle-bda6c6f065724dcbaebc5593cbfb2165-1",
+            "citation": {
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:22:46.237160+00:00",
+              "language": "en",
+              "pageid": 16919,
+              "passage": "he made 338 appearances for Celtic and 515 for Liverpool, playing as a forward",
+              "revision": 1387189973,
+              "section": "Lead",
+              "title": "Kenny Dalglish",
+              "type": "wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387189973",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-64",
+        "transport": "stream",
+        "question": "Tell me about the 1986 Merseyside derby final",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:9184715",
+          "wording": [
+            "10 May 1986",
+            "3–1",
+            "Double"
+          ],
+          "passages": [
+            [
+              1388204050,
+              "completing the Double"
+            ],
+            [
+              1388204050,
+              "10 May 1986"
+            ]
+          ]
+        },
+        "response": "My pick is the 1986 Merseyside derby FA Cup final on 10 May 1986. We beat Everton 3–1 to complete the Double. They led at half-time before Rush scored twice.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:16919",
+            "label": "Kenny Dalglish"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:9184715",
+            "label": "1986 Merseyside derby FA Cup final"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-6f8d1c221fa34eff8945a9db31f2f0cb-9",
+            "citation": {
+              "title": "1986 FA Cup final",
+              "pageid": 9184715,
+              "language": "en",
+              "revision": 1388204050,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:23:16.085160+00:00",
+              "section": "Lead",
+              "passage": "The 1986 FA Cup final was the 105th final of the FA Cup. It took place on 10 May 1986 at Wembley Stadium and was a Merseyside derby between Everton and Liverpool.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          },
+          {
+            "ref": "history-6f8d1c221fa34eff8945a9db31f2f0cb-8",
+            "citation": {
+              "title": "1986 FA Cup final",
+              "pageid": 9184715,
+              "language": "en",
+              "revision": 1388204050,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050#Summary",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:23:16.085160+00:00",
+              "section": "Summary",
+              "passage": "Liverpool won the match 3–1, thus completing the Double in Kenny Dalglish’s first season as a player manager. Everton led at half-time through Gary Lineker, before the second half saw Ian Rush score two goals and Craig Johnston one.",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-64",
+        "transport": "instant",
+        "question": "Was he playing that day?",
+        "expected": {
+          "slot": "fixture",
+          "entity": "wp:en:9184715",
+          "wording": [
+            "Kenny Dalglish",
+            "haven’t got evidence",
+            "1986"
+          ],
+          "passages": []
+        },
+        "response": "I haven’t got evidence for whether Kenny Dalglish played in the 1986 Merseyside derby FA Cup final.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:16919",
+            "label": "Kenny Dalglish"
+          },
+          "topic": "fixture",
+          "fixture": {
+            "id": "wp:en:9184715",
+            "label": "1986 Merseyside derby FA Cup final"
+          }
+        },
+        "sources": [],
+        "status": "passed"
+      },
+      {
+        "club": "PL-2026-64",
+        "transport": "instant",
+        "question": "Who’s our greatest ever?",
+        "expected": {
+          "slot": "player",
+          "entity": "wp:en:16919",
+          "wording": [
+            "Kenny Dalglish"
+          ],
+          "passages": [
+            [
+              1387189973,
+              "515 for Liverpool"
+            ]
+          ]
+        },
+        "response": "Kenny Dalglish for me. Dalglish made 515 appearances for us as a forward.",
+        "mode": "offline",
+        "discussion": {
+          "player": {
+            "id": "wp:en:16919",
+            "label": "Kenny Dalglish"
+          },
+          "topic": "player",
+          "fixture": {
+            "id": "wp:en:9184715",
+            "label": "1986 Merseyside derby FA Cup final"
+          }
+        },
+        "sources": [
+          {
+            "ref": "history-6f8d1c221fa34eff8945a9db31f2f0cb-0",
+            "citation": {
+              "title": "Kenny Dalglish",
+              "pageid": 16919,
+              "language": "en",
+              "revision": 1387189973,
+              "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387189973",
+              "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+              "checked": "2026-12-04T16:22:46.237160+00:00",
+              "section": "Lead",
+              "passage": "he made 338 appearances for Celtic and 515 for Liverpool, playing as a forward",
+              "type": "wikipedia",
+              "official_refs": []
+            }
+          }
+        ],
+        "status": "passed"
+      }
+    ],
+    "reversal": {
+      "status": "passed",
+      "ref": "wiki-bundle-bda6c6f065724dcbaebc5593cbfb2165-1",
+      "source": {
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:22:46.237160+00:00",
+        "language": "en",
+        "pageid": 16919,
+        "passage": "he made 338 appearances for Celtic and 515 for Liverpool, playing as a forward",
+        "revision": 1387189973,
+        "section": "Lead",
+        "title": "Kenny Dalglish",
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387189973",
+        "official_refs": []
+      },
+      "saved": "Kenny Dalglish for me. Kenny made 515 appearances as a forward for Liverpool."
+    },
+    "status": "passed"
+  },
+  "named_stories": [
+    {
+      "club": "PL-2026-1044",
+      "question": "Tell me about Steve Fletcher",
+      "entity": "wp:en:5096713",
+      "expected_passage": "628 league matches",
+      "actual": "Steve Fletcher for me. Fletcher played 628 league games for us across two spells.",
+      "mode": "offline",
+      "refs": [
+        "history-a1f6ddf067074794aea9e2bfd50aa94a-0"
+      ]
+    },
+    {
+      "club": "PL-2026-1044",
+      "question": "Tell me about James Hayter",
+      "entity": "wp:en:5107229",
+      "expected_passage": "84th-minute substitute",
+      "actual": "James Hayter for me. Hayter came off the bench against Wrexham and had a hat-trick barely two minutes later.",
+      "mode": "offline",
+      "refs": [
+        "history-a1f6ddf067074794aea9e2bfd50aa94a-2"
+      ]
+    },
+    {
+      "club": "PL-2026-1044",
+      "question": "Tell me about Ted MacDougall",
+      "entity": "wp:en:5584993",
+      "expected_passage": "against Margate",
+      "actual": "Ted MacDougall for me. MacDougall put nine past Margate in one FA Cup tie.",
+      "mode": "offline",
+      "refs": [
+        "history-a1f6ddf067074794aea9e2bfd50aa94a-4"
+      ]
+    },
+    {
+      "club": "PL-2026-1044",
+      "question": "Tell me about Lincoln City play-off final",
+      "entity": "wp:en:52260178",
+      "expected_passage": "5–2 to Bournemouth",
+      "actual": "My pick is the Lincoln City play-off final on 24 May 2003. We beat Lincoln City 5–2 to go up to the Second Division.",
+      "mode": "offline",
+      "refs": [
+        "history-a1f6ddf067074794aea9e2bfd50aa94a-7",
+        "history-a1f6ddf067074794aea9e2bfd50aa94a-6"
+      ]
+    },
+    {
+      "club": "PL-2026-1044",
+      "question": "Tell me about Margate FA Cup tie",
+      "entity": "history:1971-11-20-bournemouth-margate",
+      "expected_passage": "first round of the FA Cup",
+      "actual": "My pick is the Margate FA Cup tie on 20 November 1971. We beat Margate 11–0 in the first round of the FA Cup. Nine of those goals belonged to Ted MacDougall.",
+      "mode": "offline",
+      "refs": [
+        "history-a1f6ddf067074794aea9e2bfd50aa94a-8"
+      ]
+    },
+    {
+      "club": "PL-2026-1044",
+      "question": "Tell me about Grimsby Town trophy final",
+      "entity": "wp:en:29279791",
+      "expected_passage": "winning golden goal",
+      "actual": "The one that still hurts is the Grimsby Town trophy final on 19 April 1998. Grimsby Town beat us 2–1 at Wembley. Wayne Burnett’s golden goal ended the trophy final on the spot.",
+      "mode": "offline",
+      "refs": [
+        "history-a1f6ddf067074794aea9e2bfd50aa94a-9"
+      ]
+    },
+    {
+      "club": "PL-2026-1044",
+      "question": "Tell me about Liverpool at Anfield",
+      "entity": "wp:en:71614663",
+      "expected_passage": "Liverpool won 9–0",
+      "actual": "The one that still hurts is the Liverpool at Anfield on 27 August 2022. Liverpool put nine past us without reply. It equalled the Premier League’s widest margin of victory at the time.",
+      "mode": "offline",
+      "refs": [
+        "history-a1f6ddf067074794aea9e2bfd50aa94a-10"
+      ]
+    },
+    {
+      "club": "PL-2026-1044",
+      "question": "Tell me about No one’s heard of us",
+      "entity": "history:latchem",
+      "expected_passage": "sung on the terraces",
+      "actual": "No one’s heard of us. Tom Latchem remembers us teasing ourselves about how few people had heard of Bournemouth. It was our twist on Millwall’s chant.",
+      "mode": "offline",
+      "refs": [
+        "history-a1f6ddf067074794aea9e2bfd50aa94a-11"
+      ]
+    },
+    {
+      "club": "PL-2026-1044",
+      "question": "Tell me about Fans’ Champion",
+      "entity": "history:fans-champion",
+      "expected_passage": "before kick-off",
+      "actual": "I like the Fans’ Champion moment at our ground.",
+      "mode": "offline",
+      "refs": [
+        "history-a1f6ddf067074794aea9e2bfd50aa94a-13"
+      ]
+    },
+    {
+      "club": "PL-2026-64",
+      "question": "Tell me about Kenny Dalglish",
+      "entity": "wp:en:16919",
+      "expected_passage": "515 for Liverpool",
+      "actual": "Kenny Dalglish for me. Dalglish made 515 appearances for us as a forward.",
+      "mode": "offline",
+      "refs": [
+        "history-6f8d1c221fa34eff8945a9db31f2f0cb-0"
+      ]
+    },
+    {
+      "club": "PL-2026-64",
+      "question": "Tell me about Ian Rush",
+      "entity": "wp:en:413277",
+      "expected_passage": "346 goals",
+      "actual": "Ian Rush for me. Rush scored 346 goals for us across his two spells.",
+      "mode": "offline",
+      "refs": [
+        "history-6f8d1c221fa34eff8945a9db31f2f0cb-4"
+      ]
+    },
+    {
+      "club": "PL-2026-64",
+      "question": "Tell me about Steven Gerrard",
+      "entity": "wp:en:547384",
+      "expected_passage": "nine trophies",
+      "actual": "Steven Gerrard for me. Gerrard won nine trophies with us, including the European Cup.",
+      "mode": "offline",
+      "refs": [
+        "history-6f8d1c221fa34eff8945a9db31f2f0cb-2"
+      ]
+    },
+    {
+      "club": "PL-2026-64",
+      "question": "Tell me about Milan in Istanbul",
+      "entity": "wp:en:4861876",
+      "expected_passage": "penalty shoot-out",
+      "actual": "My pick is the Milan in Istanbul on 25 May 2005. We were three down to Milan at half-time. We got back to 3–3 and won the European Cup 3–2 on penalties.",
+      "mode": "offline",
+      "refs": [
+        "history-6f8d1c221fa34eff8945a9db31f2f0cb-7",
+        "history-6f8d1c221fa34eff8945a9db31f2f0cb-6"
+      ]
+    },
+    {
+      "club": "PL-2026-64",
+      "question": "Tell me about 1986 Merseyside derby FA Cup final",
+      "entity": "wp:en:9184715",
+      "expected_passage": "completing the Double",
+      "actual": "My pick is the 1986 Merseyside derby FA Cup final on 10 May 1986. We beat Everton 3–1 to complete the Double. They led at half-time before Rush scored twice.",
+      "mode": "offline",
+      "refs": [
+        "history-6f8d1c221fa34eff8945a9db31f2f0cb-9",
+        "history-6f8d1c221fa34eff8945a9db31f2f0cb-8"
+      ]
+    },
+    {
+      "club": "PL-2026-64",
+      "question": "Tell me about Milan European Cup final",
+      "entity": "wp:en:7605362",
+      "expected_passage": "seventh Champions League",
+      "actual": "The one that still hurts is the Milan European Cup final on 23 May 2007. Milan beat us 2–1 in Athens to take the European Cup.",
+      "mode": "offline",
+      "refs": [
+        "history-6f8d1c221fa34eff8945a9db31f2f0cb-11",
+        "history-6f8d1c221fa34eff8945a9db31f2f0cb-10"
+      ]
+    },
+    {
+      "club": "PL-2026-64",
+      "question": "Tell me about Real Madrid European Cup final",
+      "entity": "wp:en:51615375",
+      "expected_passage": "Gareth Bale",
+      "actual": "The one that still hurts is the Real Madrid European Cup final on 26 May 2018. We lost the European Cup final 3–1 to Real Madrid. Mané had pulled us level before Bale scored twice.",
+      "mode": "offline",
+      "refs": [
+        "history-6f8d1c221fa34eff8945a9db31f2f0cb-13",
+        "history-6f8d1c221fa34eff8945a9db31f2f0cb-12"
+      ]
+    },
+    {
+      "club": "PL-2026-64",
+      "question": "Tell me about You’ll Never Walk Alone",
+      "entity": "history:ynwa-song",
+      "expected_passage": "fixture played at Anfield",
+      "actual": "You’ll Never Walk Alone. For me it’s about looking after each other when things go wrong.",
+      "mode": "offline",
+      "refs": [
+        "history-6f8d1c221fa34eff8945a9db31f2f0cb-14"
+      ]
+    },
+    {
+      "club": "PL-2026-64",
+      "question": "Tell me about Kop flags and banners",
+      "entity": "history:kop-flags",
+      "expected_passage": "pre-match displays",
+      "actual": "Kop flags and banners. Look up at the Kop before a match. The flags and banners remember our players and managers.",
+      "mode": "offline",
+      "refs": [
+        "history-6f8d1c221fa34eff8945a9db31f2f0cb-16"
+      ]
+    },
+    {
+      "club": "PL-2026-62",
+      "question": "Tell me about Dixie Dean",
+      "entity": "wp:en:848417",
+      "expected_passage": "60 league goals",
+      "actual": "Dixie Dean for me. Dean scored 60 league goals in 39 games when we won the title in 1927–28.",
+      "mode": "offline",
+      "refs": [
+        "history-a6b1b4b91da04e8f8a00bba32e4f50bc-0"
+      ]
+    },
+    {
+      "club": "PL-2026-62",
+      "question": "Tell me about Neville Southall",
+      "entity": "wp:en:859890",
+      "expected_passage": "750 in all competitions",
+      "actual": "Neville Southall for me. Southall played 750 games for us in all competitions.",
+      "mode": "offline",
+      "refs": [
+        "history-a6b1b4b91da04e8f8a00bba32e4f50bc-2"
+      ]
+    },
+    {
+      "club": "PL-2026-62",
+      "question": "Tell me about Graeme Sharp",
+      "entity": "wp:en:2129980",
+      "expected_passage": "30 goals in 54",
+      "actual": "Graeme Sharp for me. Sharp scored 30 goals in 54 matches for us in 1984–85.",
+      "mode": "offline",
+      "refs": [
+        "history-a6b1b4b91da04e8f8a00bba32e4f50bc-4"
+      ]
+    },
+    {
+      "club": "PL-2026-62",
+      "question": "Tell me about Rapid Wien in Rotterdam",
+      "entity": "wp:en:14629739",
+      "expected_passage": "won the match 3–1",
+      "actual": "My pick is the Rapid Wien in Rotterdam on 15 May 1985. We beat Rapid Wien 3–1 in Rotterdam to lift the Cup Winners’ Cup. Kevin Sheedy was one of our three scorers.",
+      "mode": "offline",
+      "refs": [
+        "history-a6b1b4b91da04e8f8a00bba32e4f50bc-6"
+      ]
+    },
+    {
+      "club": "PL-2026-62",
+      "question": "Tell me about Manchester United FA Cup final",
+      "entity": "wp:en:5639224",
+      "expected_passage": "headed goal by Paul Rideout",
+      "actual": "My pick is the Manchester United FA Cup final on 20 May 1995. We beat Manchester United 1–0 to take the FA Cup. Rideout headed in after Stuart hit the bar.",
+      "mode": "offline",
+      "refs": [
+        "history-a6b1b4b91da04e8f8a00bba32e4f50bc-7"
+      ]
+    },
+    {
+      "club": "PL-2026-62",
+      "question": "Tell me about 1986 Merseyside derby FA Cup final",
+      "entity": "wp:en:9184715",
+      "expected_passage": "Everton led at half-time",
+      "actual": "The one that still hurts is the 1986 Merseyside derby FA Cup final on 10 May 1986. We led Liverpool at half-time through Lineker and lost the final 3–1. That lead is the bit that still gets me.",
+      "mode": "offline",
+      "refs": [
+        "history-a6b1b4b91da04e8f8a00bba32e4f50bc-9",
+        "history-a6b1b4b91da04e8f8a00bba32e4f50bc-8"
+      ]
+    },
+    {
+      "club": "PL-2026-62",
+      "question": "Tell me about Chelsea FA Cup final",
+      "entity": "wp:en:19859929",
+      "expected_passage": "25 seconds",
+      "actual": "The one that still hurts is the Chelsea FA Cup final on 30 May 2009. Saha scored after 25 seconds, and we still lost the FA Cup final 2–1 to Chelsea.",
+      "mode": "offline",
+      "refs": [
+        "history-a6b1b4b91da04e8f8a00bba32e4f50bc-11",
+        "history-a6b1b4b91da04e8f8a00bba32e4f50bc-10"
+      ]
+    },
+    {
+      "club": "PL-2026-62",
+      "question": "Tell me about Spirit of the Blues",
+      "entity": "history:spirit",
+      "expected_passage": "high-pitched woos",
+      "actual": "Spirit of the Blues. It’s a bit of Everton pride, and the high woos between the lines always get me.",
+      "mode": "offline",
+      "refs": [
+        "history-a6b1b4b91da04e8f8a00bba32e4f50bc-12"
+      ]
+    },
+    {
+      "club": "PL-2026-62",
+      "question": "Tell me about Toffee Lady",
+      "entity": "history:toffee",
+      "expected_passage": "humbugs",
+      "actual": "The Toffee Lady used to walk round Goodison giving sweets to the crowd.",
+      "mode": "offline",
+      "refs": [
+        "history-a6b1b4b91da04e8f8a00bba32e4f50bc-14"
+      ]
+    }
+  ],
+  "live_provider": [
+    {
+      "club": "PL-2026-1044",
+      "question": "Who’s our greatest ever?",
+      "observed": "2026-12-04T16:38:41.791139+00:00",
+      "transport": "instant",
+      "response": "Steve Fletcher for me. Fletcher played 628 league games for us across two spells. Steve Fletcher for me—he’ll always feel like a special part of our story.",
+      "mode": "gpt-6-luna",
+      "sources": [
+        {
+          "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-0",
+          "citation": {
+            "title": "Steve Fletcher",
+            "pageid": 5096713,
+            "language": "en",
+            "revision": 1382265153,
+            "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1382265153#Career",
+            "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+            "checked": "2026-12-04T16:23:34.625160+00:00",
+            "section": "Career",
+            "passage": "He holds the Bournemouth club record for most league appearances, having played 628 league matches for the club across two spells.",
+            "type": "wikipedia",
+            "official_refs": []
+          }
+        }
+      ]
+    },
+    {
+      "club": "PL-2026-1044",
+      "question": "What made him special?",
+      "observed": "2026-12-04T16:38:46.826126+00:00",
+      "transport": "stream",
+      "response": "That volley against Lincoln City is the one I picture. Steve Fletcher put us ahead in the play-off final. That’s the moment I always come back to—it gives him such a special place in my heart.",
+      "mode": "gpt-6-luna",
+      "sources": [
+        {
+          "ref": "history-a1f6ddf067074794aea9e2bfd50aa94a-1",
+          "citation": {
+            "title": "2003 Football League Third Division play-off final",
+            "pageid": 52260178,
+            "language": "en",
+            "revision": 1341463309,
+            "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1341463309",
+            "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+            "checked": "2026-12-04T16:22:26.937160+00:00",
+            "section": "Lead",
+            "passage": "In the 29th minute, Bournemouth took the lead through Steve Fletcher with a volley past Alan Marriott, the Lincoln goalkeeper.",
+            "type": "wikipedia",
+            "official_refs": []
+          }
+        }
+      ]
+    },
+    {
+      "club": "PL-2026-64",
+      "question": "Tell me about the 1986 Merseyside derby final",
+      "observed": "2026-12-04T16:38:50.727048+00:00",
+      "transport": "instant",
+      "response": "My pick is the 1986 Merseyside derby FA Cup final on 10 May 1986. We beat Everton 3–1 to complete the Double. They led at half-time before Rush scored twice. A proper special memory for us Reds, la.",
+      "mode": "gpt-6-luna",
+      "sources": [
+        {
+          "ref": "history-6f8d1c221fa34eff8945a9db31f2f0cb-9",
+          "citation": {
+            "title": "1986 FA Cup final",
+            "pageid": 9184715,
+            "language": "en",
+            "revision": 1388204050,
+            "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050",
+            "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+            "checked": "2026-12-04T16:23:16.085160+00:00",
+            "section": "Lead",
+            "passage": "The 1986 FA Cup final was the 105th final of the FA Cup. It took place on 10 May 1986 at Wembley Stadium and was a Merseyside derby between Everton and Liverpool.",
+            "type": "wikipedia",
+            "official_refs": []
+          }
+        },
+        {
+          "ref": "history-6f8d1c221fa34eff8945a9db31f2f0cb-8",
+          "citation": {
+            "title": "1986 FA Cup final",
+            "pageid": 9184715,
+            "language": "en",
+            "revision": 1388204050,
+            "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050#Summary",
+            "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+            "checked": "2026-12-04T16:23:16.085160+00:00",
+            "section": "Summary",
+            "passage": "Liverpool won the match 3–1, thus completing the Double in Kenny Dalglish’s first season as a player manager. Everton led at half-time through Gary Lineker, before the second half saw Ian Rush score two goals and Craig Johnston one.",
+            "type": "wikipedia",
+            "official_refs": []
+          }
+        }
+      ]
+    },
+    {
+      "club": "PL-2026-62",
+      "question": "Tell me about the 1986 Merseyside derby final",
+      "observed": "2026-12-04T16:38:54.256323+00:00",
+      "transport": "stream",
+      "response": "The one that still hurts is the 1986 Merseyside derby FA Cup final on 10 May 1986. We led Liverpool at half-time through Lineker and lost the final 3–1. That lead is the bit that still gets me. That one still stings, la.",
+      "mode": "gpt-6-luna",
+      "sources": [
+        {
+          "ref": "history-a6b1b4b91da04e8f8a00bba32e4f50bc-9",
+          "citation": {
+            "title": "1986 FA Cup final",
+            "pageid": 9184715,
+            "language": "en",
+            "revision": 1388204050,
+            "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050",
+            "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+            "checked": "2026-12-04T16:23:16.085160+00:00",
+            "section": "Lead",
+            "passage": "The 1986 FA Cup final was the 105th final of the FA Cup. It took place on 10 May 1986 at Wembley Stadium and was a Merseyside derby between Everton and Liverpool.",
+            "type": "wikipedia",
+            "official_refs": []
+          }
+        },
+        {
+          "ref": "history-a6b1b4b91da04e8f8a00bba32e4f50bc-8",
+          "citation": {
+            "title": "1986 FA Cup final",
+            "pageid": 9184715,
+            "language": "en",
+            "revision": 1388204050,
+            "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050#Summary",
+            "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+            "checked": "2026-12-04T16:23:16.085160+00:00",
+            "section": "Summary",
+            "passage": "Liverpool won the match 3–1, thus completing the Double in Kenny Dalglish’s first season as a player manager. Everton led at half-time through Gary Lineker, before the second half saw Ian Rush score two goals and Craig Johnston one.",
+            "type": "wikipedia",
+            "official_refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
