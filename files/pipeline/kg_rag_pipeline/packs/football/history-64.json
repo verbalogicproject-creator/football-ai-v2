@@ -1,0 +1,437 @@
+{
+  "schema_version": 2,
+  "job_id": "6f8d1c221fa34eff8945a9db31f2f0cb",
+  "subject": {
+    "id": "Q1130849",
+    "label": "Liverpool FC"
+  },
+  "destination": null,
+  "topics": [
+    "legends",
+    "wins",
+    "defeats",
+    "traditions",
+    "appearances"
+  ],
+  "entities": [
+    {
+      "id": "Q1130849",
+      "label": "Liverpool FC"
+    },
+    {
+      "id": "wp:en:16919",
+      "label": "Kenny Dalglish"
+    },
+    {
+      "id": "wp:en:547384",
+      "label": "Steven Gerrard"
+    },
+    {
+      "id": "wp:en:413277",
+      "label": "Ian Rush"
+    },
+    {
+      "id": "wp:en:4861876",
+      "label": "Milan in Istanbul"
+    },
+    {
+      "id": "wp:en:9184715",
+      "label": "1986 Merseyside derby FA Cup final"
+    },
+    {
+      "id": "wp:en:7605362",
+      "label": "Milan European Cup final"
+    },
+    {
+      "id": "wp:en:51615375",
+      "label": "Real Madrid European Cup final"
+    },
+    {
+      "id": "history:ynwa-song",
+      "label": "You’ll Never Walk Alone"
+    },
+    {
+      "id": "history:kop-flags",
+      "label": "Kop flags and banners"
+    }
+  ],
+  "claims": [
+    {
+      "subject": "wp:en:16919",
+      "predicate": "contribution",
+      "value": "Dalglish made 515 appearances for us as a forward.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "Kenny Dalglish",
+        "pageid": 16919,
+        "language": "en",
+        "revision": 1387189973,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387189973",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:22:46.237160+00:00",
+        "section": "Lead",
+        "passage": "he made 338 appearances for Celtic and 515 for Liverpool, playing as a forward",
+        "type": "wikipedia"
+      },
+      "valid_at": "1977–90"
+    },
+    {
+      "subject": "wp:en:16919",
+      "predicate": "memory",
+      "value": "Think of Wembley in 1978. Kenny scored the winner against Bruges to bring the European Cup home.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "Kenny Dalglish",
+        "pageid": 16919,
+        "language": "en",
+        "revision": 1387189973,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387189973#Liverpool",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:22:46.237160+00:00",
+        "section": "Liverpool",
+        "passage": "scoring the winning goal in the 1978 European Cup final at Wembley against Bruges.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1978"
+    },
+    {
+      "subject": "wp:en:547384",
+      "predicate": "contribution",
+      "value": "Gerrard won nine trophies with us, including the European Cup.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "Steven Gerrard",
+        "pageid": 547384,
+        "language": "en",
+        "revision": 1386962609,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386962609",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:22:48.033160+00:00",
+        "section": "Lead",
+        "passage": "from 1998 to 2015; here he won nine trophies, including one UEFA Champions League (2005), two FA Cups, and three League Cups.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1998–2015"
+    },
+    {
+      "subject": "wp:en:547384",
+      "predicate": "memory",
+      "value": "In Istanbul he was one of the three scorers who pulled us level in six minutes.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "2005 UEFA Champions League final",
+        "pageid": 4861876,
+        "language": "en",
+        "revision": 1382181586,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1382181586",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:19.253160+00:00",
+        "section": "Lead",
+        "passage": "In the second half Liverpool launched a comeback and scored three goals in a dramatic six-minute spell to level the scores at 3–3, with goals from Steven Gerrard, Vladimír Šmicer and Xabi Alonso.",
+        "type": "wikipedia"
+      },
+      "valid_at": "2005-05-25"
+    },
+    {
+      "subject": "wp:en:413277",
+      "predicate": "contribution",
+      "value": "Rush scored 346 goals for us across his two spells.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "Ian Rush",
+        "pageid": 413277,
+        "language": "en",
+        "revision": 1389486106,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389486106",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:22:45.825161+00:00",
+        "section": "Lead",
+        "passage": "Rush played for Liverpool from 1980 to 1987 and 1988 to 1996. He is the club's all-time leading goalscorer, having scored 346 goals in all competitions.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1980–87 and 1988–96"
+    },
+    {
+      "subject": "wp:en:413277",
+      "predicate": "memory",
+      "value": "We were behind to Everton at half-time in the cup final. Rush scored twice after the break.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "1986 FA Cup final",
+        "pageid": 9184715,
+        "language": "en",
+        "revision": 1388204050,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050#Summary",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:16.085160+00:00",
+        "section": "Summary",
+        "passage": "Everton led at half-time through Gary Lineker, before the second half saw Ian Rush score two goals and Craig Johnston one.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1986-05-10"
+    },
+    {
+      "subject": "wp:en:4861876",
+      "predicate": "match_result",
+      "value": "We were three down to Milan at half-time. We got back to 3–3 and won the European Cup 3–2 on penalties.",
+      "object": null,
+      "topic": "wins",
+      "status": "accepted",
+      "source": {
+        "title": "2005 UEFA Champions League final",
+        "pageid": 4861876,
+        "language": "en",
+        "revision": 1382181586,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1382181586",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:19.253160+00:00",
+        "section": "Lead",
+        "passage": "Milan were regarded as favourites before the match and took the lead within the first minute through captain Paolo Maldini. Milan striker Hernán Crespo added two more goals before half-time to make it 3–0. In the second half Liverpool launched a comeback and scored three goals in a dramatic six-minute spell to level the scores at 3–3, with goals from Steven Gerrard, Vladimír Šmicer and Xabi Alonso. The scores remained the same during extra time, and a penalty shoot-out was required to decide the champions. The score was 3–2 to Liverpool when Andriy Shevchenko's penalty was saved by Liverpool goalkeeper Jerzy Dudek. It was Liverpool's fifth European Cup, which meant they were awarded the trophy permanently and the right to wear a multiple-winner badge.",
+        "type": "wikipedia"
+      },
+      "valid_at": "2005-05-25"
+    },
+    {
+      "subject": "wp:en:4861876",
+      "predicate": "match_date",
+      "value": "25 May 2005",
+      "object": null,
+      "topic": "wins",
+      "status": "accepted",
+      "source": {
+        "title": "2005 UEFA Champions League final",
+        "pageid": 4861876,
+        "language": "en",
+        "revision": 1382181586,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1382181586",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:19.253160+00:00",
+        "section": "Lead",
+        "passage": "The 2005 UEFA Champions League final was the final match of the 2004–05 UEFA Champions League, Europe's primary club football competition. The showpiece event was contested between Milan of Italy and Liverpool of England at the Atatürk Olympic Stadium in Istanbul on 25 May 2005.",
+        "type": "wikipedia"
+      },
+      "valid_at": "2005-05-25"
+    },
+    {
+      "subject": "wp:en:9184715",
+      "predicate": "match_result",
+      "value": "We beat Everton 3–1 to complete the Double. They led at half-time before Rush scored twice.",
+      "object": null,
+      "topic": "wins",
+      "status": "accepted",
+      "source": {
+        "title": "1986 FA Cup final",
+        "pageid": 9184715,
+        "language": "en",
+        "revision": 1388204050,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050#Summary",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:16.085160+00:00",
+        "section": "Summary",
+        "passage": "Liverpool won the match 3–1, thus completing the Double in Kenny Dalglish’s first season as a player manager. Everton led at half-time through Gary Lineker, before the second half saw Ian Rush score two goals and Craig Johnston one.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1986-05-10"
+    },
+    {
+      "subject": "wp:en:9184715",
+      "predicate": "match_date",
+      "value": "10 May 1986",
+      "object": null,
+      "topic": "wins",
+      "status": "accepted",
+      "source": {
+        "title": "1986 FA Cup final",
+        "pageid": 9184715,
+        "language": "en",
+        "revision": 1388204050,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:16.085160+00:00",
+        "section": "Lead",
+        "passage": "The 1986 FA Cup final was the 105th final of the FA Cup. It took place on 10 May 1986 at Wembley Stadium and was a Merseyside derby between Everton and Liverpool.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1986-05-10"
+    },
+    {
+      "subject": "wp:en:7605362",
+      "predicate": "match_result",
+      "value": "Milan beat us 2–1 in Athens to take the European Cup.",
+      "object": null,
+      "topic": "defeats",
+      "status": "accepted",
+      "source": {
+        "title": "2007 UEFA Champions League final",
+        "pageid": 7605362,
+        "language": "en",
+        "revision": 1375960205,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1375960205",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:15.737160+00:00",
+        "section": "Lead",
+        "passage": "Milan won the match 2–1 to win their seventh Champions League.",
+        "type": "wikipedia"
+      },
+      "valid_at": "2007-05-23"
+    },
+    {
+      "subject": "wp:en:7605362",
+      "predicate": "match_date",
+      "value": "23 May 2007",
+      "object": null,
+      "topic": "defeats",
+      "status": "accepted",
+      "source": {
+        "title": "2007 UEFA Champions League final",
+        "pageid": 7605362,
+        "language": "en",
+        "revision": 1375960205,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1375960205",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:15.737160+00:00",
+        "section": "Lead",
+        "passage": "The 2007 UEFA Champions League final was the final match of the 2006–07 season of the UEFA Champions League, Europe's primary club football competition. The showpiece event was contested between Liverpool of England and Milan of Italy at the Olympic Stadium in Athens, Greece, on 23 May 2007.",
+        "type": "wikipedia"
+      },
+      "valid_at": "2007-05-23"
+    },
+    {
+      "subject": "wp:en:51615375",
+      "predicate": "match_result",
+      "value": "We lost the European Cup final 3–1 to Real Madrid. Mané had pulled us level before Bale scored twice.",
+      "object": null,
+      "topic": "defeats",
+      "status": "accepted",
+      "source": {
+        "title": "2018 UEFA Champions League final",
+        "pageid": 51615375,
+        "language": "en",
+        "revision": 1387776567,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387776567",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:46.741160+00:00",
+        "section": "Lead",
+        "passage": "After Liverpool's Sadio Mané cancelled out Karim Benzema's opener for Real Madrid, two goals from man of the match Gareth Bale proved the difference in a 3–1 win for the Spaniards, making them the first team to win three back-to-back titles in the Champions League era and the first since Bayern Munich defeated Saint-Étienne in the 1976 European Cup final",
+        "type": "wikipedia"
+      },
+      "valid_at": "2018-05-26"
+    },
+    {
+      "subject": "wp:en:51615375",
+      "predicate": "match_date",
+      "value": "26 May 2018",
+      "object": null,
+      "topic": "defeats",
+      "status": "accepted",
+      "source": {
+        "title": "2018 UEFA Champions League final",
+        "pageid": 51615375,
+        "language": "en",
+        "revision": 1387776567,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387776567",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:46.741160+00:00",
+        "section": "Lead",
+        "passage": "The 2018 UEFA Champions League final was the final match of the 2017–18 UEFA Champions League, the 63rd season of Europe's premier club football tournament organised by UEFA, and the 26th season since it was renamed from the European Cup to the UEFA Champions League. It was played at the NSC Olimpiyskiy Stadium in Kyiv, Ukraine on 26 May 2018, between Spanish side and defending champions Real Madrid, who had won the competition in each of the previous two seasons, and English side Liverpool, making their eighth final appearance and first since 2007. The two sides had previously met in the 1981 final.",
+        "type": "wikipedia"
+      },
+      "valid_at": "2018-05-26"
+    },
+    {
+      "subject": "history:ynwa-song",
+      "predicate": "chant",
+      "value": "You’ll Never Walk Alone. For me it’s about looking after each other when things go wrong.",
+      "object": null,
+      "topic": "traditions",
+      "status": "accepted",
+      "source": {
+        "publisher": "Liverpool FC",
+        "title": "Why You'll Never Walk Alone is Liverpool FC's anthem",
+        "url": "https://www.liverpoolfc.com/history/why-youll-never-walk-alone-is-liverpool-fcs-anthem",
+        "checked": "2026-12-04T16:34:41.253158+00:00",
+        "type": "primary",
+        "published": null,
+        "passage": "lead a chorus joined by all Reds fans before every fixture played at Anfield.",
+        "sha256": "d7f98f7d06d090609f7080fa6de88ef683370020ab7877a136e79feac05edafb"
+      },
+      "valid_at": "since the 1960s"
+    },
+    {
+      "subject": "history:ynwa-song",
+      "predicate": "occasion",
+      "value": "Before kick-off at Anfield. That’s when the ground joins in.",
+      "object": null,
+      "topic": "traditions",
+      "status": "accepted",
+      "source": {
+        "publisher": "Liverpool FC",
+        "title": "Why You'll Never Walk Alone is Liverpool FC's anthem",
+        "url": "https://www.liverpoolfc.com/history/why-youll-never-walk-alone-is-liverpool-fcs-anthem",
+        "checked": "2026-12-04T16:34:41.253158+00:00",
+        "type": "primary",
+        "published": null,
+        "passage": "lead a chorus joined by all Reds fans before every fixture played at Anfield.",
+        "sha256": "d7f98f7d06d090609f7080fa6de88ef683370020ab7877a136e79feac05edafb"
+      },
+      "valid_at": "since the 1960s"
+    },
+    {
+      "subject": "history:kop-flags",
+      "predicate": "tradition",
+      "value": "Look up at the Kop before a match. The flags and banners remember our players and managers.",
+      "object": null,
+      "topic": "traditions",
+      "status": "accepted",
+      "source": {
+        "publisher": "Liverpool FC",
+        "title": "Fan Engagement Plan 2025/26 · Spion Kop 1906",
+        "url": "https://backend.liverpoolfc.com/sites/default/files/2025-09/9448_Fan_Engagement_Plans_2025_26_218d6f60839f1bf5e85b4ee8deaaf3ec.pdf#page=17",
+        "checked": "2026-12-04T16:34:41.270989+00:00",
+        "type": "primary",
+        "published": null,
+        "passage": "pre-match displays of flags and banners on The Kop that honour club legends, managers, the history of LFC",
+        "sha256": "01b53e38b74393e33cb8a2dac83416727a106f0fe1c858015bbe932e9a15b2d6"
+      },
+      "valid_at": "2025–26"
+    },
+    {
+      "subject": "history:kop-flags",
+      "predicate": "occasion",
+      "value": "Before kick-off on the Kop.",
+      "object": null,
+      "topic": "traditions",
+      "status": "accepted",
+      "source": {
+        "publisher": "Liverpool FC",
+        "title": "Fan Engagement Plan 2025/26 · Spion Kop 1906",
+        "url": "https://backend.liverpoolfc.com/sites/default/files/2025-09/9448_Fan_Engagement_Plans_2025_26_218d6f60839f1bf5e85b4ee8deaaf3ec.pdf#page=17",
+        "checked": "2026-12-04T16:34:41.270989+00:00",
+        "type": "primary",
+        "published": null,
+        "passage": "pre-match displays of flags and banners on The Kop that honour club legends, managers, the history of LFC",
+        "sha256": "01b53e38b74393e33cb8a2dac83416727a106f0fe1c858015bbe932e9a15b2d6"
+      },
+      "valid_at": "2025–26"
+    }
+  ],
+  "gaps": [
+    {
+      "topic": "appearances",
+      "reason": "No reviewed player-to-fixture link for this club in this edition."
+    }
+  ],
+  "extractor_version": "0.3.0"
+}

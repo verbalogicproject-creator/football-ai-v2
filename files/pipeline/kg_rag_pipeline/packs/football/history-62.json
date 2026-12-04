@@ -1,0 +1,395 @@
+{
+  "schema_version": 2,
+  "job_id": "a6b1b4b91da04e8f8a00bba32e4f50bc",
+  "subject": {
+    "id": "Q5794",
+    "label": "Everton FC"
+  },
+  "destination": null,
+  "topics": [
+    "legends",
+    "wins",
+    "defeats",
+    "traditions",
+    "appearances"
+  ],
+  "entities": [
+    {
+      "id": "Q5794",
+      "label": "Everton FC"
+    },
+    {
+      "id": "wp:en:848417",
+      "label": "Dixie Dean"
+    },
+    {
+      "id": "wp:en:859890",
+      "label": "Neville Southall"
+    },
+    {
+      "id": "wp:en:2129980",
+      "label": "Graeme Sharp"
+    },
+    {
+      "id": "wp:en:14629739",
+      "label": "Rapid Wien in Rotterdam"
+    },
+    {
+      "id": "wp:en:5639224",
+      "label": "Manchester United FA Cup final"
+    },
+    {
+      "id": "wp:en:9184715",
+      "label": "1986 Merseyside derby FA Cup final"
+    },
+    {
+      "id": "wp:en:19859929",
+      "label": "Chelsea FA Cup final"
+    },
+    {
+      "id": "history:spirit",
+      "label": "Spirit of the Blues"
+    },
+    {
+      "id": "history:toffee",
+      "label": "Toffee Lady"
+    }
+  ],
+  "claims": [
+    {
+      "subject": "wp:en:848417",
+      "predicate": "contribution",
+      "value": "Dean scored 60 league goals in 39 games when we won the title in 1927–28.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "Dixie Dean",
+        "pageid": 848417,
+        "language": "en",
+        "revision": 1386183975,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386183975",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:55.777160+00:00",
+        "section": "Lead",
+        "passage": "In Everton's league championship-winning season of 1927–28, Dean scored a record 60 league goals (out of the team's 102), having played in 39 of Everton's 42 games.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1927–28"
+    },
+    {
+      "subject": "wp:en:848417",
+      "predicate": "memory",
+      "value": "His first goal for us came at home against Villa, the same month he made his debut away to Arsenal.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "Dixie Dean",
+        "pageid": 848417,
+        "language": "en",
+        "revision": 1386183975,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386183975#Everton",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:55.777160+00:00",
+        "section": "Everton",
+        "passage": "He made his debut away to Arsenal, and scored his first Everton goal later that month, at home to Aston Villa.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1925"
+    },
+    {
+      "subject": "wp:en:859890",
+      "predicate": "contribution",
+      "value": "Southall played 750 games for us in all competitions.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "Neville Southall",
+        "pageid": 859890,
+        "language": "en",
+        "revision": 1389513968,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389513968",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:46.213161+00:00",
+        "section": "Lead",
+        "passage": "a club record 578 appearances in the English Football League and Premier League (750 in all competitions)",
+        "type": "wikipedia"
+      },
+      "valid_at": "1981–98"
+    },
+    {
+      "subject": "wp:en:859890",
+      "predicate": "memory",
+      "value": "United kept coming in the 1995 final and Neville kept a clean sheet.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "1995 FA Cup final",
+        "pageid": 5639224,
+        "language": "en",
+        "revision": 1388204418,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204418",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:24:11.945160+00:00",
+        "section": "Lead",
+        "passage": "saw Manchester United dominating the attack, only for Welsh international goalkeeper Neville Southall to hold on to a clean sheet.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1995-05-20"
+    },
+    {
+      "subject": "wp:en:2129980",
+      "predicate": "contribution",
+      "value": "Sharp scored 30 goals in 54 matches for us in 1984–85.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "Graeme Sharp",
+        "pageid": 2129980,
+        "language": "en",
+        "revision": 1389513580,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389513580#Everton",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:24:22.937160+00:00",
+        "section": "Everton",
+        "passage": "In the 1984–85 season Sharp scored 30 goals in 54 matches.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1984–85"
+    },
+    {
+      "subject": "wp:en:2129980",
+      "predicate": "memory",
+      "value": "His goal at Anfield in October 1984 won us a game we’d waited since 1970 to win there.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "Graeme Sharp",
+        "pageid": 2129980,
+        "language": "en",
+        "revision": 1389513580,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389513580#Everton",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:24:22.937160+00:00",
+        "section": "Everton",
+        "passage": "In October 1984, he scored the lone goal in Everton's first win at Anfield since 1970.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1984-10"
+    },
+    {
+      "subject": "wp:en:14629739",
+      "predicate": "match_result",
+      "value": "We beat Rapid Wien 3–1 in Rotterdam to lift the Cup Winners’ Cup. Kevin Sheedy was one of our three scorers.",
+      "object": null,
+      "topic": "wins",
+      "status": "accepted",
+      "source": {
+        "title": "1985 European Cup Winners' Cup final",
+        "pageid": 14629739,
+        "language": "en",
+        "revision": 1385887014,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1385887014",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:24:10.697160+00:00",
+        "section": "Lead",
+        "passage": "The 1985 European Cup Winners' Cup Final was a football match contested between Everton of England and Rapid Wien of Austria. It was the final match of the 1984–85 European Cup Winners' Cup and the 25th European Cup Winners' Cup final. The final was held at Feijenoord Stadion in Rotterdam, Netherlands, on 15 May 1985. Everton, which dominated throughout, won the match 3–1 thanks to goals by Andy Gray, Trevor Steven and Kevin Sheedy.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1985-05-15"
+    },
+    {
+      "subject": "wp:en:5639224",
+      "predicate": "match_result",
+      "value": "We beat Manchester United 1–0 to take the FA Cup. Rideout headed in after Stuart hit the bar.",
+      "object": null,
+      "topic": "wins",
+      "status": "accepted",
+      "source": {
+        "title": "1995 FA Cup final",
+        "pageid": 5639224,
+        "language": "en",
+        "revision": 1388204418,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204418",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:24:11.945160+00:00",
+        "section": "Lead",
+        "passage": "The 1995 FA Cup final was a football match played at Wembley Stadium in London on 20 May 1995 to determine the winner of the 1994–95 FA Cup. The 50th FA Cup Final to be played at Wembley since the Second World War, it was contested by Everton and Manchester United. Everton won the match 1–0 via a headed goal by Paul Rideout, after Graham Stuart's shot rebounded off the crossbar.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1995-05-20"
+    },
+    {
+      "subject": "wp:en:9184715",
+      "predicate": "match_result",
+      "value": "We led Liverpool at half-time through Lineker and lost the final 3–1. That lead is the bit that still gets me.",
+      "object": null,
+      "topic": "defeats",
+      "status": "accepted",
+      "source": {
+        "title": "1986 FA Cup final",
+        "pageid": 9184715,
+        "language": "en",
+        "revision": 1388204050,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050#Summary",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:16.085160+00:00",
+        "section": "Summary",
+        "passage": "Liverpool won the match 3–1, thus completing the Double in Kenny Dalglish’s first season as a player manager. Everton led at half-time through Gary Lineker, before the second half saw Ian Rush score two goals and Craig Johnston one.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1986-05-10"
+    },
+    {
+      "subject": "wp:en:9184715",
+      "predicate": "match_date",
+      "value": "10 May 1986",
+      "object": null,
+      "topic": "defeats",
+      "status": "accepted",
+      "source": {
+        "title": "1986 FA Cup final",
+        "pageid": 9184715,
+        "language": "en",
+        "revision": 1388204050,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388204050",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:16.085160+00:00",
+        "section": "Lead",
+        "passage": "The 1986 FA Cup final was the 105th final of the FA Cup. It took place on 10 May 1986 at Wembley Stadium and was a Merseyside derby between Everton and Liverpool.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1986-05-10"
+    },
+    {
+      "subject": "wp:en:19859929",
+      "predicate": "match_result",
+      "value": "Saha scored after 25 seconds, and we still lost the FA Cup final 2–1 to Chelsea.",
+      "object": null,
+      "topic": "defeats",
+      "status": "accepted",
+      "source": {
+        "title": "2009 FA Cup final",
+        "pageid": 19859929,
+        "language": "en",
+        "revision": 1379208093,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1379208093",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:24:25.549160+00:00",
+        "section": "Lead",
+        "passage": "After Louis Saha opened the scoring after just 25 seconds, which is the second fastest ever goal in an FA Cup Final, Didier Drogba equalised in the 21st minute before Frank Lampard scored the winner with 19 minutes left to play to give Chelsea their fifth FA Cup success.",
+        "type": "wikipedia"
+      },
+      "valid_at": "2009-05-30"
+    },
+    {
+      "subject": "wp:en:19859929",
+      "predicate": "match_date",
+      "value": "30 May 2009",
+      "object": null,
+      "topic": "defeats",
+      "status": "accepted",
+      "source": {
+        "title": "2009 FA Cup final",
+        "pageid": 19859929,
+        "language": "en",
+        "revision": 1379208093,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1379208093",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:24:25.549160+00:00",
+        "section": "Lead",
+        "passage": "Date | 30 May 2009",
+        "type": "wikipedia"
+      },
+      "valid_at": "2009-05-30"
+    },
+    {
+      "subject": "history:spirit",
+      "predicate": "chant",
+      "value": "Spirit of the Blues. It’s a bit of Everton pride, and the high woos between the lines always get me.",
+      "object": null,
+      "topic": "traditions",
+      "status": "accepted",
+      "source": {
+        "publisher": "The Blue Room EFC",
+        "title": "The End",
+        "url": "https://theblueroomefc.co.uk/2025/05/goodison-park-the-end/",
+        "checked": "2026-12-04T16:34:43.545269+00:00",
+        "type": "primary",
+        "published": "2025-05-26",
+        "passage": "‘Spirit of the Blues’ echoed out, the high-pitched woos shrilly punctuating the chorus and verses.",
+        "sha256": "f06b501d4f7a5b15a822fb09a3cb3284c353305fdc3365f009171d27143ab407"
+      },
+      "valid_at": "May 2025"
+    },
+    {
+      "subject": "history:spirit",
+      "predicate": "occasion",
+      "value": "The Blue Room remembers the crowd singing it on the way into Goodison for the men’s farewell match.",
+      "object": null,
+      "topic": "traditions",
+      "status": "accepted",
+      "source": {
+        "publisher": "The Blue Room EFC",
+        "title": "The End",
+        "url": "https://theblueroomefc.co.uk/2025/05/goodison-park-the-end/",
+        "checked": "2026-12-04T16:34:43.545269+00:00",
+        "type": "primary",
+        "published": "2025-05-26",
+        "passage": "Now it was time to make our way towards the stadium",
+        "sha256": "acaa3ee45aeaa8457db1e885a65a81f45ba7c4318ab2f051b129417cdc515a55"
+      },
+      "valid_at": "May 2025"
+    },
+    {
+      "subject": "history:toffee",
+      "predicate": "tradition",
+      "value": "The Toffee Lady used to walk round Goodison giving sweets to the crowd.",
+      "object": null,
+      "topic": "traditions",
+      "status": "accepted",
+      "source": {
+        "publisher": "Everton FC Heritage Society",
+        "title": "George Green – Illustrator Extraordinaire",
+        "url": "https://efcheritagesociety.com/george-green-illustrator-extraordinaire/",
+        "checked": "2026-12-04T16:34:43.574646+00:00",
+        "type": "primary",
+        "published": "2022-05-02",
+        "passage": "Since the 1950s, a Toffee Lady, or latterly a Toffee Girl, has paraded around Goodison before matches, dispensing the eponymous humbugs.",
+        "sha256": "e2ac92166517c4bc816bc470a963c3c0e37b8480e1a63769479ee0ee6abf48a9"
+      },
+      "valid_at": "from the 1950s at Goodison"
+    },
+    {
+      "subject": "history:toffee",
+      "predicate": "occasion",
+      "value": "Before matches at Goodison, a tradition the Heritage Society traces back to the 1950s.",
+      "object": null,
+      "topic": "traditions",
+      "status": "accepted",
+      "source": {
+        "publisher": "Everton FC Heritage Society",
+        "title": "George Green – Illustrator Extraordinaire",
+        "url": "https://efcheritagesociety.com/george-green-illustrator-extraordinaire/",
+        "checked": "2026-12-04T16:34:43.574646+00:00",
+        "type": "primary",
+        "published": "2022-05-02",
+        "passage": "Since the 1950s, a Toffee Lady, or latterly a Toffee Girl, has paraded around Goodison before matches, dispensing the eponymous humbugs.",
+        "sha256": "e2ac92166517c4bc816bc470a963c3c0e37b8480e1a63769479ee0ee6abf48a9"
+      },
+      "valid_at": "from the 1950s at Goodison"
+    }
+  ],
+  "gaps": [
+    {
+      "topic": "appearances",
+      "reason": "No reviewed player-to-fixture link for this club in this edition."
+    }
+  ],
+  "extractor_version": "0.3.0"
+}

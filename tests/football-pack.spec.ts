@@ -510,3 +510,50 @@ test.describe("Matchday reference programme",()=>{
 })
 
 })
+
+test("supporter history stays with the club and opens its exact passage", async ({ page, pack: { url } }) => {
+  await page.goto(url + "/?project=pilot-browser");
+  const button = (name: string) => page.getByRole("button", { name, exact: true });
+  const sheet = page.getByRole("dialog");
+  const ask = async (question: string, detail: string) => {
+    await page.getByLabel("Message your supporter").fill(question);
+    await button("Send message").click();
+    const message = page.locator(".fan-message").last();
+    await expect(message).toContainText(detail);
+    await expect(message).toContainText("Offline fan");
+    return message;
+  };
+
+  await button("AFC Bournemouth").click();
+  await page.getByLabel("Stream replies").uncheck();
+  await ask("Who’s our greatest ever?", "Steve Fletcher");
+  await page.getByLabel("Stream replies").check();
+  const followup = await ask("What made him special?", "volley");
+  await followup.getByRole("button").first().click();
+  await expect(sheet).toContainText("Steve Fletcher with a volley");
+  await expect(sheet).toContainText("1341463309");
+  await page.keyboard.press("Escape");
+  await ask("What do we sing?", "Latchem");
+  const occasion = await ask("When would I hear it?", "terraces");
+  await occasion.getByRole("button").first().click();
+  await expect(sheet).toContainText("The Guardian");
+  await expect(sheet).toContainText("2015-04-29");
+  await expect(sheet.locator("blockquote")).toContainText("sung on the terraces");
+  await expect(sheet.getByText("Excerpt fingerprint (SHA-256)")).toBeVisible();
+  await page.keyboard.press("Escape");
+
+  for (const [club, detail] of [["Liverpool FC", "complete the Double"], ["Everton FC", "led Liverpool"]]) {
+    await button("Change club").click();
+    await button(club).click();
+    const match = await ask("Tell me about the 1986 Merseyside derby final", detail);
+    await expect(match).toContainText("10 May 1986");
+    await expect(match).toContainText("3–1");
+    await match.getByRole("button", {name: new RegExp(detail)}).click();
+    await expect(sheet.locator("blockquote")).toContainText("Liverpool won the match 3–1");
+    await page.keyboard.press("Escape");
+  }
+  await button("Change club").click();
+  await button("AFC Bournemouth").click();
+  await page.reload();
+  await expect(page.locator(".fan-message").last()).toContainText("terraces");
+});
