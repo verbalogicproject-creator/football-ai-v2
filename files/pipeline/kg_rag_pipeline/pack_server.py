@@ -6,8 +6,9 @@ import os
 import threading
 from . import football_data as fd
 from .fan_graph import enrich_graph
-from .league_import import register_league_import, read_league_knowledge, league_evidence
+from .league_import import register_league_import
 from .fan import register_fans, legacy_source
+from .wiki_bundles import club_question, knowledge_evidence, project_knowledge, register_wiki_bundles
 from pathlib import Path
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import Response, StreamingResponse
@@ -220,7 +221,7 @@ def create_app(workspace, fetch_resource=fd.fetch):
                 },
                 conflicts=conflicts,
                 coverage=dict(count=len(rows), first=min(dates), last=max(dates)),
-                graph=enrich_graph(graph(rows), read_league_knowledge(db)),
+                graph=enrich_graph(graph(rows), project_knowledge(db)),
                 drafts=list(drafts.values()),
             )
 
@@ -245,6 +246,8 @@ def create_app(workspace, fetch_resource=fd.fetch):
                 if feeds
                 else None
             )
+            if result is None and body.selected is None:
+                result = club_question(db, body.question)
             if result is None:
                 finished = {
                     k: r
@@ -265,6 +268,10 @@ def create_app(workspace, fetch_resource=fd.fetch):
                 if key in rows:
                     r = rows[key]
                     label = f"{r['match_date']} · {r['home_team']} v {r['away_team']}"
+                elif key.startswith(("wiki-", "fd-squad-")):
+                    evidence = knowledge_evidence(db, key)
+                    citation = evidence["source"] if evidence else None
+                    label = f"{citation['title']} · {citation['section']}" if citation else key
                 else:
                     source = fd.evidence(db, key)
                     record = source["original"] if source else {}
@@ -296,11 +303,13 @@ def create_app(workspace, fetch_resource=fd.fetch):
     def source(project: str, ref: str):
         with journal(workspace, project) as db:
             rows, drafts = replay(base, history(db))
-            if ref.startswith("wiki-"):
-                evidence = league_evidence(db, ref)
+            if ref.startswith(("wiki-", "fd-squad-")):
+                evidence = knowledge_evidence(db, ref)
+                table = "football-data.org / seasonal squad" if ref.startswith("fd-squad-") else "Wikipedia"
                 if not evidence:
-                    raise HTTPException(404, "Unknown Wikipedia reference")
-                return dict(ref=ref, table="Wikipedia", provider=True, original=evidence, effective=evidence, corrections=[])
+                    raise HTTPException(404, "Unknown source reference")
+                return dict(ref=ref, table=table, provider=True, original=evidence, effective=evidence,
+                            citation=evidence["source"], corrections=[])
             legacy = legacy_source(ref)
             if legacy:
                 table, record = legacy
@@ -419,7 +428,8 @@ def create_app(workspace, fetch_resource=fd.fetch):
             return append(db, action, dict(draft=number))
 
     register_league_import(app, workspace, envfile, fetch_resource)
-    register_fans(app, workspace, materialize, read_league_knowledge, envfile)
+    register_wiki_bundles(app, workspace, envfile, fetch_resource)
+    register_fans(app, workspace, materialize, project_knowledge, envfile)
     ui = Path(__file__).parent / "pack_ui"
     if ui.is_dir():
         app.mount("/", StaticFiles(directory=ui, html=True), name="pack")

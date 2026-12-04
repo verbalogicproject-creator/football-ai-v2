@@ -169,12 +169,36 @@ def register_fans(app, workspace, materialize, imported, envfile):
 
     def imported_reply(entry, message):
         q = message.casefold()
-        wants = next((kind for kind, words in [
-            ("rivalry", ("rival","derby")), ("moment", ("moment","history","historic")),
-            ("people", ("person","legend","player")), ("identity", ("identity","name","founded"))]
-            if any(w in q for w in words)), None)
+        topics = next((topics for topics, pattern in (
+            ({"landmark", "landmarks"}, r"\blandmarks?\b"),
+            ({"stadium", "ground", "home_ground"}, r"\b(stadium|ground|venue)\b"),
+            ({"worst_moments"}, r"\b(worst|low point|disaster)\b"),
+            ({"great_moments", "moments"}, r"\b(greatest|best|high point)\b"),
+            ({"heroes", "legends"}, r"\b(heroes|legends?|club icons?)\b"),
+        ) if re.search(pattern, q)), set())
+        wants = next((kind for kind, pattern in (
+            ("rivalry", r"rival|derb"), ("moment", r"moment|history|historic"),
+            ("people", r"person|legend|hero|player|coach|manager|squad"),
+            ("identity", r"identity|name|founded|stadium|ground|venue|landmark"),
+        ) if re.search(pattern, q)), None)
         live = re.search(r"next|table|position|standings|last result|mood|form", q)
-        selected = [] if live else [c for c in entry["claims"] if not wants or c["kind"] == wants][:3]
+        squad = re.search(r"\bsquad\b|\bwho plays\b|\bcurrent players\b", q)
+        if squad:
+            year = re.search(r"\b(?:19|20)\d{2}\b", q)
+            current = re.search(r"\b(current|now|today)\b", q)
+            season = entry["season"]
+            dated = season.get("start") and season.get("end") and season["start"] <= fd.utc()[:10] <= season["end"]
+            selected = [c for c in entry["claims"] if c["predicate"] == "squad_member"] if (
+                (not year or int(year[0]) == season["year"]) and (not current or dated)
+            ) else []
+        elif live:
+            selected = []
+        else:
+            claims = [c for c in entry["claims"] if c["predicate"] != "squad_member"]
+            selected = [c for c in claims if c.get("topic") in topics or c["predicate"] in topics]
+            if not selected and (not topics or topics == {"heroes", "legends"}):
+                selected = [c for c in claims if not wants or c["kind"] == wants]
+            selected = selected[:3]
         facts = [dict(text=c["text"], refs=[c["ref"]]) for c in selected]
         return dict(response=" ".join(f["text"] for f in facts) or "I need more saved evidence for that question.",
                     facts=facts, mood="unknown", opponent=None)

@@ -32,9 +32,37 @@ def enrich_graph(base, knowledge):
         nodes[stable] = team["name"]
         for claim in membership["claims"]:
             ref = claim["ref"]
+            if "subject_entity" in claim:
+                source = bundle_node(nodes, claim["subject_entity"], claim["root"], stable)
+                target = bundle_node(nodes, claim["object_entity"], claim["root"], stable)
+                if target is None:
+                    target = ref
+                    nodes[target] = claim["value"]
+                relation = claim["predicate"].replace("_", " ")
+                reverse = relation if claim["predicate"] == "rival_of" else "inverse · " + relation
+                connect(source, target, relation, ref, reverse)
+                if stable not in (source, target):
+                    connect(stable, source, "club context", ref, "club")
+                continue
             related = claim.get("related") or {}
+            player = related.get("provider_player_id")
             other = related.get("provider_id") if isinstance(related, dict) else None
-            target = "provider-club:" + str(other) if other and other != team["id"] else ref
+            if player:
+                target = "provider-player:" + str(player)
+            elif other and other != team["id"]:
+                target = "provider-club:" + str(other)
+            else:
+                target = ref
             nodes.setdefault(target, claim["value"])
             connect(stable, target, claim["predicate"], ref, "source club")
     return base
+
+
+def bundle_node(nodes, entity, root, club):
+    if entity is None:
+        return None
+    if entity["id"] == root:
+        return club
+    identity = "wiki-entity:" + entity["id"]
+    nodes.setdefault(identity, entity["label"])
+    return identity

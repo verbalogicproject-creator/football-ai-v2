@@ -9,6 +9,7 @@ import pytest
 pytest.importorskip("fastapi")
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse
+
 from kg_rag_pipeline.football_data import fetch
 from kg_rag_pipeline.league_import import (
     accepted_league_knowledge,
@@ -130,7 +131,9 @@ class Provider:
 class ASGIResponse:
     def __init__(self, messages):
         self.status_code = messages[0]["status"]
-        self.text = messages[1]["body"].decode()
+        self.text = b"".join(
+            message.get("body", b"") for message in messages[1:]
+        ).decode()
 
     def json(self):
         return json.loads(self.text)
@@ -160,6 +163,7 @@ class ASGIClient:
 
         scope = {
             "type": "http",
+            "asgi": {"version": "3.0", "spec_version": "2.4"},
             "method": method,
             "path": path,
             "query_string": b"",

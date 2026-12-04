@@ -59,6 +59,16 @@ interface Evidence {
   provider?: boolean;
   fetched?: string;
   matchId?: number;
+  citation?: {
+    title: string;
+    section: string;
+    passage: string;
+    url: string;
+    attribution: string;
+    checked?: string;
+    revision?: number;
+    official_refs?: string[];
+  };
 
   ref: string;
   table: string;
@@ -261,7 +271,7 @@ function Archive({ project }: { project: string }) {
           {tab === "Leagues" && <LeagueImport project={project}/>}
           {tab === "Ask" && (
             <section>
-              <h2>Ask about a match</h2>
+              <h2>Ask about clubs and matches</h2>
               <button onClick={() => run(() => sync("/sync"))}>
                 Sync Premier League
               </button>
@@ -449,7 +459,21 @@ function Archive({ project }: { project: string }) {
               <h2>
                 Source · {source.table} / {source.ref}
               </h2>
-              {source.provider ? (
+              {source.citation ? (
+                <>
+                  <h3><a href={source.citation.url} target="_blank" rel="noreferrer">{source.citation.title}</a></h3>
+                  <p>{source.citation.section} · {source.citation.attribution}{source.citation.revision && ` · Revision ${source.citation.revision}`}</p>
+                  {source.citation.checked && <p>Checked <time dateTime={source.citation.checked}>{source.citation.checked}</time></p>}
+                  <blockquote>{source.citation.passage}</blockquote>
+                  {source.citation.official_refs?.map((url, index) => (
+                    <p key={url}><a href={url} target="_blank" rel="noreferrer">Official reference {index + 1}</a></p>
+                  ))}
+                  <details>
+                    <summary>Evidence record</summary>
+                    <pre style={{ whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}>{JSON.stringify(source.original, null, 2)}</pre>
+                  </details>
+                </>
+              ) : source.provider ? (
                 <>
                   {source.fetched && <p>Saved {source.fetched}</p>}
                   {source.matchId && (
