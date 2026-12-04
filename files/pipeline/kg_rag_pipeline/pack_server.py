@@ -317,6 +317,10 @@ def create_app(workspace, fetch_resource=fd.fetch):
                     raise HTTPException(404, "Unknown source reference")
                 return dict(ref=ref, table=table, provider=True, original=evidence, effective=evidence,
                             citation=evidence["source"], corrections=[])
+            if ref in matchday.SQUAD_ROWS:
+                record = matchday.SQUAD_ROWS[ref]
+                return dict(ref=ref, table="football-data.org / season squad", original=record,
+                            effective=record, provider=True, corrections=[])
             if ref in matchday.ROSTER_SOURCES:
                 record = matchday.ROSTER_SOURCES[ref]
                 return dict(ref=ref, table="football-data.org / season roster",

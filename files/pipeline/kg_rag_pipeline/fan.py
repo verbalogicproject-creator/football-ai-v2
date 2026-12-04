@@ -292,6 +292,9 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
         display = entry["club"]["name"] if entry else name
         if member:
             display = canonical(member[2]["short"])
+            pick = matchday.player_opinion(body.message, history, body.club_id, member[2]["short"], LIBRARY["legends"])
+            if pick:
+                a = pick
         a = fan_voice.render(fan_voice.credential(envfile), display, LIBRARY["profiles"].get(display, {}),
                              body.message, history, a, context=context)
         with journal(workspace, project, True) as db:

@@ -14,6 +14,46 @@ from .pack_store import journal
 
 with gzip.open(Path(__file__).parent / "packs/football/matchday.json.gz", "rt") as file:
     PROGRAMME = json.load(file)
+with gzip.open(
+    Path(__file__).parent / "packs/football/supporter-squads.json.gz", "rt"
+) as file:
+    SQUAD_ROWS = json.load(file)
+
+
+def player_opinion(question, history, club_id, club, legends):
+    ranking = r"\b(best|greatest|favo[u]?rite|top|goat)\b"
+    player = r"\b(player|players|footballer|footballers|goat)\b"
+    topic = question.lower()
+    if history and re.search(
+        r"your (opinion|pick)|personally|who would you (pick|choose)", topic
+    ):
+        topic = history[-1][0].lower() + " " + topic
+    if not (re.search(ranking, topic) and re.search(player, topic)):
+        return None
+    if re.search(
+        r"world|overall|all of football|premier league|serie a|across the league", topic
+    ):
+        return None
+    for group in PROGRAMME.values():
+        for team in group["clubs"]:
+            if team["short"] != club and re.search(
+                r"\b" + re.escape(team["short"]) + r"\b", topic, re.I
+            ):
+                return None
+    options = [(x["name"], f"legends-{x['id']}") for x in legends if x["club"] == club]
+    if not options or re.search(r"current|right now|this season", topic):
+        options = [
+            (row["player"]["name"], ref)
+            for ref, row in SQUAD_ROWS.items()
+            if ref.startswith("supporter-" + club_id + "-")
+        ]
+    if not options:
+        return None
+    name, ref = options[0]
+    choice = fact(f"My {club} pick is {name}.", ref)
+    return dict(response=choice["text"], facts=[choice], mood="neutral", opponent=None)
+
+
 SOURCES = {
     c["ref"]: c
     for group in PROGRAMME.values()

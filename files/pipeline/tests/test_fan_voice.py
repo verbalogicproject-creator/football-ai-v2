@@ -37,7 +37,16 @@ def test_rivals_share_a_region_but_keep_their_own_voice():
     assert voice("Real Betis")["regional_examples"] == []
 
 
-def test_personal_reaction_keeps_a_grounded_reason():
+def test_personal_reaction_can_omit_unrelated_evidence():
     values = iter([{"reaction":"Sound, la.", "indices":[]}, {"ok":True}])
-    result = render("test", "Liverpool", {}, "Our form?", [], ANSWER, lambda *args: next(values))
-    assert result["facts"][-1] == ANSWER["facts"][0]
+    result = render("test", "Liverpool", {}, "Your opinion?", [], ANSWER, lambda *args: next(values))
+    assert result["facts"] == [dict(text="Sound, la.", refs=[])]
+
+def test_bournemouth_player_opinion_stays_in_the_thread():
+    from kg_rag_pipeline.matchday import player_opinion, SQUAD_ROWS
+    ask = lambda q,h: player_opinion(q,h,"PL-2026-1044","Bournemouth",[])
+    first = ask("Who's the best player ever?", [])
+    again = ask("Im asking for your opinion", [("Who's the best player ever?",first["response"])])
+    assert first == again
+    assert SQUAD_ROWS[first["facts"][0]["refs"][0]]["team"] == "AFC Bournemouth"
+    assert ask("Best player in the world?", []) is None
