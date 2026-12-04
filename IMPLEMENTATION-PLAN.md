@@ -8,6 +8,10 @@ Use this existing Football-ai Git repository. Keep the original React project at
 
 Inventory original routes, data, tests and frontend consumers. Reconcile club identities, the analyst persona and season rosters. Trace the recent-form and match-result mood paths separately, including table context, rivalry, authored language and conversation memory. Replay Liverpool and Everton discussing one derby; inspect the same fixture through both fan perspectives. Label reconstructed rules and missing modules.
 
+### Conversational fan voice
+
+Use gpt-6-luna with medium reasoning for fan chat. The project supplies retrieved evidence, club voice, mood and recent turns. Luna contributes personal reactions and selects cited facts. Validate its reaction and assemble the factual part from stored rows. Keep direct Ask offline and fall back to the saved fan response on provider failure. Test a live conversation, a follow-up, incorrect citations and offline behavior.
+
 ## Phase 2 — Reusable league ingestion
 
 Add league, choose season, import, review exceptions. Use stable provider IDs, Wikidata identities and Wikipedia revision-pinned passages for club identity, people, great moments and rivalries. Publish directly supported unambiguous facts; route conflicts and subjective claims to review. Preserve attribution, refresh history, corrections, retry progress, and batch undo. Use the recovered archive, official-source references and StatsBomb where coverage permits. Sol owns the importer in parallel; its handoff is in Sol-wikipedia-mcp-context.md.
