@@ -28,3 +28,5 @@ The local project endpoint uses `/api/projects/{project}/wiki-bundles`.
 The Ask tab answers named-club questions about saved squads, people, stadiums, rivalries, moments, and landmarks. Include the season start year for a historical squad. Open a source from Ask, Explore, or fan chat to inspect its saved passage and permanent link.
 
 Scope verification makes a football-data.org request when needed. League and season membership, an available squad, and the observation time come from that scoped response. [football-data.org API policies](https://docs.football-data.org/general/v4/policies.html)
+
+For plain-text rivals, first verify that the passage attributes a rivalry to the subject club. Resolve each opponent against the season roster using stable provider identity, verified aliases and article titles. Milan’s revision 1389112488 uses “Inter” for provider club 108. A shared alias stays in review. In a mixed list, publish each unambiguous target and name each outstanding target. Inspect the resulting graph endpoints and open the revision before reversing the disposable import.

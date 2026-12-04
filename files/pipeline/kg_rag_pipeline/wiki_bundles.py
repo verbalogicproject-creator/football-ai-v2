@@ -486,7 +486,16 @@ def project_knowledge(db):
                     claim["value"],
                     claim["valid_at"],
                 )
-                claims.setdefault(key, bundle_claim(bundle, i))
+                item = bundle_claim(bundle, i)
+                if item["predicate"] == "rival_of" and item["object_entity"]:
+                    targets = [
+                        record["club"]["id"] for candidate, record in memberships.items()
+                        if candidate[:2] == scope[:2] and candidate != scope
+                        and accepted_identity(db, item["object_entity"], record)
+                    ]
+                    if len(targets) == 1:
+                        item["object_entity"] = dict(item["object_entity"], provider_id=targets[0])
+                claims.setdefault(key, item)
     for scope, membership in memberships.items():
         membership["claims"] = [
             *published.get(scope, {}).values(),

@@ -7,6 +7,7 @@ import type { ChildProcess } from "node:child_process";
 import { once } from "node:events";
 
 const test = base.extend<{
+  fixedMatchday: boolean;
   pack: {
     workspace: string;
     url: string;
@@ -14,7 +15,8 @@ const test = base.extend<{
     stop: () => Promise<void>;
   };
 }>({
-  pack: async ({ request }, use, info) => {
+  fixedMatchday: [false, { option:true }],
+  pack: async ({ request, fixedMatchday }, use, info) => {
     const workspace = mkdtempSync(join(tmpdir(), "football-acceptance-"));
     const cli = process.env.KG_RAG_CLI || "kg-rag";
     const port = String(
@@ -30,7 +32,9 @@ const test = base.extend<{
       }
     }
     async function start() {
-      server = spawn(cli, ["serve", "--workspace", workspace, "--port", port], {
+      const command = fixedMatchday ? (process.env.KG_RAG_CLI ? join(dirname(cli),"python") : "python") : cli;
+      const args = fixedMatchday ? ["tests/serve_reference.py",workspace,port] : ["serve","--workspace",workspace,"--port",port];
+      server = spawn(command, args, {
         stdio: "inherit",
       });
       await expect
@@ -84,7 +88,7 @@ test("offline pack acceptance and project isolation", async ({
   await page.route("**/*", (route) =>
     route.request().url().startsWith(url) ? route.continue() : route.abort(),
   );
-  await page.goto(url);
+  await page.goto(url + "/pack/");
   await expect(
     page.getByText(
       "This project contains 2 fixtures, 2024-11-10 to 2025-03-16.",
@@ -349,7 +353,7 @@ test("mobile briefing keeps fixture context and cited snapshots offline", async 
   await page.route("**/*", (r) =>
     new URL(r.request().url()).origin === url ? r.continue() : r.abort(),
   );
-  await page.goto(url);
+  await page.goto(url + "/pack/");
   const button = (name: string) =>
     page.getByRole("button", { name, exact: true });
   const ask = async (q: string) => {
@@ -394,7 +398,7 @@ test("mobile briefing keeps fixture context and cited snapshots offline", async 
 });
 
 test("replay restores a fan reply and its sources in its own project", async ({ page, pack: { url } }) => {
-  await page.goto(url);
+  await page.goto(url + "/pack/");
   const button = (name: string) => page.getByRole("button", { name, exact: true });
   await button("Fans").click();
   await page.getByRole("combobox", { name: "Club", exact: true }).selectOption("liverpool");
@@ -417,3 +421,92 @@ test("replay restores a fan reply and its sources in its own project", async ({ 
   await button("Replay last conversation").click();
   await expect(page.getByRole("alert")).toContainText("No saved conversation");
 });
+
+test.describe("Matchday reference programme",()=>{
+  test.use({fixedMatchday:true})
+  test("matchday picker, separate drafts, evidence and immutable fan turns", async ({page,pack:{workspace,url}})=>{
+  test.setTimeout(180000)
+  const {mkdirSync} = await import("node:fs")
+  const root = process.env.MATCHDAY_SCREENSHOTS
+  const cli = process.env.KG_RAG_CLI
+  const errors:string[]=[]
+  page.on('pageerror',e=>errors.push(e.message))
+  for(const width of [360,390,1280]){
+    const project='reference-'+width
+    const target=url+'/?project='+project
+    const stage=(mode:string)=>execFileSync(cli?join(dirname(cli),'python'):'python',['tests/stage_matchday.py',workspace,project,mode])
+    const capture=async(name:string)=>{
+      expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy()
+      if(root){mkdirSync(root,{recursive:true});await page.screenshot({path:join(root,width+'-'+name+'.png')})}
+    }
+    stage('pre')
+    await page.setViewportSize({width,height:width===1280?820:780})
+    await page.emulateMedia({reducedMotion:'reduce'})
+    await page.goto(target)
+    const select=(name:string)=>page.getByRole('button',{name,exact:true}).click()
+    await expect(page.getByRole('heading',{name:'Pick your side.'})).toBeVisible()
+    await page.locator('.ground-hero').evaluate(async hero=>{
+      const url=getComputedStyle(hero).backgroundImage.match(/url\("?([^"\)]+)"?\)/)?.[1]
+      if(!url)throw Error('Missing stadium photograph')
+      const image=new Image();image.src=url
+      await Promise.all([image.decode(),document.fonts.ready,...Array.from(document.images,i=>i.decode())])
+    })
+    await capture('picker')
+    await page.getByLabel('Search clubs').fill('Milan')
+    await select('AC Milan')
+    const draft=page.getByLabel('Message your supporter')
+    await expect(draft).toBeInViewport()
+    await expect(page.locator('.strip-label')).toContainText('Pre-match')
+    await expect(page.locator('.fan-message')).toBeInViewport()
+    await capture('pre-match')
+    await page.getByLabel('Stream replies').uncheck()
+    await draft.fill('Would you take a draw against Inter?')
+    await select('Send message')
+    await expect(page.getByText('Offline fan',{exact:true})).toBeVisible()
+    const original=await page.locator('.fan-message').last().innerText()
+    await draft.fill('Milan draft')
+    await draft.press('Tab')
+    const citation=page.locator('.fan-message').last().getByRole('button').first()
+    await citation.focus()
+    const scroll=await page.locator('.chat-log').evaluate(el=>el.scrollTop)
+    await citation.press('Enter')
+    await expect(page.getByRole('dialog')).toContainText('558408')
+    await page.keyboard.press('Escape')
+    await expect(citation).toBeFocused()
+    expect(await page.locator('.chat-log').evaluate(el=>el.scrollTop)).toBe(scroll)
+    await expect(draft).toHaveValue('Milan draft')
+    await select('Change club')
+    await select('FC Internazionale Milano')
+    await draft.fill('Would you take a draw against Milan?')
+    await page.getByLabel('Stream replies').check()
+    await select('Send message')
+    await expect(page.getByText('Offline fan',{exact:true})).toBeVisible()
+    await draft.fill('Inter draft')
+    await page.reload()
+    await expect(draft).toHaveValue('Inter draft')
+    await expect(page.getByRole('heading',{name:'FC Internazionale Milano'})).toBeVisible()
+    await select('Change club')
+    stage('ft')
+    await select('AC Milan')
+    await expect(draft).toHaveValue('Milan draft')
+    await expect(page.locator('.strip-label')).toContainText('Full time')
+    await expect.poll(()=>page.locator('.fan-message').last().innerText()).toBe(original)
+    await citation.click()
+    await expect(page.getByRole('dialog')).toContainText('558408')
+    await page.keyboard.press('Escape')
+    await capture('full-time')
+    await draft.fill('Who are our rivals?')
+    await select('Send message')
+    const edge=page.locator('.fan-message').last().getByRole('button',{name:/rivalry with FC Internazionale Milano/})
+    await edge.click()
+    await expect(page.getByRole('dialog')).toContainText('long-standing rivalry with Inter')
+    await expect(page.getByRole('dialog')).toContainText('1389112488')
+    await capture('evidence')
+    await page.keyboard.press('Escape')
+    await page.goto(url+'/la-liga-chat?project='+project)
+    await expect(page.getByRole('heading',{name:'Pick your side.'})).toBeVisible()
+  }
+  expect(errors).toEqual([])
+})
+
+})

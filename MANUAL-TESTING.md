@@ -1,6 +1,6 @@
 # Football-AI acceptance walk-through
 
-Open the local pack at http://127.0.0.1:8000. Use a new project name for experiments. The project switcher isolates imports, corrections and fan conversations. For a clean install, follow the README and use a new workspace directory. The saved recovery workspace also contains earlier provider observations. Check the observation date before treating an answer as current.
+Open the supporter app at http://127.0.0.1:8026/ and the local pack at http://127.0.0.1:8026/pack/. Use a new project name for experiments. The project switcher isolates imports, corrections and fan conversations. For a clean install, follow the README and use a new workspace directory. The saved recovery workspace also contains earlier provider observations. Check the observation date before treating an answer as current.
 
 | Check | Action | What to verify |
 | --- | --- | --- |
@@ -30,3 +30,9 @@ The clean-clone run installed the locked Python and Node dependencies, built bot
 The Barcelona trial used provider club 81 in La Liga's 2026 season. The provider listed 32 players. The seven-topic bundle held 34 claims, including 25 matched player names. It published 31 claims and held two player identities and one hero claim for review. Ask, Explore and a live Luna fan turn used the same Camp Nou passage from revision 1388972622. Conversation replay preserved that reference. Reversing the disposable import removed the stadium answer and retained the cited passage for audit. The local manual project named `barcelona-check` holds a published copy.
 
 The standalone workflow also exported three claims about the Sagrada Família without Football-AI. On the saved Premier League table, 15 of 20 clubs match a recovered authored identity. Coventry City, Hull City, Ipswich Town, Leeds United and Sunderland use the fallback fan voice in that snapshot.
+
+## Release 1 physical phone session
+
+Open the supporter programme in a phone browser. Pick Milan, ask about Inter, then ask “Would you take a draw?” Type a draft, open a cited claim with the keyboard visible, and dismiss the source. Record focus, scroll, draft and whether the composer was reachable. Switch to Inter and ask the same questions. Repeat with Liverpool and Everton. Identify which replies used Luna or Offline fan and whether each sounds like the same supporter across turns. Revisit tomorrow and compare the thread and observation time. Give a second person a different CSV match and observe their unaided import at /pack/.
+
+For each human finding record device, browser, action, expected outcome, observed outcome, source or reproduction, and the responsible app or skill.

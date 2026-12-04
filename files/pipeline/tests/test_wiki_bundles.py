@@ -299,3 +299,19 @@ def test_club_resolution_confirmation_and_failed_squad_refresh(lab):
     different_payload_same_job = deepcopy(specimen)
     different_payload_same_job["claims"][0]["value"] = "Different Ground"
     posted(client, ROOT, different_payload_same_job, 409)
+
+
+def test_rival_object_reuses_unique_provider_identity_in_same_season(lab):
+    client, _, _, _ = lab
+    resolve(client)
+    resolve(client, club_id=99)
+    specimen = json.loads(SPECIMEN.read_text())
+    specimen["entities"].append(dict(id="Q99", label="Other"))
+    specimen["topics"] = ["rivals"]
+    claim = specimen["claims"][0]
+    claim.update(topic="rivals", predicate="rival_of", object="Q99", value="Other")
+    claim["source"]["passage"] = "Test passage naming Other as a rival."
+    posted(client, ROOT, specimen)
+    graph = get(client, "/api/projects/sample")["graph"]
+    assert any(e["source"] == "provider-club:81" and e["target"] == "provider-club:99"
+               and e["relation"] == "rival of" for e in graph["edges"])

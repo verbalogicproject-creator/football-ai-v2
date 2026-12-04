@@ -688,9 +688,10 @@ function Archive({ project }: { project: string }) {
   );
 }
 function App() {
-  const [project, setProject] = useState("default");
+  const [project, setProject] = useState(new URLSearchParams(location.search).get("project") || "default");
   return (
     <>
+      <a href={"/chat?project="+encodeURIComponent(project)}>Supporter chat</a>
       <Archive key={project} project={project} />
       <footer>
         <form

@@ -265,8 +265,8 @@ def rivalry_names(roster, articles):
         if articles.get(club["id"]):
             aliases.add(articles[club["id"]]["title"])
         # English article title and Italian short form for the same provider club.
-        if club["name"] == "FC Internazionale Milano":
-            aliases.update(("Inter Milan", "Internazionale"))
+        if club["id"] == 108 and club["name"] == "FC Internazionale Milano":
+            aliases.update(("Inter", "Inter Milan", "Internazionale"))
         for alias in aliases:
             for normalized in (key(alias), club_key(alias)):
                 if normalized:
@@ -290,7 +290,7 @@ def resolve_rival_passage(issue, club, names):
     owner = "|".join(re.escape(alias) for alias in club["aliases"])
     owned = re.match(
         rf"^(?:{owner}|the club)(?:['’]s)?\s+"
-        r"(?:(?:has|have|maintains?)\s+)?(?:(?:a|an|the|long-standing|main|traditional|historical|"
+        r"(?:also )?(?:(?:has|have|maintains?)\s+)?(?:(?:a|an|the|long-standing|main|traditional|historical|"
         r"strong|local|historic|recent|more|keenly|fought)\s+)*rival(?:ry|ries|s?)\b",
         sentence, re.I,
     )
@@ -387,7 +387,8 @@ def materialize(db, through=None, detail=False):
                 for issue in issues:
                     rivals, missing = resolve_rival_passage(issue, club, names)
                     if not rivals:
-                        unresolved.append(issue)
+                        unresolved.append(dict(issue, reason="Still to identify in this passage: " + ", ".join(missing))
+                                          if missing else issue)
                         continue
                     claims.extend(rivals)
                     if missing:

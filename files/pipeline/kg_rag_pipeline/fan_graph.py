@@ -63,6 +63,7 @@ def bundle_node(nodes, entity, root, club):
         return None
     if entity["id"] == root:
         return club
-    identity = "wiki-entity:" + entity["id"]
+    identity = ("provider-club:" + str(entity["provider_id"]) if entity.get("provider_id")
+                else "wiki-entity:" + entity["id"])
     nodes.setdefault(identity, entity["label"])
     return identity

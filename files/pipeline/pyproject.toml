@@ -36,4 +36,4 @@ testpaths = ["tests"]
 addopts = "-q"
 
 [tool.setuptools.package-data]
-kg_rag_pipeline = ["packs/football/*.sqlite", "packs/football/*.json", "pack_ui/*", "pack_ui/assets/*"]
+kg_rag_pipeline = ["packs/football/*.sqlite", "packs/football/*.json", "packs/football/*.gz", "fan_ui/*", "fan_ui/assets/*", "pack_ui/*", "pack_ui/assets/*"]

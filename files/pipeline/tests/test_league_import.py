@@ -424,7 +424,7 @@ def test_unlinked_rivals_in_saved_passages_use_unique_season_identities():
     from kg_rag_pipeline.league_import import resolve_rival_passage, rivalry_names
 
     milan = {"id": 98, "name": "AC Milan", "aliases": ["AC Milan", "Milan"]}
-    inter = {"id": 108, "name": "FC Internazionale Milano", "aliases": ["Inter"]}
+    inter = {"id": 108, "name": "FC Internazionale Milano", "aliases": ["FC Internazionale Milano"]}
     names = rivalry_names([milan, inter], {})
     def resolve_sentence(text):
         source = dict(passage=text, section="Club rivalries", revision=123)
@@ -434,6 +434,7 @@ def test_unlinked_rivals_in_saved_passages_use_unique_season_identities():
     for text in (
         "The club has a long-standing rivalry with Inter, with whom they contest the derby.",
         "Following the aftermath of the Calciopoli, local rivals Internazionale dominated Serie A.",
+        "Milan also has a rivalry with Inter.",
         "Milan’s main rivalry is with its neighbour club, Inter Milan.",
         "Having a strong local rivalry, Milan and Inter contest the Derby della Madonnina.",
     ):

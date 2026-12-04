@@ -91,7 +91,10 @@ def initialize(db):
 
 
 def unpack(resource, data):
-    if data["competition"]["code"] != "PL":
+    scoped = re.fullmatch(r"matchday-(PL|SA)-(\d{4})-(matches|standings)", resource)
+    if scoped:
+        resource = scoped[3]
+    if data["competition"]["code"] != (scoped[1] if scoped else "PL"):
         raise ValueError("Unexpected competition")
     if resource.startswith("detail-"):
         if int(resource.split("-")[1]) != data["id"]:
@@ -106,6 +109,8 @@ def unpack(resource, data):
     season = data.get("season") or (
         records[0]["season"] if resource == "matches" and records else {}
     )
+    if scoped and season.get("startDate", "")[:4] != scoped[2]:
+        raise ValueError("Unexpected matchday season")
     if not season.get("id"):
         raise ValueError("Missing season")
     if not isinstance(records, list):
@@ -172,7 +177,7 @@ def status(db):
 def current(db):
     result = {}
     for name, v, checked, raw in db.execute(
-        "select s.resource,v.id,s.checked,v.data from feed_state s join feed_versions v on v.id=s.version"
+        "select s.resource,v.id,s.checked,v.data from feed_state s join feed_versions v on v.id=s.version where s.resource not like 'matchday-%'"
     ):
         season, rows = unpack(name, json.loads(raw))
         result[name] = dict(version=v, checked=checked, season=season, rows=rows)

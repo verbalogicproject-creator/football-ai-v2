@@ -8,10 +8,11 @@ from uuid import uuid4
 
 from fastapi import HTTPException
 from fastapi.responses import StreamingResponse
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, StringConstraints
+from typing import Annotated
 
 from . import football_data as fd
-from . import fan_voice
+from . import fan_voice, matchday
 from .football import score
 from .pack_store import journal
 
@@ -32,7 +33,8 @@ def slug(name):
 
 
 class FanQuestion(BaseModel):
-    message: str = Field(min_length=1, max_length=1500)
+    message: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=1500)]
+    timezone: str = Field(default="UTC", max_length=80)
     club_id: str | None = None
     conversation_id: str | None = Field(default=None, max_length=80)
 
@@ -161,8 +163,25 @@ def respond(name, question, feeds, rows, links, conflicts, previous=None):
     return dict(response=" ".join(f["text"] for f in facts), facts=facts, mood=mood, opponent=opponent)
 
 
-def register_fans(app, workspace, materialize, imported, envfile):
+def register_fans(app, workspace, materialize, imported, envfile, fetch_resource=fd.fetch):
     prefix = "/api/projects/{project}/fans"
+
+    snapshots = matchday.Snapshots(workspace, envfile, fetch_resource)
+
+    @app.get(prefix + "/rosters")
+    def rosters(project: str):
+        with journal(workspace, project):
+            return matchday.roster()
+
+    @app.get(prefix + "/{club_id}/matchday")
+    def opening(project: str, club_id: str, timezone: str = "UTC"):
+        member = matchday.membership(club_id)
+        if not member:
+            raise HTTPException(404, "Unknown season membership")
+        snapshots.prepare(project, member[0])
+        with journal(workspace, project) as db:
+            context = matchday.match_context(db, member, imported(db), timezone)
+        return dict(context=context, opening=matchday.greeting(context))
 
     def member_id(entry):
         return f"{entry['competition']['code']}-{entry['season']['year']}-{entry['club']['id']}"
@@ -234,16 +253,22 @@ def register_fans(app, workspace, materialize, imported, envfile):
                 f"select question,response,{receipt} from fan_turns where thread=? order by id", latest
             ):
                 turn = json.loads(saved) if saved else dict(mode="saved", facts=[dict(text=response, refs=[])])
-                turns.append(dict(question=q, **turn))
+                turns.append(dict(question=q, response=response, **turn))
             return dict(conversation_id=latest[0], turns=turns)
 
     @app.post(prefix + "/chat")
     def fan_chat(project: str, body: FanQuestion):
+        member = matchday.membership(body.club_id)
+        if member:
+            snapshots.prepare(project, member[0])
+        context = None
         with journal(workspace, project, True) as db:
             rows, _, feeds, links, conflicts = materialize(db)
             name = clubs(feeds).get((body.club_id or "").replace("-", "_"))
             entry = next((e for e in imported(db) if member_id(e) == body.club_id), None)
-            if entry:
+            if member:
+                name = body.club_id
+            elif entry:
                 name = member_id(entry)
             if not name:
                 raise HTTPException(400, "Select a club first.")
@@ -252,14 +277,23 @@ def register_fans(app, workspace, materialize, imported, envfile):
             last = db.execute("select club,opponent from fan_threads where id=?", (thread,)).fetchone()
             if last and last[0] != name:
                 thread, last = uuid4().hex, None
-            a = imported_reply(entry, body.message) if entry else respond(name, body.message, feeds, rows, links, conflicts, last[1] if last else None)
+            previous = last[1] if last else None
+            if member:
+                context = matchday.match_context(db, member, imported(db), body.timezone, question=body.message, previous=previous)
+                a = matchday.response(context, body.message, previous)
+                if entry and re.search(r"legend|player|squad|hero|history|landmark", body.message, re.I):
+                    a = imported_reply(entry, body.message)
+            else:
+                a = imported_reply(entry, body.message) if entry else respond(name, body.message, feeds, rows, links, conflicts, previous)
             db.execute("create table if not exists fan_turns(id integer primary key,thread text,question text,response text)")
             history = list(reversed(db.execute("select question,response from fan_turns where thread=? order by id desc limit 6", (thread,)).fetchall()))
             revision = db.execute("select max(id) from fan_turns where thread=?", (thread,)).fetchone()[0]
         # Never hold a project journal lock while waiting on an external service.
         display = entry["club"]["name"] if entry else name
+        if member:
+            display = canonical(member[2]["short"])
         a = fan_voice.render(fan_voice.credential(envfile), display, LIBRARY["profiles"].get(display, {}),
-                             body.message, history, a)
+                             body.message, history, a, context=context)
         with journal(workspace, project, True) as db:
             latest = db.execute("select max(id) from fan_turns where thread=?", (thread,)).fetchone()[0]
             if latest != revision:
@@ -267,11 +301,25 @@ def register_fans(app, workspace, materialize, imported, envfile):
             db.execute("insert or replace into fan_threads values(?,?,?)", (thread,name,a["opponent"]))
             if not any(col[1] == "receipt" for col in db.execute("pragma table_info(fan_turns)")):
                 db.execute("alter table fan_turns add column receipt text")
-            receipt = json.dumps(dict(mode=a["mode"], facts=a["facts"]))
+            refs = list(dict.fromkeys(k for fact in a["facts"] for k in fact["refs"]))
+            sources = [dict(ref=k, url=f"/api/projects/{project}/source/{k}") for k in refs]
+            receipt = json.dumps(dict(mode=a["mode"], facts=a["facts"], sources=sources, opponent=a["opponent"]))
             db.execute("insert into fan_turns(thread,question,response,receipt) values(?,?,?,?)",
                        (thread,body.message,a["response"],receipt))
-        refs = list(dict.fromkeys(k for fact in a["facts"] for k in fact["refs"]))
-        return dict(**a, conversation_id=thread, sources=[dict(ref=k, url=f"/api/projects/{project}/source/{k}") for k in refs])
+        return dict(**a, conversation_id=thread, sources=sources, context=context)
+
+    @app.post(prefix + "/chat/stream")
+    def fan_stream(project: str, body: FanQuestion):
+        answer = fan_chat(project, body)
+        def events():
+            claims = answer["facts"] or [matchday.fact(answer["response"])]
+            for index, claim in enumerate(claims):
+                chunk = dict(type="claim", text=(" " if index else "") + claim["text"],
+                             claim=claim, conversation_id=answer["conversation_id"], mode=answer["mode"])
+                yield "data: " + json.dumps(chunk) + "\n\n"
+            yield "data: " + json.dumps(dict(answer, type="turn", text="")) + "\n\n"
+            yield "data: [DONE]\n\n"
+        return StreamingResponse(events(), media_type="text/event-stream")
 
     @app.get("/api/v1/leagues")
     def original_leagues():
@@ -301,6 +349,4 @@ def register_fans(app, workspace, materialize, imported, envfile):
 
     @app.post("/api/v1/chat/stream")
     def original_stream(body: FanQuestion):
-        answer = original_chat(body)
-        payload = dict(text=answer["response"], conversation_id=answer["conversation_id"])
-        return StreamingResponse(iter(["data: "+json.dumps(payload)+"\n\n", "data: [DONE]\n\n"]), media_type="text/event-stream")
+        return fan_stream("default", body)

@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "build:pack": "tsc -b && vite build --config vite.pack.config.ts"
+    "build:pack": "tsc -b && vite build --config vite.pack.config.ts",
+    "build:release": "npm run build && npm run build:pack && node scripts/package-ui.mjs"
   },
   "dependencies": {
     "@radix-ui/react-avatar": "^1.1.11",

@@ -1,36 +1,42 @@
-# Football-AI
+# Football-AI v2
 
-The original React application lives in src. The offline football pack uses src/pack and the backend in files/pipeline. The immutable recovery snapshot and its source checksums are indexed in files/inventory.json. files/legacy contains recovered parser source and handoffs. The original complete persona_bridge.py, live_football_provider.py, unified graph and behavioral suite are still unverified.
+Pick a Premier League or Serie A club and talk to its supporter. The release includes both 20-club rosters for 2026–27. The matchday programme uses saved fixtures, confirmed results, standings and pinned club evidence. Select an underlined claim to open the underlying record. Returning to the same browser restores the club and draft. The server saves the conversation in its project.
 
-## Restore the football pack
+## Run locally
 
-Use Python 3.12, uv, Node 22 and npm. From the repository root:
+Use Python 3.12 and uv. The Python package includes the compiled supporter app and pack tools.
 
 ```sh
 uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -r files/requirements.lock ./files/pipeline
-npm ci
-npm run build
-npm run build:pack
-mkdir -p .runtime
-cp -R files/workspace .runtime/match-workspace
-.venv/bin/kg-rag serve --workspace .runtime/match-workspace
+.venv/bin/kg-rag pack install football --workspace .runtime/match-workspace
+.venv/bin/kg-rag serve --workspace .runtime/match-workspace --port 8026
 ```
 
-Open http://127.0.0.1:8000. Ask who Arsenal play next and inspect the source. Copy the workspace once per restore. For a new empty project install the football pack with the kg-rag pack install command. Set FOOTBALL_DATA_API in the server environment for manual syncs. The original React development server uses VITE_API_URL for its original API contracts.
+Open [the supporter programme](http://127.0.0.1:8026/) or [the knowledge pack](http://127.0.0.1:8026/pack/). `/chat` opens the saved thread. `/la-liga-chat` opens the shared picker. Add `?project=trial` to either entry point for an isolated project. Ask, Explore, Leagues, CSV imports and reversible corrections live in the pack. To recover the original pack project with its additional saved Premier League observations, copy `files/workspace` to a new workspace directory and serve that copy.
 
-Fan chat uses the OpenAI Responses API with gpt-6-luna and medium reasoning. Set OPENAI_API_KEY in the server environment or point FOOTBALL_DATA_ENV_FILE at your server-side .env. A fan turn sends the question, up to six previous turns, club voice and retrieved facts. Luna writes a reaction and selects source rows. A second Luna check validates the reaction before display. Retrieval, missing credentials, provider errors and rejected replies retain the offline fan response. The Ask tab always runs locally.
+For live fan replies set `OPENAI_API_KEY` on the server. Set `FOOTBALL_DATA_API` for automatic matchday refresh. The server can also read these from a local file selected by `FOOTBALL_DATA_ENV_FILE`. Luna uses medium reasoning, recent club conversation history and the selected match context. The server validates the reaction and source choices before sending them. Replies returned by the local fallback display **Offline fan**. Either response mode saves the wording and source references for replay.
 
-Regional language uses the original six profile groups documented in the recovered user guide and portfolio. Liverpool and Everton share Scouse phrasing while retaining separate club vocabularies. New clubs default to neutral English until a regional profile is mapped.
+The release snapshot contains the 2026–27 football-data.org rosters, fixtures, standings and selected imported Wikipedia evidence. Match and table checks use a 15-minute cache shared across supporters of each league. Failed checks keep the last successful observation and retry after a minute. The visitor’s time zone determines the matchday. Only provider-confirmed full-time rows display a final score.
 
-## Verify the recovery
+## Develop and verify
 
-The baseline commit is 90113dd. Its original file checksums and provenance are in files/inventory.json. The inventory describes recovered input bytes; later adaptations are tracked in Git. The 64 recovered API descriptions and remaining gaps are in files/research/recovery.md. See IMPLEMENTATION-PLAN.md for milestones.
+With Node 22 and npm installed, run `npm ci` and `npm run build:release` to rebuild and package both entry points. Run `npm run dev` for Vite, with the API server on port 8000 for its development proxy. Install the Python project editable (`uv pip install --python .venv/bin/python -e ./files/pipeline`) when modifying backend code.
 
-Run the backend suite with `.venv/bin/python -m pytest files/pipeline/tests`. The shipped React Flow graph is available in the pack's Explore tab. Fans, Explore, Leagues and the version 1 Wikipedia bundle adapter ship together. See the [manual acceptance walk-through](MANUAL-TESTING.md) and [football sourcing guide](files/research/wiki-source-football.md).
+```sh
+FOOTBALL_DATA_ENV_FILE=/dev/null .venv/bin/python -m pytest -rs files/pipeline/tests
+FOOTBALL_DATA_ENV_FILE=/dev/null KG_RAG_CLI="$PWD/.venv/bin/kg-rag" ./node_modules/.bin/playwright test --workers=1
+```
 
-## Source a club with the wiki-source skill
+Unset provider keys for offline acceptance. Install Playwright Chromium or set `CHROMIUM_EXECUTABLE` to your Chromium binary. Set `MATCHDAY_SCREENSHOTS` to a directory to capture the four reference views at all three viewport widths. The browser suite creates disposable workspaces.
 
-The standalone wiki-source repository releases the skill independently. This consumer pins version 0.1.0 in `.wiki-source.json`. From the skill checkout run `python3 install.py`, start a fresh Codex session in Football-ai, and use `$wiki-source Barcelona current players, rivals and stadium`. The configuration selects the default local project. For a different project, change the project field before starting the job. The built-in Leagues tab also works independently.
+- [Release receipt and screenshots](release/verification.md)
+- [Human acceptance walk-through](MANUAL-TESTING.md)
+- [Football adapter and bundle schema](files/research/wiki-source-football.md)
+- [Recovery baseline and provenance](files/research/recovery.md)
 
-The Python package ships its own built copy of the pack UI. After editing src/pack, run `npm run build:pack` and copy the generated index and referenced assets from dist-pack into files/pipeline/kg_rag_pipeline/pack_ui before rebuilding the Python package.
+## Independent skills
+
+[wiki-source](https://github.com/verbalogicproject-creator/wiki-source) produces revision-pinned schema 1 bundles and includes the read-only MediaWiki MCP distribution. This app pins its tested release and revision in `.wiki-source.json`. [pack-verify](https://github.com/verbalogicproject-creator/pack-verify) includes a verification MCP for checking expected edges and cited fan replay.
+
+The programme photograph is distributed from [Unsplash](https://images.unsplash.com/photo-1522778119026-d647f0596c20). Club crests and roster fields come from football-data.org. Barlow Condensed and Source Serif 4 carry the SIL Open Font License in `src/assets/fonts/`. Each Wikipedia source sheet includes its revision, passage and attribution.

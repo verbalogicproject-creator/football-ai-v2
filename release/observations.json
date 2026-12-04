@@ -1,0 +1,155 @@
+{
+  "live_project": "release-final-voice",
+  "timezone": "Europe/London",
+  "fan_turns": [
+    {
+      "when": "2026-12-04T15:28:41.109368+00:00",
+      "club": "PL-2026-64",
+      "question": "How do you feel about facing Everton?",
+      "response": "We play Everton at home on 2027-01-30 at 12:30 GMT.",
+      "mode": "offline",
+      "refs": [
+        "fd-2-560769"
+      ]
+    },
+    {
+      "when": "2026-12-04T15:28:44.616509+00:00",
+      "club": "PL-2026-64",
+      "question": "Would you take a draw?",
+      "response": "Not really, la—I’d be wanting the win, no settling for a draw. We play Everton at home on 2027-01-30 at 12:30 GMT.",
+      "mode": "gpt-6-luna",
+      "refs": [
+        "fd-2-560769"
+      ]
+    },
+    {
+      "when": "2026-12-04T15:28:49.143133+00:00",
+      "club": "PL-2026-62",
+      "question": "How do you feel about facing Liverpool?",
+      "response": "It always gets the nerves going, la; I’m proud of the Blues and desperate to see us give them a proper go. We play Liverpool away on 2027-01-30 at 12:30 GMT.",
+      "mode": "gpt-6-luna",
+      "refs": [
+        "fd-2-560769"
+      ]
+    },
+    {
+      "when": "2026-12-04T15:28:52.462468+00:00",
+      "club": "PL-2026-62",
+      "question": "Would you take a draw?",
+      "response": "Against them, la, I’d take a point—but you always hope the Blues nick it. We play Liverpool away on 2027-01-30 at 12:30 GMT.",
+      "mode": "gpt-6-luna",
+      "refs": [
+        "fd-2-560769"
+      ]
+    },
+    {
+      "when": "2026-12-04T15:28:58.255910+00:00",
+      "club": "SA-2026-98",
+      "question": "How do you feel about facing Inter?",
+      "response": "We play Inter away on 2027-02-14 at 00:00 GMT.",
+      "mode": "offline",
+      "refs": [
+        "fd-5-558408"
+      ]
+    },
+    {
+      "when": "2026-12-04T15:29:01.719277+00:00",
+      "club": "SA-2026-98",
+      "question": "Would you take a draw?",
+      "response": "Against Inter, yes—I’d take a point, though I’d always hope for more. We play Inter away on 2027-02-14 at 00:00 GMT.",
+      "mode": "gpt-6-luna",
+      "refs": [
+        "fd-5-558408"
+      ]
+    },
+    {
+      "when": "2026-12-04T15:29:04.903282+00:00",
+      "club": "SA-2026-108",
+      "question": "How do you feel about facing Milan?",
+      "response": "I’m always up for it—there’s a bit of extra edge to this one, and I can’t wait. We play Milan at home on 2027-02-14 at 00:00 GMT.",
+      "mode": "gpt-6-luna",
+      "refs": [
+        "fd-5-558408"
+      ]
+    },
+    {
+      "when": "2026-12-04T15:29:07.636303+00:00",
+      "club": "SA-2026-108",
+      "question": "Would you take a draw?",
+      "response": "Against Milan, I’d want the win—but I’d take a draw if it came to it. We play Milan at home on 2027-02-14 at 00:00 GMT.",
+      "mode": "gpt-6-luna",
+      "refs": [
+        "fd-5-558408"
+      ]
+    }
+  ],
+  "expected_relationship": {
+    "status": "passed",
+    "observed_at": "2026-12-04T15:22:20.178Z",
+    "project": "milan-positive",
+    "expected": {
+      "source": "provider-club:98",
+      "target": "provider-club:108",
+      "relation": "rival",
+      "revision": 1389112488,
+      "passage": "long-standing rivalry with Inter"
+    },
+    "observed": [
+      {
+        "ref": "wiki-98-1389112488-31a1a6ca1a0ed8ad2cd2",
+        "revision": 1389112488,
+        "passage": "The club has a long-standing rivalry with Inter, with whom they contest the Derby della Madonnina, one of the most followed derbies in football."
+      },
+      {
+        "ref": "wiki-98-1389112488-f7b86fbc1d242418e18c",
+        "revision": 1389112488,
+        "passage": "Following the aftermath of the Calciopoli, local rivals Internazionale dominated Serie A, winning four Scudetti."
+      },
+      {
+        "ref": "wiki-98-1389112488-3d7d324d85f60e258ce4",
+        "revision": 1389112488,
+        "passage": "Milan's main rivalry is with its neighbour club, Inter Milan."
+      }
+    ]
+  },
+  "ambiguous_alias_control": {
+    "status": "failed",
+    "observed_at": "2026-12-04T15:22:26.526Z",
+    "project": "milan-negative",
+    "expected": {
+      "source": "provider-club:98",
+      "target": "provider-club:108",
+      "relation": "rival",
+      "revision": 1389112488,
+      "passage": "long-standing rivalry with Inter"
+    },
+    "observed": [
+      {
+        "ref": "wiki-98-1389112488-f7b86fbc1d242418e18c",
+        "revision": 1389112488,
+        "passage": "Following the aftermath of the Calciopoli, local rivals Internazionale dominated Serie A, winning four Scudetti."
+      },
+      {
+        "ref": "wiki-98-1389112488-3d7d324d85f60e258ce4",
+        "revision": 1389112488,
+        "passage": "Milan's main rivalry is with its neighbour club, Inter Milan."
+      }
+    ]
+  },
+  "standalone_example": {
+    "id": "Q48435",
+    "label": "Sagrada Família"
+  },
+  "stream_replay": {
+    "status": "passed",
+    "observed_at": "2026-12-04T15:36:42.579Z",
+    "project": "release-stream",
+    "club": "SA-2026-98",
+    "conversation": "60c22aed2d5f42f0a8b3030b5ad2ea0a",
+    "mode": "gpt-6-luna",
+    "response": "Against Inter? I’d take a point, though I’d always hope we can nick the win. We play Inter away on 2027-02-14 at 01:00 CET.",
+    "opened": [
+      "fd-1-558408"
+    ]
+  }
+}

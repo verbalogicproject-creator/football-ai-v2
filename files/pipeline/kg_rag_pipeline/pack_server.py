@@ -5,13 +5,14 @@ import json
 import os
 import threading
 from . import football_data as fd
+from . import matchday
 from .fan_graph import enrich_graph
 from .league_import import register_league_import
 from .fan import register_fans, legacy_source
 from .wiki_bundles import club_question, knowledge_evidence, project_knowledge, register_wiki_bundles
 from pathlib import Path
 from fastapi import FastAPI, HTTPException
-from fastapi.responses import Response, StreamingResponse
+from fastapi.responses import FileResponse, Response, StreamingResponse
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
@@ -223,7 +224,7 @@ def create_app(workspace, fetch_resource=fd.fetch):
                         season=feeds.get(name, {}).get("season", {}).get("startDate"),
                         records=len(feeds.get(name, {}).get("rows", {})),
                     )
-                    for name, status in fd.status(db).items()
+                    for name, status in fd.status(db).items() if not name.startswith("matchday-")
                 },
                 conflicts=conflicts,
                 coverage=dict(count=len(rows), first=min(dates), last=max(dates)),
@@ -316,6 +317,14 @@ def create_app(workspace, fetch_resource=fd.fetch):
                     raise HTTPException(404, "Unknown source reference")
                 return dict(ref=ref, table=table, provider=True, original=evidence, effective=evidence,
                             citation=evidence["source"], corrections=[])
+            if ref in matchday.ROSTER_SOURCES:
+                record = matchday.ROSTER_SOURCES[ref]
+                return dict(ref=ref, table="football-data.org / season roster",
+                            effective=record["original"], provider=True, corrections=[], **record)
+            if ref in matchday.SOURCES:
+                claim = matchday.SOURCES[ref]
+                return dict(ref=ref, table="Wikipedia", original=claim, effective=claim,
+                            citation=claim["source"], provider=True, corrections=[])
             legacy = legacy_source(ref)
             if legacy:
                 table, record = legacy
@@ -435,10 +444,17 @@ def create_app(workspace, fetch_resource=fd.fetch):
 
     register_league_import(app, workspace, envfile, fetch_resource)
     register_wiki_bundles(app, workspace, envfile, fetch_resource)
-    register_fans(app, workspace, materialize, project_knowledge, envfile)
+    register_fans(app, workspace, materialize, project_knowledge, envfile, fetch_resource)
     ui = Path(__file__).parent / "pack_ui"
     if ui.is_dir():
-        app.mount("/", StaticFiles(directory=ui, html=True), name="pack")
+        app.mount("/pack", StaticFiles(directory=ui, html=True), name="pack")
+    fan_ui = Path(__file__).parent / "fan_ui"
+    if fan_ui.is_dir():
+        @app.get("/chat")
+        @app.get("/la-liga-chat")
+        def chat_entry():
+            return FileResponse(fan_ui / "index.html")
+        app.mount("/", StaticFiles(directory=fan_ui, html=True), name="fan")
     return app
 
 

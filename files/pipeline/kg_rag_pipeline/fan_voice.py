@@ -55,13 +55,17 @@ def shape(**properties):
     return dict(type="object", properties=properties, required=list(properties), additionalProperties=False)
 
 
-def render(key, club, profile, question, history, answer, call=generate):
+def render(key, club, profile, question, history, answer, call=generate, *, context=None):
     offline = dict(answer, mode="offline")
     if not key:
         return offline
-    facts = answer["facts"]
+    facts = [f for f in answer["facts"] if not f.get("opinion")]
     data = dict(club=club, question=question, history=history, mood=answer["mood"],
                 language=voice_profile(club, profile), evidence=[f["text"] for f in facts])
+    if context:
+        data["matchday"] = context
+        data["supporter_outlook"] = [f["text"] for f in answer["facts"] if f.get("opinion")]
+        data["club_identity"] = {k:profile[k] for k in ("nickname","motto","emotional_baseline") if profile.get(k)}
     try:
         draft = call(key, """Speak as the selected football supporter. Answer the question
 naturally in one or two short sentences of personal reaction or friendly banter.
