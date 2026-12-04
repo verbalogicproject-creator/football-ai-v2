@@ -10,7 +10,7 @@ Inventory original routes, data, tests and frontend consumers. Reconcile club id
 
 ### Conversational fan voice
 
-Use gpt-6-luna with medium reasoning for fan chat. The project supplies retrieved evidence, club voice, mood and recent turns. Luna contributes personal reactions and selects cited facts. Validate its reaction and assemble the factual part from stored rows. Keep direct Ask offline and fall back to the saved fan response on provider failure. Test a live conversation, a follow-up, incorrect citations and offline behavior.
+Use gpt-6-luna with medium reasoning for fan chat. The project supplies retrieved evidence, club voice, mood and recent turns. Apply the recovered regional Z-axis separately from club vocabulary. Liverpool and Everton share Scouse, while their loyalties and expressions stay club-specific. Use neutral English where the mapping is unknown. Luna contributes personal reactions and selects cited facts. Validate its reaction and assemble the factual part from stored rows. Keep direct Ask offline and fall back to the saved fan response on provider failure. Test a live conversation, a follow-up, incorrect citations and offline behavior.
 
 ## Phase 2 — Reusable league ingestion
 
