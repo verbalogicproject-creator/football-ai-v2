@@ -1,0 +1,24 @@
+# Football-AI acceptance walk-through
+
+Open the local pack at http://127.0.0.1:8000. Use a new project name for experiments. The project switcher isolates imports, corrections and fan conversations. For a clean install, follow the README and use a new workspace directory. The saved recovery workspace also contains earlier provider observations. Check the observation date before treating an answer as current.
+
+| Check | Action | What to verify |
+| --- | --- | --- |
+| Install | Install the football pack into a new workspace, start it, and open Ask. | The Arsenal–Chelsea example appears and opens a useful answer offline. |
+| Ask and verify | Ask the March 16, 2025 Arsenal–Chelsea score. Then ask who scored more across their two 2024–25 fixtures. | The single result is 1–0. The aggregate is 2–1. Open each underlying match row. Switch streaming off and repeat. |
+| Live data | Sync Premier League on Ask, then ask “Who are Arsenal playing next, and how far apart are they in the table?” | Compare the next opponent, both positions and the gap with the dated sources. If an input is missing, check the explanation. |
+| Explore | Open Explore answer evidence, follow a claim, and inspect its source. In the club graph select a match and open its home-team relationship. Repeat using the labeled buttons on a phone. | Each edge identifies the relationship and opens evidence for that edge. |
+| Limits | In the fresh offline workspace ask “What was the Arsenal–Chelsea score?” and “Who scored for Arsenal on 2025-03-16?” | The first asks which fixture. The second identifies missing scorer events. |
+| Teach and undo | From the original match row preview a temporary home score of 3. Promote it, replay the project, ask again, check a second project and reverse in the first. | The preview shows 1–0 → 3–0. The second project keeps 1–0. The first returns to 1–0 after reversal. |
+| Customize | Give a second person the CSV template in Import. Have them enter a match with a date, distinct teams, scores and source, then preview, import and ask who won. | They can open their source on the new answer without touching code. |
+| Fan and memory | In Fans select Liverpool and ask about Everton. Follow up with “What about them?” Switch to Everton and ask about Liverpool. Refresh, select the club and replay its last conversation. | Both fans cite their own perspective. Check date, form, table position and derby evidence separately. Regional phrasing should sound natural. Replay preserves the wording. Record whether the turn used Luna or Offline fan. |
+| League expansion | In a separate project use Leagues to select La Liga and a season. Resolve an ambiguous club and resume the batch. Try Serie A or Eredivisie with another project. | Open a published rivalry or stadium edge and inspect the revision and passage. Check the competition, club and season on the evidence. Record provider access or coverage gaps. |
+| Wikipedia skill | In a fresh Codex session in the Football-ai directory invoke the example below. Confirm the club and season, review the exceptions and export the job. | Open the stadium citation from Ask, the fan reply and Explore. Check the city-to-monument relationship, the as-of date of squad evidence and any ranking left for review. Reverse the test job and repeat the query. Earlier citation links should still open for audit. |
+
+```text
+$wiki-source Barcelona current players, rivals, stadium, city monuments, greatest and worst moments, all-time heroes
+```
+
+The seven-topic request can produce gaps. A scoring record can substantiate an achievement. An all-time fan ranking needs its own evidence. Compare provider and Wikipedia squad coverage using the season and observation date shown on each source.
+
+The skill and its release instructions live in the independent wiki-source repository. The consuming application's contract and endpoints are described in [Wikipedia research for a football club](files/research/wiki-source-football.md). The [recovery inventory](files/research/recovery.md) identifies original backend contracts that still lack recovered implementations. For manual feedback record the project, question, expected result, actual result and source ID so another person can replay it.
