@@ -419,7 +419,7 @@ def create_app(workspace, fetch_resource=fd.fetch):
             return append(db, action, dict(draft=number))
 
     register_league_import(app, workspace, envfile, fetch_resource)
-    register_fans(app, workspace, materialize, read_league_knowledge)
+    register_fans(app, workspace, materialize, read_league_knowledge, envfile)
     ui = Path(__file__).parent / "pack_ui"
     if ui.is_dir():
         app.mount("/", StaticFiles(directory=ui, html=True), name="pack")

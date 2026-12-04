@@ -18,3 +18,7 @@ cp -R files/workspace .runtime/match-workspace
 ```
 
 Open http://127.0.0.1:8000. Ask who Arsenal play next and inspect the source. Copy the workspace once per restore. For a new empty project install the football pack with the kg-rag pack install command. Set FOOTBALL_DATA_API in the server environment for manual syncs. The original React development server uses VITE_API_URL for its original API contracts.
+
+Fan chat uses the OpenAI Responses API with gpt-6-luna and medium reasoning. Set OPENAI_API_KEY in the server environment or point FOOTBALL_DATA_ENV_FILE at your server-side .env. A fan turn sends the question, up to six previous turns, club voice and retrieved facts. Luna writes a reaction and selects source rows. A second Luna check validates the reaction before display. Retrieval, missing credentials, provider errors and rejected replies retain the offline fan response. The Ask tab always runs locally.
+
+Regional language uses the original six profile groups documented in the recovered user guide and portfolio. Liverpool and Everton share Scouse phrasing while retaining separate club vocabularies. New clubs default to neutral English until a regional profile is mapped.

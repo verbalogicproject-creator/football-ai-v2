@@ -2,6 +2,7 @@
 
 import json
 import re
+from datetime import date
 from pathlib import Path
 from uuid import uuid4
 
@@ -10,6 +11,7 @@ from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field
 
 from . import football_data as fd
+from . import fan_voice
 from .football import score
 from .pack_store import journal
 
@@ -107,6 +109,12 @@ def respond(name, question, feeds, rows, links, conflicts, previous=None):
     rivalries = [r for r in LIBRARY["rivals"] if name in [canonical(n) for n in r["teams"]]]
     upcoming = next((g for g in games if g[0]["status"] in ("TIMED","SCHEDULED")
                      and g[0]["utcDate"] >= fd.utc() and (not opponent or g[1] == opponent)), None)
+    weekdays = re.findall(r"\b(monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b", text)
+    if weekdays:
+        saved_day = date.fromisoformat(upcoming[0]["utcDate"][:10]).strftime("%A").lower() if upcoming else None
+        if set(weekdays) != {saved_day}:
+            note = f"Which fixture do you mean by {weekdays[0].title()}?"
+            return dict(response=note, facts=[dict(text=note, refs=[])], mood=mood, opponent=opponent)
     if not opponent and upcoming:
         opponent = upcoming[1]
     for kind, pattern, field in [("moments", "moment|history|historic", "title"), ("legends", "legend|hero", "name")]:
@@ -117,7 +125,7 @@ def respond(name, question, feeds, rows, links, conflicts, previous=None):
             if not stories:
                 say("I need a sourced club story for that question.")
             return dict(response=" ".join(f["text"] for f in facts), facts=facts, mood=mood, opponent=opponent)
-    relevance = re.search(r"feel|mood|derby|rival|form|next|stand|table|last|result|match|fixture|position|season|who are (we|you)", text)
+    relevance = re.search(r"nervous|excited|confident|worried|sunday|saturday|feel|mood|derby|rival|form|next|stand|table|last|result|match|fixture|position|season|who are (we|you)", text)
     if not relevance and not mentioned:
         say("Ask me about our form, table position, next opponent or a rivalry.")
     else:
@@ -153,11 +161,11 @@ def respond(name, question, feeds, rows, links, conflicts, previous=None):
     return dict(response=" ".join(f["text"] for f in facts), facts=facts, mood=mood, opponent=opponent)
 
 
-def register_fans(app, workspace, materialize, imported):
+def register_fans(app, workspace, materialize, imported, envfile):
     prefix = "/api/projects/{project}/fans"
 
     def member_id(entry):
-        return f"{entry['competition']}-{entry['season']}-{entry['club']['id']}"
+        return f"{entry['competition']['code']}-{entry['season']['year']}-{entry['club']['id']}"
 
     def imported_reply(entry, message):
         q = message.casefold()
@@ -176,7 +184,7 @@ def register_fans(app, workspace, materialize, imported):
         with journal(workspace, project) as db:
             feeds = materialize(db)[2]
             return ([dict(id=k, name=v) for k, v in sorted(clubs(feeds).items())] +
-                    [dict(id=member_id(e), name=f"{e['club']['name']} · {e['competition']} {e['season']}") for e in imported(db)])
+                    [dict(id=member_id(e), name=f"{e['club']['name']} · {e['competition']['code']} {e['season']['year']}") for e in imported(db)])
 
     @app.get("/api/v1/clubs")
     def original_clubs():
@@ -198,9 +206,21 @@ def register_fans(app, workspace, materialize, imported):
             if last and last[0] != name:
                 thread, last = uuid4().hex, None
             a = imported_reply(entry, body.message) if entry else respond(name, body.message, feeds, rows, links, conflicts, last[1] if last else None)
+            db.execute("create table if not exists fan_turns(id integer primary key,thread text,question text,response text)")
+            history = list(reversed(db.execute("select question,response from fan_turns where thread=? order by id desc limit 6", (thread,)).fetchall()))
+            revision = db.execute("select max(id) from fan_turns where thread=?", (thread,)).fetchone()[0]
+        # Never hold a project journal lock while waiting on an external service.
+        display = entry["club"]["name"] if entry else name
+        a = fan_voice.render(fan_voice.credential(envfile), display, LIBRARY["profiles"].get(display, {}),
+                             body.message, history, a)
+        with journal(workspace, project, True) as db:
+            latest = db.execute("select max(id) from fan_turns where thread=?", (thread,)).fetchone()[0]
+            if latest != revision:
+                raise HTTPException(409, "Conversation changed. Please ask again.")
             db.execute("insert or replace into fan_threads values(?,?,?)", (thread,name,a["opponent"]))
-            refs = list(dict.fromkeys(k for fact in a["facts"] for k in fact["refs"]))
-            return dict(**a, conversation_id=thread, sources=[dict(ref=k, url=f"/api/projects/{project}/source/{k}") for k in refs])
+            db.execute("insert into fan_turns(thread,question,response) values(?,?,?)",(thread,body.message,a["response"]))
+        refs = list(dict.fromkeys(k for fact in a["facts"] for k in fact["refs"]))
+        return dict(**a, conversation_id=thread, sources=[dict(ref=k, url=f"/api/projects/{project}/source/{k}") for k in refs])
 
     @app.get("/api/v1/leagues")
     def original_leagues():
@@ -210,7 +230,7 @@ def register_fans(app, workspace, materialize, imported):
                      for m in feeds.get("matches", {}).get("rows", {}).values() for side in ("homeTeam","awayTeam")}
             groups = {"PL": [dict(id=k, display_name=v) for k,v in sorted((teams or clubs(feeds)).items())]}
             for e in imported(db):
-                groups.setdefault(f"{e['competition']} {e['season']}", []).append(dict(id=member_id(e),display_name=e["club"]["name"]))
+                groups.setdefault(f"{e['competition']['code']} {e['season']['year']}", []).append(dict(id=member_id(e),display_name=e["club"]["name"]))
             return dict(data=[dict(league_id=k,display_name="Premier League" if k=="PL" else k,
                         competition_code=k,sport="football",country="",club_count=len(v),clubs=v) for k,v in groups.items()])
 

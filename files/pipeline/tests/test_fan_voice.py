@@ -1,0 +1,37 @@
+from kg_rag_pipeline.fan_voice import render
+
+ANSWER = dict(response="We’re first.", mood="confident", facts=[dict(text="We’re first.", refs=["fd-1-2"])])
+
+
+def test_voice_can_only_select_saved_source_rows():
+    calls = []
+    def model(key, instructions, data, schema):
+        calls.append(data)
+        return {"reaction":"I'm buzzing.", "indices":[0]} if len(calls)==1 else {"ok":True}
+    reply = render("test","Liverpool",{},"How do you feel?",[["Hi","Hello"]],ANSWER,model)
+    assert reply["response"] == "I'm buzzing. We’re first."
+    assert reply["facts"][-1] == ANSWER["facts"][0]
+    assert calls[0]["history"] == [["Hi","Hello"]]
+
+
+def test_invalid_claim_reference_and_rejected_reaction_fall_back():
+    for draft, ok in [({"reaction":"Great.", "indices":[99]}, True), ({"reaction":"We won.", "indices":[]}, False)]:
+        values = iter([draft, {"ok":ok}])
+        result = render("test","Liverpool",{},"Hi",[],ANSWER,lambda *args: next(values))
+        assert result == dict(ANSWER, mode="offline")
+
+
+def test_offline_does_not_need_network():
+    assert render(None,"Liverpool",{},"Hi",[],ANSWER)["mode"] == "offline"
+
+
+def test_rivals_share_a_region_but_keep_their_own_voice():
+    from kg_rag_pipeline.fan_voice import voice_profile
+    from kg_rag_pipeline.fan import LIBRARY
+    def voice(name):
+        return voice_profile(name, LIBRARY["profiles"].get(name, {}))
+    assert voice("Everton")["region"] == voice("Liverpool")["region"] == "Scouse"
+    assert voice("Liverpool")["club_vocabulary"] != voice("Everton")["club_vocabulary"]
+    assert voice("Manchester City")["regional_examples"] == ["our kid", "nowt"]
+    assert voice("Newcastle United")["region"] == "Geordie"
+    assert voice("Real Betis")["regional_examples"] == []

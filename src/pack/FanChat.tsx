@@ -6,7 +6,7 @@ export default function FanChat({project, inspect, explore}: {project:string; in
   const [club,setClub]=useState("liverpool");
   const [question,setQuestion]=useState("How are we feeling about our next match?");
   const [thread,setThread]=useState("");
-  const [trace,setTrace]=useState<Trace>();
+  const [turns,setTurns]=useState<{trace:Trace; mode:string}[]>([]);
   const [busy,setBusy]=useState(false);
   const [error,setError]=useState("");
   const api="/api/projects/"+encodeURIComponent(project)+"/fans";
@@ -22,19 +22,21 @@ export default function FanChat({project, inspect, explore}: {project:string; in
       const res=await fetch(api+"/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({club_id:club,message:question,conversation_id:thread||null})});
       const data=await res.json(); if(!res.ok) throw Error(data.detail);
       setThread(data.conversation_id);
+      const mode=data.mode === "gpt-6-luna" ? "Luna · medium" : "Offline fan";
       const facts:Claim[]=data.facts;
-      setTrace({question,claims:facts.length ? facts : [{text:data.response,refs:[]}]});
+      setTurns(current=>[...current,{trace:{question,claims:facts.length ? facts : [{text:data.response,refs:[]}]},mode}]);
+      setQuestion("");
     }catch(e){setError(String(e));}finally{setBusy(false);}
   }
   return <section><h2>Talk to a fan</h2>
     <form onSubmit={e=>{e.preventDefault();void ask();}}>
-      <label>Club<select disabled={busy} value={club} onChange={e=>{setClub(e.target.value);setThread("");setTrace(undefined);}}>
+      <label>Club<select disabled={busy} value={club} onChange={e=>{setClub(e.target.value);setThread("");setTurns([]);}}>
         {clubs.map(c=><option key={c.id} value={c.id}>{c.name}</option>)}
       </select></label><label>Ask the fan<input disabled={busy} value={question} required onChange={e=>setQuestion(e.target.value)}/></label>
       <button disabled={busy||!clubs.length}>Ask fan</button>
     </form>{error&&<p role="alert">{error}</p>}
-    {trace&&<article aria-live="polite">{trace.claims.map((c,i)=><div key={i}><p>{c.text}</p>
+    {turns.map(({trace,mode},i)=><article key={i} aria-live="polite"><h3>{trace.question}</h3><small>{mode}</small>{trace.claims.map((c,i)=><div key={i}><p>{c.text}</p>
       {c.refs.map(r=><button key={r} onClick={()=>inspect(r)}>{r}</button>)}</div>)}
-      {trace.claims.some(c=>c.refs.length>0)&&<button onClick={()=>explore(trace)}>Explore fan evidence</button>}</article>}
+      {trace.claims.some(c=>c.refs.length>0)&&<button onClick={()=>explore(trace)}>Explore fan evidence</button>}</article>)}
   </section>;
 }

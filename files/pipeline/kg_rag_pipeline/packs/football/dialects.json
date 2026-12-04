@@ -1,0 +1,8 @@
+{
+  "Scouse": {"clubs": ["Liverpool", "Everton"], "phrases": ["la", "sound", "boss"]},
+  "Mancunian": {"clubs": ["Manchester United", "Manchester City"], "phrases": ["our kid", "nowt"]},
+  "Geordie": {"clubs": ["Newcastle United"], "phrases": ["howay", "canny", "wey aye"]},
+  "Midlands": {"clubs": ["Aston Villa", "Wolverhampton", "Leicester City"], "phrases": []},
+  "Cockney": {"clubs": ["Arsenal", "Chelsea", "Tottenham", "West Ham", "Brentford", "Crystal Palace", "Fulham"], "phrases": ["blimey", "leave it out"]},
+  "Neutral English": {"clubs": ["Brighton", "Bournemouth"], "phrases": []}
+}
