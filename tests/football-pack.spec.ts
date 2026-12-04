@@ -392,3 +392,28 @@ test("mobile briefing keeps fixture context and cited snapshots offline", async 
     ),
   ).toBeTruthy();
 });
+
+test("replay restores a fan reply and its sources in its own project", async ({ page, pack: { url } }) => {
+  await page.goto(url);
+  const button = (name: string) => page.getByRole("button", { name, exact: true });
+  await button("Fans").click();
+  await page.getByLabel("Club", { exact: true }).selectOption("liverpool");
+  await page.getByLabel("Ask the fan").fill("Tell me about the Everton derby");
+  await button("Ask fan").click();
+  const reply = page.locator("article").filter({ hasText: "Tell me about the Everton derby" });
+  await expect(reply.getByRole("button", { name: /^derby-/ })).toBeVisible();
+  const original = await reply.innerText();
+  await page.reload();
+  await button("Fans").click();
+  await button("Replay last conversation").click();
+  await expect(reply.getByRole("button", { name: /^derby-/ })).toBeVisible();
+  expect(await reply.innerText()).toBe(original);
+  await page.getByLabel("Club", { exact: true }).selectOption("everton");
+  await button("Replay last conversation").click();
+  await expect(page.getByRole("alert")).toContainText("No saved conversation");
+  await page.getByLabel("Workspace project").fill("elsewhere");
+  await button("Open project").click();
+  await button("Fans").click();
+  await button("Replay last conversation").click();
+  await expect(page.getByRole("alert")).toContainText("No saved conversation");
+});

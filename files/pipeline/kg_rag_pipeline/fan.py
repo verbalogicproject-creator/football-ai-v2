@@ -214,6 +214,29 @@ def register_fans(app, workspace, materialize, imported, envfile):
     def original_clubs():
         return dict(data=fan_list("default"))
 
+    @app.get(prefix + "/{club_id}/latest-conversation")
+    def replay(project: str, club_id: str):
+        with journal(workspace, project) as db:
+            empty = dict(conversation_id=None, turns=[])
+            if not db.execute("select 1 from sqlite_master where name='fan_turns'").fetchone():
+                return empty
+            name = clubs(materialize(db)[2]).get(club_id.replace("-", "_"), club_id)
+            latest = db.execute(
+                "select t.thread from fan_turns t join fan_threads h on h.id=t.thread "
+                "where h.club=? order by t.id desc limit 1", (name,)
+            ).fetchone()
+            if not latest:
+                return empty
+            turns = []
+            has_receipts = any(col[1] == "receipt" for col in db.execute("pragma table_info(fan_turns)"))
+            receipt = "receipt" if has_receipts else "null"
+            for q, response, saved in db.execute(
+                f"select question,response,{receipt} from fan_turns where thread=? order by id", latest
+            ):
+                turn = json.loads(saved) if saved else dict(mode="saved", facts=[dict(text=response, refs=[])])
+                turns.append(dict(question=q, **turn))
+            return dict(conversation_id=latest[0], turns=turns)
+
     @app.post(prefix + "/chat")
     def fan_chat(project: str, body: FanQuestion):
         with journal(workspace, project, True) as db:
@@ -242,7 +265,11 @@ def register_fans(app, workspace, materialize, imported, envfile):
             if latest != revision:
                 raise HTTPException(409, "Conversation changed. Please ask again.")
             db.execute("insert or replace into fan_threads values(?,?,?)", (thread,name,a["opponent"]))
-            db.execute("insert into fan_turns(thread,question,response) values(?,?,?)",(thread,body.message,a["response"]))
+            if not any(col[1] == "receipt" for col in db.execute("pragma table_info(fan_turns)")):
+                db.execute("alter table fan_turns add column receipt text")
+            receipt = json.dumps(dict(mode=a["mode"], facts=a["facts"]))
+            db.execute("insert into fan_turns(thread,question,response,receipt) values(?,?,?,?)",
+                       (thread,body.message,a["response"],receipt))
         refs = list(dict.fromkeys(k for fact in a["facts"] for k in fact["refs"]))
         return dict(**a, conversation_id=thread, sources=[dict(ref=k, url=f"/api/projects/{project}/source/{k}") for k in refs])
 

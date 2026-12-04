@@ -12,6 +12,7 @@ from .wiki_bundles import club_question, knowledge_evidence, project_knowledge, 
 from pathlib import Path
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import Response, StreamingResponse
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from .football import FIELDS, answer, fixtures, graph, parse_csv, score
@@ -84,6 +85,11 @@ def create_app(workspace, fetch_resource=fd.fetch):
     manifest = json.loads((pack / "manifest.json").read_text())
     graph(base)
     app = FastAPI(docs_url=None, redoc_url=None)
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=[f"http://{host}:{port}" for host in ("localhost", "127.0.0.1") for port in (5173, 4173)],
+        allow_methods=["GET", "POST"], allow_headers=["Content-Type", "ngrok-skip-browser-warning"],
+    )
     prefix = "/api/projects/{project}"
     envfile = Path(
         os.environ.get("FOOTBALL_DATA_ENV_FILE", workspace.resolve().parent / ".env")
