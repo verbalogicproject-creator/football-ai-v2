@@ -35,3 +35,9 @@ def test_rivals_share_a_region_but_keep_their_own_voice():
     assert voice("Manchester City")["regional_examples"] == ["our kid", "nowt"]
     assert voice("Newcastle United")["region"] == "Geordie"
     assert voice("Real Betis")["regional_examples"] == []
+
+
+def test_personal_reaction_keeps_a_grounded_reason():
+    values = iter([{"reaction":"Sound, la.", "indices":[]}, {"ok":True}])
+    result = render("test", "Liverpool", {}, "Our form?", [], ANSWER, lambda *args: next(values))
+    assert result["facts"][-1] == ANSWER["facts"][0]

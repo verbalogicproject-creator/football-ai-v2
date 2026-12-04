@@ -81,6 +81,12 @@ three zero-based evidence indices to show verbatim after it. Use no invented sou
         if not reaction or len(reaction)>750 or len(indices)>3 or any(type(i) is not int or not 0<=i<len(facts) for i in indices):
             return offline
         selected = [facts[i] for i in dict.fromkeys(indices)]
+        if not any(f["refs"] for f in selected):
+            # Keep one retrievable reason next to the reaction when evidence exists.
+            cited = [f for f in facts if f["refs"]]
+            if cited:
+                basis = next((f for f in cited if any(r.startswith("fd-") for r in f["refs"])), cited[0])
+                selected.append(basis)
         check = call(key, """You validate football fan reactions. Return ok false if
 the reaction makes any independently checkable football assertion, adopts an
 unverified premise, contradicts the evidence or misrepresents the club or fixture.
