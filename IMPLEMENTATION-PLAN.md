@@ -23,3 +23,13 @@ Extend the existing Explore tab. Start from a club, filter labeled relationships
 ## Phase 4 — Prove portability and restore
 
 Independently vary the previous result, standings and opponent. Compare both clubs, inspect citations, and replay a saved conversation. A second person should be able to import La Liga, follow a rivalry in the graph and answer a new question without code edits. Reuse that workflow for Serie A and the Eredivisie. Test duplicate and interrupted imports, conflict review, correction, undo, export and clean-clone restore.
+
+## Release handoff
+
+| Work | Implemented | Remaining evidence or human check |
+| --- | --- | --- |
+| Canonical restore | Baseline 90113dd, input inventory, locked dependencies, Python pack, both React entry points. | The complete original backend source still has gaps listed in files/research/recovery.md. |
+| Fan behavior | Recovered club identities and regional language, season-derived club selection, two derby perspectives, project conversation replay, optional Luna medium. | Evaluate voice quality in conversation. Clubs without an authored regional mapping use neutral English. A historical standings-to-mood weighting remains unverified. |
+| League and Wikipedia | Season membership, pinned Wikipedia passages, resumable league imports, resolved bundle identities, per-claim review, reversals and project citations. Standalone wiki-source 0.1.0 has its own Git history and exports version 1 bundles. | Confirm a second person can do the import. Optional MCP discovery is documented. The standard MediaWiki reader is the validated acquisition path. No StatsBomb feed is integrated in this release. |
+| Explore | React Flow club relationships and question-to-source graphs, with keyboard-accessible evidence and follow buttons. | Check readability on the user's phone with a full-size project. |
+| Portability | Automated project isolation, independent result/table/opponent changes, Python/browser tests and standalone non-football export. | Run MANUAL-TESTING.md for the second-person customization and league expansion trials. |

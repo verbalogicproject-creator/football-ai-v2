@@ -1030,5 +1030,11 @@
     "source": "/storage/emulated/0/Download/ubuntu.zip!reasoning-graph/systems/eco-system/extra/node-ai-unified/tools/wikipedia_football_parser.py",
     "commit": null,
     "sha256": "1dd109f20f980ee91ce61ae1fbecfd6ac15f9056bdce7d5166e12b08a58240d4"
+  },
+  {
+    "path": "research/Football-AI-portfolio.md",
+    "source": "/root/kg-rag/NLKE-high-dimensional-KG-RAG-Framework/from-portfolio/Football-AI-portfolio.md",
+    "commit": null,
+    "sha256": "00580bdaaab5a3bbfe2a25bcd68029cbdd7811ed8c493255d63ba1f9fd579c5d"
   }
 ]
