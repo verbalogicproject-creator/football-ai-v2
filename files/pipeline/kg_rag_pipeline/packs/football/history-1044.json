@@ -1,0 +1,395 @@
+{
+  "schema_version": 2,
+  "job_id": "a1f6ddf067074794aea9e2bfd50aa94a",
+  "subject": {
+    "id": "Q19568",
+    "label": "AFC Bournemouth"
+  },
+  "destination": null,
+  "topics": [
+    "legends",
+    "wins",
+    "defeats",
+    "traditions",
+    "appearances"
+  ],
+  "entities": [
+    {
+      "id": "Q19568",
+      "label": "AFC Bournemouth"
+    },
+    {
+      "id": "wp:en:5096713",
+      "label": "Steve Fletcher"
+    },
+    {
+      "id": "wp:en:5107229",
+      "label": "James Hayter"
+    },
+    {
+      "id": "wp:en:5584993",
+      "label": "Ted MacDougall"
+    },
+    {
+      "id": "wp:en:52260178",
+      "label": "Lincoln City play-off final"
+    },
+    {
+      "id": "history:1971-11-20-bournemouth-margate",
+      "label": "Margate FA Cup tie"
+    },
+    {
+      "id": "wp:en:29279791",
+      "label": "Grimsby Town trophy final"
+    },
+    {
+      "id": "wp:en:71614663",
+      "label": "Liverpool at Anfield"
+    },
+    {
+      "id": "history:latchem",
+      "label": "No one’s heard of us"
+    },
+    {
+      "id": "history:fans-champion",
+      "label": "Fans’ Champion"
+    }
+  ],
+  "claims": [
+    {
+      "subject": "wp:en:5096713",
+      "predicate": "contribution",
+      "value": "Fletcher played 628 league games for us across two spells.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "Steve Fletcher",
+        "pageid": 5096713,
+        "language": "en",
+        "revision": 1382265153,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1382265153#Career",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:34.625160+00:00",
+        "section": "Career",
+        "passage": "He holds the Bournemouth club record for most league appearances, having played 628 league matches for the club across two spells.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1992–2013"
+    },
+    {
+      "subject": "wp:en:5096713",
+      "predicate": "memory",
+      "value": "That volley against Lincoln City is the one I picture. Steve Fletcher put us ahead in the play-off final.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "2003 Football League Third Division play-off final",
+        "pageid": 52260178,
+        "language": "en",
+        "revision": 1341463309,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1341463309",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:22:26.937160+00:00",
+        "section": "Lead",
+        "passage": "In the 29th minute, Bournemouth took the lead through Steve Fletcher with a volley past Alan Marriott, the Lincoln goalkeeper.",
+        "type": "wikipedia"
+      },
+      "valid_at": "2003-05-24"
+    },
+    {
+      "subject": "wp:en:5107229",
+      "predicate": "contribution",
+      "value": "Hayter came off the bench against Wrexham and had a hat-trick barely two minutes later.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "James Hayter (footballer)",
+        "pageid": 5107229,
+        "language": "en",
+        "revision": 1386703162,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386703162#AFC_Bournemouth",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:32.609160+00:00",
+        "section": "AFC Bournemouth",
+        "passage": "he came on as an 84th-minute substitute while Bournemouth were 3–0 up at home to Wrexham and scored the fastest Football League hat-trick ever in 2 minutes and 21.88seconds",
+        "type": "wikipedia"
+      },
+      "valid_at": "2004-02-24"
+    },
+    {
+      "subject": "wp:en:5107229",
+      "predicate": "memory",
+      "value": "His parents missed all three goals. They’d left early for the last ferry back to the Isle of Wight.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "James Hayter (footballer)",
+        "pageid": 5107229,
+        "language": "en",
+        "revision": 1386703162,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386703162#AFC_Bournemouth",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:23:32.609160+00:00",
+        "section": "AFC Bournemouth",
+        "passage": "His parents were at the match but missed his hat-trick as they had to leave early to get the last ferry back to the Isle of Wight.",
+        "type": "wikipedia"
+      },
+      "valid_at": "2004-02-24"
+    },
+    {
+      "subject": "wp:en:5584993",
+      "predicate": "contribution",
+      "value": "MacDougall put nine past Margate in one FA Cup tie.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "Ted MacDougall",
+        "pageid": 5584993,
+        "language": "en",
+        "revision": 1385857452,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1385857452",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:24:08.893160+00:00",
+        "section": "Lead",
+        "passage": "In an FA Cup tie for AFC Bournemouth, in November 1971, he scored nine goals in an 11–0 win against Margate.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1971-11-20"
+    },
+    {
+      "subject": "wp:en:5584993",
+      "predicate": "memory",
+      "value": "He already had five by half-time. Margate still had to face him for another half, and he scored four more.",
+      "object": null,
+      "topic": "legends",
+      "status": "accepted",
+      "source": {
+        "title": "Ted MacDougall",
+        "pageid": 5584993,
+        "language": "en",
+        "revision": 1385857452,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1385857452#AFC_Bournemouth",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:24:08.893160+00:00",
+        "section": "AFC Bournemouth",
+        "passage": "MacDougall scored five in the first half – at which point the Margate boss jokingly asked Bond to substitute their tormentor – and another four after the interval.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1971-11-20"
+    },
+    {
+      "subject": "wp:en:52260178",
+      "predicate": "match_result",
+      "value": "We beat Lincoln City 5–2 to go up to the Second Division.",
+      "object": null,
+      "topic": "wins",
+      "status": "accepted",
+      "source": {
+        "title": "2003 Football League Third Division play-off final",
+        "pageid": 52260178,
+        "language": "en",
+        "revision": 1341463309,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1341463309",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:22:26.937160+00:00",
+        "section": "Lead",
+        "passage": "to make the score 5–2 to Bournemouth, the final score.",
+        "type": "wikipedia"
+      },
+      "valid_at": "2003-05-24"
+    },
+    {
+      "subject": "wp:en:52260178",
+      "predicate": "match_date",
+      "value": "24 May 2003",
+      "object": null,
+      "topic": "wins",
+      "status": "accepted",
+      "source": {
+        "title": "2003 Football League Third Division play-off final",
+        "pageid": 52260178,
+        "language": "en",
+        "revision": 1341463309,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1341463309",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:22:26.937160+00:00",
+        "section": "Lead",
+        "passage": "The 2003 Football League Third Division play-off final was an association football match which was played on 24 May 2003 at the Millennium Stadium, Cardiff, Wales, between Bournemouth and Lincoln City to determine the fourth and final team to gain promotion from the Football League Third Division to the Second Division.",
+        "type": "wikipedia"
+      },
+      "valid_at": "2003-05-24"
+    },
+    {
+      "subject": "history:1971-11-20-bournemouth-margate",
+      "predicate": "match_result",
+      "value": "We beat Margate 11–0 in the first round of the FA Cup. Nine of those goals belonged to Ted MacDougall.",
+      "object": null,
+      "topic": "wins",
+      "status": "accepted",
+      "source": {
+        "title": "Ted MacDougall",
+        "pageid": 5584993,
+        "language": "en",
+        "revision": 1385857452,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1385857452#AFC_Bournemouth",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:24:08.893160+00:00",
+        "section": "AFC Bournemouth",
+        "passage": "On 20 November 1971, MacDougall netted an extremely rare \"triple hat-trick\" in Bournemouth's 11–0 victory over Margate in the first round of the FA Cup.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1971-11-20"
+    },
+    {
+      "subject": "wp:en:29279791",
+      "predicate": "match_result",
+      "value": "Grimsby Town beat us 2–1 at Wembley. Wayne Burnett’s golden goal ended the trophy final on the spot.",
+      "object": null,
+      "topic": "defeats",
+      "status": "accepted",
+      "source": {
+        "title": "1998 Football League Trophy final",
+        "pageid": 29279791,
+        "language": "en",
+        "revision": 1355794513,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1355794513",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:22:25.177161+00:00",
+        "section": "Lead",
+        "passage": "The match was played at Wembley on 19 April 1998, and was contested by Bournemouth and Grimsby Town. The match was won by Grimsby Town, with Wayne Burnett scoring the winning golden goal in the 2–1 victory during extra-time.",
+        "type": "wikipedia"
+      },
+      "valid_at": "1998-04-19"
+    },
+    {
+      "subject": "wp:en:71614663",
+      "predicate": "match_result",
+      "value": "Liverpool put nine past us without reply. It equalled the Premier League’s widest margin of victory at the time.",
+      "object": null,
+      "topic": "defeats",
+      "status": "accepted",
+      "source": {
+        "title": "Liverpool F.C. 9–0 AFC Bournemouth",
+        "pageid": 71614663,
+        "language": "en",
+        "revision": 1341474770,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1341474770",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:24:07.317160+00:00",
+        "section": "Lead",
+        "passage": "The 2022–23 Premier League match between Liverpool and Bournemouth at Anfield, Liverpool, took place on Saturday 27 August 2022. Liverpool won 9–0, which is the joint-largest win in the history of the competition.",
+        "type": "wikipedia"
+      },
+      "valid_at": "2022-08-27"
+    },
+    {
+      "subject": "history:latchem",
+      "predicate": "chant",
+      "value": "Tom Latchem remembers us teasing ourselves about how few people had heard of Bournemouth. It was our twist on Millwall’s chant.",
+      "object": null,
+      "topic": "traditions",
+      "status": "accepted",
+      "source": {
+        "publisher": "The Guardian · Tom Latchem",
+        "title": "Now you have heard of Bournemouth, and we diehard fans really do care",
+        "url": "https://www.theguardian.com/commentisfree/2015/apr/29/bournemouth-football-premier-league-fans-prize",
+        "checked": "2026-12-04T16:34:39.771375+00:00",
+        "type": "primary",
+        "published": "2015-04-29",
+        "passage": "AFC Bournemouth fans have sung on the terraces for as long as I can remember – sending up Millwall’s famous “No one likes us …” chant.",
+        "sha256": "88974ca0f1789d9baa05032b66309d21423e6bac2323dad878dfae78faa69760"
+      },
+      "valid_at": "recalled in 2015"
+    },
+    {
+      "subject": "history:latchem",
+      "predicate": "occasion",
+      "value": "On the terraces, as Bournemouth supporter Tom Latchem remembered them in 2015.",
+      "object": null,
+      "topic": "traditions",
+      "status": "accepted",
+      "source": {
+        "publisher": "The Guardian · Tom Latchem",
+        "title": "Now you have heard of Bournemouth, and we diehard fans really do care",
+        "url": "https://www.theguardian.com/commentisfree/2015/apr/29/bournemouth-football-premier-league-fans-prize",
+        "checked": "2026-12-04T16:34:39.771375+00:00",
+        "type": "primary",
+        "published": "2015-04-29",
+        "passage": "AFC Bournemouth fans have sung on the terraces for as long as I can remember – sending up Millwall’s famous “No one likes us …” chant.",
+        "sha256": "88974ca0f1789d9baa05032b66309d21423e6bac2323dad878dfae78faa69760"
+      },
+      "valid_at": "recalled in 2015"
+    },
+    {
+      "subject": "history:fans-champion",
+      "predicate": "tradition",
+      "value": "I like the Fans’ Champion moment at our ground.",
+      "object": null,
+      "topic": "traditions",
+      "status": "accepted",
+      "source": {
+        "publisher": "AFC Bournemouth",
+        "title": "EDI Impact Report · Supporter experience",
+        "url": "https://images.gc.afcbournemouthservices.co.uk/d0044980-7446-11f0-88b8-1bf1b299c21d.pdf#page=6",
+        "checked": "2026-12-04T16:34:39.795853+00:00",
+        "type": "primary",
+        "published": null,
+        "passage": "Our Fans’ Champion moment before kick-off has become a well-loved tradition at Vitality Stadium over the years.",
+        "sha256": "a5ddebf37a1d1cbe7571f7314ef0586f00481ad4c010d3670d096251fe4af55a"
+      },
+      "valid_at": "2024–25"
+    },
+    {
+      "subject": "history:fans-champion",
+      "predicate": "occasion",
+      "value": "Before kick-off at Vitality Stadium, when we celebrate a supporter at our ground.",
+      "object": null,
+      "topic": "traditions",
+      "status": "accepted",
+      "source": {
+        "publisher": "AFC Bournemouth",
+        "title": "EDI Impact Report · Supporter experience",
+        "url": "https://images.gc.afcbournemouthservices.co.uk/d0044980-7446-11f0-88b8-1bf1b299c21d.pdf#page=6",
+        "checked": "2026-12-04T16:34:39.795853+00:00",
+        "type": "primary",
+        "published": null,
+        "passage": "Our Fans’ Champion moment before kick-off has become a well-loved tradition at Vitality Stadium over the years.",
+        "sha256": "a5ddebf37a1d1cbe7571f7314ef0586f00481ad4c010d3670d096251fe4af55a"
+      },
+      "valid_at": "2024–25"
+    },
+    {
+      "subject": "wp:en:5096713",
+      "predicate": "played_in",
+      "value": "Fletcher scored the opening goal with a volley against Lincoln City.",
+      "object": "wp:en:52260178",
+      "topic": "appearances",
+      "status": "accepted",
+      "source": {
+        "title": "2003 Football League Third Division play-off final",
+        "pageid": 52260178,
+        "language": "en",
+        "revision": 1341463309,
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1341463309",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "checked": "2026-12-04T16:22:26.937160+00:00",
+        "section": "Lead",
+        "passage": "In the 29th minute, Bournemouth took the lead through Steve Fletcher with a volley past Alan Marriott, the Lincoln goalkeeper.",
+        "type": "wikipedia"
+      },
+      "valid_at": "2003-05-24"
+    }
+  ],
+  "gaps": [
+    {
+      "topic": "appearances",
+      "reason": "No explicit appearance for other player and match combinations in this selection."
+    }
+  ],
+  "extractor_version": "0.3.0"
+}

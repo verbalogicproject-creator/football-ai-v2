@@ -30,3 +30,17 @@ The Ask tab answers named-club questions about saved squads, people, stadiums, r
 Scope verification makes a football-data.org request when needed. League and season membership, an available squad, and the observation time come from that scoped response. [football-data.org API policies](https://docs.football-data.org/general/v4/policies.html)
 
 For plain-text rivals, first verify that the passage attributes a rivalry to the subject club. Resolve each opponent against the season roster using stable provider identity, verified aliases and article titles. Milan’s revision 1389112488 uses “Inter” for provider club 108. A shared alias stays in review. In a mixed list, publish each unambiguous target and name each outstanding target. Inspect the resulting graph endpoints and open the revision before reversing the disposable import.
+
+## Supporter history
+
+Schema 2 can carry primary sources and named historical fixtures or traditions. Bind the bundle destination to the verified provider club. Chat selects historical claims by numeric club ID across seasons. Keep the time of the story in `valid_at`. Include it on each historical claim. Project publications take precedence over the bundled edition for the same entity and predicate. Review and undo still operate on project job IDs.
+
+| Topic | Predicates and entities |
+| --- | --- |
+| legends | Use a named player as subject for `contribution` and `memory`. Each value is a conversational detail with its own exact source. |
+| wins, defeats | Use a stable fixture subject, a dated `match_result` with opponent, score and consequence, and a `match_date` claim when the date needs another passage. Both teams share the fixture ID. |
+| appearances | `played_in` links the player to the fixture. Cite explicit on-field action in the dated match report. A manager, spectator or preview mention cannot establish participation. |
+| traditions | A named subject carries `chant` or `tradition` plus `occasion`. Describe what supporters do. Attribute a witness’s memory and preserve its era. |
+| records | A `record_margin` claim needs an explicit ranking in the source and coverage of the requested period. The pilot's shortlist supports personal favourites. |
+
+Packaged editions are portable wiki-source exports in `packs/football/history-CLUB_ID.json`. Their immutable job ID and claim index identify the passage. Project refreshes use a new job ID. An old conversation keeps its stored wording, voice mode and source references.

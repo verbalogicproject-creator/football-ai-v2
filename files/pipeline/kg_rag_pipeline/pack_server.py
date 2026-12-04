@@ -5,7 +5,7 @@ import json
 import os
 import threading
 from . import football_data as fd
-from . import matchday
+from . import matchday, supporter_history
 from .fan_graph import enrich_graph
 from .league_import import register_league_import
 from .fan import register_fans, legacy_source
@@ -310,11 +310,12 @@ def create_app(workspace, fetch_resource=fd.fetch):
     def source(project: str, ref: str):
         with journal(workspace, project) as db:
             rows, drafts = replay(base, history(db))
-            if ref.startswith(("wiki-", "fd-squad-")):
-                evidence = knowledge_evidence(db, ref)
+            if ref.startswith(("wiki-", "fd-squad-", "history-")):
+                evidence = supporter_history.evidence(db, ref) if ref.startswith("history-") else knowledge_evidence(db, ref)
                 table = "football-data.org / seasonal squad" if ref.startswith("fd-squad-") else "Wikipedia"
                 if not evidence:
                     raise HTTPException(404, "Unknown source reference")
+                table = evidence["source"].get("publisher", table)
                 return dict(ref=ref, table=table, provider=True, original=evidence, effective=evidence,
                             citation=evidence["source"], corrections=[])
             if ref in matchday.SQUAD_ROWS:

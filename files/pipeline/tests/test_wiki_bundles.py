@@ -315,3 +315,22 @@ def test_rival_object_reuses_unique_provider_identity_in_same_season(lab):
     graph = get(client, "/api/projects/sample")["graph"]
     assert any(e["source"] == "provider-club:81" and e["target"] == "provider-club:99"
                and e["relation"] == "rival of" for e in graph["edges"])
+
+
+def test_primary_source_requires_exact_excerpt_fingerprint(lab):
+    from hashlib import sha256
+    client, _, _, _ = lab
+    specimen = json.loads(SPECIMEN.read_text())
+    resolve(client)
+    specimen["schema_version"] = 2
+    source = dict(type="primary", title="Archive", publisher="Example club",
+                  url="https://example.org/archive", passage="Season review",
+                  published=None, checked="2025-05-10T12:00:00Z", sha256="0" * 64)
+    specimen["claims"][0]["source"] = source
+    posted(client, ROOT, specimen, 400)
+    source["sha256"] = sha256(source["passage"].encode()).hexdigest()
+    posted(client, ROOT, specimen)
+    ref = get(client, ROOT + "/" + specimen["job_id"])["claims"][0]["ref"]
+    sheet = get(client, "/api/projects/sample/source/" + ref)
+    assert sheet["table"] == source["publisher"]
+    assert sheet["citation"] == dict(source, official_refs=[])

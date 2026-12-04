@@ -105,3 +105,13 @@ def test_derby_midnight_status_and_immutable_source(tmp_path, monkeypatch):
                     )
                     assert side["featured"]["opponent"] in reply["response"]
                     assert "3–1" in reply["response"]
+
+
+def test_old_bundled_turn_opens_saved_passage_after_an_edition_change(tmp_path, monkeypatch):
+    import sqlite3
+    from kg_rag_pipeline import supporter_history as history
+    with sqlite3.connect(tmp_path / "journal.sqlite") as db:
+        claim = history.EDITION[1044][0]
+        history.preserve_sources(db, [claim["ref"]])
+        monkeypatch.setattr(history, "EVIDENCE", {})
+        assert history.evidence(db, claim["ref"]) == claim

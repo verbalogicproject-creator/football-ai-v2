@@ -67,6 +67,8 @@ interface Evidence {
     attribution: string;
     checked?: string;
     revision?: number;
+    publisher?: string;
+    published?: string;
     official_refs?: string[];
   };
 
@@ -462,7 +464,7 @@ function Archive({ project }: { project: string }) {
               {source.citation ? (
                 <>
                   <h3><a href={source.citation.url} target="_blank" rel="noreferrer">{source.citation.title}</a></h3>
-                  <p>{source.citation.section} · {source.citation.attribution}{source.citation.revision && ` · Revision ${source.citation.revision}`}</p>
+                  <p>{source.citation.publisher || source.citation.section} · {source.citation.published || source.citation.attribution}{source.citation.revision && ` · Revision ${source.citation.revision}`}</p>
                   {source.citation.checked && <p>Checked <time dateTime={source.citation.checked}>{source.citation.checked}</time></p>}
                   <blockquote>{source.citation.passage}</blockquote>
                   {source.citation.official_refs?.map((url, index) => (

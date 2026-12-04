@@ -1,8 +1,9 @@
 """Project-scoped intake for evidence bundles produced outside Football-AI."""
 
+import hashlib
 import json
 import re
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from urllib.parse import urlsplit
 
 from .football_data import utc
@@ -65,14 +66,14 @@ def records(record, name, limit):
     return value
 
 
-def identity(record):
+def identity(record, entity_pattern=ENTITY):
     return {
-        "id": field(record, "id", ENTITY, 80),
+        "id": field(record, "id", entity_pattern, 80),
         "label": field(record, "label", limit=300),
     }
 
 
-def validate_source(source):
+def validate_source(source, version=1):
     checked = field(source, "checked", limit=48)
     try:
         timestamp = datetime.fromisoformat(checked.replace("Z", "+00:00"))
@@ -80,6 +81,21 @@ def validate_source(source):
             raise ValueError
     except ValueError:
         raise ValueError("Bundle source checked time must be ISO-8601 UTC.") from None
+    kind = field(source, "type", r"primary|wikipedia", 16) if version == 2 else "wikipedia"
+    if kind == "primary":
+        passage = field(source, "passage", limit=1500)
+        digest = hashlib.sha256(passage.encode("utf-8")).hexdigest()
+        if digest != field(source, "sha256", r"[0-9a-f]{64}", 64):
+            raise ValueError("Primary excerpt fingerprint mismatch.")
+        url = field(source, "url", limit=1800)
+        parsed = urlsplit(url)
+        if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
+            raise ValueError("Expected an HTTPS publisher URL.")
+        published = source.get("published")
+        if published is not None:
+            date.fromisoformat(field(source, "published", limit=10))
+        return dict(type=kind, title=field(source, "title", limit=300), publisher=field(source, "publisher"),
+                    url=url, checked=checked, published=published, passage=passage, sha256=digest)
     revision = number(source, "revision")
     pageid = number(source, "pageid")
     language = field(source, "language", LANGUAGE, 20)
@@ -99,6 +115,7 @@ def validate_source(source):
         ) from None
     return {
         "title": field(source, "title", limit=300),
+        **({"type": "wikipedia"} if version == 2 else {}),
         "pageid": pageid,
         "language": language,
         "revision": revision,
@@ -115,9 +132,11 @@ def validate_bundle(raw):
     if (
         not isinstance(raw, dict)
         or type(raw.get("schema_version")) is not int
-        or raw["schema_version"] != VERSION
+        or raw["schema_version"] not in (1, 2)
     ):
-        raise ValueError("Unsupported Wikipedia bundle schema_version. Expected 1.")
+        raise ValueError("Unsupported Wikipedia bundle schema_version. Expected 1 or 2.")
+    version = raw["schema_version"]
+    entity_pattern = ENTITY if version == 1 else rf"(?:{ENTITY}|history:[a-z0-9-]{{1,64}})"
     subject = identity(raw.get("subject"))
     destination = raw.get("destination")
     scope = {
@@ -135,7 +154,7 @@ def validate_bundle(raw):
         for topic in topics
     ):
         raise ValueError("Bundle topics must be nonempty strings.")
-    entities = [identity(entity) for entity in records(raw, "entities", 1500)]
+    entities = [identity(entity, entity_pattern) for entity in records(raw, "entities", 1500)]
     entities_by_id = {entity["id"]: entity["label"] for entity in entities}
     if (
         len(entities_by_id) != len(entities)
@@ -145,7 +164,7 @@ def validate_bundle(raw):
     entities_by_id[subject["id"]] = subject["label"]
     claims = []
     for entry in records(raw, "claims", 1000):
-        entry_subject = field(entry, "subject", ENTITY, 80)
+        entry_subject = field(entry, "subject", entity_pattern, 80)
         entry_object = entry.get("object")
         if entry_subject not in entities_by_id or (
             entry_object is not None
@@ -167,12 +186,12 @@ def validate_bundle(raw):
                 "object": entry_object,
                 "topic": field(entry, "topic", limit=120),
                 "status": field(entry, "status", r"accepted|review", 8),
-                "source": validate_source(entry.get("source")),
+                "source": validate_source(entry.get("source"), version),
                 "valid_at": valid_at,
             }
         )
     result = {
-        "schema_version": VERSION,
+        "schema_version": version,
         "job_id": field(raw, "job_id", JOB, 32),
         "subject": subject,
         "destination": scope,
@@ -816,6 +835,19 @@ def register_wiki_bundles(app, workspace, envfile, fetch_resource):
             ]
             record = found[0] if len(found) == 1 else None
             squad = saved_squad(db, membership_key(record)) if record else None
+        # The release roster is also a verified, season-specific offline observation.
+        if not record and not body.refresh:
+            from .matchday import PROGRAMME
+            group = PROGRAMME.get(code)
+            if group and group["year"] == season:
+                standing = group["feeds"]["standings"]["data"]
+                snapshot = dict(competition=standing["competition"], season=standing["season"],
+                                teams=[c["provider_fields"] for c in group["clubs"]])
+                roster = roster_from(snapshot, code, season, f"competitions/{code}/teams?season={season}")
+                candidates = [roster_membership(roster, c) for c in roster["clubs"]]
+                found = [candidate for candidate in candidates if matches(candidate)]
+                if len(found) == 1:
+                    record = found[0]
         provider = None
         if not record or body.refresh or (body.include_squad and squad is None):
             path = f"competitions/{code}/teams?season={season}"

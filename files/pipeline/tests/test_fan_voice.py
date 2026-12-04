@@ -48,5 +48,14 @@ def test_bournemouth_player_opinion_stays_in_the_thread():
     first = ask("Who's the best player ever?", [])
     again = ask("Im asking for your opinion", [("Who's the best player ever?",first["response"])])
     assert first == again
-    assert SQUAD_ROWS[first["facts"][0]["refs"][0]]["team"] == "AFC Bournemouth"
+    assert first["facts"][0]["refs"] == []
+    current = ask("Who is our best current player?", [])
+    assert SQUAD_ROWS[current["facts"][0]["refs"][0]]["team"] == "AFC Bournemouth"
     assert ask("Best player in the world?", []) is None
+
+
+def test_implicit_current_pick_uses_season_squad():
+    from kg_rag_pipeline.matchday import player_opinion
+    answer = player_opinion("Who's our best right now?", [], "PL-2026-1044", "Bournemouth", [])
+    assert answer["discussion"]["player"]["label"] == "Fraser Forster"
+    assert answer["facts"][0]["refs"] == ["supporter-PL-2026-1044-8079"]

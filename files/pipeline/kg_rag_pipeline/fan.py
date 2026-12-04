@@ -164,6 +164,8 @@ def respond(name, question, feeds, rows, links, conflicts, previous=None):
 
 
 def register_fans(app, workspace, materialize, imported, envfile, fetch_resource=fd.fetch):
+    from . import supporter_history
+
     prefix = "/api/projects/{project}/fans"
 
     snapshots = matchday.Snapshots(workspace, envfile, fetch_resource)
@@ -265,7 +267,8 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
         with journal(workspace, project, True) as db:
             rows, _, feeds, links, conflicts = materialize(db)
             name = clubs(feeds).get((body.club_id or "").replace("-", "_"))
-            entry = next((e for e in imported(db) if member_id(e) == body.club_id), None)
+            entries = imported(db)
+            entry = next((e for e in entries if member_id(e) == body.club_id), None)
             if member:
                 name = body.club_id
             elif entry:
@@ -279,7 +282,7 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
                 thread, last = uuid4().hex, None
             previous = last[1] if last else None
             if member:
-                context = matchday.match_context(db, member, imported(db), body.timezone, question=body.message, previous=previous)
+                context = matchday.match_context(db, member, entries, body.timezone, question=body.message, previous=previous)
                 a = matchday.response(context, body.message, previous)
                 if entry and re.search(r"legend|player|squad|hero|history|landmark", body.message, re.I):
                     a = imported_reply(entry, body.message)
@@ -288,15 +291,23 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
             db.execute("create table if not exists fan_turns(id integer primary key,thread text,question text,response text)")
             history = list(reversed(db.execute("select question,response from fan_turns where thread=? order by id desc limit 6", (thread,)).fetchall()))
             revision = db.execute("select max(id) from fan_turns where thread=?", (thread,)).fetchone()[0]
+            previous_discussion = {}
+            if revision and any(c[1] == "receipt" for c in db.execute("pragma table_info(fan_turns)")):
+                saved = db.execute("select receipt from fan_turns where id=?", (revision,)).fetchone()[0]
+                previous_discussion = json.loads(saved).get("discussion", {}) if saved else {}
         # Never hold a project journal lock while waiting on an external service.
         display = entry["club"]["name"] if entry else name
-        if member:
-            display = canonical(member[2]["short"])
-            pick = matchday.player_opinion(body.message, history, body.club_id, member[2]["short"], LIBRARY["legends"])
+        if member or entry:
+            club = member[2] if member else entry["club"]
+            display = canonical(club.get("short") or club["name"])
+            pick = supporter_history.reply(body.message, club, entries, previous_discussion)
+            if member and pick is None:
+                pick = matchday.player_opinion(body.message, history, body.club_id, member[2]["short"], LIBRARY["legends"],
+                                              entry["claims"] if entry else ())
             if pick:
                 a = pick
         a = fan_voice.render(fan_voice.credential(envfile), display, LIBRARY["profiles"].get(display, {}),
-                             body.message, history, a, context=context)
+                             body.message, history, a, context=None if "discussion" in a else context)
         with journal(workspace, project, True) as db:
             latest = db.execute("select max(id) from fan_turns where thread=?", (thread,)).fetchone()[0]
             if latest != revision:
@@ -305,8 +316,10 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
             if not any(col[1] == "receipt" for col in db.execute("pragma table_info(fan_turns)")):
                 db.execute("alter table fan_turns add column receipt text")
             refs = list(dict.fromkeys(k for fact in a["facts"] for k in fact["refs"]))
+            supporter_history.preserve_sources(db, refs)
             sources = [dict(ref=k, url=f"/api/projects/{project}/source/{k}") for k in refs]
-            receipt = json.dumps(dict(mode=a["mode"], facts=a["facts"], sources=sources, opponent=a["opponent"]))
+            receipt = json.dumps(dict(mode=a["mode"], facts=a["facts"], sources=sources, opponent=a["opponent"],
+                                      discussion=a.get("discussion", {})))
             db.execute("insert into fan_turns(thread,question,response,receipt) values(?,?,?,?)",
                        (thread,body.message,a["response"],receipt))
         return dict(**a, conversation_id=thread, sources=sources, context=context)

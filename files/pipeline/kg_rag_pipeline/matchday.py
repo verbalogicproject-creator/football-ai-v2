@@ -20,7 +20,7 @@ with gzip.open(
     SQUAD_ROWS = json.load(file)
 
 
-def player_opinion(question, history, club_id, club, legends):
+def player_opinion(question, history, club_id, club, legends, season_claims=()):
     ranking = r"\b(best|greatest|favo[u]?rite|top|goat)\b"
     player = r"\b(player|players|footballer|footballers|goat)\b"
     topic = question.lower()
@@ -28,7 +28,10 @@ def player_opinion(question, history, club_id, club, legends):
         r"your (opinion|pick)|personally|who would you (pick|choose)", topic
     ):
         topic = history[-1][0].lower() + " " + topic
-    if not (re.search(ranking, topic) and re.search(player, topic)):
+    current = re.search(r"current|right now|this season|today|at the moment", topic)
+    ranked = re.search(ranking, topic) and (re.search(player, topic) or (current and "who" in topic))
+    roster = re.search(r"our (?:current |season )?(?:players|squad)|who plays for us|who is in (?:the|our) squad", topic)
+    if not ranked and not roster:
         return None
     if re.search(
         r"world|overall|all of football|premier league|serie a|across the league", topic
@@ -41,17 +44,29 @@ def player_opinion(question, history, club_id, club, legends):
             ):
                 return None
     options = [(x["name"], f"legends-{x['id']}") for x in legends if x["club"] == club]
-    if not options or re.search(r"current|right now|this season", topic):
-        options = [
+    current = current or roster
+    seasonal = [(c["value"], c["ref"]) for c in season_claims if c["predicate"] == "squad_member"]
+    if not options and not current and re.search(r"\bever\b|all.time|\bgoat\b", topic):
+        gap = fact(f"I need a documented contribution to pick an all-time {club} player.")
+        return dict(response=gap["text"], facts=[gap], mood="neutral", opponent=None)
+    if not options or current:
+        options = seasonal or [
             (row["player"]["name"], ref)
             for ref, row in SQUAD_ROWS.items()
             if ref.startswith("supporter-" + club_id + "-")
         ]
     if not options:
         return None
+    if roster and not ranked:
+        facts = [fact(name + ("." if i == len(options) - 1 else ","), ref)
+                 for i, (name, ref) in enumerate(options)]
+        return dict(response=" ".join(f["text"] for f in facts), facts=facts, mood="neutral", opponent=None)
     name, ref = options[0]
     choice = fact(f"My {club} pick is {name}.", ref)
-    return dict(response=choice["text"], facts=[choice], mood="neutral", opponent=None)
+    result = dict(response=choice["text"], facts=[choice], mood="neutral", opponent=None)
+    if current:
+        result["discussion"] = dict(topic="player", player=dict(label=name, id=ref))
+    return result
 
 
 SOURCES = {

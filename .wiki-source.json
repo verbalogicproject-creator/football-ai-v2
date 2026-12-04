@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "skill_release": "0.2.0",
+  "skill_release": "0.3.0",
   "project": "default",
-  "api": "http://127.0.0.1:8026",
-  "skill_revision": "c2526c1d7c8a6692d4c65bc3acae49262d19b26c"
+  "api": "http://127.0.0.1:8027",
+  "skill_revision": "79802227c43341dfe6bb2babb8cb2eaf6455e3da"
 }

@@ -6,7 +6,11 @@ type Citation = {
   passage: string;
   section: string;
   title: string;
-  revision: number;
+  revision?: number;
+  publisher?: string;
+  sha256?: string;
+  published?: string;
+  checked?: string;
   url: string;
   attribution?: string;
 };
@@ -76,13 +80,16 @@ export function SourceSheet({
               <>
                 <h3>{c.title}</h3>
                 <p>
-                  {c.section} · Revision {c.revision}
+                  {c.publisher || c.section}{c.revision && ` · Revision ${c.revision}`}
+                  {c.published && ` · Published ${c.published}`}
                 </p>
                 <blockquote>{c.passage}</blockquote>
                 <a href={c.url} target="_blank" rel="noreferrer">
-                  Open pinned passage <ArrowUpRight size={15} />
+                  {c.publisher ? "Open publisher’s page" : c.revision ? "Open pinned passage" : "Open source"} <ArrowUpRight size={15} />
                 </a>
                 <p className="small">{c.attribution}</p>
+                {c.checked && <p>Retrieved {c.checked}</p>}
+                {c.sha256 && <details><summary>Excerpt fingerprint (SHA-256)</summary><code style={{overflowWrap:"anywhere"}}>{c.sha256}</code></details>}
               </>
             ) : (
               <>
