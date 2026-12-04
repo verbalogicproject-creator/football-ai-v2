@@ -22,3 +22,11 @@ $wiki-source Barcelona current players, rivals, stadium, city monuments, greates
 The seven-topic request can produce gaps. A scoring record can substantiate an achievement. An all-time fan ranking needs its own evidence. Compare provider and Wikipedia squad coverage using the season and observation date shown on each source.
 
 The skill and its release instructions live in the independent wiki-source repository. The consuming application's contract and endpoints are described in [Wikipedia research for a football club](files/research/wiki-source-football.md). The [recovery inventory](files/research/recovery.md) identifies original backend contracts that still lack recovered implementations. For manual feedback record the project, question, expected result, actual result and source ID so another person can replay it.
+
+## Verification on December 4, 2026
+
+The clean-clone run installed the locked Python and Node dependencies, built both React entry points, and reproduced the packaged pack UI byte-for-byte. All six Chromium acceptance tests passed, including the mobile briefing and club-scoped fan replay. The backend suite passed 125 tests. The two optional checks were exercised separately. The live Eredivisie check resolved Ajax and opened pinned Wikipedia evidence. The corpus guard group passed 14 tests using the separately available guard checkout.
+
+The Barcelona trial used provider club 81 in La Liga's 2026 season. The provider listed 32 players. The seven-topic bundle held 34 claims, including 25 matched player names. It published 31 claims and held two player identities and one hero claim for review. Ask, Explore and a live Luna fan turn used the same Camp Nou passage from revision 1388972622. Conversation replay preserved that reference. Reversing the disposable import removed the stadium answer and retained the cited passage for audit. The local manual project named `barcelona-check` holds a published copy.
+
+The standalone workflow also exported three claims about the Sagrada Família without Football-AI. On the saved Premier League table, 15 of 20 clubs match a recovered authored identity. Coventry City, Hull City, Ipswich Town, Leeds United and Sunderland use the fallback fan voice in that snapshot.
