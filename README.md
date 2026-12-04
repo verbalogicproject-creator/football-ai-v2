@@ -18,3 +18,9 @@ cp -R files/workspace .runtime/match-workspace
 ```
 
 Open http://127.0.0.1:8000. Ask who Arsenal play next and inspect the source. Copy the workspace once per restore. For a new empty project install the football pack with the kg-rag pack install command. Set FOOTBALL_DATA_API in the server environment for manual syncs. The original React development server uses VITE_API_URL for its original API contracts.
+
+## Verify the recovery
+
+The baseline commit is 90113dd. Its original file checksums and provenance are in files/inventory.json. The inventory describes recovered input bytes; later adaptations are tracked in Git. The 64 recovered API descriptions and remaining gaps are in files/research/recovery.md. See IMPLEMENTATION-PLAN.md for milestones.
+
+Run the backend suite with `.venv/bin/python -m pytest files/pipeline/tests`. The shipped React Flow graph is available in the pack's Explore tab. Broader persona, league import and graph work is tracked separately on the local feature/league-fans-graph branch.

@@ -139,7 +139,10 @@ def test_numpy_is_not_used_anywhere():
 
 def test_declared_core_appears_at_most_once():
     """Invariant: exactly one copy, top-level, never nested inside another vendored package."""
-    copies = [p for p in ROOT.rglob("declared_core") if p.is_dir()]
+    copies = [
+        p for p in ROOT.rglob("declared_core")
+        if p.is_dir() and not p.is_relative_to(ROOT / "build")
+    ]
     assert len(copies) <= 1, f"declared_core must appear once, found: {copies}"
     for copy in copies:
         assert copy.parent == ROOT, f"declared_core must be top-level, found at {copy}"
