@@ -1,12 +1,8 @@
 import { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
-import {
-  ReactFlow,
-  Background,
-  Controls,
-  MarkerType,
-  Position,
-} from "@xyflow/react";
+import KnowledgeGraph, {type Trace} from "./KnowledgeGraph";
+import FanChat from "./FanChat";
+import LeagueImport from "./LeagueImport";
 import "@xyflow/react/dist/style.css";
 import "./pack.css";
 import {
@@ -92,7 +88,7 @@ function Archive({ project }: { project: string }) {
   const [stream, setStream] = useState(true);
   const [source, setSource] = useState<Evidence>();
   const [highlight, setHighlight] = useState("");
-  const [focus, setFocus] = useState("club:Arsenal");
+  const [trace, setTrace] = useState<Trace>();
   const [csv, setCsv] = useState("");
   const [preview, setPreview] = useState<string[]>();
   const [notice, setNotice] = useState("");
@@ -226,8 +222,11 @@ function Archive({ project }: { project: string }) {
         visibleFacts.set(f.label + f.refs.join("-"), f);
     }
   }
-  const links = state?.graph.edges.filter((e) => e.source === focus) ?? [];
-  const ids = [focus, ...new Set(links.map((e) => e.target))];
+  function explore(t: Trace) {
+    setTrace(t);
+    setTab("Explore");
+    setSource(undefined);
+  }
   return (
     <main>
       <header>
@@ -238,12 +237,13 @@ function Archive({ project }: { project: string }) {
         </p>
       </header>
       <nav>
-        {["Ask", "Explore", "Import", "Corrections"].map((t) => (
+        {["Ask", "Fans", "Explore", "Leagues", "Import", "Corrections"].map((t) => (
           <button
             key={t}
             aria-pressed={tab === t}
             onClick={() => {
               setTab(t);
+              if (t === "Explore") {setTrace(undefined); void run(load);}
               setSource(undefined);
               setError("");
               setNotice("");
@@ -257,6 +257,8 @@ function Archive({ project }: { project: string }) {
       {notice && <p role="status">{notice}</p>}
       {state && (
         <fieldset disabled={busy}>
+          {tab === "Fans" && <FanChat project={project} inspect={ref=>void run(()=>inspect(ref))} explore={explore}/>}
+          {tab === "Leagues" && <LeagueImport project={project}/>}
           {tab === "Ask" && (
             <section>
               <h2>Ask about a match</h2>
@@ -384,6 +386,9 @@ function Archive({ project }: { project: string }) {
                   ) : (
                     <h3>{response.text}</h3>
                   )}
+                  {response.refs.length > 0 && response.status !== "clarification_needed" &&
+                    <button onClick={()=>explore({question:submitted, claims:response.briefing?.facts.map(f=>({text:f.label+" · "+f.value,refs:f.refs})) ??
+                      [{text:response.text,refs:response.refs}]})}>Explore answer evidence</button>}
                   {response.choices?.map((choice) => (
                     <button
                       key={choice.label}
@@ -438,62 +443,7 @@ function Archive({ project }: { project: string }) {
               )}
             </section>
           )}
-          {tab === "Explore" && (
-            <section>
-              <h2>Explore relationships</h2>
-              <label>
-                Start from
-                <select
-                  value={focus}
-                  onChange={(e) => setFocus(e.target.value)}
-                >
-                  {Object.entries(state.graph.nodes).map(([id, label]) => (
-                    <option key={id} value={id}>
-                      {label}
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <div className="graph">
-                <ReactFlow
-                  key={focus}
-                  fitView
-                  nodesDraggable={false}
-                  nodesConnectable={false}
-                  nodes={ids.map((id, i) => ({
-                    id,
-                    position: { x: i ? 330 : 0, y: i ? (i - 1) * 100 : 0 },
-                    sourcePosition: Position.Right,
-                    targetPosition: Position.Left,
-                    data: { label: state.graph.nodes[id] },
-                  }))}
-                  edges={links.map((e) => ({
-                    id: e.source + e.target,
-                    source: e.source,
-                    target: e.target,
-                    label: e.relation,
-                    markerEnd: { type: MarkerType.ArrowClosed },
-                  }))}
-                  onNodeClick={(_, n) => setFocus(n.id)}
-                  onEdgeClick={(_, edge) => {
-                    const e = links.find((l) => l.target === edge.target)!;
-                    void run(() => inspect(e.ref, e.field));
-                  }}
-                >
-                  <Background />
-                  <Controls />
-                </ReactFlow>
-              </div>
-              {links.map((e) => (
-                <button
-                  key={e.target}
-                  onClick={() => run(() => inspect(e.ref, e.field))}
-                >
-                  {e.relation} · {state.graph.nodes[e.target]}
-                </button>
-              ))}
-            </section>
-          )}
+          {tab === "Explore" && <KnowledgeGraph knowledge={state.graph} trace={trace} inspect={(ref,field)=>void run(()=>inspect(ref,field))}/>}
           {source && (
             <article>
               <h2>
@@ -501,7 +451,7 @@ function Archive({ project }: { project: string }) {
               </h2>
               {source.provider ? (
                 <>
-                  <p>Saved {source.fetched}</p>
+                  {source.fetched && <p>Saved {source.fetched}</p>}
                   {source.matchId && (
                     <button
                       onClick={() =>

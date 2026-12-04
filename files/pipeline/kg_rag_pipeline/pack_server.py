@@ -5,6 +5,9 @@ import json
 import os
 import threading
 from . import football_data as fd
+from .fan_graph import enrich_graph
+from .league_import import register_league_import, read_league_knowledge, league_evidence
+from .fan import register_fans, legacy_source
 from pathlib import Path
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import Response, StreamingResponse
@@ -217,7 +220,7 @@ def create_app(workspace, fetch_resource=fd.fetch):
                 },
                 conflicts=conflicts,
                 coverage=dict(count=len(rows), first=min(dates), last=max(dates)),
-                graph=graph(rows),
+                graph=enrich_graph(graph(rows), read_league_knowledge(db)),
                 drafts=list(drafts.values()),
             )
 
@@ -293,6 +296,15 @@ def create_app(workspace, fetch_resource=fd.fetch):
     def source(project: str, ref: str):
         with journal(workspace, project) as db:
             rows, drafts = replay(base, history(db))
+            if ref.startswith("wiki-"):
+                evidence = league_evidence(db, ref)
+                if not evidence:
+                    raise HTTPException(404, "Unknown Wikipedia reference")
+                return dict(ref=ref, table="Wikipedia", provider=True, original=evidence, effective=evidence, corrections=[])
+            legacy = legacy_source(ref)
+            if legacy:
+                table, record = legacy
+                return dict(ref=ref, table=table, original=record, effective=record, provider=True, corrections=[])
             if ref.startswith("fd-"):
                 fd.initialize(db)
                 source = fd.evidence(db, ref)
@@ -406,6 +418,8 @@ def create_app(workspace, fetch_resource=fd.fetch):
                 )
             return append(db, action, dict(draft=number))
 
+    register_league_import(app, workspace, envfile, fetch_resource)
+    register_fans(app, workspace, materialize, read_league_knowledge)
     ui = Path(__file__).parent / "pack_ui"
     if ui.is_dir():
         app.mount("/", StaticFiles(directory=ui, html=True), name="pack")

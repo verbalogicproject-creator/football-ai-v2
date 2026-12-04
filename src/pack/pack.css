@@ -213,3 +213,13 @@ footer label {
   padding: 12px 0;
   border-bottom: 1px solid #b6c5b8;
 }
+
+.graph .kg-focus {
+  background: #153f33;
+  color: white;
+  border: 1px solid #153f33;
+  font-weight: 650;
+}
+.graph .kg-neighbour { border-color: #7d998a; }
+.kg-link { display: flex; align-items: center; justify-content: space-between; gap: .25rem; }
+.kg-link button { overflow-wrap: anywhere; }
