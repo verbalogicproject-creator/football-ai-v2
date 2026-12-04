@@ -418,3 +418,50 @@ def test_live_eredivisie_roster_and_pinned_ajax():
         item["source"]["revision"] == result["article"]["revision"]
         for item in result["claims"]
     )
+
+
+def test_unlinked_rivals_in_saved_passages_use_unique_season_identities():
+    from kg_rag_pipeline.league_import import resolve_rival_passage, rivalry_names
+
+    milan = {"id": 98, "name": "AC Milan", "aliases": ["AC Milan", "Milan"]}
+    inter = {"id": 108, "name": "FC Internazionale Milano", "aliases": ["Inter"]}
+    names = rivalry_names([milan, inter], {})
+    def resolve_sentence(text):
+        source = dict(passage=text, section="Club rivalries", revision=123)
+        issue = dict(proposal=dict(predicate="rivalry_passage", ref="saved", source=source))
+        return resolve_rival_passage(issue, milan, names)[0]
+
+    for text in (
+        "The club has a long-standing rivalry with Inter, with whom they contest the derby.",
+        "Following the aftermath of the Calciopoli, local rivals Internazionale dominated Serie A.",
+        "Milan’s main rivalry is with its neighbour club, Inter Milan.",
+        "Having a strong local rivalry, Milan and Inter contest the Derby della Madonnina.",
+    ):
+        [relationship] = resolve_sentence(text)
+        assert relationship["related"]["provider_id"] == 108
+        assert relationship["ref"] == "saved"
+        assert relationship["source"]["passage"] == text
+    assert not resolve_sentence("Another club has a long-standing rivalry with Inter.")
+    assert not resolve_sentence("The club has no rivalry with Inter.")
+    names["inter"][999] = dict(inter, id=999)
+    assert not resolve_sentence("The club has a rivalry with Inter.")
+
+
+def test_saved_rival_list_keeps_known_edge_after_reviewing_unmatched_names(tmp_path):
+    provider, wiki = Provider(), FakeWikipedia()
+    wiki.html[101] += "<h2>Rivalries</h2><p>Other rivalries: Birch, Unlisted Athletic, Unknown United.</p>"
+    client = server(tmp_path, provider, wiki)
+    root = "/api/projects/clubhouse/league-imports"
+    batch = post(client, root, competition="DED", season=2024)
+    step = root + f"/{batch['id']}"
+    state = post(client, step + "/advance")
+    alton = next(c for c in state["clubs"] if c["club"]["id"] == 12)
+    remaining = next(i for i in alton["issues"] if "Still to identify" in i["reason"])
+    assert "Unlisted Athletic" in remaining["reason"]
+    ref = remaining["proposal"]["ref"]
+    assert any(c["ref"] == ref and c["related"]["provider_id"] == 15 for c in alton["claims"])
+    post(client, step + f"/reviews/12/{remaining['id']}", selection="dismiss")
+    again = client.get(step).json()
+    alton = next(c for c in again["clubs"] if c["club"]["id"] == 12)
+    assert remaining["id"] not in {i["id"] for i in alton["issues"]}
+    assert ref in {c["ref"] for c in alton["claims"]}

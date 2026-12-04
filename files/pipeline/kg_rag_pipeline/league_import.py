@@ -10,6 +10,9 @@ from urllib.parse import quote
 from . import football_data
 from .league_wikipedia import (
     Wikipedia,
+    SUBJECTIVE,
+    claim,
+    club_key,
     WikipediaError,
     exception,
     key,
@@ -255,6 +258,87 @@ def reconcile_claims(newer, older, decisions):
     return accepted, issues
 
 
+def rivalry_names(roster, articles):
+    names = {}
+    for club in roster:
+        aliases = set(club["aliases"])
+        if articles.get(club["id"]):
+            aliases.add(articles[club["id"]]["title"])
+        # English article title and Italian short form for the same provider club.
+        if club["name"] == "FC Internazionale Milano":
+            aliases.update(("Inter Milan", "Internazionale"))
+        for alias in aliases:
+            for normalized in (key(alias), club_key(alias)):
+                if normalized:
+                    names.setdefault(normalized, {})[club["id"]] = club
+    return names
+
+
+def resolve_rival_passage(issue, club, names):
+    proposal = issue.get("proposal")
+    if not proposal or proposal["predicate"] != "rivalry_passage":
+        return [], []
+    source = proposal["source"]
+    sentence = source["passage"]
+    if SUBJECTIVE.search(sentence) or re.search(
+        r"\b(?:not|never|no|denied|former|formerly|until|used to|once|ended|rumoured)\b",
+        sentence, re.I,
+    ):
+        return [], []
+    # Require ownership and an explicit relation. Looking up all club names in
+    # a paragraph would turn opponents in incidental match accounts into rivals.
+    owner = "|".join(re.escape(alias) for alias in club["aliases"])
+    owned = re.match(
+        rf"^(?:{owner}|the club)(?:['’]s)?\s+"
+        r"(?:(?:has|have|maintains?)\s+)?(?:(?:a|an|the|long-standing|main|traditional|historical|"
+        r"strong|local|historic|recent|more|keenly|fought)\s+)*rival(?:ry|ries|s?)\b",
+        sentence, re.I,
+    )
+    section = "rival" in source["section"].casefold()
+    contextual = section and re.match(
+        r"^(?:(?:their|its|the|there is|another)\s+)(?:(?:a|also|main|traditional|important|"
+        r"high-profile|most|strong)\s+)*rival(?:ry|ries|s?)\b", sentence, re.I
+    )
+    derby_pair = re.match(r"^Having (?:a |an )?(?:[\w-]+ )*rivalry, (.+?) and (.+?) contest (?:the |a )?derby\b", sentence, re.I)
+    enumeration = section and re.match(r"^(?:Other |Traditional |Local )?rivalries:\s*(.+)", sentence, re.I)
+    if derby_pair:
+        pair = list(derby_pair.groups())
+        owners = [label for label in pair if set(names.get(key(label), {})) == {club["id"]}]
+        if len(owners) != 1:
+            return [], []
+        labels = [label for label in pair if label != owners[0]]
+    elif enumeration:
+        labels = re.split(r",\s*(?:and\s+)?|\s+and\s+", enumeration[1].rstrip("."))
+    elif owned or contextual:
+        tail = sentence[(owned or contextual).end():]
+        target = re.match(r"\s+(?:(?:is|are)\s+)?(?:with\s+)?"
+                          r"(?:(?:its neighbour|nearby|fellow \w+) club,?\s+)?(.+)", tail, re.I)
+        if not target:
+            return [], []
+        label = re.split(r"\s+(?:is between|started at)\b|;|\.\s|,\s+(?:with whom|another|which|who|the club)\b", target[1], 1)[0].strip(" .")
+        labels = re.split(r",\s*(?:and\s+)?|\s+and\s+", label)
+    else:
+        # An article can name the opponent after an introductory event clause.
+        local = re.match(r"^Following the aftermath of the [^,]+, local rivals (.+?) dominated\b", sentence, re.I)
+        if not local:
+            return [], []
+        labels = [local[1]]
+    result = []
+    missing = []
+    for label in labels:
+        matches = names.get(key(label), {})
+        if len(matches) != 1 or club["id"] in matches:
+            missing.append(label)
+            continue
+        rival = next(iter(matches.values()))
+        item = claim(club, "rivalry", "rival", rival["name"], source,
+                     {"provider_id": rival["id"], "title": label})
+        # The immutable receipt for this passage predates the resolved edge.
+        item["ref"] = proposal["ref"]
+        result.append(item)
+    return result, missing
+
+
 def materialize(db, through=None, detail=False):
     """Replay active batches. Failed and unfinished clubs retain previous articles."""
     rows = roster_rows(db, active=True, through=through)
@@ -276,6 +360,9 @@ def materialize(db, through=None, detail=False):
     details = []
     for batch, code, year, raw, _, _ in rows:
         roster = json.loads(raw)
+        articles = {c["id"]: (snapshots[(batch, c["id"])][1] or {}).get("article")
+                    for c in roster["clubs"]}
+        names = rivalry_names(roster["clubs"], articles)
         previous = published.get((code, year), {})
         results = {}
         details = []
@@ -296,7 +383,21 @@ def materialize(db, through=None, detail=False):
                 claims, conflicts = reconcile_claims(
                     snapshot["claims"], claims, selected
                 )
-                issues.extend(conflicts)
+                unresolved = []
+                for issue in issues:
+                    rivals, missing = resolve_rival_passage(issue, club, names)
+                    if not rivals:
+                        unresolved.append(issue)
+                        continue
+                    claims.extend(rivals)
+                    if missing:
+                        remainder = token("unresolved-rivals", issue["id"], missing)
+                        if remainder not in selected:
+                            unresolved.append(dict(
+                                issue, id=remainder,
+                                reason="Still to identify in this passage: " + ", ".join(missing),
+                            ))
+                issues = unresolved + conflicts
             results[identity] = {
                 "club": club,
                 "competition": roster["competition"],
