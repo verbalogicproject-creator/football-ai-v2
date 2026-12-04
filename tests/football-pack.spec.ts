@@ -524,6 +524,7 @@ test("supporter history stays with the club and opens its exact passage", async 
     return message;
   };
 
+  await button("Premier League").click();
   await button("AFC Bournemouth").click();
   await page.getByLabel("Stream replies").uncheck();
   await ask("Who’s our greatest ever?", "Steve Fletcher");
@@ -544,6 +545,7 @@ test("supporter history stays with the club and opens its exact passage", async 
 
   for (const [club, detail] of [["Liverpool FC", "complete the Double"], ["Everton FC", "led Liverpool"]]) {
     await button("Change club").click();
+    await button("Premier League").click();
     await button(club).click();
     const match = await ask("Tell me about the 1986 Merseyside derby final", detail);
     await expect(match).toContainText("10 May 1986");
@@ -553,6 +555,7 @@ test("supporter history stays with the club and opens its exact passage", async 
     await page.keyboard.press("Escape");
   }
   await button("Change club").click();
+  await button("Premier League").click();
   await button("AFC Bournemouth").click();
   await page.reload();
   await expect(page.locator(".fan-message").last()).toContainText("terraces");
