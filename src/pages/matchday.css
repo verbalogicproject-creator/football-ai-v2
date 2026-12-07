@@ -27,6 +27,16 @@
 body {
   margin: 0;
 }
+.brandbar nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+}
+.brandbar nav [aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
 button,
 input,
 textarea {

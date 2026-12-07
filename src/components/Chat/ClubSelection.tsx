@@ -46,15 +46,19 @@ export function Crest({ club }: { club: Club }) {
   );
 }
 export function Brand({ pack }: { pack: string }) {
+  const project = new URL(pack, window.location.origin).search;
+  const predictor = window.location.pathname === "/predictor";
   return (
     <header className="brandbar">
       <span className="brand">
         <span className="pitch" aria-hidden="true" /> Football
         <span className="brand-ai">AI</span>
       </span>
-      <a href={pack}>
-        <BookOpen size={16} /> Knowledge pack <ArrowUpRight size={14} />
-      </a>
+      <nav aria-label="Football-AI">
+        <a href={"/chat" + project} aria-current={predictor ? undefined : "page"}>Supporter</a>
+        <a href={"/predictor" + project} aria-current={predictor ? "page" : undefined}>Predictor</a>
+        <a href={pack}><BookOpen size={16} /> Knowledge pack <ArrowUpRight size={14} /></a>
+      </nav>
     </header>
   );
 }

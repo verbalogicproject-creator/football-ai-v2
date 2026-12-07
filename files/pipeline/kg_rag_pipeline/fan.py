@@ -167,7 +167,7 @@ def respond(name, question, feeds, rows, links, conflicts, previous=None):
 
 
 def register_fans(app, workspace, materialize, imported, envfile, fetch_resource=fd.fetch, publish_research=None):
-    from . import bilingual_supporters, club_bulletins, supporter_history, season_supporters, daily_news, match_forecast
+    from . import bilingual_supporters, club_bulletins, supporter_history, season_supporters, daily_news, match_forecast, predictor
 
     prefix = "/api/projects/{project}/fans"
 
@@ -194,6 +194,8 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
     def rosters(project: str):
         with journal(workspace, project):
             return editions.roster(matchday.roster()) + season_supporters.LEAGUES
+
+    predictor.register(app, workspace, envfile, snapshots, editions, rosters)
 
     @app.get(prefix + "/{club_id}/matchday")
     def opening(project: str, club_id: str, timezone: str = "UTC"):

@@ -179,6 +179,25 @@ def history(db, club):
     )]
 
 
+def for_fixture(db, club, game, now):
+    """Return the first visible forecast for this exact kickoff and pairing."""
+    if club.split("-", 1)[0] not in COMPETITIONS:
+        return None
+    schema(db)
+    reconcile(db, club, now)
+    for row in db.execute(
+        """select id,issued,snapshot,result from match_forecasts
+           where club=? and fixture=? and julianday(kickoff)=julianday(?)
+           and julianday(issued)<julianday(kickoff) and julianday(issued)<=julianday(?)
+           and visible=1 order by julianday(issued),id""",
+        (club, game["id"], game["kickoff"], now),
+    ):
+        saved = public_receipt(row)
+        if all(saved["fixture"][side] == game[side] for side in ("home_id", "away_id")):
+            return saved
+    return None
+
+
 def label(f,lang="en"):
     names={"en":("Home win","draw","away win"),"it":("Vittoria in casa","pareggio","vittoria in trasferta"),
            "nl":("Thuiswinst","gelijkspel","uitwinst")}

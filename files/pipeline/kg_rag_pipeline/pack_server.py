@@ -465,6 +465,7 @@ def create_app(workspace, fetch_resource=fd.fetch):
     if fan_ui.is_dir():
         @app.get("/chat")
         @app.get("/la-liga-chat")
+        @app.get("/predictor")
         def chat_entry():
             return FileResponse(fan_ui / "index.html")
         app.mount("/", StaticFiles(directory=fan_ui, html=True), name="fan")

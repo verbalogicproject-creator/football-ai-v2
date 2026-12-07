@@ -1,0 +1,86 @@
+.predictor {
+  max-width: 980px;
+  --accent: #ceef86;
+}
+.predictor-heading h1 {
+  margin: .4em 0 0;
+  font: 700 clamp(3rem, 8vw, 5.5rem)/.95 var(--display);
+}
+.predictor-heading p,
+.predictor-form label,
+.predictor-controls label {
+  color: var(--sub);
+}
+.predictor-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+  padding: 1.2rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.predictor-controls label,
+.predictor-form label {
+  display: grid;
+  gap: .45rem;
+}
+.predictor :is(input, select, button:not(.cited)) {
+  background: #242c24;
+  border: 1px solid var(--line);
+  border-radius: .25rem;
+  color: var(--paper);
+  padding: .65rem .75rem;
+  font: inherit;
+}
+.predictor :is(input, select) {
+  min-width: 0;
+  width: 100%;
+}
+.predictor :is(button, input, select):focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 2px;
+}
+.predictor button:disabled {
+  opacity: .6;
+}
+.predictor-log {
+  padding: 1rem 0;
+}
+.predictor-examples,
+.predictor-form div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+.predictor-form input {
+  flex: 1 1 14rem;
+}
+.predictor-form {
+  padding: 1rem 0 2rem;
+}
+.predictor-form label {
+  margin-bottom: .45rem;
+}
+.predictor-turn {
+  margin: 0 0 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+.predictor-turn h2 {
+  font: 700 1.5rem/1.2 var(--display);
+}
+.predictor-reply {
+  font: 1rem/1.6 var(--serif);
+  padding-bottom: 1rem;
+}
+.predictor-source {
+  margin-inline-start: .45rem;
+}
+.predictor-forecast {
+  margin: 1rem 0 .25rem;
+  padding: .75rem 1rem;
+  border-left: 3px solid var(--mint);
+  background: #1d251e;
+}
+.predictor-forecast h3,
+.predictor-forecast p {
+  margin: .25rem 0;
+}

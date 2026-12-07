@@ -80,6 +80,29 @@ const test = base.extend<{
   },
 });
 test.setTimeout(120000);
+test.describe("Predictor", () => {
+  test.use({ fixedMatchday: true });
+  test("opens a calculated forecast and resumes its project thread", async ({ page, pack: { url } }) => {
+    await page.goto(url + "/chat?project=predictor-browser");
+    await page.getByRole("link", { name: "Predictor", exact: true }).click();
+    await expect(page.getByRole("heading", { name: "Predictor", exact: true })).toBeVisible();
+    const question = page.getByLabel("Ask about a match or club");
+    await question.fill("Forecast the next Liverpool match");
+    await page.getByRole("button", { name: "Send", exact: true }).click();
+    const receipt = page.getByRole("link", { name: "Open forecast receipt" });
+    await expect(receipt).toBeVisible();
+    await expect(page.getByRole("region", { name: "Calculated forecast" })).toContainText("Draw");
+    const urlRef = await receipt.getAttribute("href");
+    expect((await page.request.get(url + urlRef)).status()).toBe(200);
+    await page.reload();
+    await expect(receipt).toHaveAttribute("href", urlRef!);
+    await question.fill("What about their away form?");
+    await page.getByRole("button", { name: "Send", exact: true }).click();
+    await expect(page.getByText(/away league matches/)).toBeVisible();
+    await page.getByRole("button", { name: /Open source 1 for Liverpool.*away league matches/ }).click();
+    await expect(page.getByRole("dialog")).toBeVisible();
+  });
+});
 test("offline pack acceptance and project isolation", async ({
   page,
   request,

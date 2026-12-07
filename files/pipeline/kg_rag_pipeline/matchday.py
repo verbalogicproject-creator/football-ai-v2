@@ -202,7 +202,8 @@ def mentioned_serie_a_ids(group, text):
 
 
 def match_context(
-    db, member, entries, timezone, now=None, *, question="", previous=None, outlook=False
+    db, member, entries, timezone, now=None, *, question="", previous=None, outlook=False,
+    include_fixtures=False
 ):
     code, group, club = member
     try:
@@ -399,6 +400,9 @@ def match_context(
             for kind, f in feeds.items()
         },
     )
+    if include_fixtures:
+        context["fixtures"] = fixtures
+        context["team_id"] = team_id
     if outlook:
         if code == "SA" and len(named) > 1:
             context["ambiguous_pair"] = True
