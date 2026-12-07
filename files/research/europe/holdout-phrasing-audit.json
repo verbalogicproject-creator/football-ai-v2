@@ -1,0 +1,17 @@
+{
+  "literal_unique": 1392,
+  "alias_and_number_masked_unique": 1232,
+  "shared_groups": 56,
+  "turns_in_shared_groups": 216,
+  "largest_shared_group": 21,
+  "affected_by_topic": {
+    "ground": 58,
+    "result": 51,
+    "standing": 73,
+    "rivalry": 5,
+    "legend": 5,
+    "gap": 18,
+    "victory": 4,
+    "setback": 2
+  }
+}

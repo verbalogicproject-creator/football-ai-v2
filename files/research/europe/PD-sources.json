@@ -1,0 +1,63 @@
+{
+  "competition": "PD",
+  "season": 2026,
+  "approved_hosts": [
+    "sevillafc.es",
+    "realbetisbalompie.es",
+    "www.realracingclub.es"
+  ],
+  "clubs": {
+    "559": [
+      {
+        "publisher": "Sevilla FC",
+        "title": "Sevilla FC · Sevilla FC",
+        "url": "https://sevillafc.es/es/actualidad/noticias/match-report-sevilla-betis-h-1920",
+        "language": "en",
+        "published": "2020-06-12",
+        "question": "How did Sevilla describe the derby?",
+        "topic": "history",
+        "document_sha256": "a7a54bb913f1f9215b494d6c977886344069c33b03f35853b286d034d16a08b0",
+        "kind": "archive",
+        "passage": "An assured victory for Sevilla in El Gran Derbi in the long-awaited return to action."
+      },
+      {
+        "publisher": "Real Betis",
+        "title": "CRÓNICA | Derrota en el derbi (2-0)",
+        "url": "https://realbetisbalompie.es/noticias/actualidad/cronica-derrota-en-el-derbi-2-0-24308",
+        "language": "es",
+        "published": null,
+        "question": "¿Cómo describió el Betis los goles del derbi?",
+        "topic": "history",
+        "document_sha256": "5482afaf7d7ad3b986774180c8577ceccaedf41f4073fb72c48f7cab64f2cb12",
+        "kind": "archive",
+        "passage": "Los goles de Ocampos, de penalti, y Fernando en el arranque de la segunda mitad certificaron la derrota bética"
+      }
+    ],
+    "5335": [
+      {
+        "publisher": "Real Racing Club",
+        "title": "Real Racing Club · Real Racing Club de Santander",
+        "url": "https://www.realracingclub.es/noticias/el-racing-vuelve-a-primera-division-14-anos-y-600-partidos-despues-4-1",
+        "language": "es",
+        "published": "2026-05-16",
+        "question": "¿Cuánto tiempo esperó el Racing para volver a Primera?",
+        "topic": "history",
+        "kind": "archive",
+        "passage": "El Racing vuelve a Primera División 14 años y 600 partidos después (4-1)",
+        "document_sha256": "fe7f6d7821a8cf4f41ce2b784f0312c22bf9bde606f8290289514694c5e18a03"
+      },
+      {
+        "publisher": "Real Racing Club",
+        "title": "Real Racing Club · Real Racing Club de Santander",
+        "url": "https://www.realracingclub.es/noticias/el-racing-vuelve-a-primera-division-14-anos-y-600-partidos-despues-4-1",
+        "language": "es",
+        "published": "2026-05-16",
+        "question": "¿A quién derrotó el Racing para subir?",
+        "topic": "history",
+        "kind": "archive",
+        "passage": "Después de ganar al Real Valladolid en los Campos de Sport (4-1)",
+        "document_sha256": "fe7f6d7821a8cf4f41ce2b784f0312c22bf9bde606f8290289514694c5e18a03"
+      }
+    ]
+  }
+}

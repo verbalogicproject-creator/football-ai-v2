@@ -1,0 +1,224 @@
+{
+  "league": "SA",
+  "edition_sha256": "122521b11bb64970a6e4832c6a85a07a928f09937938dd5152cc95188a4922b2",
+  "holdout_sha256": "2dfc4c9d46b95a536cb63f368282e54e39c8250b86902b5bf8b41c880e253871",
+  "archive_sha256": "c4ec42078b9a4678436901515fb687ccb4e997d68a92f018b0bd56a34a8d8d37",
+  "receipt_sha256": "b70486a5c28fbc1c8a96773d48224356c1f579b1101ff68581e7fc123d8c50b6",
+  "assignments": [
+    {
+      "club": "Atalanta BC",
+      "club_id": 102,
+      "weak_topics": [
+        "en-ground",
+        "en-legend",
+        "en-setback",
+        "en-change",
+        "it-legend",
+        "it-setback",
+        "it-change"
+      ],
+      "diagnostics": [
+        {
+          "topic": "en-change",
+          "failures": 1,
+          "ranked_candidates": 10,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "en-ground",
+          "failures": 1,
+          "ranked_candidates": 9,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "en-legend",
+          "failures": 1,
+          "ranked_candidates": 1,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "en-setback",
+          "failures": 1,
+          "ranked_candidates": 1,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "it-change",
+          "failures": 1,
+          "ranked_candidates": 10,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "it-legend",
+          "failures": 1,
+          "ranked_candidates": 1,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "it-setback",
+          "failures": 1,
+          "ranked_candidates": 10,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        }
+      ],
+      "languages": [
+        "en",
+        "it"
+      ],
+      "builder": "gemini-4-hydrogen-medium",
+      "ranking": {
+        "critical_misses": 0,
+        "language_deficit_to_10": 3,
+        "transfer_signals": 3
+      },
+      "first_task": "Investigate en-change (1 misses with retrieved candidates). Test whether the previous retrieval-ranking approach transfers; draft one cited answer and include an unsupported-scope control.",
+      "pinned_inputs": {
+        "edition_sha256": "122521b11bb64970a6e4832c6a85a07a928f09937938dd5152cc95188a4922b2",
+        "holdout_sha256": "2dfc4c9d46b95a536cb63f368282e54e39c8250b86902b5bf8b41c880e253871",
+        "archive_sha256": "c4ec42078b9a4678436901515fb687ccb4e997d68a92f018b0bd56a34a8d8d37",
+        "receipt_sha256": "b70486a5c28fbc1c8a96773d48224356c1f579b1101ff68581e7fc123d8c50b6",
+        "packet_sha256": "29c2066c7cde1e57d4af761adb06de51bb47f0d9402925ec629fd8d96538f017"
+      },
+      "acceptance": "Terra reopens each cited original passage; both languages agree and answer the diagnosed topic. A wrong club, season or competition control is rejected.",
+      "escalation": "Escalate to a source researcher if the archive lacks direct evidence; escalate ambiguous competition scope or unsupported language rather than proposing a claim.",
+      "input_sha256": "29c2066c7cde1e57d4af761adb06de51bb47f0d9402925ec629fd8d96538f017"
+    },
+    {
+      "club": "Juventus FC",
+      "club_id": 109,
+      "weak_topics": [
+        "en-setback",
+        "en-change",
+        "it-legend",
+        "it-victory",
+        "it-supporters"
+      ],
+      "diagnostics": [
+        {
+          "topic": "en-change",
+          "failures": 1,
+          "ranked_candidates": 10,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "en-setback",
+          "failures": 1,
+          "ranked_candidates": 1,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "it-legend",
+          "failures": 1,
+          "ranked_candidates": 10,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "it-supporters",
+          "failures": 1,
+          "ranked_candidates": 10,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "it-victory",
+          "failures": 1,
+          "ranked_candidates": 10,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        }
+      ],
+      "languages": [
+        "en",
+        "it"
+      ],
+      "builder": "gemini-4-hydrogen-medium",
+      "ranking": {
+        "critical_misses": 1,
+        "language_deficit_to_10": 1,
+        "transfer_signals": 1
+      },
+      "first_task": "Investigate en-change (1 misses with retrieved candidates). Test whether the previous retrieval-ranking approach transfers; draft one cited answer and include an unsupported-scope control.",
+      "pinned_inputs": {
+        "edition_sha256": "122521b11bb64970a6e4832c6a85a07a928f09937938dd5152cc95188a4922b2",
+        "holdout_sha256": "2dfc4c9d46b95a536cb63f368282e54e39c8250b86902b5bf8b41c880e253871",
+        "archive_sha256": "c4ec42078b9a4678436901515fb687ccb4e997d68a92f018b0bd56a34a8d8d37",
+        "receipt_sha256": "b70486a5c28fbc1c8a96773d48224356c1f579b1101ff68581e7fc123d8c50b6",
+        "packet_sha256": "acd0dfb63d3ae5eb2a6f4607871ecc4ba10c40a0ad0fd6d4540fab3fb6662fe1"
+      },
+      "acceptance": "Terra reopens each cited original passage; both languages agree and answer the diagnosed topic. A wrong club, season or competition control is rejected.",
+      "escalation": "Escalate to a source researcher if the archive lacks direct evidence; escalate ambiguous competition scope or unsupported language rather than proposing a claim.",
+      "input_sha256": "acd0dfb63d3ae5eb2a6f4607871ecc4ba10c40a0ad0fd6d4540fab3fb6662fe1"
+    },
+    {
+      "club": "Udinese Calcio",
+      "club_id": 115,
+      "weak_topics": [
+        "en-identity",
+        "en-legend",
+        "en-change",
+        "it-supporters"
+      ],
+      "diagnostics": [
+        {
+          "topic": "en-change",
+          "failures": 1,
+          "ranked_candidates": 10,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "en-identity",
+          "failures": 1,
+          "ranked_candidates": 10,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "en-legend",
+          "failures": 1,
+          "ranked_candidates": 10,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "it-supporters",
+          "failures": 1,
+          "ranked_candidates": 10,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        }
+      ],
+      "languages": [
+        "en",
+        "it"
+      ],
+      "builder": "gemini-4-hydrogen-medium",
+      "ranking": {
+        "critical_misses": 1,
+        "language_deficit_to_10": 1,
+        "transfer_signals": 1
+      },
+      "first_task": "Investigate en-change (1 misses with retrieved candidates). Test whether the previous retrieval-ranking approach transfers; draft one cited answer and include an unsupported-scope control.",
+      "pinned_inputs": {
+        "edition_sha256": "122521b11bb64970a6e4832c6a85a07a928f09937938dd5152cc95188a4922b2",
+        "holdout_sha256": "2dfc4c9d46b95a536cb63f368282e54e39c8250b86902b5bf8b41c880e253871",
+        "archive_sha256": "c4ec42078b9a4678436901515fb687ccb4e997d68a92f018b0bd56a34a8d8d37",
+        "receipt_sha256": "b70486a5c28fbc1c8a96773d48224356c1f579b1101ff68581e7fc123d8c50b6",
+        "packet_sha256": "3b3c48687fdd269cd65bb73feabd3f48893bef0834abca80238a09527a307bba"
+      },
+      "acceptance": "Terra reopens each cited original passage; both languages agree and answer the diagnosed topic. A wrong club, season or competition control is rejected.",
+      "escalation": "Escalate to a source researcher if the archive lacks direct evidence; escalate ambiguous competition scope or unsupported language rather than proposing a claim.",
+      "input_sha256": "3b3c48687fdd269cd65bb73feabd3f48893bef0834abca80238a09527a307bba"
+    }
+  ]
+}

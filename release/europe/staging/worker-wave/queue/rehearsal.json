@@ -1,0 +1,50 @@
+{
+  "rehearsal": "live-builder-and-independent-auditor",
+  "assignment": "Atalanta BC (SA, club 102)",
+  "builder": {
+    "model": "gemini-4-hydrogen-medium",
+    "elapsed_s": 31.703,
+    "usage": {
+      "input_tokens": 21693,
+      "output_tokens": 7103,
+      "thinking_tokens": 5336,
+      "cache_read_tokens": 0,
+      "total_tokens": 28796
+    },
+    "retry_reasons": [],
+    "queue_wait_s": 0.0016036033630371094,
+    "disposition": "validated"
+  },
+  "auditor": {
+    "model": "gpt-6.1-terra",
+    "elapsed_s": 10.629,
+    "usage": {
+      "input_tokens": 15010,
+      "cached_input_tokens": 11648,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 296,
+      "reasoning_output_tokens": 0
+    },
+    "model_calls": 1,
+    "review_wait_s": 7.390975952148438e-05,
+    "accepted": 6,
+    "total": 6,
+    "disposition": "validated"
+  },
+  "saved_manifest_replay": "single-rehearsal-manifest.json replayed its exact saved club set; builder result and Terra review were cached, with no additional model calls. Builder usage and elapsed time remained unchanged.",
+  "cache_recovery": {
+    "worker_cached": true,
+    "review_cache_hit": true,
+    "additional_model_calls": 0,
+    "builder_checkpoint_preserved": true
+  },
+  "interrupted_attempt": "A previous streamed plan response was rejected as malformed output without a result/checkpoint. The next streamed JSON response completed and was independently reviewed. Raw provider events stay in the local rehearsal folder and are excluded from the concise receipt.",
+  "automated_interruption_test": "Both SA and DED local languages: an incomplete stream creates no validated checkpoint; next invocation completes; unchanged replay uses cache. Both holdout hash tampering and stale archive pins are rejected by tests.",
+  "queue_count": 6,
+  "queue_test": "Six signed-receipt-ranked assignments span SA en/it and DED en/nl. Entries include club-specific diagnostic routes, criteria, escalation and edition/holdout/archive/receipt/packet pins. Exact manifest resolution and stale pin rejection run in a clean TemporaryDirectory.",
+  "estimate_assumptions": {
+    "at_three_concurrent_workers": "two waves from one live assignment at 31.7 s builder + 10.6 s Terra review; approx 2?6 minutes including queue/retries",
+    "provider_token_range": "240,000?360,000 aggregate reported model tokens for six, extrapolated from one live assignment (44,102 combined reported input/output token units); not a weekly-allowance estimate"
+  },
+  "limitations": "One live audited assignment only; throughput and token estimates remain provisional."
+}

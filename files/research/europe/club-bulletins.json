@@ -1,0 +1,43 @@
+﻿[
+  {
+    "club": "SA-2026-98",
+    "id": "krosche-appointment-2026-12-01",
+    "subject": "CEO of Football",
+    "kind": "leadership",
+    "published": "2026-12-01T08:00:00Z",
+    "effect": 0,
+    "text": {
+      "en": "Milan announced that Markus Krösche will start as CEO of Football on 15 December.",
+      "it": "Il Milan ha annunciato che Markus Krösche inizierà il suo incarico di CEO of Football il 15 dicembre."
+    },
+    "source": {
+      "publisher": "AC Milan",
+      "language": "en",
+      "title": "Markus Krösche appointed CEO of Football",
+      "url": "https://www.acmilan.com/en/news/articles/media/2026-12-01/ac-milan-announces-senior-leadership-appointment-markus-krosche-as-ceo-of-football",
+      "passage": "Markus Krösche will officially start his role as CEO of Football on December 15, 2026.",
+      "document_sha256": "fe6d40d281060963b0d2ec1c144b061286c859de8a61eaba106e6eb1611a81df"
+    }
+  },
+  {
+    "club": "PD-2026-5335",
+    "id": "pablo-garcia-2026-12-03",
+    "subject": "Pablo García",
+    "kind": "availability",
+    "published": "2026-12-03",
+    "published_tz": "Europe/Madrid",
+    "effect": -1,
+    "text": {
+      "en": "On 3 December Racing reported that Pablo García had torn his left hamstring.",
+      "es": "El 3 de diciembre el Racing comunicó que Pablo García sufría una rotura de fibras en los isquiotibiales izquierdos."
+    },
+    "source": {
+      "publisher": "Real Racing Club",
+      "language": "es",
+      "title": "Parte médico de Pablo García",
+      "url": "https://www.realracingclub.es/noticias/pablo-garcia-sufre-una-lesion-muscular-en-los-isquiotibiales-del-muslo-izquierdo",
+      "passage": "Pablo García sufre una lesión muscular -rotura de fibras- en los isquiotibiales del muslo izquierdo.",
+      "document_sha256": "f114c70de7b82dc8b6483cb9c3d201c5eb209e842ae4f6185788069dcb909f2c"
+    }
+  }
+]

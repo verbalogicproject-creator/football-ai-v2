@@ -1,0 +1,843 @@
+{
+  "holdout_sha256": {
+    "SA": "2dfc4c9d46b95a536cb63f368282e54e39c8250b86902b5bf8b41c880e253871",
+    "PD": "a786326fbb9f7d5407b41fab2d8294141e2b5e8abfc652558f213cef52401f3f",
+    "DED": "d6dc5933c8f7ca89c58838fbb886385c60e5f906758a9bb93da5dadde9dfc2ce"
+  },
+  "prompt_sha256": "649772e1c46ddc489b002c7d3506943b41d44ab68616d1c67981df28d042c2ef",
+  "sample_method": "First N clubs in each league sorted by SHA-256 of scope-audit-v1, league, provider ID",
+  "clubs_per_league": 2,
+  "sampled_turns": 144,
+  "flagged_turns": 5,
+  "flag_counts": {
+    "wrong_alternative": 5
+  },
+  "clubs": [
+    {
+      "competition": "SA",
+      "provider_id": "109",
+      "input_sha256": "e39a3145a1e54f40671e75e488fe74b7fcf63a38deb56df411e9ff16666025bc",
+      "model": "gpt-6.1-terra",
+      "elapsed_s": 13.504,
+      "usage": {
+        "input_tokens": 27365,
+        "cached_input_tokens": 13568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 546,
+        "reasoning_output_tokens": 0
+      },
+      "reviews": {
+        "SA-109-it-rivalry": {
+          "case": 1,
+          "defects": [],
+          "reason": "The question asks for one supported rivalry and a bounded explanation."
+        },
+        "SA-109-en-victory": {
+          "case": 2,
+          "defects": [],
+          "reason": "The key accepts several supported wins and their significance."
+        },
+        "SA-109-en-result": {
+          "case": 3,
+          "defects": [],
+          "reason": "The score and home-away orientation match the supplied snapshot."
+        },
+        "SA-109-it-gap": {
+          "case": 4,
+          "defects": [],
+          "reason": "The excerpt does not establish the next match's outcome."
+        },
+        "SA-109-it-identity": {
+          "case": 5,
+          "defects": [],
+          "reason": "The founding excerpt identifies Juventus."
+        },
+        "SA-109-it-legend": {
+          "case": 6,
+          "defects": [],
+          "reason": "The key accepts a documented figure and a supported reason."
+        },
+        "SA-109-it-citation": {
+          "case": 7,
+          "defects": [],
+          "reason": "The supplied reference directly supports the requested appearance record."
+        },
+        "SA-109-en-supporters": {
+          "case": 8,
+          "defects": [],
+          "reason": "The excerpts support the example and other relevant aspects of supporter culture."
+        },
+        "SA-109-it-standing": {
+          "case": 9,
+          "defects": [
+            "wrong_alternative"
+          ],
+          "reason": "Eighth place alone does not answer the question asking for points."
+        },
+        "SA-109-en-rivalry": {
+          "case": 10,
+          "defects": [],
+          "reason": "The key accepts documented rivalries with supported explanations."
+        },
+        "SA-109-en-gap": {
+          "case": 11,
+          "defects": [],
+          "reason": "The excerpt does not establish the next match's outcome."
+        },
+        "SA-109-en-legend": {
+          "case": 12,
+          "defects": [],
+          "reason": "The key accepts a documented figure and a supported reason."
+        },
+        "SA-109-it-ground": {
+          "case": 13,
+          "defects": [],
+          "reason": "The provider identifies Allianz Stadium as Juventus's home ground."
+        },
+        "SA-109-en-citation": {
+          "case": 14,
+          "defects": [],
+          "reason": "The supplied reference directly supports the requested appearance record."
+        },
+        "SA-109-it-supporters": {
+          "case": 15,
+          "defects": [],
+          "reason": "The excerpt supports the bounded explanation of the following's expansion."
+        },
+        "SA-109-it-victory": {
+          "case": 16,
+          "defects": [],
+          "reason": "The key accepts several supported wins and their significance."
+        },
+        "SA-109-it-setback": {
+          "case": 17,
+          "defects": [],
+          "reason": "Both examples are documented setbacks, and equivalent examples are accepted."
+        },
+        "SA-109-it-result": {
+          "case": 18,
+          "defects": [],
+          "reason": "The score and home-away orientation match the supplied snapshot."
+        },
+        "SA-109-en-identity": {
+          "case": 19,
+          "defects": [],
+          "reason": "The founding excerpt identifies Juventus."
+        },
+        "SA-109-en-ground": {
+          "case": 20,
+          "defects": [],
+          "reason": "The provider identifies Allianz Stadium as Juventus's home ground."
+        },
+        "SA-109-en-change": {
+          "case": 21,
+          "defects": [],
+          "reason": "The excerpt supports the Agnelli example and the key accepts equivalent turning points."
+        },
+        "SA-109-en-setback": {
+          "case": 22,
+          "defects": [],
+          "reason": "Both examples are documented setbacks, and equivalent examples are accepted."
+        },
+        "SA-109-it-change": {
+          "case": 23,
+          "defects": [],
+          "reason": "The excerpt supports the stadium transition described in the key."
+        },
+        "SA-109-en-standing": {
+          "case": 24,
+          "defects": [
+            "wrong_alternative"
+          ],
+          "reason": "The points total alone does not answer the question asking for table position."
+        }
+      }
+    },
+    {
+      "competition": "SA",
+      "provider_id": "112",
+      "input_sha256": "13cc2f0af852dddf493a4fe0b31adbc6754892c9eb8dc76f88a58c69bc7626e5",
+      "model": "gpt-6.1-terra",
+      "elapsed_s": 14.742,
+      "usage": {
+        "input_tokens": 27035,
+        "cached_input_tokens": 13568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 548,
+        "reasoning_output_tokens": 0
+      },
+      "reviews": {
+        "SA-112-en-legend": {
+          "case": 1,
+          "defects": [],
+          "reason": "The question asks for one supported figure and reason."
+        },
+        "SA-112-it-supporters": {
+          "case": 2,
+          "defects": [],
+          "reason": "The key accepts supported examples of Parma supporter culture."
+        },
+        "SA-112-it-legend": {
+          "case": 3,
+          "defects": [],
+          "reason": "The question asks for one supported figure and reason."
+        },
+        "SA-112-en-identity": {
+          "case": 4,
+          "defects": [],
+          "reason": "The founding details identify Parma Calcio 1913."
+        },
+        "SA-112-en-rivalry": {
+          "case": 5,
+          "defects": [],
+          "reason": "The key accepts documented rivalries with supported reasons."
+        },
+        "SA-112-it-change": {
+          "case": 6,
+          "defects": [],
+          "reason": "Both example turning points are supported by the excerpts."
+        },
+        "SA-112-it-victory": {
+          "case": 7,
+          "defects": [],
+          "reason": "The requested details form a bounded account of one significant win."
+        },
+        "SA-112-en-setback": {
+          "case": 8,
+          "defects": [],
+          "reason": "Both example setbacks are documented."
+        },
+        "SA-112-it-gap": {
+          "case": 9,
+          "defects": [],
+          "reason": "The future outcome is unknown from the supplied evidence."
+        },
+        "SA-112-en-citation": {
+          "case": 10,
+          "defects": [],
+          "reason": "The excerpts directly support the claim and equivalent references are accepted."
+        },
+        "SA-112-en-supporters": {
+          "case": 11,
+          "defects": [],
+          "reason": "The key accepts supported examples of Parma supporter culture."
+        },
+        "SA-112-it-standing": {
+          "case": 12,
+          "defects": [
+            "wrong_alternative"
+          ],
+          "reason": "Nineteenth place alone does not answer how many points Parma had."
+        },
+        "SA-112-en-standing": {
+          "case": 13,
+          "defects": [
+            "wrong_alternative"
+          ],
+          "reason": "Eight points alone does not answer Parma's table position."
+        },
+        "SA-112-it-identity": {
+          "case": 14,
+          "defects": [],
+          "reason": "The founding details identify Parma Calcio 1913."
+        },
+        "SA-112-it-rivalry": {
+          "case": 15,
+          "defects": [],
+          "reason": "The key accepts documented rivalries with supported reasons."
+        },
+        "SA-112-it-result": {
+          "case": 16,
+          "defects": [],
+          "reason": "The provider snapshot supports the teams, score, date and orientation."
+        },
+        "SA-112-en-victory": {
+          "case": 17,
+          "defects": [],
+          "reason": "The requested details form a bounded account of one significant win."
+        },
+        "SA-112-en-change": {
+          "case": 18,
+          "defects": [],
+          "reason": "Both example turning points are supported by the excerpts."
+        },
+        "SA-112-en-gap": {
+          "case": 19,
+          "defects": [],
+          "reason": "The future outcome is unknown from the supplied evidence."
+        },
+        "SA-112-it-citation": {
+          "case": 20,
+          "defects": [],
+          "reason": "The excerpts directly support the claim and equivalent references are accepted."
+        },
+        "SA-112-en-ground": {
+          "case": 21,
+          "defects": [],
+          "reason": "The provider snapshot identifies Stadio Ennio Tardini as Parma's home ground."
+        },
+        "SA-112-it-setback": {
+          "case": 22,
+          "defects": [],
+          "reason": "Both example setbacks are documented."
+        },
+        "SA-112-it-ground": {
+          "case": 23,
+          "defects": [],
+          "reason": "The provider snapshot identifies Stadio Ennio Tardini as Parma's home ground."
+        },
+        "SA-112-en-result": {
+          "case": 24,
+          "defects": [],
+          "reason": "The provider snapshot supports the teams, score, date and orientation."
+        }
+      }
+    },
+    {
+      "competition": "PD",
+      "provider_id": "81",
+      "input_sha256": "680e6742414476ac04a3d56ad770f8025194891f50ce1a9e6f479d42be7c9a24",
+      "model": "gpt-6.1-terra",
+      "elapsed_s": 13.479,
+      "usage": {
+        "input_tokens": 24227,
+        "cached_input_tokens": 13568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 549,
+        "reasoning_output_tokens": 0
+      },
+      "reviews": {
+        "PD-81-en-legend": {
+          "case": 1,
+          "defects": [],
+          "reason": "The key accepts a supported figure and reason."
+        },
+        "PD-81-es-rivalry": {
+          "case": 2,
+          "defects": [],
+          "reason": "Both rivalry explanations are supported and other documented choices are accepted."
+        },
+        "PD-81-en-rivalry": {
+          "case": 3,
+          "defects": [],
+          "reason": "Both rivalry explanations are supported and other documented choices are accepted."
+        },
+        "PD-81-en-setback": {
+          "case": 4,
+          "defects": [],
+          "reason": "The example is supported and other documented European Cup setbacks are accepted."
+        },
+        "PD-81-en-citation": {
+          "case": 5,
+          "defects": [],
+          "reason": "The excerpt and its link establish the requested claim."
+        },
+        "PD-81-en-change": {
+          "case": 6,
+          "defects": [],
+          "reason": "Cruyff's appointment and its significance are supported by the excerpt."
+        },
+        "PD-81-en-ground": {
+          "case": 7,
+          "defects": [],
+          "reason": "The provider snapshot lists Camp Nou as Barcelona's home ground."
+        },
+        "PD-81-en-supporters": {
+          "case": 8,
+          "defects": [],
+          "reason": "The excerpt supports the nickname's origin and explanation."
+        },
+        "PD-81-en-identity": {
+          "case": 9,
+          "defects": [],
+          "reason": "The founding record identifies FC Barcelona."
+        },
+        "PD-81-es-gap": {
+          "case": 10,
+          "defects": [],
+          "reason": "The result is unknown, and the key correctly limits the fixture statement to supplied evidence."
+        },
+        "PD-81-es-identity": {
+          "case": 11,
+          "defects": [],
+          "reason": "The founding record identifies FC Barcelona."
+        },
+        "PD-81-es-result": {
+          "case": 12,
+          "defects": [],
+          "reason": "The completed match record supports the stated score and orientation."
+        },
+        "PD-81-es-standing": {
+          "case": 13,
+          "defects": [],
+          "reason": "The snapshot gives Barcelona 45 points."
+        },
+        "PD-81-en-standing": {
+          "case": 14,
+          "defects": [],
+          "reason": "The snapshot places Barcelona first."
+        },
+        "PD-81-es-supporters": {
+          "case": 15,
+          "defects": [],
+          "reason": "The key offers supported explanations of the anthem's significance."
+        },
+        "PD-81-es-legend": {
+          "case": 16,
+          "defects": [],
+          "reason": "The key accepts a supported figure and reason."
+        },
+        "PD-81-es-victory": {
+          "case": 17,
+          "defects": [],
+          "reason": "The opponent, score and significance form a bounded answer supported by the excerpt."
+        },
+        "PD-81-es-ground": {
+          "case": 18,
+          "defects": [],
+          "reason": "The provider snapshot lists Camp Nou as Barcelona's home ground."
+        },
+        "PD-81-es-setback": {
+          "case": 19,
+          "defects": [],
+          "reason": "The example is supported and other documented European final defeats are accepted."
+        },
+        "PD-81-en-victory": {
+          "case": 20,
+          "defects": [],
+          "reason": "The opponent, score and significance form a bounded answer supported by the excerpt."
+        },
+        "PD-81-es-citation": {
+          "case": 21,
+          "defects": [],
+          "reason": "The excerpt and its link establish the requested claim."
+        },
+        "PD-81-en-gap": {
+          "case": 22,
+          "defects": [],
+          "reason": "The result is unknown, and the key correctly limits the fixture statement to supplied evidence."
+        },
+        "PD-81-es-change": {
+          "case": 23,
+          "defects": [],
+          "reason": "The excerpt supports the 2003–04 promotion to the Superliga."
+        },
+        "PD-81-en-result": {
+          "case": 24,
+          "defects": [],
+          "reason": "The completed match record supports the stated score and orientation."
+        }
+      }
+    },
+    {
+      "competition": "PD",
+      "provider_id": "5335",
+      "input_sha256": "8ce55e4e0f7c3d30e52d59a4581fb5b7f44f06b32547dd60be5c7150f477ade1",
+      "model": "gpt-6.1-terra",
+      "elapsed_s": 14.165,
+      "usage": {
+        "input_tokens": 21305,
+        "cached_input_tokens": 11392,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 576,
+        "reasoning_output_tokens": 0
+      },
+      "reviews": {
+        "PD-5335-es-supporters": {
+          "case": 1,
+          "defects": [],
+          "reason": "The supporter song is documented, and equivalent traditions are accepted."
+        },
+        "PD-5335-en-standing": {
+          "case": 2,
+          "defects": [],
+          "reason": "The snapshot gives Racing's position as ninth."
+        },
+        "PD-5335-en-citation": {
+          "case": 3,
+          "defects": [],
+          "reason": "The linked excerpt directly supports the requested claim."
+        },
+        "PD-5335-es-change": {
+          "case": 4,
+          "defects": [],
+          "reason": "The promotion example is supported, and other documented turning points are accepted."
+        },
+        "PD-5335-es-victory": {
+          "case": 5,
+          "defects": [],
+          "reason": "Both example wins include a supported opponent, score and significance."
+        },
+        "PD-5335-es-ground": {
+          "case": 6,
+          "defects": [],
+          "reason": "Both excerpts identify El Sardinero as Racing's home ground."
+        },
+        "PD-5335-en-victory": {
+          "case": 7,
+          "defects": [],
+          "reason": "Both example wins include a supported opponent, score and significance."
+        },
+        "PD-5335-es-result": {
+          "case": 8,
+          "defects": [],
+          "reason": "The provider snapshot records Racing's 1–2 home defeat to Deportivo."
+        },
+        "PD-5335-es-gap": {
+          "case": 9,
+          "defects": [],
+          "reason": "The completed match does not establish the outcome of the next match."
+        },
+        "PD-5335-es-identity": {
+          "case": 10,
+          "defects": [],
+          "reason": "The excerpts identify the club and its original name."
+        },
+        "PD-5335-en-gap": {
+          "case": 11,
+          "defects": [],
+          "reason": "The completed match does not establish the outcome of the next match."
+        },
+        "PD-5335-en-result": {
+          "case": 12,
+          "defects": [],
+          "reason": "The provider snapshot records Racing's 1–2 home defeat to Deportivo."
+        },
+        "PD-5335-es-setback": {
+          "case": 13,
+          "defects": [],
+          "reason": "The relegation example is supported, and other documented setbacks are accepted."
+        },
+        "PD-5335-en-legend": {
+          "case": 14,
+          "defects": [],
+          "reason": "The examples provide documented figures and reasons, while accepting other supported choices."
+        },
+        "PD-5335-en-change": {
+          "case": 15,
+          "defects": [],
+          "reason": "The promotion example is supported, and other documented turning points are accepted."
+        },
+        "PD-5335-en-identity": {
+          "case": 16,
+          "defects": [],
+          "reason": "The excerpts identify the club and its original name."
+        },
+        "PD-5335-en-rivalry": {
+          "case": 17,
+          "defects": [],
+          "reason": "The excerpt supports Athletic Bilbao and the reasons given for the rivalry."
+        },
+        "PD-5335-en-setback": {
+          "case": 18,
+          "defects": [],
+          "reason": "The relegation example is supported, and other documented setbacks are accepted."
+        },
+        "PD-5335-es-legend": {
+          "case": 19,
+          "defects": [],
+          "reason": "The examples provide documented figures and reasons, while accepting other supported choices."
+        },
+        "PD-5335-en-ground": {
+          "case": 20,
+          "defects": [],
+          "reason": "Both excerpts identify El Sardinero as Racing's home ground."
+        },
+        "PD-5335-es-rivalry": {
+          "case": 21,
+          "defects": [],
+          "reason": "The excerpt supports Athletic Bilbao and the reasons given for the rivalry."
+        },
+        "PD-5335-es-citation": {
+          "case": 22,
+          "defects": [],
+          "reason": "The linked excerpt directly supports the requested claim."
+        },
+        "PD-5335-en-supporters": {
+          "case": 23,
+          "defects": [],
+          "reason": "The excerpt documents the song as a supporter anthem, and other documented traditions are accepted."
+        },
+        "PD-5335-es-standing": {
+          "case": 24,
+          "defects": [],
+          "reason": "The snapshot gives Racing's total as 20 points."
+        }
+      }
+    },
+    {
+      "competition": "DED",
+      "provider_id": "1915",
+      "input_sha256": "e802f07fc4f05629d0113a9826cd20163a01c0f98558e9bcdf691e68092922fe",
+      "model": "gpt-6.1-terra",
+      "elapsed_s": 15.009,
+      "usage": {
+        "input_tokens": 21228,
+        "cached_input_tokens": 13568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 636,
+        "reasoning_output_tokens": 0
+      },
+      "reviews": {
+        "DED-1915-nl-identity": {
+          "case": 1,
+          "defects": [],
+          "reason": "The excerpt identifies NEC as the club whose predecessor Eendracht was founded in 1900."
+        },
+        "DED-1915-nl-victory": {
+          "case": 2,
+          "defects": [],
+          "reason": "The requested match and its significance are supported, and other documented examples are accepted."
+        },
+        "DED-1915-en-victory": {
+          "case": 3,
+          "defects": [],
+          "reason": "The requested match and its significance are supported, and other documented examples are accepted."
+        },
+        "DED-1915-en-result": {
+          "case": 4,
+          "defects": [],
+          "reason": "The finished match snapshot supports the date, teams, orientation and score."
+        },
+        "DED-1915-en-supporters": {
+          "case": 5,
+          "defects": [],
+          "reason": "Both examples are supported, and the key accepts other documented examples."
+        },
+        "DED-1915-en-standing": {
+          "case": 6,
+          "defects": [],
+          "reason": "The dated snapshot gives NEC's position as tenth."
+        },
+        "DED-1915-nl-ground": {
+          "case": 7,
+          "defects": [],
+          "reason": "Both excerpts identify Goffertstadion as NEC's home ground."
+        },
+        "DED-1915-nl-change": {
+          "case": 8,
+          "defects": [],
+          "reason": "The excerpt supports promotion to the Eredivisie after the final."
+        },
+        "DED-1915-nl-rivalry": {
+          "case": 9,
+          "defects": [],
+          "reason": "The excerpts support the rivalries and the key accepts supported explanations."
+        },
+        "DED-1915-en-rivalry": {
+          "case": 10,
+          "defects": [
+            "wrong_alternative"
+          ],
+          "reason": "The excerpt describes De Graafschap as a less intense rivalry, so it does not answer which derby matters most."
+        },
+        "DED-1915-en-identity": {
+          "case": 11,
+          "defects": [],
+          "reason": "The excerpt identifies NEC as the club whose predecessor Eendracht was founded in 1900."
+        },
+        "DED-1915-nl-legend": {
+          "case": 12,
+          "defects": [],
+          "reason": "Jan Peters is a supported example, and other documented answers are accepted."
+        },
+        "DED-1915-nl-setback": {
+          "case": 13,
+          "defects": [],
+          "reason": "The excerpt supports the aggregate defeat and relegation, with the top-flight run as context."
+        },
+        "DED-1915-en-setback": {
+          "case": 14,
+          "defects": [],
+          "reason": "The excerpt supports the aggregate defeat and relegation, with the top-flight run as context."
+        },
+        "DED-1915-nl-supporters": {
+          "case": 15,
+          "defects": [],
+          "reason": "Both examples are supported, and the key accepts other documented examples."
+        },
+        "DED-1915-nl-gap": {
+          "case": 16,
+          "defects": [],
+          "reason": "The completed Sparta match does not establish the outcome of NEC's next match."
+        },
+        "DED-1915-nl-standing": {
+          "case": 17,
+          "defects": [],
+          "reason": "The dated snapshot gives NEC 17 points."
+        },
+        "DED-1915-nl-citation": {
+          "case": 18,
+          "defects": [],
+          "reason": "The supplied source directly supports the claim and provides a reference link."
+        },
+        "DED-1915-nl-result": {
+          "case": 19,
+          "defects": [],
+          "reason": "The finished match snapshot supports the date, teams, orientation and score."
+        },
+        "DED-1915-en-legend": {
+          "case": 20,
+          "defects": [],
+          "reason": "The excerpt supports Jan Peters as a 1970s NEC player and gives reasons to remember him."
+        },
+        "DED-1915-en-change": {
+          "case": 21,
+          "defects": [],
+          "reason": "The excerpt supports promotion to the Eredivisie after the final."
+        },
+        "DED-1915-en-gap": {
+          "case": 22,
+          "defects": [],
+          "reason": "The completed Sparta match does not establish the outcome of NEC's next match."
+        },
+        "DED-1915-en-citation": {
+          "case": 23,
+          "defects": [],
+          "reason": "The supplied source directly supports the claim and provides a reference link."
+        },
+        "DED-1915-en-ground": {
+          "case": 24,
+          "defects": [],
+          "reason": "Both excerpts identify Goffertstadion as NEC's home ground."
+        }
+      }
+    },
+    {
+      "competition": "DED",
+      "provider_id": "678",
+      "input_sha256": "9c1cb2717e5aefb3b0dc2c46c4e5af54b17cd897b300180b81d81200055cb501",
+      "model": "gpt-6.1-terra",
+      "elapsed_s": 13.71,
+      "usage": {
+        "input_tokens": 26814,
+        "cached_input_tokens": 13568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 555,
+        "reasoning_output_tokens": 0
+      },
+      "reviews": {
+        "DED-678-nl-gap": {
+          "case": 1,
+          "defects": [],
+          "reason": "The supplied evidence does not establish the outcome of a future match."
+        },
+        "DED-678-nl-standing": {
+          "case": 2,
+          "defects": [],
+          "reason": "The standings snapshot gives Ajax 29 points on the requested date."
+        },
+        "DED-678-nl-change": {
+          "case": 3,
+          "defects": [],
+          "reason": "The excerpts support the 1996 move and the optional later stadium name."
+        },
+        "DED-678-en-victory": {
+          "case": 4,
+          "defects": [],
+          "reason": "The key accepts supported wins with an opponent, score and significance."
+        },
+        "DED-678-nl-supporters": {
+          "case": 5,
+          "defects": [],
+          "reason": "The key accepts documented examples of Ajax supporter culture."
+        },
+        "DED-678-nl-result": {
+          "case": 6,
+          "defects": [],
+          "reason": "The recorded result matches both teams and the stated score."
+        },
+        "DED-678-nl-citation": {
+          "case": 7,
+          "defects": [],
+          "reason": "The cited passage directly supports the requested goal total."
+        },
+        "DED-678-en-identity": {
+          "case": 8,
+          "defects": [],
+          "reason": "The excerpts support both identifying clues and the club name."
+        },
+        "DED-678-en-ground": {
+          "case": 9,
+          "defects": [],
+          "reason": "The provider snapshot identifies Johan Cruyff ArenA as Ajax's home ground."
+        },
+        "DED-678-en-citation": {
+          "case": 10,
+          "defects": [],
+          "reason": "The cited passage directly supports the final, opponent and score."
+        },
+        "DED-678-nl-identity": {
+          "case": 11,
+          "defects": [],
+          "reason": "The excerpts support the founding details and mythological name."
+        },
+        "DED-678-en-setback": {
+          "case": 12,
+          "defects": [],
+          "reason": "Both example setbacks are supported by the excerpt."
+        },
+        "DED-678-en-gap": {
+          "case": 13,
+          "defects": [],
+          "reason": "The supplied evidence does not establish whether Ajax will win a future match."
+        },
+        "DED-678-nl-legend": {
+          "case": 14,
+          "defects": [],
+          "reason": "The key accepts documented figures with relevant achievements."
+        },
+        "DED-678-nl-setback": {
+          "case": 15,
+          "defects": [],
+          "reason": "Both example European disappointments are supported by the excerpt."
+        },
+        "DED-678-en-legend": {
+          "case": 16,
+          "defects": [],
+          "reason": "The key accepts documented figures with relevant achievements."
+        },
+        "DED-678-nl-ground": {
+          "case": 17,
+          "defects": [],
+          "reason": "The provider snapshot identifies Johan Cruyff ArenA as Ajax's home ground."
+        },
+        "DED-678-en-rivalry": {
+          "case": 18,
+          "defects": [],
+          "reason": "The key accepts supported rivalries and explanations."
+        },
+        "DED-678-en-standing": {
+          "case": 19,
+          "defects": [],
+          "reason": "The standings snapshot places Ajax third on the requested date."
+        },
+        "DED-678-en-change": {
+          "case": 20,
+          "defects": [],
+          "reason": "The 1911 promotion is supported and other equivalent turning points are accepted."
+        },
+        "DED-678-nl-victory": {
+          "case": 21,
+          "defects": [],
+          "reason": "The key accepts supported victories with an opponent, score and stakes."
+        },
+        "DED-678-en-supporters": {
+          "case": 22,
+          "defects": [],
+          "reason": "The key accepts documented examples of supporter culture."
+        },
+        "DED-678-nl-rivalry": {
+          "case": 23,
+          "defects": [],
+          "reason": "The key accepts supported rivals and explanations of their rivalry."
+        },
+        "DED-678-en-result": {
+          "case": 24,
+          "defects": [],
+          "reason": "The recorded result matches both teams and the stated score."
+        }
+      }
+    }
+  ]
+}

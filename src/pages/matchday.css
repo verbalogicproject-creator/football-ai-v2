@@ -172,6 +172,7 @@ button:disabled {
 }
 .league-tabs {
   display: flex;
+  flex-wrap: wrap;
   border: 1px solid var(--line);
   border-radius: 4px;
   padding: 3px;
@@ -370,6 +371,38 @@ button:disabled {
 .fan-message p {
   margin: 8px 0;
 }
+.fan-message summary,
+.source-sheet summary {
+  cursor: pointer;
+}
+.forecast-record,
+.fan-message .news-record,
+.source-sheet .bulletin-evidence {
+  overflow-wrap: anywhere;
+}
+.forecast-record summary {
+  padding-block: 6px;
+}
+.forecast-record a,
+.bulletin-link {
+  color: var(--mint);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.matchday-records {
+  list-style: none;
+  margin-block: 4px 10px;
+  padding: 0;
+}
+.matchday-records > li {
+  border-top: 1px solid var(--line);
+  margin-block: 6px;
+  padding-block: 6px;
+}
+.news-record p {
+  color: var(--sub);
+  font: 13px/1.45 Arial, sans-serif;
+}
 .speaker {
   color: var(--mint);
 }
@@ -383,7 +416,13 @@ button:disabled {
 .claim {
   margin: 6px 0;
 }
+.grounded-reply .claim {
+  display: inline;
+  margin-inline-end: .25em;
+}
 .cited {
+  max-width: 100%;
+  overflow-wrap: anywhere;
   text-align: left;
   padding: 0;
   font: inherit;
@@ -502,6 +541,8 @@ button:disabled {
   color: var(--mint);
 }
 .source-sheet code,
+.source-sheet p,
+.source-sheet blockquote,
 .source-sheet dd {
   overflow-wrap: anywhere;
 }
@@ -517,6 +558,15 @@ button:disabled {
   margin: 5px 0 0;
   white-space: pre-wrap;
   font: 13px/1.45 monospace;
+}
+.source-sheet .bulletin-evidence ul,
+.source-sheet .source-corrections ul {
+  padding-inline-start: 20px;
+}
+.source-sheet .bulletin-link {
+  min-height: 36px;
+  padding: 0;
+  text-align: start;
 }
 .conversation [role="alert"] {
   margin: 4px 16px;
@@ -624,3 +674,5 @@ button:disabled {
     padding-block: 5px;
   }
 }
+
+.club-languages { display: block; font-family: inherit; font-weight: normal; font-size: .77em; }

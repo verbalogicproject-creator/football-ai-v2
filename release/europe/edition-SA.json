@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "competition": "SA",
+  "season": "2026",
+  "roster_observed": "Sat, 05 Dec 2026 22:12:45 GMT",
+  "languages": [
+    "en",
+    "it"
+  ],
+  "inputs": {
+    "roster": {
+      "path": "files/research/europe/observations/SA-teams.json",
+      "sha256": "e263f7f74540968d0ea81e8732600549a86f90a18c3c4e1c346658f3422ea5b2"
+    },
+    "identities": {
+      "path": "files/research/europe/SA-identities.json",
+      "sha256": "d3b62ccb8b4a17ba7cee5fd50350c8516c825a4e3bebe6f312a697ede6f03d2f"
+    },
+    "source_policy": {
+      "path": "files/research/europe/SA-sources.json",
+      "sha256": "c9812c74c1aac17d476b621eb0cf844dfa35c026c4b6e77f77cfecb6feec0991"
+    },
+    "supplement_policy": {
+      "path": "files/research/europe/supplement-SA-sources.json",
+      "sha256": "945256f66080acdca7b1cf37397ddde12a86fcc3568e78116dfc153479b293ae"
+    }
+  },
+  "source_policy": {
+    "wikipedia": "revision-pinned passages with attribution",
+    "official_hosts": [
+      "cagliaricalcio.com",
+      "en.atalanta.it",
+      "genoacfc.it",
+      "staging.lega-pro.com",
+      "www.acmilan.com",
+      "www.atalanta.it",
+      "www.frosinonecalcio.com",
+      "www.legab.it",
+      "www.parmacalcio1913.com",
+      "www.sassuolocalcio.it",
+      "www.uefa.com",
+      "www.veneziafc.it"
+    ],
+    "discovery_snippets_are_evidence": false
+  },
+  "coverage": {
+    "distinct_subjects": {
+      "identity": 1,
+      "ground": 1,
+      "tradition": 1,
+      "rivalry": 1,
+      "legend": 5,
+      "defining_victory": 5,
+      "painful_defeat": 1,
+      "turning_point": 1
+    },
+    "minimum_eras": 2
+  },
+  "release_order": [
+    "SA",
+    "PD",
+    "DED"
+  ],
+  "release_gates": [
+    "bilingual",
+    "citations",
+    "premier_league_compatibility",
+    "independent_holdout",
+    "genuine_supporters"
+  ]
+}

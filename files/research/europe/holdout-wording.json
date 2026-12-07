@@ -1,0 +1,82 @@
+{
+  "DED-1912-en-standing": {
+    "original_sha256": "a9874f4e36be2e0ca2a96a01853fea6c222190c18f47786b5349d97d745aaac2",
+    "question": "Could you put a league position to Telstar's season on 5 December 2026?"
+  },
+  "DED-1912-nl-standing": {
+    "original_sha256": "49ffd8084462ace62b70466944ca5d82eb6fb40e38d62ce1036c90d0b616db59",
+    "question": "Met hoeveel punten stonden de Witte Leeuwen op 5 december 2026 in de Eredivisie?"
+  },
+  "DED-1920-en-ground": {
+    "original_sha256": "2a42fb86c1646cedfe439c66585d3cd208be7b03ed1d2fb89e849b8195a15f2d",
+    "question": "What's the venue for a league side travelling to play Fortuna in Sittard?"
+  },
+  "DED-1920-en-standing": {
+    "original_sha256": "1b9c9f31d6786d4a39d9bf54543fa3d12e1102a09c43b543c7d013746e3be6b6",
+    "question": "On 5 December 2026, which rung of the Eredivisie ladder did Fortuna Sittard hold?"
+  },
+  "DED-1920-nl-ground": {
+    "original_sha256": "eed91c2cec02360db72aacc5c6dad86c68cab13c3679f60d8d2c860310237a6f",
+    "question": "Ik wil Fortuna eens in Sittard zien spelen. Hoe heet hun eigen stadion?"
+  },
+  "DED-1920-nl-standing": {
+    "original_sha256": "2bd04478a555e372dcfa9a13cd855d477c006b73ccf4772111989d50d7cac0d8",
+    "question": "Als je Fortuna's regel in het klassement van 5 december 2026 opzoekt, welk aantal punten staat daar dan?"
+  },
+  "DED-674-en-ground": {
+    "original_sha256": "8138da10c69e969f5238f2488fcb596454b5aff07dac18e14b1856385ae8fcac",
+    "question": "A friend wants to meet me at PSV's home end in Eindhoven. What's the name on the stadium sign?"
+  },
+  "DED-674-en-standing": {
+    "original_sha256": "04b612016bc715560cbc8a71b3d413fc86d491dcabef61726066bbcd4a5fc8fc",
+    "question": "Taking the standings dated 5 December 2026, how far up the Eredivisie table had PSV climbed?"
+  },
+  "DED-676-en-ground": {
+    "original_sha256": "a0b5801a5cb1dc978d993e7de0db187f3c3bd1551294eb13c94385a9fc2fb565",
+    "question": "My ticket is for an FC Utrecht home match. Which ground will I be visiting?"
+  },
+  "DED-676-en-standing": {
+    "original_sha256": "58655daeda65bdb9cad126d9c93004639c5fb958025abb7ef6a3ebcb163694ad",
+    "question": "Where would I find Utrecht if I read down the Eredivisie standings published on 5 December 2026?"
+  },
+  "DED-676-nl-standing": {
+    "original_sha256": "a3967328a121f90d0098fe045fa2c9278c0ca01028ced5e37224daa3258ed117",
+    "question": "Ik heb de stand van 5 december 2026 voor me. Welk puntentotaal hoort daar bij FC Utrecht?"
+  },
+  "DED-682-en-ground": {
+    "original_sha256": "d5034c15e0cfa996bc990d6b3455cad4edf6cd9ebcba4dc54214cf2a1fad3beb",
+    "question": "What do supporters in Alkmaar call the stadium where AZ host visiting sides?"
+  },
+  "DED-682-en-standing": {
+    "original_sha256": "ef194b31bfd863b0999e536472134f5b03bfa57d7172b5487d0389fcc6c2f48a",
+    "question": "Reading the Dutch league table for 5 December 2026, what was AZ's position?"
+  },
+  "DED-684-en-ground": {
+    "original_sha256": "75ba1f4f078beb5ffd200928198a306ba190b3dbca18657a7060fc58cc12f03c",
+    "question": "Which stadium in Zwolle would I put into my route planner for a PEC home game?"
+  },
+  "DED-718-en-ground": {
+    "original_sha256": "d1693aeeb052cf5899d1964f4b5dd192839cec58c2277c88a649f579f3587119",
+    "question": "We're travelling to Deventer to watch Go Ahead Eagles. Which home ground are we looking for?"
+  },
+  "DED-718-en-standing": {
+    "original_sha256": "765221f94da9c3946cae2b2b642779cef9a7f9c78b1ef04c1db6a998a33a8dfb",
+    "question": "On the 5 December 2026 table, which numbered place belonged to the Eagles from Deventer?"
+  },
+  "PD-263-en-ground": {
+    "original_sha256": "195d0dc52ce94f3fd7dcfaebd1e80527f3ab1b14e0204d433e0e161e98433067",
+    "question": "If I'm going to a home fixture in Vitoria to see Alavés, which stadium should I head for?"
+  },
+  "PD-558-en-result": {
+    "original_sha256": "8537845af2c9aa2e9b65517132b27f2c0673114b8ab0ef59528fd0869e4c15eb",
+    "question": "Celta have a finished league fixture at Barcelona in this snapshot. What was the final score, with the home side listed first?"
+  },
+  "PD-559-en-result": {
+    "original_sha256": "a8ea10825b96f53246c338dd9d64332a5b5dc6d44f730a26fcac5c284e936593",
+    "question": "Sevilla's trip to Real Sociedad is listed as finished. What score did each side end up with?"
+  },
+  "PD-77-en-standing": {
+    "original_sha256": "fa17bffaa242978c12983e7306da45e93cd5db77c132bf1ac856c2fd3ff5f25b",
+    "question": "I'd like to place Athletic Club in the December picture. Which spot did they actually occupy on the fifth?"
+  }
+}

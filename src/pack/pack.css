@@ -223,3 +223,51 @@ footer label {
 .graph .kg-neighbour { border-color: #7d998a; }
 .kg-link { display: flex; align-items: center; justify-content: space-between; gap: .25rem; }
 .kg-link button { overflow-wrap: anywhere; }
+
+.verification,
+.bulletin-evidence {
+  overflow-wrap: anywhere;
+}
+.verification :focus-visible,
+nav button:focus-visible {
+  outline: 3px solid #12745c;
+  outline-offset: 2px;
+}
+.verification h3,
+.verification table {
+  margin-top: 24px;
+}
+.verification-status {
+  padding: 10px 12px;
+  border-inline-start: 4px solid #12745c;
+  background: #e3ede4;
+}
+.verification-status[data-state="stale"],
+.verification-status[data-state="invalid"] {
+  border-inline-start-color: #962d19;
+  background: #f4e5d9;
+}
+.verification table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+.verification caption {
+  text-align: start;
+  font: 700 1.17em Georgia, serif;
+  padding-bottom: 8px;
+}
+.verification th,
+.verification td {
+  text-align: start;
+  vertical-align: top;
+  padding: 6px 8px;
+  border-bottom: 1px solid #b6c5b8;
+}
+.verification th:first-child {
+  width: 50%;
+}
+.verification td[data-result="fail"] {
+  color: #962d19;
+  font-weight: 650;
+}

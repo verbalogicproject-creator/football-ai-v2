@@ -79,6 +79,12 @@ def _time_constraints(matches, remaining):
                 and (not part["year"] or r["match_date"][:4] == part["year"])
             }
     remaining = DATE.sub(" ", remaining)
+    # A month alone can narrow the archive, including a scorer follow-up.
+    for part in re.finditer(rf"\b({MONTH})\b", remaining):
+        month = datetime.strptime(part[0][:3], "%b").month
+        matches = {k: r for k, r in matches.items()
+                   if r["match_date"][5:7] == f"{month:02}"}
+    remaining = re.sub(rf"\b({MONTH})\b", " ", remaining)
     period = YEAR_RANGE.search(remaining)
     broad_range = False
     if period:
@@ -145,7 +151,7 @@ def answer(rows, question, selected=None):
         )
     if unknown:
         return missing(
-            "No verified match for this part of the question: "
+            "No matching fixture for this part of the question: "
             + " ".join(unknown)
             + ". Try a club, fixture date, and full-time score."
         )
@@ -173,10 +179,11 @@ def answer(rows, question, selected=None):
     if len(matches) > 1 and not total:
         return result("clarification_needed", "Which fixture do you mean?")
     if re.search(r"who scored(?! more)|goal ?scorer|scoring player", q):
-        return result(
-            "insufficient_evidence",
-            "These rows record the final score. Scorer events are missing.",
-        )
+        description = "These rows record the final score."
+        if len(matches) == 1:
+            row = next(iter(matches.values()))
+            description = f"{row['match_date']} · {score(row)}. The source records the final score."
+        return result("insufficient_evidence", description + " Scorer events are missing.")
     if not re.search(r"score|result|won|win|goals|aggregate|beat|draw|outcome", q):
         return result(
             "insufficient_evidence",

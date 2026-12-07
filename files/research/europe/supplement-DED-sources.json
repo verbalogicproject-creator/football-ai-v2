@@ -1,0 +1,1080 @@
+{
+  "competition": "DED",
+  "season": 2026,
+  "approved_hosts": [
+    "sctelstar.nl",
+    "excelsiorrotterdam.nl",
+    "www.sc-heerenveen.nl",
+    "app.sc-heerenveen.nl",
+    "www.uefa.com",
+    "adodenhaag.nl",
+    "www.az.nl",
+    "peczwolle.nl",
+    "www.ga-eagles.nl",
+    "www.nec-nijmegen.nl",
+    "fortunasittard.nl",
+    "www.knvb.nl",
+    "keukenkampioendivisie.nl",
+    "eredivisie.nl"
+  ],
+  "clubs": {
+    "1912": [
+      {
+        "publisher": "SC Telstar",
+        "title": "Van oprichting tot Eredivisie - Telstar",
+        "language": "nl",
+        "url": "https://sctelstar.nl/de-club/over-telstar/historie",
+        "revision": "c0b16eff4739144da95671818c056b5f906c6385fe3437a8ccb2c39a81336e47",
+        "attribution": "SC Telstar",
+        "selections": [
+          {
+            "block_sha256": "dc4a76714945a28e97410ad0d412e0bcf6a9d2062dc6cce2e1a21a61bf42fa3f",
+            "start": 0,
+            "end": 242,
+            "sha256": "dc4a76714945a28e97410ad0d412e0bcf6a9d2062dc6cce2e1a21a61bf42fa3f"
+          },
+          {
+            "block_sha256": "fe172ecaef2dcd522226a2744b47e38787f573fc545d30bc373ef3b4563b63bd",
+            "start": 0,
+            "end": 300,
+            "sha256": "fe172ecaef2dcd522226a2744b47e38787f573fc545d30bc373ef3b4563b63bd"
+          },
+          {
+            "block_sha256": "47f485832bbcf49340f89d30c159c3a9444a75b61376c587349a0326c291fbd9",
+            "start": 260,
+            "end": 323,
+            "sha256": "e57cd75d1d9cc311f9c8e1502c2a86e633892399b732502de12adb426743f1f5"
+          },
+          {
+            "block_sha256": "20477448f3fbff2565eee8f6049b98d007d4514ff735a264a27883403a82430c",
+            "start": 0,
+            "end": 101,
+            "sha256": "087f5f82dc36d19e99d10dcce1f41e8d9712949ae0cee0e40e5d6ffb74ff008e"
+          }
+        ]
+      },
+      {
+        "publisher": "SC Telstar",
+        "title": "Wedstrijdverslag Telstar - ADO Den Haag",
+        "language": "nl",
+        "url": "https://sctelstar.nl/nieuws/wedstrijdverslag-telstar-ado-den-haag",
+        "revision": "14fdc294a4c5967aadaa21d71f0ffdf8d982268eafca853f3e8818c565c63d91",
+        "attribution": "SC Telstar",
+        "selections": [
+          {
+            "block_sha256": "4ee8b61a74b7567954cd2bbc3012ec270346946c2e3d4b4ba715220a0105f961",
+            "start": 0,
+            "end": 63,
+            "sha256": "4ee8b61a74b7567954cd2bbc3012ec270346946c2e3d4b4ba715220a0105f961"
+          },
+          {
+            "block_sha256": "793871a91959cbeb98aaee49392fb867e1a774f776d141f1d36ddee6af8a382d",
+            "start": 0,
+            "end": 394,
+            "sha256": "793871a91959cbeb98aaee49392fb867e1a774f776d141f1d36ddee6af8a382d"
+          }
+        ]
+      },
+      {
+        "publisher": "SC Telstar",
+        "title": "Ronald Koeman Jr. tekent bij tot 2028 - Telstar",
+        "language": "nl",
+        "url": "https://sctelstar.nl/nieuws/ronald-koeman-jr-tekent-nieuw-contract-bij-telstar",
+        "revision": "230e7c0443a42b8c6f7138f745c643d836afa16078502b041a8a511c8494e65d",
+        "attribution": "SC Telstar",
+        "selections": [
+          {
+            "block_sha256": "4707563203f8eb50bec418a673f8304a30bee8333328f12c67423b0c06c24a19",
+            "start": 0,
+            "end": 396,
+            "sha256": "4707563203f8eb50bec418a673f8304a30bee8333328f12c67423b0c06c24a19"
+          }
+        ]
+      },
+      {
+        "title": "Sander Oostrom",
+        "language": "nl",
+        "revision": 70162977,
+        "pageid": 574485,
+        "entity": "Q2572953",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/70162977",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "publisher": "Wikipedia",
+        "selections": [
+          {
+            "block_sha256": "1aead2be045222cd4dde9d29eae1e1fe20e8b3dcdeeed324ff6268a66b69992a",
+            "start": 0,
+            "end": 686,
+            "sha256": "1aead2be045222cd4dde9d29eae1e1fe20e8b3dcdeeed324ff6268a66b69992a"
+          },
+          {
+            "block_sha256": "ae0deab51dedda3ab92805712a82c128358dd0a01219be638a5d6733f2468035",
+            "start": 0,
+            "end": 172,
+            "sha256": "ae0deab51dedda3ab92805712a82c128358dd0a01219be638a5d6733f2468035"
+          }
+        ]
+      },
+      {
+        "title": "Fred Bischot",
+        "language": "nl",
+        "revision": 70973355,
+        "pageid": 904843,
+        "entity": "Q2939345",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/70973355",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "publisher": "Wikipedia",
+        "selections": [
+          {
+            "block_sha256": "250bfbd9f02087dca4f0f27cdceb5f20c0122a147f84e1a6c6a957cfad5bbccc",
+            "start": 0,
+            "end": 611,
+            "sha256": "250bfbd9f02087dca4f0f27cdceb5f20c0122a147f84e1a6c6a957cfad5bbccc"
+          },
+          {
+            "block_sha256": "1ffa4fc06f04fff5e3b63c8f77766099318469ba4e0e386bc40b9a24fba4bdb1",
+            "start": 0,
+            "end": 203,
+            "sha256": "1ffa4fc06f04fff5e3b63c8f77766099318469ba4e0e386bc40b9a24fba4bdb1"
+          },
+          {
+            "block_sha256": "994042d1e011bc903570b10cd6e020a5d5af5f1c83177f4ae78ddcc6ade7300f",
+            "start": 0,
+            "end": 406,
+            "sha256": "994042d1e011bc903570b10cd6e020a5d5af5f1c83177f4ae78ddcc6ade7300f"
+          }
+        ]
+      },
+      {
+        "title": "Fred André",
+        "language": "nl",
+        "revision": 70581485,
+        "pageid": 906277,
+        "entity": "Q3190360",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/70581485",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "publisher": "Wikipedia",
+        "selections": [
+          {
+            "block_sha256": "8a2eb2c20aeec262f46276945164bc7f06c1b816784a78910ad7dff1b4bf226c",
+            "start": 0,
+            "end": 880,
+            "sha256": "8a2eb2c20aeec262f46276945164bc7f06c1b816784a78910ad7dff1b4bf226c"
+          },
+          {
+            "block_sha256": "d8e447ae82c71b9084c1c7fd1b5b18129dbac8242e532ad7e0ebf3b4c63247ca",
+            "start": 0,
+            "end": 404,
+            "sha256": "d8e447ae82c71b9084c1c7fd1b5b18129dbac8242e532ad7e0ebf3b4c63247ca"
+          }
+        ]
+      },
+      {
+        "title": "Paul van der Meeren",
+        "language": "nl",
+        "revision": 65247184,
+        "pageid": 1185401,
+        "entity": "Q1902169",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/65247184",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "publisher": "Wikipedia",
+        "selections": [
+          {
+            "block_sha256": "41f8d9986f322cfda1b2204ccb8bc6dddb242a4d9914bdc9493e866dd4f24b33",
+            "start": 0,
+            "end": 365,
+            "sha256": "41f8d9986f322cfda1b2204ccb8bc6dddb242a4d9914bdc9493e866dd4f24b33"
+          },
+          {
+            "block_sha256": "f08e83e31af8653aefc92b0c24eff2674cc0880793ba5a58cbe570d78ee3e45c",
+            "start": 0,
+            "end": 466,
+            "sha256": "f08e83e31af8653aefc92b0c24eff2674cc0880793ba5a58cbe570d78ee3e45c"
+          }
+        ]
+      },
+      {
+        "title": "Frank Korpershoek",
+        "language": "nl",
+        "revision": 71218045,
+        "pageid": 2021193,
+        "entity": "Q4399259",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/71218045",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "publisher": "Wikipedia",
+        "selections": [
+          {
+            "block_sha256": "d793d249819b14b65785b41291d1f0922667e2b982eeb56e686da27eb46f0827",
+            "start": 0,
+            "end": 559,
+            "sha256": "d793d249819b14b65785b41291d1f0922667e2b982eeb56e686da27eb46f0827"
+          },
+          {
+            "block_sha256": "4ee0d4f1741e595e95fff3143c3d4cae58ffc260ceff2df98e6db9d6f6b39ebc",
+            "start": 0,
+            "end": 462,
+            "sha256": "4ee0d4f1741e595e95fff3143c3d4cae58ffc260ceff2df98e6db9d6f6b39ebc"
+          }
+        ]
+      }
+    ],
+    "670": [
+      {
+        "title": "Sensationele 3-0 overwinning van Excelsior op Feyenoord",
+        "language": "nl",
+        "revision": "5bc4c94807a89c1cbf14bfe08d13f3d9c0b52ebb7aa588ca38513d0b430337ed",
+        "url": "https://excelsiorrotterdam.nl/2017/05/sensationele-3-0-overwinning-excelsior-op-feyenoord/",
+        "publisher": "Excelsior Rotterdam",
+        "attribution": "Excelsior Rotterdam",
+        "selections": [
+          {
+            "block_sha256": "dbbf042276d51fa8d25a587e12a373a28bfc6851f1bd37ee18ca5370a76811e7",
+            "start": 25,
+            "end": 162,
+            "sha256": "848655ede0141ed068042e23bb444b3f92f52e2588dc1958560b53bcd5101506"
+          },
+          {
+            "block_sha256": "dd79810aed3b49ddda7adb1f178dfc88d8259ace3b680d61acd4c1827dcfae14",
+            "start": 12,
+            "end": 63,
+            "sha256": "f7a3903d673d4288439431017fc040376436bd5d595331b66e9316e35f4c9b0f"
+          }
+        ]
+      },
+      {
+        "title": "Excelsior Rotterdam",
+        "language": "nl",
+        "revision": 72141800,
+        "pageid": 142420,
+        "entity": "Q370712",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/72141800",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "7984b1dabfd7f2fb46c31e1db1396d9f20e13d8570ba2c3424d25db11b33a6d2",
+            "start": 0,
+            "end": 270,
+            "sha256": "7984b1dabfd7f2fb46c31e1db1396d9f20e13d8570ba2c3424d25db11b33a6d2"
+          },
+          {
+            "block_sha256": "ffea1ad7b854eeed25570c9ab0e668831ee4e69b755ee50bd93ddb952075d048",
+            "start": 0,
+            "end": 238,
+            "sha256": "ffea1ad7b854eeed25570c9ab0e668831ee4e69b755ee50bd93ddb952075d048"
+          },
+          {
+            "block_sha256": "623a2347e2f6bd3b20aa5d596c77d496144bd0a27fe751f07adc67d6ffd428e0",
+            "start": 0,
+            "end": 414,
+            "sha256": "623a2347e2f6bd3b20aa5d596c77d496144bd0a27fe751f07adc67d6ffd428e0"
+          }
+        ]
+      },
+      {
+        "title": "Jeff Stans",
+        "language": "nl",
+        "revision": 65217320,
+        "pageid": 2817709,
+        "entity": "Q721606",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/65217320",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "c5eeb7f1500446e3c245a7596f4e74dc2ed4f2eda7ed14f9cdce53720f14ffc2",
+            "start": 0,
+            "end": 511,
+            "sha256": "c5eeb7f1500446e3c245a7596f4e74dc2ed4f2eda7ed14f9cdce53720f14ffc2"
+          }
+        ]
+      },
+      {
+        "title": "Sander Fischer",
+        "language": "nl",
+        "revision": 71649412,
+        "pageid": 1280982,
+        "entity": "Q2023490",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/71649412",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "c769a08fc302e7f1eb70fb4f1339a9ff3a68328f7665805654f8ac750df8b953",
+            "start": 0,
+            "end": 507,
+            "sha256": "c769a08fc302e7f1eb70fb4f1339a9ff3a68328f7665805654f8ac750df8b953"
+          }
+        ]
+      },
+      {
+        "publisher": "Excelsior Rotterdam",
+        "title": "Luigi Bruins neemt met hele familie afscheid van profvoetbal",
+        "language": "nl",
+        "url": "https://excelsiorrotterdam.nl/2021/05/luigi-bruins-neemt-met-hele-familie-afscheid-van-profvoetbal/",
+        "revision": "f040b4668dd390b5a115c81cf444da46cfefe30e8c4639519d402422dc003017",
+        "attribution": "Excelsior Rotterdam",
+        "selections": [
+          {
+            "block_sha256": "38609fbb027bf03e4ec67f1094cf554f014c8e494b91a59db62d2df9e5cc4064",
+            "start": 0,
+            "end": 383,
+            "sha256": "38609fbb027bf03e4ec67f1094cf554f014c8e494b91a59db62d2df9e5cc4064"
+          }
+        ]
+      }
+    ],
+    "673": [
+      {
+        "title": "Abe Lenstra",
+        "language": "nl",
+        "revision": "10114b787b071e96f323387df6710f4d75c8debc86458f61c995e71d2e7f1340",
+        "url": "https://www.sc-heerenveen.nl/club/historie/abe-lenstra",
+        "publisher": "SC Heerenveen",
+        "attribution": "SC Heerenveen",
+        "selections": [
+          {
+            "block_sha256": "b02efe93fe955b6dedc0b7ef3a26914e6df310035cb89c5ab74e80650633e866",
+            "start": 259,
+            "end": 394,
+            "sha256": "974d0ce336033ded51602e70df4ddd89cbdfbbfa45d58c6b3f2ece3f8ce94d5a"
+          }
+        ]
+      },
+      {
+        "title": "Historie",
+        "language": "nl",
+        "revision": "0dafb1ffa9f3c368af21ffe15f8fb913293d9e5a947e5990730026fc48a46a24",
+        "url": "https://app.sc-heerenveen.nl/club/historie",
+        "publisher": "SC Heerenveen",
+        "attribution": "SC Heerenveen",
+        "selections": [
+          {
+            "block_sha256": "e08cfd921e42ab28a47d2aa12a675addbc362f1b791af5ec268cb01548edc4b4",
+            "start": 272,
+            "end": 365,
+            "sha256": "feeab9e4fd4f2665938971ee0afe3e775886afc597678edcd069fa974e1a9da4"
+          }
+        ]
+      },
+      {
+        "title": "Abe Lenstra",
+        "language": "nl",
+        "revision": 72120731,
+        "pageid": 27697,
+        "entity": "Q318173",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/72120731",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "feeb89e2eb07a37abe5a3d600bc18f4f8883026c8f55af888b69a3e6f8b8855e",
+            "start": 0,
+            "end": 329,
+            "sha256": "feeb89e2eb07a37abe5a3d600bc18f4f8883026c8f55af888b69a3e6f8b8855e"
+          }
+        ]
+      },
+      {
+        "title": "Afonso Alves",
+        "language": "nl",
+        "revision": 71678160,
+        "pageid": 580598,
+        "entity": "Q342237",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/71678160",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "fdae7170a9e5b4a38661c1466ff34fdb0486d558cff7c3452f4ab9f8a1f91de5",
+            "start": 0,
+            "end": 539,
+            "sha256": "b1f2d48601fdddebdb66549d2a9436f6ecf4e330554f9d206ca280c1ca28a302"
+          }
+        ]
+      }
+    ],
+    "674": [
+      {
+        "title": "Hans van Breukelen",
+        "language": "nl",
+        "revision": 71553010,
+        "pageid": 91659,
+        "entity": "Q319257",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/71553010",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "8d9ef3dfbe22af50fef75065de4546e127a27567d39cbfcc29d58ed99b7678d0",
+            "start": 0,
+            "end": 142,
+            "sha256": "461929d6f950b2f22d3a39c579182a9f19a32bef68eb16d255b7d85be7231f50"
+          }
+        ]
+      }
+    ],
+    "675": [
+      {
+        "title": "1969/70: Feyenoord take the trophy to Rotterdam",
+        "language": "en",
+        "revision": "5db739380f894eef1688a2067f90d39d7014a63a7f1e00fe2571fd26566a62ba",
+        "url": "https://www.uefa.com/uefachampionsleague/news/0005-0e6a05cb6956-d2f407b8aa83-1000--1969-70-feyenoord-take-the-trophy-to-rotterdam/",
+        "publisher": "UEFA",
+        "attribution": "UEFA",
+        "selections": [
+          {
+            "block_sha256": "e2d04e1f743e11b054448494b3d25e7842a87d18575feb95120e5a051dfe716f",
+            "start": 0,
+            "end": 22,
+            "sha256": "e2d04e1f743e11b054448494b3d25e7842a87d18575feb95120e5a051dfe716f"
+          },
+          {
+            "block_sha256": "71c2d0f2e6da1ba319165857b7c839f9422874aa05f57efd3963dbaab6549231",
+            "start": 0,
+            "end": 87,
+            "sha256": "71c2d0f2e6da1ba319165857b7c839f9422874aa05f57efd3963dbaab6549231"
+          }
+        ]
+      }
+    ],
+    "676": [
+      {
+        "title": "FC Utrecht",
+        "language": "nl",
+        "revision": 72333585,
+        "pageid": 31356,
+        "entity": "Q24680",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/72333585",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "25c8c757389c01cc2a54d24f662b9511955afff053e2e6afce9de4e08bade3ff",
+            "start": 0,
+            "end": 207,
+            "sha256": "25c8c757389c01cc2a54d24f662b9511955afff053e2e6afce9de4e08bade3ff"
+          },
+          {
+            "block_sha256": "cef5117f54b6a434137856e5f55e9d1863bacb40bd0a0d0558f76ae948b1bf2c",
+            "start": 0,
+            "end": 718,
+            "sha256": "f50b23c3471052ea99e82562ff0f418a5b66e8fc6357c3d1e9565756137b6edd"
+          }
+        ]
+      },
+      {
+        "title": "Leo van Veen",
+        "language": "nl",
+        "revision": 71680222,
+        "pageid": 261679,
+        "entity": "Q1977123",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/71680222",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "09c703ec8c1729bd5d93bb557a8dc013d40d625365af190665a5e7bce03f9403",
+            "start": 0,
+            "end": 323,
+            "sha256": "ad908d4974fe76ed9d8a218c2eb6400ee0bf8ebca0018df96825cc7ed3b98252"
+          },
+          {
+            "block_sha256": "b34c36ae66847542931162b778740a3234f00fa0df910372e4f9815a5a028fc7",
+            "start": 0,
+            "end": 155,
+            "sha256": "b34c36ae66847542931162b778740a3234f00fa0df910372e4f9815a5a028fc7"
+          }
+        ]
+      },
+      {
+        "title": "Michael Mols",
+        "language": "nl",
+        "revision": 70519624,
+        "pageid": 255203,
+        "entity": "Q658278",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/70519624",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "222e184d1cd4843e33d39e3954e6b258a09439aae3ecce059c011ab9c31c57ba",
+            "start": 0,
+            "end": 440,
+            "sha256": "fdb76105c68ffec6f7058b30d63f355a93c79eed1a35ad1dc4acb4f68e4fe6b8"
+          },
+          {
+            "block_sha256": "932765494abfb5b3bc23e65644ee92a585a943874451e4b4720d8f0bcd818e6f",
+            "start": 0,
+            "end": 117,
+            "sha256": "01990aabbb6cdf6d6e86208044cd88d49fe4e46c4090628c9fad61b17afdeb18"
+          }
+        ]
+      }
+    ],
+    "680": [
+      {
+        "title": "ADO Den Haag Europa in na strafschoppen!",
+        "language": "nl",
+        "revision": "2e7aae4f32d81d0cc022a1f8ab402ad1cd562c21199d1b8866f23e053a3a3ff6",
+        "url": "https://adodenhaag.nl/nl/nieuws/laatste-nieuws/wedstrijden/2720-ado-den-haag-europa-in-na-strafschoppen%21",
+        "publisher": "ADO Den Haag",
+        "attribution": "ADO Den Haag",
+        "selections": [
+          {
+            "block_sha256": "550734c25b4ab5de67403e0aaa166ce23ec02072d7ebeef051260be6d53f45df",
+            "start": 139,
+            "end": 218,
+            "sha256": "24dd5acdaeb31b8f43df0a46a5618a67b80cd8acb2e056ab9066a010c87574c9"
+          },
+          {
+            "block_sha256": "550734c25b4ab5de67403e0aaa166ce23ec02072d7ebeef051260be6d53f45df",
+            "start": 237,
+            "end": 312,
+            "sha256": "1f0e30fdea61f7cc04fe480401b5e2478d243102a9c232a54fce36bd2ab3d5f3"
+          }
+        ]
+      }
+    ],
+    "682": [
+      {
+        "title": "Kees Kist",
+        "language": "nl",
+        "revision": 71553152,
+        "pageid": 271419,
+        "entity": "Q440417",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/71553152",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "74871629c063762494decb10cde8909b671df478758733f48f2a961fcd494ba1",
+            "start": 0,
+            "end": 275,
+            "sha256": "74871629c063762494decb10cde8909b671df478758733f48f2a961fcd494ba1"
+          }
+        ]
+      },
+      {
+        "title": "Feiten en cijfers AZ - FC Twente",
+        "language": "nl",
+        "revision": "a0bc41d60b0d2736084eb975e35ef976927759f2f35878db40962f96c2378834",
+        "url": "https://www.az.nl/inside-az/nieuws/2024/mei/feiten-en-cijfers-az-fc-twente",
+        "publisher": "AZ",
+        "attribution": "AZ",
+        "selections": [
+          {
+            "block_sha256": "912ee265f2e7f383547cfd8da9f69302b62821fa2c44d78c2714d04d11677c08",
+            "start": 123,
+            "end": 215,
+            "sha256": "3913972b460dcfb3dbe167791209ea23004125ff85fdc58455458eb02a08aa27"
+          }
+        ]
+      }
+    ],
+    "684": [
+      {
+        "title": "Clubhistorie",
+        "language": "nl",
+        "revision": "55e3d79ff8149b05490fc4efebfa3a7104728cb7d219f5444aa31c65a60bda17",
+        "url": "https://peczwolle.nl/clubhistorie",
+        "publisher": "PEC Zwolle",
+        "attribution": "PEC Zwolle",
+        "selections": [
+          {
+            "block_sha256": "6cef6c9dee964566a0af0956f7a17cb44c55d8a64caaf07a0151a454ead86096",
+            "start": 98,
+            "end": 175,
+            "sha256": "fe84b744c7195dd8e147e1b718d45cfe2b0f986f13bbdef17bcb683344ffe93a"
+          },
+          {
+            "block_sha256": "453062a59931b73c09fdfbcf9244573e714f0e4c50728c2e90ea884b36e006dc",
+            "start": 0,
+            "end": 64,
+            "sha256": "453062a59931b73c09fdfbcf9244573e714f0e4c50728c2e90ea884b36e006dc"
+          }
+        ]
+      },
+      {
+        "title": "Albert van der Haar",
+        "language": "nl",
+        "revision": 72077349,
+        "pageid": 942642,
+        "entity": "Q2427143",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/72077349",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "d7a51601f85db8548f97f1bc44902358db4f3e7b250c923fdfdfe8d5e12556cb",
+            "start": 0,
+            "end": 597,
+            "sha256": "d7a51601f85db8548f97f1bc44902358db4f3e7b250c923fdfdfe8d5e12556cb"
+          },
+          {
+            "block_sha256": "c77222af41d428e3161be30e901fe6727d379306be0166b9f1e2f948eac614a2",
+            "start": 0,
+            "end": 270,
+            "sha256": "c77222af41d428e3161be30e901fe6727d379306be0166b9f1e2f948eac614a2"
+          }
+        ]
+      }
+    ],
+    "718": [
+      {
+        "title": "Enorme stunt in Deventer: Go Ahead Eagles verslaat Aston Villa",
+        "language": "nl",
+        "revision": "bedebc699cca15833454ba2a8f85b99a05f360936e2bba24d7391565dede8777",
+        "url": "https://www.ga-eagles.nl/enorme-stunt-in-deventer-go-ahead-eagles-verslaat-aston-villa/",
+        "publisher": "Go Ahead Eagles",
+        "attribution": "Go Ahead Eagles",
+        "selections": [
+          {
+            "block_sha256": "b4f0154b8a8c5c60ee3fea2fd93156d2906fd6dc136fb4c4090082ca9a971cc7",
+            "start": 0,
+            "end": 39,
+            "sha256": "b4f0154b8a8c5c60ee3fea2fd93156d2906fd6dc136fb4c4090082ca9a971cc7"
+          },
+          {
+            "block_sha256": "14855a0903ce19c41796459e2fb1fae3644d8f86743aab0ad99493709b2b97e3",
+            "start": 0,
+            "end": 61,
+            "sha256": "14855a0903ce19c41796459e2fb1fae3644d8f86743aab0ad99493709b2b97e3"
+          }
+        ]
+      },
+      {
+        "publisher": "Go Ahead Eagles",
+        "title": "Gerrit, Dick en Gerard: drie echte Deventer jongens",
+        "language": "nl",
+        "url": "https://www.ga-eagles.nl/gerrit-dick-en-gerard-drie-echte-deventer-jongens/",
+        "revision": "c5ce927d22a489f76788a87c529c4d0156d41dbb70a2dfe0bcd5cd5f854828dc",
+        "attribution": "Go Ahead Eagles",
+        "selections": [
+          {
+            "block_sha256": "ea8cbfbf0b3688326c90050c3c3fae9935de616018bcdb2840ab49a9c64f8b1e",
+            "start": 0,
+            "end": 389,
+            "sha256": "ea8cbfbf0b3688326c90050c3c3fae9935de616018bcdb2840ab49a9c64f8b1e"
+          },
+          {
+            "block_sha256": "9b76dc4ce8a76febc03a3bd3d4db24c0f1261b90a83dbcd7df029ff8c593438f",
+            "start": 0,
+            "end": 525,
+            "sha256": "9b76dc4ce8a76febc03a3bd3d4db24c0f1261b90a83dbcd7df029ff8c593438f"
+          },
+          {
+            "block_sha256": "89063d428e81c6740103c76358a6da8cb04c5b58637c46a4a6d733da14a3742f",
+            "start": 0,
+            "end": 518,
+            "sha256": "89063d428e81c6740103c76358a6da8cb04c5b58637c46a4a6d733da14a3742f"
+          },
+          {
+            "block_sha256": "9011c5fa772b2d5c27958b0b6fe692679ea378ab4a010e45ce49084696e97664",
+            "start": 0,
+            "end": 688,
+            "sha256": "9011c5fa772b2d5c27958b0b6fe692679ea378ab4a010e45ce49084696e97664"
+          },
+          {
+            "block_sha256": "4c7a32295aac6f4c0f2c4db274d23cf33c1cc6ffb5ec6cd8aa39d1e39212d6ac",
+            "start": 0,
+            "end": 658,
+            "sha256": "4c7a32295aac6f4c0f2c4db274d23cf33c1cc6ffb5ec6cd8aa39d1e39212d6ac"
+          },
+          {
+            "block_sha256": "1670a6380d8675668b99a5028e05f02017511909a8790b68a3c93c1ea2959613",
+            "start": 0,
+            "end": 648,
+            "sha256": "1670a6380d8675668b99a5028e05f02017511909a8790b68a3c93c1ea2959613"
+          },
+          {
+            "block_sha256": "9dcbc8673973f3bbb25c939e4ad8501ed2d30d9257514096008a10ebee68e9f1",
+            "start": 0,
+            "end": 262,
+            "sha256": "9dcbc8673973f3bbb25c939e4ad8501ed2d30d9257514096008a10ebee68e9f1"
+          },
+          {
+            "block_sha256": "333c1ee0d226796dd0c0638ad79418dc5edf7fd0f93ab8fc981334e35ac00b67",
+            "start": 0,
+            "end": 274,
+            "sha256": "333c1ee0d226796dd0c0638ad79418dc5edf7fd0f93ab8fc981334e35ac00b67"
+          },
+          {
+            "block_sha256": "06c9fd42d688ea5501bd96c91e36b0af4369dad153305e07b9d229e6635a2de8",
+            "start": 0,
+            "end": 650,
+            "sha256": "06c9fd42d688ea5501bd96c91e36b0af4369dad153305e07b9d229e6635a2de8"
+          },
+          {
+            "block_sha256": "3cde8230bb606f70f3ed532fc1111354640c2fca6f9a3ae9a325f92afad31c44",
+            "start": 0,
+            "end": 504,
+            "sha256": "3cde8230bb606f70f3ed532fc1111354640c2fca6f9a3ae9a325f92afad31c44"
+          },
+          {
+            "block_sha256": "2672b961393e1b7f0c2b495c248c09567f697d94ffae55304d54d3573a08cc64",
+            "start": 0,
+            "end": 473,
+            "sha256": "2672b961393e1b7f0c2b495c248c09567f697d94ffae55304d54d3573a08cc64"
+          },
+          {
+            "block_sha256": "6482da8ca30ff4e8b7a3b19b7ad57142172f696eb3cb8aa7649168bdcf6a4ae1",
+            "start": 0,
+            "end": 511,
+            "sha256": "6482da8ca30ff4e8b7a3b19b7ad57142172f696eb3cb8aa7649168bdcf6a4ae1"
+          },
+          {
+            "block_sha256": "8318755a0a8dfd12f36f2db4c12033730e85619b4713e36fb28d222c11b84b1a",
+            "start": 0,
+            "end": 377,
+            "sha256": "8318755a0a8dfd12f36f2db4c12033730e85619b4713e36fb28d222c11b84b1a"
+          }
+        ]
+      }
+    ],
+    "1909": [
+      {
+        "title": "Een elftal feiten: Excelsior Rotterdam - SC Cambuur",
+        "language": "nl",
+        "revision": "877b4140ea6528375f63630bbb6880fd3c570e42c523f60f96de23d2fb5be3a5",
+        "url": "https://excelsiorrotterdam.nl/2020/12/een-elftal-feiten-excelsior-rotterdam-sc-cambuur/",
+        "publisher": "Excelsior Rotterdam",
+        "attribution": "Excelsior Rotterdam",
+        "selections": [
+          {
+            "block_sha256": "34a7cdeeb8f3260ee425f1985a5928b7b9ab9e402b694137548a2e748a82ab13",
+            "start": 3,
+            "end": 95,
+            "sha256": "ff72d24aac4120fee7e2094bbe316159fc1ee8c5c80b87580cda24c569efb964"
+          }
+        ]
+      },
+      {
+        "title": "SC Cambuur",
+        "language": "nl",
+        "revision": 72341564,
+        "pageid": 177691,
+        "entity": "Q875120",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/72341564",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "8d45d862217c34cd494b70f12d8930205f6af6d34e7b0655c794224681086f6a",
+            "start": 0,
+            "end": 565,
+            "sha256": "8d45d862217c34cd494b70f12d8930205f6af6d34e7b0655c794224681086f6a"
+          },
+          {
+            "block_sha256": "71c2e0fef87b947b7128b40aecce1cc6175c544da23490d7086af6dcabc361aa",
+            "start": 0,
+            "end": 443,
+            "sha256": "71c2e0fef87b947b7128b40aecce1cc6175c544da23490d7086af6dcabc361aa"
+          }
+        ]
+      },
+      {
+        "title": "Sandor van der Heide",
+        "language": "nl",
+        "revision": 72150863,
+        "pageid": 796564,
+        "entity": "Q2625822",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/72150863",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "01701330b3a795819b8ce8ad7e8adc8c2022014b5079f70ea43a7b36b03f3cab",
+            "start": 0,
+            "end": 481,
+            "sha256": "59c68c645da7555e1eee928ffb0c005c63b82fcb9650a80dd229d70f7c480849"
+          },
+          {
+            "block_sha256": "91462ec1ffeed7931a27b6bae62f668101880fe52685e9d1880ccf23058a423b",
+            "start": 0,
+            "end": 319,
+            "sha256": "9419a9545109275b206848bf4a96f825ca2875a0de56804cd33026d6dc1f1db2"
+          },
+          {
+            "block_sha256": "cf25b6380bfa4d25cf673b1c1c7a7740ea7389ace7951341377d3dcd4877cf72",
+            "start": 0,
+            "end": 324,
+            "sha256": "575246ff136b97005f548e1bbc4ecc2a633a2a42ee9c2ebac6ff71a9953a55be"
+          }
+        ]
+      },
+      {
+        "publisher": "KNVB",
+        "title": "Cambuur schiet na Ajax ook FC Utrecht uit de KNVB Beker",
+        "language": "nl",
+        "url": "https://www.knvb.nl/node/23350",
+        "revision": "0b3272d2859942367bd493d7c665b1356b297993afb7c8380d5faa52c1aeb005",
+        "attribution": "KNVB",
+        "selections": [
+          {
+            "block_sha256": "16fbb3d0ec78859a5f8dc43a9ccd34f31fddf40a7746d668c7471041e64900e5",
+            "start": 0,
+            "end": 298,
+            "sha256": "16fbb3d0ec78859a5f8dc43a9ccd34f31fddf40a7746d668c7471041e64900e5"
+          },
+          {
+            "block_sha256": "91992dd254ce22c8ac04cf250b3255c41592275e00dbc541c3c5cbf254d95435",
+            "start": 0,
+            "end": 298,
+            "sha256": "91992dd254ce22c8ac04cf250b3255c41592275e00dbc541c3c5cbf254d95435"
+          },
+          {
+            "block_sha256": "89b73f9b1471bd01aa4545d2a8cb4200b1d81b62dd8c04e75e26072d210e3823",
+            "start": 0,
+            "end": 132,
+            "sha256": "89b73f9b1471bd01aa4545d2a8cb4200b1d81b62dd8c04e75e26072d210e3823"
+          },
+          {
+            "block_sha256": "822621cddce277a816ec9e3ae600593b464bdef743b9737950b9d3ed9a22bf90",
+            "start": 0,
+            "end": 429,
+            "sha256": "822621cddce277a816ec9e3ae600593b464bdef743b9737950b9d3ed9a22bf90"
+          },
+          {
+            "block_sha256": "09f5602700be194f72c055147b4e6a0d91dbb75158b90a9c575c9fcf32e2701e",
+            "start": 0,
+            "end": 506,
+            "sha256": "09f5602700be194f72c055147b4e6a0d91dbb75158b90a9c575c9fcf32e2701e"
+          }
+        ]
+      },
+      {
+        "publisher": "KNVB",
+        "title": "SC Cambuur wil ook stunten in kwartfinale KNVB Beker",
+        "language": "nl",
+        "url": "https://www.knvb.nl/node/23318",
+        "revision": "ee84be45ffa4fe25d3cbf57f55fa5e21691a93cfba2a74a97e37142bd0058dcd",
+        "attribution": "KNVB",
+        "selections": [
+          {
+            "block_sha256": "8c400c253cce7dee07b111523771503b2cb0bfc21f71247371efea1b9af944f9",
+            "start": 0,
+            "end": 81,
+            "sha256": "8c400c253cce7dee07b111523771503b2cb0bfc21f71247371efea1b9af944f9"
+          },
+          {
+            "block_sha256": "079904788e43279c9f3ec6d22f13d56dab151da3c257923947eb8bd22898a5f7",
+            "start": 0,
+            "end": 312,
+            "sha256": "079904788e43279c9f3ec6d22f13d56dab151da3c257923947eb8bd22898a5f7"
+          },
+          {
+            "block_sha256": "2635e1c1d8b7eb88657bd1b85315aba1e5a91ca10dbc5287c5bf299284a32b67",
+            "start": 0,
+            "end": 632,
+            "sha256": "2635e1c1d8b7eb88657bd1b85315aba1e5a91ca10dbc5287c5bf299284a32b67"
+          }
+        ]
+      },
+      {
+        "publisher": "Keuken Kampioen Divisie",
+        "title": "Go Ahead Eagles promoveert na historische avond",
+        "language": "nl",
+        "url": "https://keukenkampioendivisie.nl/nieuws/go-ahead-eagles-promoveert-na-historische-avond",
+        "revision": "11bc3c72b01c10e1e0427b64bbd213e2173ba5167649003b008390456b07fe79",
+        "attribution": "Keuken Kampioen Divisie",
+        "selections": [
+          {
+            "block_sha256": "afa7e8369496722a5857cd1b5e5675783ec5ec7e39e03b3d34afd9b5e09a0909",
+            "start": 0,
+            "end": 26,
+            "sha256": "afa7e8369496722a5857cd1b5e5675783ec5ec7e39e03b3d34afd9b5e09a0909"
+          },
+          {
+            "block_sha256": "131e40b70d1659627a8717c9fbbbdce4625ee2d0da44ada22f3c7df567f2ee66",
+            "start": 0,
+            "end": 371,
+            "sha256": "131e40b70d1659627a8717c9fbbbdce4625ee2d0da44ada22f3c7df567f2ee66"
+          }
+        ]
+      },
+      {
+        "publisher": "Eredivisie",
+        "title": "Na 41 jaar neemt de stem van SC Cambuur afscheid",
+        "language": "nl",
+        "url": "https://eredivisie.nl/nieuws/voetbal-geeft-na-41-jaar-neemt-de-stem-van-cambuur-afscheid/",
+        "revision": "acff3a35fbc373a0ed44476c15b8436d575a91e474218bee63a310eda869a050",
+        "attribution": "Eredivisie",
+        "selections": [
+          {
+            "block_sha256": "25d4f9a3e68aae6b5d47a575103561fea173545b94f576d3bcfddd8a4bada2e3",
+            "start": 0,
+            "end": 320,
+            "sha256": "25d4f9a3e68aae6b5d47a575103561fea173545b94f576d3bcfddd8a4bada2e3"
+          },
+          {
+            "block_sha256": "9be02e564abe1f0cffd8ef0fc989e2c64338cfa94cb1397f15f99abf86681d4e",
+            "start": 0,
+            "end": 338,
+            "sha256": "9be02e564abe1f0cffd8ef0fc989e2c64338cfa94cb1397f15f99abf86681d4e"
+          },
+          {
+            "block_sha256": "0c01028f13e8330758e458c8efdfb5637ce7655cbacdcb4ce8dd7b2dd2d20144",
+            "start": 0,
+            "end": 249,
+            "sha256": "0c01028f13e8330758e458c8efdfb5637ce7655cbacdcb4ce8dd7b2dd2d20144"
+          },
+          {
+            "block_sha256": "49babbe7f80eaff0cd990826d12924e44907a6326995f0e0b6b3b50652ed60da",
+            "start": 0,
+            "end": 41,
+            "sha256": "49babbe7f80eaff0cd990826d12924e44907a6326995f0e0b6b3b50652ed60da"
+          }
+        ]
+      }
+    ],
+    "1915": [
+      {
+        "title": "Björn Vleminckx schrijft historie na vier goals",
+        "language": "nl",
+        "revision": "add18ca99d87f4d41ec7ab4369524f0bd7268d53d375c1f2e0d65adfb7d84df0",
+        "url": "https://www.nec-nijmegen.nl/nieuws/nieuws/bjorn-vleminckx-schrijft-historie-na-vier-goals.htm",
+        "publisher": "NEC",
+        "attribution": "NEC",
+        "selections": [
+          {
+            "block_sha256": "65be5f3c16959673d8ce8d954469b23e0c1641b01a2d6a167f275c8d6482ed5c",
+            "start": 68,
+            "end": 156,
+            "sha256": "f7605582a85955a0cba60f6e4db95a0319cf26a6070b8c470506e1797c01f16e"
+          }
+        ]
+      },
+      {
+        "title": "Björn Vleminckx",
+        "language": "nl",
+        "revision": 72102672,
+        "pageid": 860396,
+        "entity": "Q715031",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/72102672",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "7485d23931214ee4db04dd04ab7ff45bf7d14c62f7001d2353769504ba2cc79b",
+            "start": 0,
+            "end": 463,
+            "sha256": "7485d23931214ee4db04dd04ab7ff45bf7d14c62f7001d2353769504ba2cc79b"
+          }
+        ]
+      }
+    ],
+    "1920": [
+      {
+        "title": "Ronald Hamming",
+        "language": "nl",
+        "revision": 72077408,
+        "pageid": 903507,
+        "entity": "Q2545557",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/72077408",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "16f44d4ea341fa90e9c62f47b3521427b5b3dad0064354dcddbaa0d29eac53b9",
+            "start": 0,
+            "end": 403,
+            "sha256": "16f44d4ea341fa90e9c62f47b3521427b5b3dad0064354dcddbaa0d29eac53b9"
+          }
+        ]
+      },
+      {
+        "title": "Mark van Bommel",
+        "language": "nl",
+        "revision": 72194211,
+        "pageid": 95101,
+        "entity": "Q151853",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/72194211",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "3f1624b2f708ca655deba7794711aa10081acfa0db82bb79c56634d5dcbb9ddd",
+            "start": 0,
+            "end": 433,
+            "sha256": "0da79c693a2bea10706bb1afb64166d409a3d1338b4070bc2f4583f4942d8040"
+          },
+          {
+            "block_sha256": "c1474afea1eaeda20ffc4184c39d3ec493877e124243bd54fe4df812b3ca5bdb",
+            "start": 0,
+            "end": 529,
+            "sha256": "c1474afea1eaeda20ffc4184c39d3ec493877e124243bd54fe4df812b3ca5bdb"
+          }
+        ]
+      },
+      {
+        "title": "Wil Boessen",
+        "language": "nl",
+        "revision": 71710483,
+        "pageid": 953551,
+        "entity": "Q3248012",
+        "url": "https://nl.wikipedia.org/wiki/Special:PermanentLink/71710483",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "0c29c33c1d1a7e4ef9505048f49ecb5c18a88dd6fd7b56a3f042700e0aa12e40",
+            "start": 0,
+            "end": 299,
+            "sha256": "377912432348ca7f152616d6ae8d868812edc33e4644f7a96c6d706e904aab49"
+          }
+        ]
+      },
+      {
+        "publisher": "Fortuna Sittard",
+        "title": "Fortuna eert Fernando Ricksen met speciaal tenue",
+        "language": "nl",
+        "url": "https://fortunasittard.nl/nieuws/fortuna-eert-fernando-ricksen-met-speciaal-tenue",
+        "revision": "4373b047e5091773b2ffc0628edbc3427fbb73646ba01c2e33b39dceef0fabc7",
+        "attribution": "Fortuna Sittard",
+        "selections": [
+          {
+            "block_sha256": "34b1f4324e35f7ce8f92badfd754abb4deea18beb1eaa21f820814c09e7d4ced",
+            "start": 0,
+            "end": 249,
+            "sha256": "34b1f4324e35f7ce8f92badfd754abb4deea18beb1eaa21f820814c09e7d4ced"
+          }
+        ]
+      },
+      {
+        "publisher": "Fortuna Sittard",
+        "title": "Vastelaovend rondom Fortuna - Sparta",
+        "language": "nl",
+        "url": "https://fortunasittard.nl/nieuws/vastelaovend-rondom-fortuna-sittard-sparta",
+        "revision": "53fa445f63d01af7708a3aaacf92dd340024aaff7a7604a4207e70ea8b3b9037",
+        "attribution": "Fortuna Sittard",
+        "selections": [
+          {
+            "block_sha256": "3897e64aee3255e0a696cc2a92c17da24b19c0109686fd4d1f9076a95217d5af",
+            "start": 0,
+            "end": 246,
+            "sha256": "3897e64aee3255e0a696cc2a92c17da24b19c0109686fd4d1f9076a95217d5af"
+          },
+          {
+            "block_sha256": "3a345b9f500f216130a7aa64fcee1112a7721b1bdcbd8557271494011dacc16b",
+            "start": 0,
+            "end": 623,
+            "sha256": "3a345b9f500f216130a7aa64fcee1112a7721b1bdcbd8557271494011dacc16b"
+          },
+          {
+            "block_sha256": "5ab1301367520c27062844aaf14b5dd8c7d6a83855753d1c3cbd7494dcfaa243",
+            "start": 0,
+            "end": 665,
+            "sha256": "5ab1301367520c27062844aaf14b5dd8c7d6a83855753d1c3cbd7494dcfaa243"
+          },
+          {
+            "block_sha256": "7ef4c1c5e4c19a51435889c9e4ca320afec6c6438f6999593e108cbe2bfb70a7",
+            "start": 0,
+            "end": 123,
+            "sha256": "7ef4c1c5e4c19a51435889c9e4ca320afec6c6438f6999593e108cbe2bfb70a7"
+          }
+        ]
+      }
+    ]
+  }
+}

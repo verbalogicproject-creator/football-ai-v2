@@ -1,0 +1,1097 @@
+{
+  "captured_at_utc": "2026-12-06T23:27:18.130294+00:00",
+  "working_state": "Staged for human review",
+  "environment": {
+    "python": "3.14.10",
+    "sqlite": "3.54.1",
+    "node": "26.13.1",
+    "match_replay_model_build": "b4c0e00 via WSL",
+    "historical_model_build": "f5e6915c2",
+    "published_model_weights_unchanged": true
+  },
+  "scope": {
+    "node_ai": 40,
+    "soccer_ai": 68,
+    "new_integrations": 37,
+    "isolated_cli_trial": 1,
+    "previously_complete": 21,
+    "ledger": "release/approved-108-ledger.json"
+  },
+  "suites": {
+    "football_backend": {
+      "passed": 232,
+      "optional_skips": [
+        "Track-2 corpus_guard unavailable in the trusted local runtime",
+        "Live Eredivisie provider and public Wikipedia smoke is opt-in"
+      ]
+    },
+    "football_browser": {
+      "passed": 13,
+      "production_assets_rebuilt": true,
+      "reviewer_cleanup_repeats_passed": 3,
+      "prior_failure": "Windows teardown denied removal of a disposable workspace after the browser assertions passed.",
+      "repair": "Start the server through its Python CLI module, await that process's close, and retry temporary-directory cleanup on transient Windows locks."
+    },
+    "wiki_source": {
+      "passed": 31
+    },
+    "pack_verify": {
+      "passed": 9
+    },
+    "node_ai_flags": {
+      "passed": 69
+    },
+    "frozen_codex_build_and_speed_controls": {
+      "passed": 2,
+      "frozen_logical_sha256": "b2df2c7ab2937f1e23618136e978edc9f1cc3cec0d5a66028c5e05ae952393e8"
+    }
+  },
+  "league_checks": {
+    "SA": {
+      "competition": "SA",
+      "edition_sha256": "11432311b8403df8314b631d30214d763f9454e9b4f2ca82f8261e23cf83497e",
+      "receipt": "6c252b0cdda63c407f87e40e2f819d50d8e68aa4192f5adf2a9c2a20b7644ced",
+      "predecessor_receipt": "0556716432d28033aca10ce3273fb1701d3767c60154d465db5016248239d02c",
+      "independent": [
+        412,
+        480
+      ],
+      "prior_independent": [
+        412,
+        480
+      ],
+      "shared": [
+        480,
+        480
+      ],
+      "all_reopened": 480,
+      "qualified": [
+        "103",
+        "112",
+        "113",
+        "454",
+        "471",
+        "586",
+        "5911",
+        "7397",
+        "98",
+        "99"
+      ],
+      "previously_qualified": [
+        "103",
+        "112",
+        "113",
+        "454",
+        "471",
+        "586",
+        "5911",
+        "7397",
+        "98",
+        "99"
+      ],
+      "lost_qualifications": [],
+      "lost_critical_cases": [],
+      "targets": {
+        "103": {
+          "before": {
+            "correct": {
+              "en": 12,
+              "it": 12
+            },
+            "critical_ok": true,
+            "qualified": true
+          },
+          "after": {
+            "correct": {
+              "en": 12,
+              "it": 12
+            },
+            "critical_ok": true,
+            "qualified": true
+          }
+        },
+        "471": {
+          "before": {
+            "correct": {
+              "en": 11,
+              "it": 11
+            },
+            "critical_ok": true,
+            "qualified": true
+          },
+          "after": {
+            "correct": {
+              "en": 11,
+              "it": 11
+            },
+            "critical_ok": true,
+            "qualified": true
+          }
+        }
+      },
+      "identical_grading_inputs": 20,
+      "wave_passed": true,
+      "league_release_errors": [
+        "Independent holdout 100 did not qualify.",
+        "Independent holdout 102 did not qualify.",
+        "Independent holdout 104 did not qualify.",
+        "Independent holdout 107 did not qualify.",
+        "Independent holdout 108 did not qualify.",
+        "Independent holdout 109 did not qualify.",
+        "Independent holdout 110 did not qualify.",
+        "Independent holdout 115 did not qualify.",
+        "Independent holdout 470 did not qualify.",
+        "Independent holdout 5890 did not qualify.",
+        "Independent holdout did not qualify the full league.",
+        "Independent top-ten retrieval diagnostics are pending."
+      ],
+      "timing": {
+        "started": 1796599460.2088716,
+        "shared_finished": 1796599488.8366153,
+        "finished": 1796599550.987785,
+        "shared_seconds": 28.6277437210083,
+        "independent_seconds": 62.151169776916504,
+        "frozen_grade_hits": 20,
+        "preexisting_grade_hits": 0,
+        "newly_graded": 0,
+        "newly_graded_attempts": 0,
+        "holdout_receipt": "6c252b0cdda63c407f87e40e2f819d50d8e68aa4192f5adf2a9c2a20b7644ced",
+        "edition_sha256": "11432311b8403df8314b631d30214d763f9454e9b4f2ca82f8261e23cf83497e"
+      },
+      "shared_receipt_sha256": "6e5baa00ba8c37aff347b04d24078bf30949d9b76a34789e6c853ce5bf61fb80",
+      "holdout_receipt_sha256": "cff9485b1375d32995f0e3de749ab4a6bec3e8a9f54c237d601baa9eff3b7d45"
+    },
+    "DED": {
+      "competition": "DED",
+      "edition_sha256": "c73b5cdd864dc0e8f201a4eea4664dfd306dab871e39bf12cbee4e3d56efa79e",
+      "receipt": "f501bc0010bb2a65fce162abaf46fa140786e64f8676cc5afdbcdb5e624db226",
+      "predecessor_receipt": "44ec34c3834470e50af4025b32e96d2e33a83c70cb26b3cba0296c116e83f8fe",
+      "independent": [
+        303,
+        432
+      ],
+      "prior_independent": [
+        303,
+        432
+      ],
+      "shared": [
+        432,
+        432
+      ],
+      "all_reopened": 432,
+      "qualified": [
+        "666"
+      ],
+      "previously_qualified": [
+        "666"
+      ],
+      "lost_qualifications": [],
+      "lost_critical_cases": [],
+      "targets": {
+        "666": {
+          "before": {
+            "correct": {
+              "en": 11,
+              "nl": 12
+            },
+            "critical_ok": true,
+            "qualified": true
+          },
+          "after": {
+            "correct": {
+              "en": 11,
+              "nl": 12
+            },
+            "critical_ok": true,
+            "qualified": true
+          }
+        }
+      },
+      "identical_grading_inputs": 18,
+      "wave_passed": true,
+      "league_release_errors": [
+        "Independent holdout 1909 did not qualify.",
+        "Independent holdout 1912 did not qualify.",
+        "Independent holdout 1915 did not qualify.",
+        "Independent holdout 1920 did not qualify.",
+        "Independent holdout 670 did not qualify.",
+        "Independent holdout 672 did not qualify.",
+        "Independent holdout 673 did not qualify.",
+        "Independent holdout 674 did not qualify.",
+        "Independent holdout 675 did not qualify.",
+        "Independent holdout 676 did not qualify.",
+        "Independent holdout 677 did not qualify.",
+        "Independent holdout 678 did not qualify.",
+        "Independent holdout 680 did not qualify.",
+        "Independent holdout 6806 did not qualify.",
+        "Independent holdout 682 did not qualify.",
+        "Independent holdout 684 did not qualify.",
+        "Independent holdout 718 did not qualify.",
+        "Independent holdout did not qualify the full league.",
+        "Independent top-ten retrieval diagnostics are pending."
+      ],
+      "timing": {
+        "started": 1796599552.6256466,
+        "shared_finished": 1796599564.183966,
+        "finished": 1796599577.729056,
+        "shared_seconds": 11.558319330215454,
+        "independent_seconds": 13.545089960098267,
+        "frozen_grade_hits": 18,
+        "preexisting_grade_hits": 0,
+        "newly_graded": 0,
+        "newly_graded_attempts": 0,
+        "holdout_receipt": "f501bc0010bb2a65fce162abaf46fa140786e64f8676cc5afdbcdb5e624db226",
+        "edition_sha256": "c73b5cdd864dc0e8f201a4eea4664dfd306dab871e39bf12cbee4e3d56efa79e"
+      },
+      "shared_receipt_sha256": "200e80643ccade7c45d7e74add70fc3e12f23cab90e404bcec9b955bbc14fa8a",
+      "holdout_receipt_sha256": "9e5466b8ccbdc3dcf08a45258a2679cb1433422cd8abc0d2cd52bed75c036c3b"
+    }
+  },
+  "matched_supporter": {
+    "cold": {
+      "domain": "supporter-comparisons",
+      "exam_sha256": "129e3dd4214eb71573a088af11e6cff56bc59867d33c8803ce09da521ff7d7fd",
+      "mode": "quality",
+      "total": 6,
+      "before_receipt_sha256": "82f79831b5ffea099e7addceca2d3ebbda8e2dfb31b0041ff077ed06f8118f32",
+      "after_receipt_sha256": "733724397fa306bae499af666904b2574809439db5cb43224b6f4432556fe61c",
+      "before_correct": 3,
+      "after_correct": 6,
+      "gains": [
+        "103-wp-en-1389254001-63db513dbc8d0963",
+        "103-wp-it-153609824-70dbff19c6f5d583",
+        "666-wp-en-1387959604-bdb12b36ff319aa7"
+      ],
+      "losses": [],
+      "changed": [
+        "103-wp-en-1389254001-63db513dbc8d0963",
+        "103-wp-it-153609824-70dbff19c6f5d583",
+        "666-wp-en-1387959604-bdb12b36ff319aa7"
+      ],
+      "unqualified_changes": [],
+      "max_p95_ms": 1000.0,
+      "before_latency": {
+        "mean_ms": 484.69146666078205,
+        "p95_ms": 1895.7604999886826
+      },
+      "after_latency": {
+        "mean_ms": 291.2929666636046,
+        "p95_ms": 1436.0318999970332
+      },
+      "passed": false
+    },
+    "warm": {
+      "domain": "supporter-comparisons",
+      "exam_sha256": "129e3dd4214eb71573a088af11e6cff56bc59867d33c8803ce09da521ff7d7fd",
+      "mode": "quality",
+      "total": 6,
+      "before_receipt_sha256": "c2fbe7df36d6da1c52a728f49b1cad93be2ab965587fed209eef0617b8609282",
+      "after_receipt_sha256": "7c92a55c63d4ebc6b792ebfe44e4b5265be17647a6b6702f28f6c66a661e821c",
+      "before_correct": 3,
+      "after_correct": 6,
+      "gains": [
+        "103-wp-en-1389254001-63db513dbc8d0963",
+        "103-wp-it-153609824-70dbff19c6f5d583",
+        "666-wp-en-1387959604-bdb12b36ff319aa7"
+      ],
+      "losses": [],
+      "changed": [
+        "103-wp-en-1389254001-63db513dbc8d0963",
+        "103-wp-it-153609824-70dbff19c6f5d583",
+        "666-wp-en-1387959604-bdb12b36ff319aa7"
+      ],
+      "unqualified_changes": [],
+      "max_p95_ms": 1000.0,
+      "before_latency": {
+        "mean_ms": 314.69045000267215,
+        "p95_ms": 722.9310999973677
+      },
+      "after_latency": {
+        "mean_ms": 147.92061665987907,
+        "p95_ms": 643.8546000281349
+      },
+      "passed": true
+    },
+    "warm_speed_same_answers": {
+      "domain": "supporter-comparisons",
+      "exam_sha256": "129e3dd4214eb71573a088af11e6cff56bc59867d33c8803ce09da521ff7d7fd",
+      "mode": "speed",
+      "total": 6,
+      "before_receipt_sha256": "e67c2276fee79be90adea6e4044cf0237f0bcf9c69e24834a07aff15076a08f3",
+      "after_receipt_sha256": "7c92a55c63d4ebc6b792ebfe44e4b5265be17647a6b6702f28f6c66a661e821c",
+      "before_correct": 6,
+      "after_correct": 6,
+      "gains": [],
+      "losses": [],
+      "changed": [],
+      "unqualified_changes": [],
+      "max_p95_ms": 1000.0,
+      "before_latency": {
+        "mean_ms": 213.37039998616092,
+        "p95_ms": 1029.7342999838293
+      },
+      "after_latency": {
+        "mean_ms": 147.92061665987907,
+        "p95_ms": 643.8546000281349
+      },
+      "passed": true
+    }
+  },
+  "prior_failed_runs_retained": {
+    "historical_cold_p95_ms": 2178.1283000018448,
+    "historical_warm_p95_ms": 1101.3183000031859,
+    "observed_pre_optimization_warm_p95_ms": 1029.7342999838293,
+    "initial_shared_failures": {
+      "SA": [
+        440,
+        480
+      ],
+      "DED": [
+        396,
+        432
+      ]
+    },
+    "resolution": "Grade the reopened project-owned source and preserve caller-created conversation IDs inside each project. Patched SQLite enabled WAL."
+  },
+  "portable": {
+    "sha256": "a5a2460193348e3dd5bbae2834ddcecc3d5c16dae453652e3a4bc78d7540525e",
+    "repeat_bytes_equal": true,
+    "platforms": [
+      "Windows",
+      "Ubuntu 24.04 via WSL"
+    ],
+    "initial_plain_text_export_issue": "Platform newline conversion changed file hashes; fixed by explicit LF output",
+    "source_drift": [
+      {
+        "pack": "football-fixtures",
+        "sha256": "ef2e7c1ac8810326736a0c6f2ada54c9273a2622ba5ed141449f81dd206bf0cc",
+        "sources": 2,
+        "repeated_changes": 0,
+        "detected": [
+          {
+            "source": "match_history/225652",
+            "kind": "changed",
+            "before": {
+              "origin": "Football-AI@matchday-r1/v1.sqlite#match_history/225652",
+              "passage_sha256": "d6435c100ac9b6f55025d85fe612ec99999e0588634b184ff37c52679985cb84",
+              "fields_sha256": "e5f50dfa603be96c2c934d6737731d2b9497712cda9e168f1d7ca0f8aa43acb6",
+              "section": null,
+              "revision": null,
+              "document_sha256": null,
+              "canonical": null,
+              "attribution": null,
+              "license": null
+            },
+            "after": {
+              "origin": "Football-AI@matchday-r1/v1.sqlite#match_history/225652",
+              "passage_sha256": "acd1a48cc9138b9de1d627e40e850438546349bb0e00666db8bd88d2c6006c3a",
+              "fields_sha256": "e5f50dfa603be96c2c934d6737731d2b9497712cda9e168f1d7ca0f8aa43acb6",
+              "section": null,
+              "revision": null,
+              "document_sha256": null,
+              "canonical": null,
+              "attribution": null,
+              "license": null
+            },
+            "changed_fields": [
+              "passage_sha256"
+            ]
+          },
+          {
+            "source": "match_history/228920",
+            "kind": "removed",
+            "before": {
+              "origin": "Football-AI@matchday-r1/v1.sqlite#match_history/228920",
+              "passage_sha256": "1e0ba0991932869bd1d6d8449f866461fe344ab47cf9009063c8c7d4d5431807",
+              "fields_sha256": "07384121045084262da9438bdc8c32c7ba1b40ff5a60dbd1335da68b7fc1785e",
+              "section": null,
+              "revision": null,
+              "document_sha256": null,
+              "canonical": null,
+              "attribution": null,
+              "license": null
+            },
+            "after": null,
+            "changed_fields": []
+          }
+        ],
+        "reversed_edges_detected": 1,
+        "source_rows_reconstructed": 2
+      },
+      {
+        "pack": "ragas-paper-to-code",
+        "sha256": "3fec251dfc458a7b9bb8333955a681ebd5c4a63efb5a1b8a3af4130a46741463",
+        "sources": 3,
+        "repeated_changes": 0,
+        "detected": [
+          {
+            "source": "paper-approach",
+            "kind": "changed",
+            "before": {
+              "origin": "https://arxiv.org/html/2309.15217v2#abstract1.1",
+              "passage_sha256": "70bd91650e26ddc22f55ef10bced15c212f8294b7f36965d6e1031e0ed885591",
+              "fields_sha256": null,
+              "section": "Abstract",
+              "revision": "2309.15217v2",
+              "document_sha256": "374fd508305547f2ab9a87b5d12d0b1da03bd7ecf0c0d73348adb8dcff4e36ef",
+              "canonical": "https://arxiv.org/html/2309.15217v2",
+              "attribution": null,
+              "license": null
+            },
+            "after": {
+              "origin": "https://arxiv.org/html/2309.15217v2#abstract1.1",
+              "passage_sha256": "c64e3a95167ded757f88c249ed9b1db176e72bbb81bea3ac2ea2c4bb906b6e4c",
+              "fields_sha256": null,
+              "section": "Abstract",
+              "revision": "2309.15217v2",
+              "document_sha256": "374fd508305547f2ab9a87b5d12d0b1da03bd7ecf0c0d73348adb8dcff4e36ef",
+              "canonical": "https://arxiv.org/html/2309.15217v2",
+              "attribution": null,
+              "license": null
+            },
+            "changed_fields": [
+              "passage_sha256"
+            ]
+          },
+          {
+            "source": "paper-repository",
+            "kind": "removed",
+            "before": {
+              "origin": "https://arxiv.org/html/2309.15217v2#footnote1",
+              "passage_sha256": "3abf036982920426a6ee13eea3aeac6b7142c35088dff6983e7d4a9ec15252f8",
+              "fields_sha256": null,
+              "section": "Introduction",
+              "revision": "2309.15217v2",
+              "document_sha256": "374fd508305547f2ab9a87b5d12d0b1da03bd7ecf0c0d73348adb8dcff4e36ef",
+              "canonical": "https://arxiv.org/html/2309.15217v2",
+              "attribution": null,
+              "license": null
+            },
+            "after": null,
+            "changed_fields": []
+          }
+        ],
+        "reversed_edges_detected": 0,
+        "rebuilt_revision": "808f2aadde0b194683f6926f47c3eeadfbb4affbe240270995b1e809ceadb680"
+      }
+    ],
+    "paired_evaluation": {
+      "football": {
+        "comparison": {
+          "domain": "football",
+          "exam_sha256": "5d033f3eebb19c80ca7041703b6f4a4365bc0f07af4e7e15681650839a645497",
+          "mode": "quality",
+          "total": 80,
+          "before_receipt_sha256": "0247e97096523fe9fecd2111c6e77479ab6a424f93e551c2b76cae5c10c0408a",
+          "after_receipt_sha256": "18938ea67b5b2041387b08d3b06451922efe42354cab35eae04555e52a5ad719",
+          "before_correct": 0,
+          "after_correct": 7,
+          "gains": [
+            "pl-63-1",
+            "pl-58-1",
+            "pl-58-3",
+            "pl-66-1",
+            "pl-349-1",
+            "pl-354-1",
+            "pl-354-2"
+          ],
+          "losses": [],
+          "changed": [
+            "pl-63-1",
+            "pl-63-4",
+            "pl-57-4",
+            "pl-397-3",
+            "pl-71-2",
+            "pl-58-1",
+            "pl-58-3",
+            "pl-65-3",
+            "pl-66-1",
+            "pl-66-4",
+            "pl-349-1",
+            "pl-349-2",
+            "pl-354-1",
+            "pl-354-2"
+          ],
+          "unqualified_changes": [
+            "pl-63-4",
+            "pl-57-4",
+            "pl-397-3",
+            "pl-71-2",
+            "pl-65-3",
+            "pl-66-4",
+            "pl-349-2"
+          ],
+          "max_p95_ms": 1000.0,
+          "before_latency": {
+            "mean_ms": 20.529975,
+            "p95_ms": 25.913
+          },
+          "after_latency": {
+            "mean_ms": 21.2653125,
+            "p95_ms": 35.345
+          },
+          "passed": false
+        },
+        "faster_unchanged_candidate_passed": true,
+        "faster_damaged_candidate_passed": false,
+        "damaged_case": "pl-63-1",
+        "input_digests": {
+          "baseline": "3e0bb651bf3c6e4b3e29422b7818d7dc00794346d91e7817b9476ca9911af364",
+          "candidate": "283768c3bd6a9b05a6d985c92a8be7db73c059924b0a2ce4ff6541f219fa1a67"
+        }
+      },
+      "guide": {
+        "comparison": {
+          "domain": "guide",
+          "exam_sha256": "fa09783ad1288f62acded586b4e94716c099b993433ca3f4a10938bb5fba4dc9",
+          "mode": "quality",
+          "total": 24,
+          "before_receipt_sha256": "eb311caf3c78f63cfb2ba08b13d275150bbcc629477571b645411be09e16cb53",
+          "after_receipt_sha256": "80a7ca05c1a75f632a40385ea55014d7193930dd4b0294ec4ab1acc77bdfb91c",
+          "before_correct": 12,
+          "after_correct": 12,
+          "gains": [],
+          "losses": [],
+          "changed": [
+            "guide-01",
+            "guide-02",
+            "guide-03",
+            "guide-04",
+            "guide-08",
+            "guide-21",
+            "guide-23",
+            "guide-24"
+          ],
+          "unqualified_changes": [
+            "guide-01",
+            "guide-02",
+            "guide-03",
+            "guide-04",
+            "guide-08",
+            "guide-23",
+            "guide-24"
+          ],
+          "max_p95_ms": 1000.0,
+          "before_latency": {
+            "mean_ms": 7.827041666666667,
+            "p95_ms": 10.929
+          },
+          "after_latency": {
+            "mean_ms": 130.12654166666667,
+            "p95_ms": 334.257
+          },
+          "passed": false
+        },
+        "faster_unchanged_candidate_passed": true,
+        "faster_damaged_candidate_passed": false,
+        "damaged_case": "guide-05",
+        "input_digests": {
+          "baseline": "ee1d375efdde95ff89f770087583f7e6d6be9f59244d3297c74b80eb073f313d",
+          "candidate": "88cee9d577976442c2aac2843182b5fd872990b18447d9aab6e94f0cfa4d0cb3"
+        }
+      }
+    },
+    "graph_review": {
+      "football": {
+        "digest": "7f1a1c2ca7bc5456d8b5c11397f35745837945da14aad310b3dd1301f66dda72",
+        "fixture_sha256": "f94004fa1629ac1f33660d814eab7c24caded40e53fc71d62bf4f6b52628f0c6",
+        "path": [
+          "club:666",
+          "archive-0-pec-cup-1977",
+          "666-wp-en-1387959604-bdb12b36ff319aa7"
+        ],
+        "negative_controls": {
+          "reversed_edge": {
+            "digest": "67c64c9cfe0343dcc394cfa450ceda675f7ea44a62c04dd6ea80de83a2287733",
+            "failed_check": "path"
+          },
+          "changed_revision": {
+            "digest": "ffd147d195881cb987911b4aaa7a758c88ca6db64f381d42850545a309e0ed94",
+            "failed_check": "source_revision"
+          },
+          "removed_source": {
+            "digest": "a658f4ec1805403e42bad778794558ed990fa564f636da57244615541a67c5e4",
+            "failed_check": "source_present"
+          }
+        }
+      },
+      "calculus": {
+        "digest": "2d06a185f85f6bdaaf049e5a1d1cf3d941ae663cb245b5fb5c6e51a31e731203",
+        "fixture_sha256": "790d9faf7e20ef481aa5f32b99902d3911acd80d71064e67dc6a924290a832cc",
+        "path": [
+          "topic:45",
+          "topic:44",
+          "topic:41",
+          "fixture_notes"
+        ],
+        "negative_controls": {
+          "reversed_edge": {
+            "digest": "e42fefde526d1073d6922eba721ac55d6e966e89e186e46190a769d701322088",
+            "failed_check": "path"
+          },
+          "changed_revision": {
+            "digest": "29cfa6a9ac4bdb3d0ad9b354dcee289a4c47eb6aeb9776ad1343842f09739642",
+            "failed_check": "source_revision"
+          },
+          "removed_source": {
+            "digest": "f467c13f235ce597294e83b578950c55040dbdff3e47ee02dbe025991935e63a",
+            "failed_check": "source_present"
+          }
+        }
+      }
+    }
+  },
+  "sample_impact": {
+    "capture": {
+      "candidate_rejected": "Archive content changed since review",
+      "candidate_retry_reopened_reviewed_document": true,
+      "pinned_sha256": "e4f934f321eb76c9bf8b5103e0a0d9afe72d6e62ace3d3ea849790619bf7487a",
+      "previous_cached_mismatch": true,
+      "previous_retry_reopened_wrong_document": true
+    },
+    "cli_inventory": {
+      "changes": {
+        "candidate_gate.py": {
+          "added": [
+            "--latency-ceiling-ms"
+          ],
+          "removed": [
+            "--max-p95-ms"
+          ]
+        }
+      },
+      "date": "2026-12-07",
+      "sentinel_imported": false
+    },
+    "seconds": 1.097,
+    "source_drift": {
+      "football-fixtures": {
+        "changed_fields": [
+          "revision"
+        ],
+        "missing_required": "match_history/228920",
+        "repeated_same_receipt": true,
+        "source_sha256": "ef2e7c1ac8810326736a0c6f2ada54c9273a2622ba5ed141449f81dd206bf0cc",
+        "unchanged_clean": true
+      },
+      "ragas-paper-to-code": {
+        "changed_fields": [
+          "revision"
+        ],
+        "missing_required": "paper-repository",
+        "repeated_same_receipt": true,
+        "source_sha256": "0ed13a47ace77ba3ca47b58045f0b1ce6d372c7f38dc4ded5897e3ba8cba7568",
+        "unchanged_clean": true
+      }
+    }
+  },
+  "wiki_command_repair": {
+    "before_revision": "d4186416d13faf06af387a79bfcbc18bea1eaa74ff0f1edeb43c417620ddf9cf",
+    "after_revision": "808f2aadde0b194683f6926f47c3eeadfbb4affbe240270995b1e809ceadb680",
+    "sources_unchanged": true,
+    "checks": [
+      {
+        "development_question": "How do I clone the Ragas example project?",
+        "before_status": "missing",
+        "before_sources": [],
+        "after_status": "answered",
+        "after_sources": [
+          "repo-rag-template"
+        ]
+      },
+      {
+        "development_question": "Which command starts the RAG evaluation project in the Ragas README?",
+        "before_status": "answered",
+        "before_sources": [
+          "paper-approach"
+        ],
+        "after_status": "answered",
+        "after_sources": [
+          "repo-rag-template"
+        ]
+      },
+      {
+        "development_question": "What is the goal of reference-free Ragas evaluation?",
+        "before_status": "answered",
+        "before_sources": [
+          "paper-approach"
+        ],
+        "after_status": "answered",
+        "after_sources": [
+          "paper-approach"
+        ]
+      },
+      {
+        "development_question": "Which command installs the Ragas Python package for evaluation?",
+        "before_status": "answered",
+        "before_sources": [
+          "paper-approach"
+        ],
+        "after_status": "missing",
+        "after_sources": []
+      }
+    ]
+  },
+  "independent_sample": {
+    "original_supporter": {
+      "before": {
+        "passed": 4,
+        "partial": 1
+      },
+      "after": {
+        "passed": 5,
+        "partial": 0
+      },
+      "reopened_relevant_citations": 7,
+      "privacy": "Answer keys stay with the evaluator."
+    },
+    "nonfootball": {
+      "before": 1,
+      "after": 2,
+      "total": 2,
+      "reopened_citations": 4
+    },
+    "additional_single_fixture": {
+      "before": "Partial. Returned the right score alongside an unrelated cup rematch and omitted the margin.",
+      "intermediate": "Clarified instead of guessing while the binder could not distinguish the two scorelines.",
+      "after": "Passed on the integrated HTTP app. One league fixture and the requested margin, supported by the fixture source and the reviewed significance passage.",
+      "supporting_citations_reopened": 2,
+      "isolated_evidence_sha256": "1f20716ab191ab2706698b0898d01479b8cd5100da618ae6e27cb207aef394ba",
+      "integrated_evidence_sha256": "fe236d2fed933e7dec2eb839ae7d4d92a7d50e174da5a155fc55b54fcf267e3d"
+    }
+  },
+  "forecast": {
+    "recovered_rows_reproduced": 70,
+    "correct_saved_outcomes": 41,
+    "fixture_test_scope": "Offline provider observations and score corrections",
+    "live": {
+      "checked_utc": "2026-12-06T23:02:13.356782+00:00",
+      "project": "default",
+      "scheduler": {
+        "last_run_utc": "2026-12-06T21:27:34.0000000Z",
+        "last_result": 1,
+        "next_run_utc": "2026-12-07T06:00:00.0000000Z",
+        "missed_runs": 0
+      },
+      "pending_leads": [
+        {
+          "club": "DED-2026-666",
+          "count": 3
+        },
+        {
+          "club": "PL-2026-64",
+          "count": 2
+        },
+        {
+          "club": "SA-2026-471",
+          "count": 1
+        }
+      ],
+      "source_checks": [
+        {
+          "club": "DED-2026-666",
+          "attempt": "2026-12-06T21:27:52Z",
+          "last_success": null,
+          "error": "fctwente.nl: HTTPError"
+        },
+        {
+          "club": "PL-2026-62",
+          "attempt": "2026-12-06T21:27:57Z",
+          "last_success": "2026-12-06T21:27:57Z",
+          "error": null
+        },
+        {
+          "club": "PL-2026-64",
+          "attempt": "2026-12-06T21:27:54Z",
+          "last_success": "2026-12-06T21:27:54Z",
+          "error": null
+        },
+        {
+          "club": "SA-2026-103",
+          "attempt": "2026-12-06T21:27:37Z",
+          "last_success": null,
+          "error": "HTTPError"
+        },
+        {
+          "club": "SA-2026-471",
+          "attempt": "2026-12-06T21:27:36Z",
+          "last_success": "2026-12-06T21:27:36Z",
+          "error": null
+        }
+      ],
+      "forecast_fixtures": [
+        {
+          "fixture": 558506,
+          "kickoff": "2026-12-07T17:30:00Z",
+          "receipts": 2,
+          "settled": 0
+        },
+        {
+          "fixture": 560690,
+          "kickoff": "2026-12-12T15:00:00Z",
+          "receipts": 2,
+          "settled": 0
+        },
+        {
+          "fixture": 558490,
+          "kickoff": "2026-12-12T19:45:00Z",
+          "receipts": 2,
+          "settled": 0
+        },
+        {
+          "fixture": 560685,
+          "kickoff": "2026-12-13T14:00:00Z",
+          "receipts": 2,
+          "settled": 0
+        },
+        {
+          "fixture": 558797,
+          "kickoff": "2026-12-20T13:30:00Z",
+          "receipts": 2,
+          "settled": 0
+        }
+      ],
+      "first_captured_kickoff": "2026-12-07T17:30:00Z",
+      "settled_receipts": 0
+    },
+    "challenger_promoted": false
+  },
+  "reviewer": {
+    "exported_receipt_sha256": "d66b9d98fc440b5737afc55164e2b2138f6a9eeff5514c3f837526cba9fbad3b",
+    "project_trial_ready": true,
+    "separate_project_absent": true,
+    "enabled_only_on_opt_in": true,
+    "repeat_bytes_equal": true
+  },
+  "rollback": "release/approved-108-rollback.json",
+  "independent_release_review": {
+    "elapsed_s": 62.74,
+    "requested_model": "gemini-4-neon-high",
+    "reported_model": "gemini-4-neon-high",
+    "exit_status": 0,
+    "retried": false,
+    "tool_events": 0,
+    "terminal_status": "SUCCESS",
+    "usage": {
+      "input_tokens": 10908,
+      "output_tokens": 7829,
+      "thinking_tokens": 7497,
+      "cache_read_tokens": 0,
+      "total_tokens": 18737
+    },
+    "summary": "Ready for local staging and human review. The review flagged live settlement, pending news and human evidence, and historical engine parity.",
+    "adjudication": "The matched speed comparison used the same measured local engine; the older historical runs used a different build. The two optional integrations remain separately labeled.",
+    "subsequent_evidence": "The decisive-match control passed after the review packet was sent. Both citations reopened on integrated root."
+  },
+  "optimization_checkpoint": {
+    "cold": {
+      "domain": "supporter-comparisons",
+      "exam_sha256": "129e3dd4214eb71573a088af11e6cff56bc59867d33c8803ce09da521ff7d7fd",
+      "mode": "quality",
+      "total": 6,
+      "before_receipt_sha256": "03f44f26b1df00f1c5e8ff52243a0ad4584c64affa1f2b8e4635c7db57fb9ed3",
+      "after_receipt_sha256": "c5f1196a6e4fec4d5c23fde973210a9c00e129959cfac45eec7793b071b408d0",
+      "before_correct": 3,
+      "after_correct": 6,
+      "gains": [
+        "103-wp-en-1389254001-63db513dbc8d0963",
+        "103-wp-it-153609824-70dbff19c6f5d583",
+        "666-wp-en-1387959604-bdb12b36ff319aa7"
+      ],
+      "losses": [],
+      "changed": [
+        "103-wp-en-1389254001-63db513dbc8d0963",
+        "103-wp-it-153609824-70dbff19c6f5d583",
+        "666-wp-en-1387959604-bdb12b36ff319aa7"
+      ],
+      "unqualified_changes": [],
+      "max_p95_ms": 1000.0,
+      "before_latency": {
+        "mean_ms": 475.6851000032232,
+        "p95_ms": 1772.808299981989
+      },
+      "after_latency": {
+        "mean_ms": 285.0726833275985,
+        "p95_ms": 1409.8740000044927
+      },
+      "passed": false
+    },
+    "warm": {
+      "domain": "supporter-comparisons",
+      "exam_sha256": "129e3dd4214eb71573a088af11e6cff56bc59867d33c8803ce09da521ff7d7fd",
+      "mode": "quality",
+      "total": 6,
+      "before_receipt_sha256": "cd7639f2dc9de1fe6f1aad1ffff1f234f57699453ccba9185d1b46707917f1ef",
+      "after_receipt_sha256": "c4b29eec0c428f91e8406ff7420fae01a2a74247c8cbdead1e3e33ef724fbeaa",
+      "before_correct": 3,
+      "after_correct": 6,
+      "gains": [
+        "103-wp-en-1389254001-63db513dbc8d0963",
+        "103-wp-it-153609824-70dbff19c6f5d583",
+        "666-wp-en-1387959604-bdb12b36ff319aa7"
+      ],
+      "losses": [],
+      "changed": [
+        "103-wp-en-1389254001-63db513dbc8d0963",
+        "103-wp-it-153609824-70dbff19c6f5d583",
+        "666-wp-en-1387959604-bdb12b36ff319aa7"
+      ],
+      "unqualified_changes": [],
+      "max_p95_ms": 1000.0,
+      "before_latency": {
+        "mean_ms": 327.44183333124965,
+        "p95_ms": 771.6830999706872
+      },
+      "after_latency": {
+        "mean_ms": 150.06569998998506,
+        "p95_ms": 663.6865999898873
+      },
+      "passed": true
+    },
+    "warm_speed_same_answers": {
+      "domain": "supporter-comparisons",
+      "exam_sha256": "129e3dd4214eb71573a088af11e6cff56bc59867d33c8803ce09da521ff7d7fd",
+      "mode": "speed",
+      "total": 6,
+      "before_receipt_sha256": "e67c2276fee79be90adea6e4044cf0237f0bcf9c69e24834a07aff15076a08f3",
+      "after_receipt_sha256": "c4b29eec0c428f91e8406ff7420fae01a2a74247c8cbdead1e3e33ef724fbeaa",
+      "before_correct": 6,
+      "after_correct": 6,
+      "gains": [],
+      "losses": [],
+      "changed": [],
+      "unqualified_changes": [],
+      "max_p95_ms": 1000.0,
+      "before_latency": {
+        "mean_ms": 213.37039998616092,
+        "p95_ms": 1029.7342999838293
+      },
+      "after_latency": {
+        "mean_ms": 150.06569998998506,
+        "p95_ms": 663.6865999898873
+      },
+      "passed": true
+    }
+  },
+  "alternate_cached_adjudication": {
+    "league_counts": {
+      "SA": [
+        412,
+        480
+      ],
+      "DED": [
+        303,
+        432
+      ]
+    },
+    "same_club_grading_inputs": 38,
+    "source": "Prior rerun used independently cached grades with identical complete input digests.",
+    "changed_input_control": "Changing one reply bypassed frozen grading reuse."
+  },
+  "cli_inventory": {
+    "after_sha256": "7ff69ff2a8074201e6c316520a15b5de03046fbfe0ad583724e8aa87531b8f2d",
+    "before_sha256": "0011b931717e6834c8766fe99167f89da943e64759618943ec76a9345d1bc601",
+    "changes": {
+      "candidate_gate.py": {
+        "added": [
+          "--latency-ceiling-ms"
+        ],
+        "removed": [
+          "--max-p95-ms"
+        ]
+      }
+    },
+    "scanned_file_count_including_nonimport_sentinel": 11
+  },
+  "earlier_optimized_match_run": {
+    "cold": {
+      "domain": "supporter-comparisons",
+      "exam_sha256": "129e3dd4214eb71573a088af11e6cff56bc59867d33c8803ce09da521ff7d7fd",
+      "mode": "quality",
+      "total": 6,
+      "before_receipt_sha256": "d145984b21f110b0e019b8f511264539ed9fb2ecffd598a9fbcda1ab6e96c3f0",
+      "after_receipt_sha256": "f579a663a5b07416463a5711e5daf7f8588afb68d3fd320d66d2ead982775b5e",
+      "before_correct": 3,
+      "after_correct": 6,
+      "gains": [
+        "103-wp-en-1389254001-63db513dbc8d0963",
+        "103-wp-it-153609824-70dbff19c6f5d583",
+        "666-wp-en-1387959604-bdb12b36ff319aa7"
+      ],
+      "losses": [],
+      "changed": [
+        "103-wp-en-1389254001-63db513dbc8d0963",
+        "103-wp-it-153609824-70dbff19c6f5d583",
+        "666-wp-en-1387959604-bdb12b36ff319aa7"
+      ],
+      "unqualified_changes": [],
+      "max_p95_ms": 1000.0,
+      "before_latency": {
+        "mean_ms": 482.323216672133,
+        "p95_ms": 1896.992299996782
+      },
+      "after_latency": {
+        "mean_ms": 289.3270500062499,
+        "p95_ms": 1452.408600016497
+      },
+      "passed": false
+    },
+    "warm": {
+      "domain": "supporter-comparisons",
+      "exam_sha256": "129e3dd4214eb71573a088af11e6cff56bc59867d33c8803ce09da521ff7d7fd",
+      "mode": "quality",
+      "total": 6,
+      "before_receipt_sha256": "80db4992bf6e0d9479cd9c11ffae090a4102e158c2df782e4f9e0603fe62ccb9",
+      "after_receipt_sha256": "d648b18f22e020760246607c1ef05d84f3bc399189582c5d107f176707321521",
+      "before_correct": 3,
+      "after_correct": 6,
+      "gains": [
+        "103-wp-en-1389254001-63db513dbc8d0963",
+        "103-wp-it-153609824-70dbff19c6f5d583",
+        "666-wp-en-1387959604-bdb12b36ff319aa7"
+      ],
+      "losses": [],
+      "changed": [
+        "103-wp-en-1389254001-63db513dbc8d0963",
+        "103-wp-it-153609824-70dbff19c6f5d583",
+        "666-wp-en-1387959604-bdb12b36ff319aa7"
+      ],
+      "unqualified_changes": [],
+      "max_p95_ms": 1000.0,
+      "before_latency": {
+        "mean_ms": 319.05333332057734,
+        "p95_ms": 724.3137999903411
+      },
+      "after_latency": {
+        "mean_ms": 153.5945666449455,
+        "p95_ms": 694.001899973955
+      },
+      "passed": true
+    },
+    "warm_speed_same_answers": {
+      "domain": "supporter-comparisons",
+      "exam_sha256": "129e3dd4214eb71573a088af11e6cff56bc59867d33c8803ce09da521ff7d7fd",
+      "mode": "speed",
+      "total": 6,
+      "before_receipt_sha256": "e67c2276fee79be90adea6e4044cf0237f0bcf9c69e24834a07aff15076a08f3",
+      "after_receipt_sha256": "d648b18f22e020760246607c1ef05d84f3bc399189582c5d107f176707321521",
+      "before_correct": 6,
+      "after_correct": 6,
+      "gains": [],
+      "losses": [],
+      "changed": [],
+      "unqualified_changes": [],
+      "max_p95_ms": 1000.0,
+      "before_latency": {
+        "mean_ms": 213.37039998616092,
+        "p95_ms": 1029.7342999838293
+      },
+      "after_latency": {
+        "mean_ms": 153.5945666449455,
+        "p95_ms": 694.001899973955
+      },
+      "passed": true
+    }
+  },
+  "run_artifacts": ".runtime/approved-108"
+}

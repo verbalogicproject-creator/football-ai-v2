@@ -96,7 +96,7 @@ def _executable_source(path: Path) -> str:
     """
     import ast
 
-    tree = ast.parse(path.read_text())
+    tree = ast.parse(path.read_text(encoding="utf-8"))
     for node in ast.walk(tree):
         if isinstance(node, (ast.Module, ast.ClassDef, ast.FunctionDef, ast.AsyncFunctionDef)):
             if (node.body and isinstance(node.body[0], ast.Expr)
@@ -134,7 +134,7 @@ def test_no_runtime_dependencies_are_declared():
 
 def test_numpy_is_not_used_anywhere():
     for path in (ROOT / "kg_rag_pipeline").rglob("*.py"):
-        assert "numpy" not in path.read_text(), f"{path} must not use numpy"
+        assert "numpy" not in path.read_text(encoding="utf-8"), f"{path} must not use numpy"
 
 
 def test_declared_core_appears_at_most_once():

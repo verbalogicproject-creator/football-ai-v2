@@ -7,11 +7,12 @@ import re
 
 from .matchday import PROGRAMME
 from .wiki_bundles import bundle_claim
+from . import fan_research
 
 EDITION = {}
-EVIDENCE = {}
+EVIDENCE = dict(fan_research.EVIDENCE)
 for path in sorted((Path(__file__).parent / "packs/football").glob("history-*.json")):
-    bundle = json.loads(path.read_text())
+    bundle = json.loads(path.read_text(encoding="utf-8"))
     club = int(path.stem.split("-")[1])
     claims = EDITION[club] = []
     for index, claim in enumerate(bundle["claims"]):
@@ -22,8 +23,10 @@ for path in sorted((Path(__file__).parent / "packs/football").glob("history-*.js
             claims.append(item)
 
 
-def preserve_sources(db, refs):
+def preserve_sources(db, refs, bulletin_source=None):
     snapshots = [(ref, json.dumps(EVIDENCE[ref])) for ref in refs if ref in EVIDENCE]
+    if bulletin_source and bulletin_source["ref"] in refs:
+        snapshots.append((bulletin_source["ref"], json.dumps(bulletin_source)))
     if snapshots:
         db.execute(
             "create table if not exists fan_history_sources(ref text primary key, claim text not null)"
@@ -57,7 +60,8 @@ def named(text, label):
 
 def match_day(value):
     try:
-        return date.fromisoformat(value).strftime("%-d %B %Y")
+        day = date.fromisoformat(value)
+        return f"{day.day} {day:%B %Y}"
     except ValueError:
         return value
 

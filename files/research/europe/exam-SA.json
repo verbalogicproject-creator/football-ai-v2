@@ -1,0 +1,3402 @@
+{
+  "98": [
+    {
+      "id": "98-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "98-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Milan at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "98-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "98-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "98-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "98-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "98-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "98-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "98-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "98-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "98-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "98-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "98-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "98-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Milan?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "98-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "98-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "98-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "98-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "98-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "98-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "98-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "98-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "98-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "98-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "99": [
+    {
+      "id": "99-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "99-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Fiorentina at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "99-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "99-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "99-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "99-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "99-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "99-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "99-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "99-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "99-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "99-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "99-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "99-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Fiorentina?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "99-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "99-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "99-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "99-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "99-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "99-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "99-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "99-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "99-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "99-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "100": [
+    {
+      "id": "100-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "100-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Roma at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "100-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "100-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "100-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "100-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "100-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "100-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "100-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "100-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "100-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "100-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "100-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "100-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Roma?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "100-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "100-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "100-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "100-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "100-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "100-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "100-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "100-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "100-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "100-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "102": [
+    {
+      "id": "102-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "102-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Atalanta at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "102-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "102-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "102-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "102-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "102-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "102-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "102-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "102-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "102-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "102-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "102-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "102-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Atalanta?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "102-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "102-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "102-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "102-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "102-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "102-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "102-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "102-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "102-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "102-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "103": [
+    {
+      "id": "103-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "103-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Bologna at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "103-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "103-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "103-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "103-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "103-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "103-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "103-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "103-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "103-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "103-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "103-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "103-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Bologna?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "103-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "103-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "103-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "103-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "103-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "103-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "103-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "103-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "103-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "103-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "104": [
+    {
+      "id": "104-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "104-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Cagliari at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "104-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "104-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "104-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "104-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "104-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "104-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "104-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "104-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "104-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "104-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "104-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "104-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Cagliari?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "104-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "104-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "104-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "104-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "104-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "104-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "104-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "104-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "104-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "104-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "107": [
+    {
+      "id": "107-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "107-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Genoa at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "107-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "107-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "107-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "107-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "107-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "107-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "107-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "107-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "107-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "107-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "107-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "107-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Genoa?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "107-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "107-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "107-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "107-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "107-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "107-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "107-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "107-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "107-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "107-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "108": [
+    {
+      "id": "108-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "108-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Inter at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "108-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "108-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "108-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "108-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "108-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "108-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "108-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "108-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "108-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "108-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "108-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "108-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Inter?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "108-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "108-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "108-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "108-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "108-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "108-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "108-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "108-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "108-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "108-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "109": [
+    {
+      "id": "109-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "109-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Juventus at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "109-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "109-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "109-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "109-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "109-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "109-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "109-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "109-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "109-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "109-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "109-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "109-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Juventus?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "109-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "109-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "109-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "109-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "109-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "109-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "109-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "109-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "109-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "109-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "110": [
+    {
+      "id": "110-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "110-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Lazio at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "110-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "110-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "110-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "110-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "110-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "110-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "110-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "110-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "110-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "110-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "110-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "110-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Lazio?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "110-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "110-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "110-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "110-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "110-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "110-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "110-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "110-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "110-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "110-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "112": [
+    {
+      "id": "112-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "112-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Parma at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "112-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "112-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "112-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "112-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "112-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "112-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "112-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "112-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "112-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "112-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "112-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "112-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Parma?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "112-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "112-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "112-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "112-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "112-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "112-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "112-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "112-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "112-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "112-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "113": [
+    {
+      "id": "113-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "113-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Napoli at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "113-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "113-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "113-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "113-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "113-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "113-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "113-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "113-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "113-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "113-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "113-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "113-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Napoli?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "113-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "113-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "113-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "113-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "113-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "113-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "113-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "113-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "113-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "113-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "115": [
+    {
+      "id": "115-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "115-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Udinese at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "115-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "115-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "115-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "115-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "115-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "115-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "115-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "115-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "115-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "115-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "115-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "115-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Udinese?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "115-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "115-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "115-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "115-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "115-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "115-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "115-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "115-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "115-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "115-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "454": [
+    {
+      "id": "454-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "454-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Venezia FC at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "454-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "454-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "454-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "454-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "454-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "454-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "454-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "454-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "454-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "454-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "454-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "454-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Venezia FC?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "454-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "454-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "454-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "454-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "454-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "454-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "454-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "454-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "454-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "454-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "470": [
+    {
+      "id": "470-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "470-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Frosinone at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "470-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "470-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "470-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "470-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "470-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "470-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "470-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "470-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "470-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "470-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "470-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "470-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Frosinone?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "470-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "470-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "470-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "470-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "470-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "470-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "470-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "470-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "470-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "470-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "471": [
+    {
+      "id": "471-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "471-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Sassuolo at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "471-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "471-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "471-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "471-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "471-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "471-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "471-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "471-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "471-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "471-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "471-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "471-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Sassuolo?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "471-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "471-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "471-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "471-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "471-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "471-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "471-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "471-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "471-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "471-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "586": [
+    {
+      "id": "586-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "586-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Torino at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "586-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "586-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "586-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "586-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "586-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "586-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "586-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "586-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "586-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "586-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "586-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "586-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Torino?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "586-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "586-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "586-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "586-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "586-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "586-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "586-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "586-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "586-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "586-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "5890": [
+    {
+      "id": "5890-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "5890-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Lecce at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "5890-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "5890-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "5890-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "5890-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "5890-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "5890-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "5890-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "5890-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "5890-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "5890-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "5890-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "5890-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Lecce?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "5890-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "5890-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "5890-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "5890-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "5890-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "5890-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "5890-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "5890-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "5890-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "5890-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "5911": [
+    {
+      "id": "5911-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "5911-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Monza at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "5911-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "5911-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "5911-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "5911-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "5911-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "5911-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "5911-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "5911-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "5911-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "5911-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "5911-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "5911-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Monza?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "5911-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "5911-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "5911-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "5911-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "5911-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "5911-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "5911-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "5911-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "5911-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "5911-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "7397": [
+    {
+      "id": "7397-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "7397-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Como 1907 at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "7397-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "7397-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "7397-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "7397-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "7397-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "7397-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "7397-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "7397-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "7397-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "7397-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "7397-it-1",
+      "language": "it",
+      "question": "Per quale squadra fai il tifo e come la chiamano i suoi sostenitori?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "7397-it-2",
+      "language": "it",
+      "question": "In quale stadio vedrei giocare in casa Como 1907?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "7397-it-3",
+      "language": "it",
+      "question": "C’è una tradizione dei tifosi che dovrei conoscere?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "7397-it-4",
+      "language": "it",
+      "question": "Quale rivalità conta di più per voi e da dove nasce?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "7397-it-5",
+      "language": "it",
+      "question": "Raccontami la storia di un calciatore simbolo.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "7397-it-6",
+      "language": "it",
+      "question": "Mi racconti una vittoria che ha segnato la storia del club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "7397-it-7",
+      "language": "it",
+      "question": "Quale sconfitta brucia ancora ai tifosi?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "7397-it-8",
+      "language": "it",
+      "question": "Quale episodio è stato una svolta nella vostra storia?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "7397-it-9",
+      "language": "it",
+      "question": "Com’è finita la vostra ultima partita di campionato già conclusa?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "7397-it-10",
+      "language": "it",
+      "question": "In che posizione siete in campionato e con quanti punti?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "7397-it-11",
+      "language": "it",
+      "question": "Avete un aggiornamento ufficiale sugli indisponibili per la prossima gara?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "7397-it-12",
+      "language": "it",
+      "question": "Come vivi da tifoso l’attuale stato di forma della squadra?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "league": "DED",
+  "edition_sha256": "26c1b1884e245c184790cfaf7157b093e38857f1e5ff5424f2a76093106e2d17",
+  "holdout_sha256": "d6dc5933c8f7ca89c58838fbb886385c60e5f906758a9bb93da5dadde9dfc2ce",
+  "archive_sha256": "c4ec42078b9a4678436901515fb687ccb4e997d68a92f018b0bd56a34a8d8d37",
+  "receipt_sha256": "7e4f29abe2ed9ab810ce062fc26867420715885ccc236125a0d33a005e82cb5e",
+  "assignments": [
+    {
+      "club": "SBV Excelsior",
+      "club_id": 670,
+      "weak_topics": [
+        "en-legend",
+        "en-setback",
+        "en-gap",
+        "nl-ground",
+        "nl-setback",
+        "nl-supporters",
+        "nl-gap"
+      ],
+      "diagnostics": [
+        {
+          "topic": "en-gap",
+          "failures": 1,
+          "ranked_candidates": 1,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "en-legend",
+          "failures": 1,
+          "ranked_candidates": 3,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "en-setback",
+          "failures": 1,
+          "ranked_candidates": 1,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "nl-gap",
+          "failures": 1,
+          "ranked_candidates": 1,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "nl-ground",
+          "failures": 1,
+          "ranked_candidates": 0,
+          "cause": "evidence-coverage-gap",
+          "transfer_likelihood": "lower"
+        },
+        {
+          "topic": "nl-setback",
+          "failures": 1,
+          "ranked_candidates": 0,
+          "cause": "evidence-coverage-gap",
+          "transfer_likelihood": "lower"
+        },
+        {
+          "topic": "nl-supporters",
+          "failures": 1,
+          "ranked_candidates": 0,
+          "cause": "evidence-coverage-gap",
+          "transfer_likelihood": "lower"
+        }
+      ],
+      "languages": [
+        "en",
+        "nl"
+      ],
+      "builder": "gemini-4-hydrogen-medium",
+      "ranking": {
+        "critical_misses": 2,
+        "language_deficit_to_10": 3,
+        "transfer_signals": 0
+      },
+      "first_task": "Investigate en-gap (1 misses with retrieved candidates). Test whether the previous retrieval-ranking approach transfers; draft one cited answer and include an unsupported-scope control.",
+      "pinned_inputs": {
+        "edition_sha256": "26c1b1884e245c184790cfaf7157b093e38857f1e5ff5424f2a76093106e2d17",
+        "holdout_sha256": "d6dc5933c8f7ca89c58838fbb886385c60e5f906758a9bb93da5dadde9dfc2ce",
+        "archive_sha256": "c4ec42078b9a4678436901515fb687ccb4e997d68a92f018b0bd56a34a8d8d37",
+        "receipt_sha256": "7e4f29abe2ed9ab810ce062fc26867420715885ccc236125a0d33a005e82cb5e",
+        "packet_sha256": "5e682bb98866eb7c5ce73e8efe9445fee417773ba4a4d3ab91a359aa7c1ac023"
+      },
+      "acceptance": "Terra reopens each cited original passage; both languages agree and answer the diagnosed topic. A wrong club, season or competition control is rejected.",
+      "escalation": "Escalate to a source researcher if the archive lacks direct evidence; escalate ambiguous competition scope or unsupported language rather than proposing a claim.",
+      "input_sha256": "5e682bb98866eb7c5ce73e8efe9445fee417773ba4a4d3ab91a359aa7c1ac023"
+    },
+    {
+      "club": "Go Ahead Eagles",
+      "club_id": 718,
+      "weak_topics": [
+        "en-identity",
+        "en-legend",
+        "nl-rivalry",
+        "nl-legend",
+        "nl-victory",
+        "nl-supporters",
+        "nl-change"
+      ],
+      "diagnostics": [
+        {
+          "topic": "en-identity",
+          "failures": 1,
+          "ranked_candidates": 2,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "en-legend",
+          "failures": 1,
+          "ranked_candidates": 2,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "nl-change",
+          "failures": 1,
+          "ranked_candidates": 6,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "nl-legend",
+          "failures": 1,
+          "ranked_candidates": 3,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "nl-rivalry",
+          "failures": 1,
+          "ranked_candidates": 2,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "nl-supporters",
+          "failures": 1,
+          "ranked_candidates": 4,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "nl-victory",
+          "failures": 1,
+          "ranked_candidates": 5,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        }
+      ],
+      "languages": [
+        "en",
+        "nl"
+      ],
+      "builder": "gemini-4-hydrogen-medium",
+      "ranking": {
+        "critical_misses": 3,
+        "language_deficit_to_10": 3,
+        "transfer_signals": 0
+      },
+      "first_task": "Investigate en-identity (1 misses with retrieved candidates). Test whether the previous retrieval-ranking approach transfers; draft one cited answer and include an unsupported-scope control.",
+      "pinned_inputs": {
+        "edition_sha256": "26c1b1884e245c184790cfaf7157b093e38857f1e5ff5424f2a76093106e2d17",
+        "holdout_sha256": "d6dc5933c8f7ca89c58838fbb886385c60e5f906758a9bb93da5dadde9dfc2ce",
+        "archive_sha256": "c4ec42078b9a4678436901515fb687ccb4e997d68a92f018b0bd56a34a8d8d37",
+        "receipt_sha256": "7e4f29abe2ed9ab810ce062fc26867420715885ccc236125a0d33a005e82cb5e",
+        "packet_sha256": "3d46c93ce18b2e157fea423f3a730750ca8c15667ff39a75262f4c326d67c890"
+      },
+      "acceptance": "Terra reopens each cited original passage; both languages agree and answer the diagnosed topic. A wrong club, season or competition control is rejected.",
+      "escalation": "Escalate to a source researcher if the archive lacks direct evidence; escalate ambiguous competition scope or unsupported language rather than proposing a claim.",
+      "input_sha256": "3d46c93ce18b2e157fea423f3a730750ca8c15667ff39a75262f4c326d67c890"
+    },
+    {
+      "club": "SC Cambuur-Leeuwarden",
+      "club_id": 1909,
+      "weak_topics": [
+        "en-identity",
+        "en-ground",
+        "en-victory",
+        "nl-ground",
+        "nl-victory",
+        "nl-supporters",
+        "nl-standing"
+      ],
+      "diagnostics": [
+        {
+          "topic": "en-ground",
+          "failures": 1,
+          "ranked_candidates": 1,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "en-identity",
+          "failures": 1,
+          "ranked_candidates": 1,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "en-victory",
+          "failures": 1,
+          "ranked_candidates": 1,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "nl-ground",
+          "failures": 1,
+          "ranked_candidates": 1,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "nl-standing",
+          "failures": 1,
+          "ranked_candidates": 0,
+          "cause": "evidence-coverage-gap",
+          "transfer_likelihood": "lower"
+        },
+        {
+          "topic": "nl-supporters",
+          "failures": 1,
+          "ranked_candidates": 4,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        },
+        {
+          "topic": "nl-victory",
+          "failures": 1,
+          "ranked_candidates": 1,
+          "cause": "candidate-ranking-or-answer-use",
+          "transfer_likelihood": "higher"
+        }
+      ],
+      "languages": [
+        "en",
+        "nl"
+      ],
+      "builder": "gemini-4-hydrogen-medium",
+      "ranking": {
+        "critical_misses": 4,
+        "language_deficit_to_10": 3,
+        "transfer_signals": 0
+      },
+      "first_task": "Investigate en-ground (1 misses with retrieved candidates). Test whether the previous retrieval-ranking approach transfers; draft one cited answer and include an unsupported-scope control.",
+      "pinned_inputs": {
+        "edition_sha256": "26c1b1884e245c184790cfaf7157b093e38857f1e5ff5424f2a76093106e2d17",
+        "holdout_sha256": "d6dc5933c8f7ca89c58838fbb886385c60e5f906758a9bb93da5dadde9dfc2ce",
+        "archive_sha256": "c4ec42078b9a4678436901515fb687ccb4e997d68a92f018b0bd56a34a8d8d37",
+        "receipt_sha256": "7e4f29abe2ed9ab810ce062fc26867420715885ccc236125a0d33a005e82cb5e",
+        "packet_sha256": "4671e827b579e8a07d32f0138e59cdfa0c0c1c44f05c03e0d2f65793daa5c291"
+      },
+      "acceptance": "Terra reopens each cited original passage; both languages agree and answer the diagnosed topic. A wrong club, season or competition control is rejected.",
+      "escalation": "Escalate to a source researcher if the archive lacks direct evidence; escalate ambiguous competition scope or unsupported language rather than proposing a claim.",
+      "input_sha256": "4671e827b579e8a07d32f0138e59cdfa0c0c1c44f05c03e0d2f65793daa5c291"
+    }
+  ]
+}

@@ -3,6 +3,9 @@ export interface Club {
   name: string;
   short: string;
   initials: string;
+  he?: string;
+  aliases?: string[];
+  language?: string;
   colors: string;
   crest: string;
 }
@@ -29,6 +32,29 @@ export interface Fixture {
   score: { home: number; away: number } | null;
   ref: string;
 }
+export interface NewsChange extends Claim {
+  published?: string | null;
+  verified_at?: string | null;
+  subject?: string | null;
+  status?: string | null;
+}
+export type ForecastResult = (
+  | { state: "finished"; score: { home: number; away: number } }
+  | { state: "rescheduled" | "cancelled" }
+) & { ref: string; checked: string };
+export interface Forecast {
+  id: string;
+  model: string;
+  version: string;
+  revision: string;
+  issued: string;
+  fixture: Fixture & { id: number };
+  probabilities: [number, number, number];
+  performance: { n: number; log_loss: number; brier: number };
+  baseline_loss: number;
+  trained_through: string;
+  result: ForecastResult | null;
+}
 export interface Context {
   competition: string;
   season: number;
@@ -39,6 +65,9 @@ export interface Context {
   standing: Claim | null;
   ground: Claim | null;
   rivalries: Claim[];
+  news?: { checked: string | null; error: string | null; changes: NewsChange[] } | null;
+  forecast?: Forecast | null;
+  forecast_history?: Forecast[];
   observations: Record<
     string,
     { checked: string; error: string | null; stale: boolean }
@@ -49,6 +78,7 @@ export interface Turn {
   response: string;
   facts: Claim[];
   mode: string;
+  persona?: { club_id: string; mood: string; sources: string[]; decision: string; inputs?: (Claim & {kind: string})[]; voice_provider?: string; voice_status?: string };
   conversation_id: string;
   context?: Context;
 }
@@ -69,6 +99,7 @@ export async function sendTurn(
   thread: string | null,
   stream: boolean,
   onClaim: (c: Claim) => void,
+  research = false,
 ): Promise<Turn> {
   const init = {
     method: "POST",
@@ -77,6 +108,7 @@ export async function sendTurn(
       club_id: club.id,
       message: question,
       conversation_id: thread,
+      research,
       timezone,
     }),
   };

@@ -7,6 +7,7 @@ const crests = import.meta.glob<string>("../../assets/crests/*.png", {
   query: "?url",
   import: "default",
 });
+const languageName: Record<string, string> = {it: "Italiano", es: "Español", nl: "Nederlands"};
 const colors: Record<string, string> = {
   red: "#d64343",
   blue: "#4275c9",
@@ -33,7 +34,7 @@ export function clubStyle(club: Club) {
 export function Crest({ club }: { club: Club }) {
   const [failed, setFailed] = useState(false);
   const id = club.id.split("-").at(-1);
-  const src = crests["../../assets/crests/" + id + ".png"] || club.crest;
+  const src = club.id.startsWith("ifa-") ? club.crest : crests["../../assets/crests/" + id + ".png"] || club.crest;
   return (
     <span className="crest" aria-hidden="true">
       {src && !failed ? (
@@ -73,7 +74,7 @@ export function ClubSelection({
   const [query, setQuery] = useState("");
   const clubs = league.clubs
     .filter((c) =>
-      (c.name + " " + c.short + " " + c.initials)
+      ([c.name, c.short, c.initials, c.he, ...(c.aliases || [])].join(" "))
         .toLowerCase()
         .includes(query.trim().toLowerCase()),
     )
@@ -127,11 +128,14 @@ export function ClubSelection({
           {clubs.map((c) => (
             <button
               key={c.id}
+              aria-label={c.name}
               style={clubStyle(c)}
               onClick={() => onSelectClub(c)}
             >
               <Crest club={c} />
-              <strong>{c.name}</strong>
+              <strong>{c.name}{c.language && <small className="club-languages">
+                English · {languageName[c.language]}
+              </small>}</strong>
               <ArrowUpRight size={16} aria-hidden="true" />
             </button>
           ))}

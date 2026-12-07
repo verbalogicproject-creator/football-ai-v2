@@ -1,0 +1,41 @@
+{
+  "url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2024-25/es.1.json",
+  "competition": "Spain Primera División 2024/25",
+  "revision": "e0819dc1af0f2e38c95e7c402529725d16316b71",
+  "matches": [
+    {
+      "round": "Matchday 1",
+      "date": "2024-08-16",
+      "time": "21:30",
+      "team1": "UD Las Palmas",
+      "team2": "Sevilla FC",
+      "score": {
+        "ht": [
+          1,
+          1
+        ],
+        "ft": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "round": "Matchday 2",
+      "date": "2024-08-23",
+      "time": "21:30",
+      "team1": "Sevilla FC",
+      "team2": "Villarreal CF",
+      "score": {
+        "ht": [
+          1,
+          1
+        ],
+        "ft": [
+          1,
+          2
+        ]
+      }
+    }
+  ]
+}

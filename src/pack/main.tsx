@@ -3,6 +3,8 @@ import { createRoot } from "react-dom/client";
 import KnowledgeGraph, {type Trace} from "./KnowledgeGraph";
 import FanChat from "./FanChat";
 import LeagueImport from "./LeagueImport";
+import { Verification, useProjectVerification } from "./Verification";
+import { BulletinDetails, EvidenceDates, type Bulletin } from "../components/Chat/EvidenceMetadata";
 import "@xyflow/react/dist/style.css";
 import "./pack.css";
 import {
@@ -77,6 +79,7 @@ interface Evidence {
   original: Record<string, unknown>;
   effective: Record<string, unknown>;
   corrections: Draft[];
+  bulletins?: Bulletin[];
 }
 
 function fixtureScore(row: Record<string, unknown>) {
@@ -85,6 +88,7 @@ function fixtureScore(row: Record<string, unknown>) {
 
 function Archive({ project }: { project: string }) {
   const api = "/api/projects/" + encodeURIComponent(project);
+  const verification = useProjectVerification(api);
   const [state, setState] = useState<State>();
   const [tab, setTab] = useState("Ask");
   const [error, setError] = useState("");
@@ -178,7 +182,7 @@ function Archive({ project }: { project: string }) {
     }
   }
   async function inspect(ref: string, field = "") {
-    setSource(await (await request("/source/" + ref)).json());
+    setSource(await (await request("/source/" + encodeURIComponent(ref))).json());
     setHighlight(field);
   }
   async function sync(path: string) {
@@ -248,8 +252,8 @@ function Archive({ project }: { project: string }) {
           Project <b>{project}</b>
         </p>
       </header>
-      <nav>
-        {["Ask", "Fans", "Explore", "Leagues", "Import", "Corrections"].map((t) => (
+      <nav aria-label="Match evidence views">
+        {["Ask", "Fans", "Explore", "Leagues", "Import", "Corrections", ...(verification ? ["Verification"] : [])].map((t) => (
           <button
             key={t}
             aria-pressed={tab === t}
@@ -265,6 +269,7 @@ function Archive({ project }: { project: string }) {
           </button>
         ))}
       </nav>
+      {tab === "Verification" && verification && <Verification verification={verification} />}
       {error && <p role="alert">{error}</p>}
       {notice && <p role="status">{notice}</p>}
       {state && (
@@ -461,12 +466,16 @@ function Archive({ project }: { project: string }) {
               <h2>
                 Source · {source.table} / {source.ref}
               </h2>
+              <EvidenceDates published={source.citation?.published} checked={source.citation?.checked} fetched={source.fetched} />
+              {source.bulletins && source.bulletins.length > 0 && (
+                <BulletinDetails bulletins={source.bulletins} inspect={(ref) => void run(() => inspect(ref))} />
+              )}
               {source.citation ? (
                 <>
                   <h3><a href={source.citation.url} target="_blank" rel="noreferrer">{source.citation.title}</a></h3>
-                  <p>{source.citation.publisher || source.citation.section} · {source.citation.published || source.citation.attribution}{source.citation.revision && ` · Revision ${source.citation.revision}`}</p>
-                  {source.citation.checked && <p>Checked <time dateTime={source.citation.checked}>{source.citation.checked}</time></p>}
+                  <p>{source.citation.publisher || source.citation.section}{source.citation.revision && ` · Revision ${source.citation.revision}`}</p>
                   <blockquote>{source.citation.passage}</blockquote>
+                  {source.citation.attribution && <p>{source.citation.attribution}</p>}
                   {source.citation.official_refs?.map((url, index) => (
                     <p key={url}><a href={url} target="_blank" rel="noreferrer">Official reference {index + 1}</a></p>
                   ))}
@@ -477,7 +486,6 @@ function Archive({ project }: { project: string }) {
                 </>
               ) : source.provider ? (
                 <>
-                  {source.fetched && <p>Saved {source.fetched}</p>}
                   {source.matchId && (
                     <button
                       onClick={() =>
@@ -502,6 +510,7 @@ function Archive({ project }: { project: string }) {
                 </>
               ) : (
                 <>
+                  {source.corrections.length > 0 && <p>Corrected in this project</p>}
                   <dl>
                     <div>
                       <dt>Original score</dt>

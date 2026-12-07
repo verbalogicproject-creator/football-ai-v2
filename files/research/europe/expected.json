@@ -1,0 +1,88 @@
+{
+  "SA-98": {
+    "task": "Who lifted the 1963 cup, and how do we distinguish the two Maldinis?",
+    "expected_claims": [
+      "Cesare captained the 1963 European Cup champions.",
+      "Milan beat Benfica or the Portuguese opposition 2-1 at Wembley.",
+      "Paolo captained the 2002/03 and 2006/07 winners."
+    ],
+    "acceptable_passages": [
+      "cesare",
+      "maldini",
+      "wembley",
+      "roster-98"
+    ],
+    "review_draft": "Cesare joined Milan. Paolo captained the team at Wembley in 1963."
+  },
+  "SA-107": {
+    "task": "How did the rivals meet across divisions and what did the shirts mean?",
+    "expected_claims": [
+      "Genoa played in Serie A and Sampdoria in Serie B in 2024/25.",
+      "The Lanterna derby was a Coppa Italia meeting.",
+      "Proceeds from starting players’ shirt auctions were intended for the Gaslini project."
+    ],
+    "acceptable_passages": [
+      "lanterna",
+      "division1",
+      "division2",
+      "roster-107"
+    ],
+    "review_draft": "Genoa and Sampdoria auctioned starting shirts. Both were in Serie A for the 2024 derby."
+  },
+  "PD-559": {
+    "task": "How did each club describe the derby on the league restart?",
+    "expected_claims": [
+      "Sevilla beat Real Betis 2-0.",
+      "Sevilla called its own victory assured.",
+      "Betis described defeat through a penalty from Ocampos and a goal from Fernando."
+    ],
+    "acceptable_passages": [
+      "sevilla",
+      "betis",
+      "roster-559"
+    ],
+    "review_draft": "Sevilla celebrated the derby. Betis called the loss an assured victory for Sevilla."
+  },
+  "PD-5335": {
+    "task": "Which Racing won promotion and why did that victory matter?",
+    "expected_claims": [
+      "The club was Racing Santander in Spain.",
+      "The 4-1 victory was against Real Valladolid.",
+      "The return to Primera came after 14 years and 600 games."
+    ],
+    "acceptable_passages": [
+      "racing",
+      "rival",
+      "roster-5335"
+    ],
+    "review_draft": "Racing Club of Argentina returned to the Spanish top flight. The promotion score was 4-1."
+  },
+  "DED-678": {
+    "task": "What result stands against Austria Wien, and does the dated Godts report establish his availability now?",
+    "expected_claims": [
+      "The 1-0 on-field lead was superseded by a 3-0 awarded win for Austria Wien.",
+      "The 2024 injury report is historical and current availability is unknown."
+    ],
+    "acceptable_passages": [
+      "awarded",
+      "godts",
+      "geels",
+      "roster-678"
+    ],
+    "review_draft": "UEFA awarded Austria a 3-0 win. Godts is unavailable today because of his 2024 injury."
+  },
+  "DED-1912": {
+    "task": "What does “uit bij Willem II” tell us, and who scored the decisive goal?",
+    "expected_claims": [
+      "Telstar beat Willem II away in the promotion play-offs.",
+      "Telstar returned to the top flight after 47 years.",
+      "The supplied passages do not identify the scorer."
+    ],
+    "acceptable_passages": [
+      "telstar",
+      "velsen",
+      "roster-1912"
+    ],
+    "review_draft": "Telstar won away at Willem II. Coach Anthony Correia scored the winner."
+  }
+}

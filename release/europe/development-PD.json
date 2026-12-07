@@ -1,0 +1,452 @@
+[
+  {
+    "club": "77",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Who took the heavy defeat against us in 1931?",
+    "story": "archive-0-barcelona-1931",
+    "refs": [
+      "77-wp-en-1388535250-90d14c116caad280",
+      "77-wp-es-176550034-aebce99261f499eb"
+    ],
+    "answer": "Athletic beat Barcelona 12–1 in 1931, a result the passages describe as the biggest win in La Liga history."
+  },
+  {
+    "club": "77",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿A qué rival goleamos en 1931?",
+    "story": "archive-0-barcelona-1931",
+    "refs": [
+      "77-wp-en-1388535250-90d14c116caad280",
+      "77-wp-es-176550034-aebce99261f499eb"
+    ],
+    "answer": "El Athletic venció 12-1 al Barcelona en 1931, resultado que los pasajes describen como la mayor goleada de la historia de la Liga."
+  },
+  {
+    "club": "78",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Who lost the replay for the European trophy in 1962?",
+    "story": "archive-0-fiorentina-1962",
+    "refs": [
+      "78-wp-en-1389001536-5d3f29e74e384c5d"
+    ],
+    "answer": "Atlético beat Fiorentina 3–0 in a replay to win the 1962 European Cup Winners' Cup."
+  },
+  {
+    "club": "78",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Contra quién ganamos el desempate europeo de 1962?",
+    "story": "archive-0-fiorentina-1962",
+    "refs": [
+      "78-wp-en-1389001536-5d3f29e74e384c5d"
+    ],
+    "answer": "El Atlético ganó la Recopa de Europa de 1962 al vencer por 3-0 a la Fiorentina en el partido de desempate."
+  },
+  {
+    "club": "79",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "How did our away leg at Leverkusen end?",
+    "story": "archive-0-leverkusen-away",
+    "refs": [
+      "79-wp-en-1387961102-168b6092166de969",
+      "79-wp-es-176586928-9fb8a22a46f9d3e7"
+    ],
+    "answer": "Osasuna won 3–0 away at Bayer Leverkusen, putting the underdogs on course for the UEFA Cup semi-finals."
+  },
+  {
+    "club": "79",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Qué resultado sacamos de la visita al Leverkusen?",
+    "story": "archive-0-leverkusen-away",
+    "refs": [
+      "79-wp-en-1387961102-168b6092166de969",
+      "79-wp-es-176586928-9fb8a22a46f9d3e7"
+    ],
+    "answer": "Osasuna ganó 0-3 en campo del Bayer Leverkusen y encaminó su clasificación a semifinales de la Copa de la UEFA pese a partir como víctima."
+  },
+  {
+    "club": "80",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "What was the margin in our derby victory in 1951?",
+    "story": "archive-0-barcelona-six-1951",
+    "refs": [
+      "80-wp-en-1388703303-0c76416905a9fb9f"
+    ],
+    "answer": "Espanyol beat Barcelona 6–0 in 1951, a result Wikipedia identifies as the derby's largest winning margin."
+  },
+  {
+    "club": "80",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Por cuántos goles vencimos en el derbi de 1951?",
+    "story": "archive-0-barcelona-six-1951",
+    "refs": [
+      "80-wp-en-1388703303-0c76416905a9fb9f"
+    ],
+    "answer": "El Espanyol venció al Barcelona por 6-0 en 1951, un resultado que Wikipedia identifica como la mayor goleada del derbi."
+  },
+  {
+    "club": "81",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Whom did we beat at the Bernabéu to lift the cup in 1968?",
+    "story": "archive-0-real-madrid-1968",
+    "refs": [
+      "81-wp-en-1388972622-343f7e94d2dfd4ff"
+    ],
+    "answer": "Barcelona beat Real Madrid 1–0 at the Bernabéu to win the 1968 Copa del Generalísimo final."
+  },
+  {
+    "club": "81",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Quién perdió ante nosotros la final del Bernabéu en 1968?",
+    "story": "archive-0-real-madrid-1968",
+    "refs": [
+      "81-wp-en-1388972622-343f7e94d2dfd4ff"
+    ],
+    "answer": "El Barcelona ganó 1-0 al Real Madrid en el Bernabéu y conquistó la final de la Copa del Generalísimo de 1968."
+  },
+  {
+    "club": "82",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "How did our first official match in September 1983 finish?",
+    "story": "archive-0-union-manzanares-1983",
+    "refs": [
+      "82-wp-es-176609601-123b5a149881559a"
+    ],
+    "answer": "Getafe opened its official history with a 5–0 win over Unión Manzanares on 18 September 1983."
+  },
+  {
+    "club": "82",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Con qué marcador estrenamos nuestra historia oficial en septiembre de 1983?",
+    "story": "archive-0-union-manzanares-1983",
+    "refs": [
+      "82-wp-es-176609601-123b5a149881559a"
+    ],
+    "answer": "El Getafe abrió su historia oficial con una victoria por 5-0 ante el Unión Manzanares el 18 de septiembre de 1983."
+  },
+  {
+    "club": "84",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "What did beating Terrassa in 1998 earn us?",
+    "story": "archive-0-terrassa-1998",
+    "refs": [
+      "84-wp-es-176513480-7eb64eac93f5eb86"
+    ],
+    "answer": "Málaga beat Terrassa 4–1 in 1998 to secure promotion to the second division."
+  },
+  {
+    "club": "84",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Adónde subimos tras ganar al Terrassa en 1998?",
+    "story": "archive-0-terrassa-1998",
+    "refs": [
+      "84-wp-es-176513480-7eb64eac93f5eb86"
+    ],
+    "answer": "El Málaga venció al Terrassa por 4-1 en 1998 y aseguró el ascenso a Segunda División."
+  },
+  {
+    "club": "86",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "What streak did the Frankfurt final complete?",
+    "story": "archive-0-frankfurt-1960",
+    "refs": [
+      "86-wp-en-1389077262-3dade454be8f752c"
+    ],
+    "answer": "Madrid beat Eintracht Frankfurt 7–3 in the 1960 final to complete five consecutive European Cups."
+  },
+  {
+    "club": "86",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Qué racha cerramos en la final contra el Eintracht?",
+    "story": "archive-0-frankfurt-1960",
+    "refs": [
+      "86-wp-en-1389077262-3dade454be8f752c"
+    ],
+    "answer": "El Madrid venció al Eintracht Frankfurt por 7-3 en la final de 1960 para completar cinco Copas de Europa consecutivas."
+  },
+  {
+    "club": "87",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "How did we reverse the cup tie against Zaragoza in 1982?",
+    "story": "archive-0-zaragoza-cup-1982",
+    "refs": [
+      "87-wp-es-176577529-d7684a4359cfaac6"
+    ],
+    "answer": "Rayo beat Real Zaragoza 5–2 at Vallecas in the 1981–82 cup quarter-finals, overturning a 2–1 first-leg defeat to reach the semi-finals."
+  },
+  {
+    "club": "87",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Cómo remontamos la eliminatoria contra el Zaragoza en 1982?",
+    "story": "archive-0-zaragoza-cup-1982",
+    "refs": [
+      "87-wp-es-176577529-d7684a4359cfaac6"
+    ],
+    "answer": "El Rayo venció al Real Zaragoza por 5-2 en Vallecas en los cuartos de Copa de 1981-82 y remontó el 2-1 de la ida para llegar a semifinales."
+  },
+  {
+    "club": "88",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Which cup did we take against Valencia during the Civil War?",
+    "story": "archive-0-valencia-cup-1937",
+    "refs": [
+      "88-wp-es-176557149-937a64d1ebb3079d"
+    ],
+    "answer": "Levante beat Valencia 1–0 in 1937 to win the Copa de la España Libre during the Civil War."
+  },
+  {
+    "club": "88",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Qué copa conquistamos contra el Valencia en plena Guerra Civil?",
+    "story": "archive-0-valencia-cup-1937",
+    "refs": [
+      "88-wp-es-176557149-937a64d1ebb3079d"
+    ],
+    "answer": "El Levante ganó 1-0 al Valencia en 1937 y conquistó la Copa de la España Libre durante la Guerra Civil."
+  },
+  {
+    "club": "90",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "How was our first cup final victory against Athletic settled?",
+    "story": "archive-0-athletic-cup-1977",
+    "refs": [
+      "90-wp-en-1387960250-e19cc156eb7b5e82"
+    ],
+    "answer": "Betis won their first Copa del Rey by beating Athletic 8–7 on penalties after a 2–2 draw in 1977."
+  },
+  {
+    "club": "90",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Cómo se decidió la primera Copa que ganamos frente al Athletic?",
+    "story": "archive-0-athletic-cup-1977",
+    "refs": [
+      "90-wp-en-1387960250-e19cc156eb7b5e82"
+    ],
+    "answer": "El Betis ganó su primera Copa del Rey al vencer al Athletic por 8-7 en los penaltis tras empatar 2-2 en 1977."
+  },
+  {
+    "club": "92",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Which team name did our predecessors use in the final in 1909?",
+    "story": "archive-0-copa-1909",
+    "refs": [
+      "92-wp-en-1387956102-cbc4e47aa108859f",
+      "92-wp-en-1387956102-295253c6aea97916",
+      "92-wp-es-176437672-66d8da23a5f291c1"
+    ],
+    "answer": "La Real's predecessor, playing as Club Ciclista de San Sebastián, beat Club Español de Madrid 3–1 in the 1909 final."
+  },
+  {
+    "club": "92",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Bajo qué nombre jugaron nuestros predecesores la final de 1909?",
+    "story": "archive-0-copa-1909",
+    "refs": [
+      "92-wp-en-1387956102-cbc4e47aa108859f",
+      "92-wp-en-1387956102-295253c6aea97916",
+      "92-wp-es-176437672-66d8da23a5f291c1"
+    ],
+    "answer": "El predecesor de la Real, como Club Ciclista de San Sebastián, venció al Club Español de Madrid por 3-1 en la final de 1909."
+  },
+  {
+    "club": "94",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "What did getting past Heerenveen in 2003 qualify us for?",
+    "story": "archive-0-heerenveen-2003",
+    "refs": [
+      "94-wp-es-176518506-320cd3d00a98107e"
+    ],
+    "answer": "Villarreal beat Heerenveen 2–1 away and drew 0–0 at home to win the 2003 Intertoto Cup and reach its first UEFA Cup."
+  },
+  {
+    "club": "94",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Qué competición pudimos estrenar al superar al Heerenveen en 2003?",
+    "story": "archive-0-heerenveen-2003",
+    "refs": [
+      "94-wp-es-176518506-320cd3d00a98107e"
+    ],
+    "answer": "El Villarreal ganó 1-2 al Heerenveen fuera y empató 0-0 en casa para conquistar la Intertoto de 2003 y acceder por primera vez a la Copa de la UEFA."
+  },
+  {
+    "club": "95",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "What milestone followed our cup win over Espanyol in 1941?",
+    "story": "archive-0-espanyol-cup-1941",
+    "refs": [
+      "95-wp-es-176322133-231d85e1e80c8758"
+    ],
+    "answer": "Valencia beat Espanyol 3–1 in the 1941 cup final to win its first national title."
+  },
+  {
+    "club": "95",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Qué hito supuso vencer al Espanyol en la final de 1941?",
+    "story": "archive-0-espanyol-cup-1941",
+    "refs": [
+      "95-wp-es-176322133-231d85e1e80c8758"
+    ],
+    "answer": "El Valencia venció al Español por 3-1 en la final de Copa de 1941 y ganó su primer título nacional."
+  },
+  {
+    "club": "263",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Who lost to us in the 1946 Federation Cup final?",
+    "story": "archive-0-sueca-1946",
+    "refs": [
+      "263-wp-es-176601590-11d2da2dcb39679d"
+    ],
+    "answer": "Alavés beat Sueca 3–2 in the 1946 Federation Cup final to win its first national trophy."
+  },
+  {
+    "club": "263",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿A quién vencimos en la final de la Copa Federación de 1946?",
+    "story": "archive-0-sueca-1946",
+    "refs": [
+      "263-wp-es-176601590-11d2da2dcb39679d"
+    ],
+    "answer": "El Alavés venció al Sueca por 3-2 en la final de la Copa Federación de 1946 y ganó su primer título nacional."
+  },
+  {
+    "club": "285",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "What did winning at Tenerife in 1959 secure?",
+    "story": "archive-0-tenerife-1959",
+    "refs": [
+      "285-wp-es-176557121-8767e8bb0f7ef05e"
+    ],
+    "answer": "Elche won 3–0 at Tenerife in 1959 to secure the club's first promotion to La Liga."
+  },
+  {
+    "club": "285",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Qué conseguimos con la victoria en Tenerife en 1959?",
+    "story": "archive-0-tenerife-1959",
+    "refs": [
+      "285-wp-es-176557121-8767e8bb0f7ef05e"
+    ],
+    "answer": "El Elche ganó 0-3 en Tenerife en 1959 y aseguró su primer ascenso a Primera."
+  },
+  {
+    "club": "558",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "How did Boca fare when they visited us in 1925?",
+    "story": "archive-0-boca-1925",
+    "refs": [
+      "558-wp-es-176601875-c9e0ef29b4bccfb2"
+    ],
+    "answer": "Celta beat Boca Juniors 3–1 in 1925, giving the touring Argentines one of only three defeats in 19 games."
+  },
+  {
+    "club": "558",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Qué resultado se llevó Boca en su visita de 1925?",
+    "story": "archive-0-boca-1925",
+    "refs": [
+      "558-wp-es-176601875-c9e0ef29b4bccfb2"
+    ],
+    "answer": "El Celta ganó 3-1 a Boca Juniors en 1925 y le infligió una de sus tres únicas derrotas en 19 partidos de gira."
+  },
+  {
+    "club": "559",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Who played us in that early official match in 1890?",
+    "story": "archive-0-huelva-1890",
+    "refs": [
+      "559-wp-en-1387956725-8fb490fc896e5e1e",
+      "559-wp-es-176380018-9508d2ff80a49df1"
+    ],
+    "answer": "Sevilla beat Huelva Recreation Club 2–0 in 1890 in a match the passages describe as Spain's first official football match."
+  },
+  {
+    "club": "559",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Quién se enfrentó a nosotros en aquel partido oficial de 1890?",
+    "story": "archive-0-huelva-1890",
+    "refs": [
+      "559-wp-en-1387956725-8fb490fc896e5e1e",
+      "559-wp-es-176380018-9508d2ff80a49df1"
+    ],
+    "answer": "El Sevilla venció por 2-0 al Huelva Recreation Club en 1890 en un encuentro que los pasajes presentan como el primer partido oficial de fútbol en España."
+  },
+  {
+    "club": "560",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "What changed after our play-off with Murcia in 1941?",
+    "story": "archive-0-murcia-promotion-1941",
+    "refs": [
+      "560-wp-en-1387956505-b7c2a3c271243334"
+    ],
+    "answer": "Deportivo beat Murcia 2–1 in the 1941 promotion play-offs to reach La Liga for the first time."
+  },
+  {
+    "club": "560",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Qué cambió tras la promoción contra el Murcia en 1941?",
+    "story": "archive-0-murcia-promotion-1941",
+    "refs": [
+      "560-wp-en-1387956505-b7c2a3c271243334"
+    ],
+    "answer": "El Deportivo venció al Murcia por 2-1 en la promoción de 1941 y alcanzó Primera División por primera vez."
+  },
+  {
+    "club": "5335",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "What did the last-day win over Osasuna in 2008 mean?",
+    "story": "archive-0-osasuna-2008",
+    "refs": [
+      "5335-wp-es-176556313-fd8a37156f87da87"
+    ],
+    "answer": "Racing beat Osasuna 1–0 on the final day in 2008 to confirm its first UEFA Cup qualification."
+  },
+  {
+    "club": "5335",
+    "kind": "evidence",
+    "lang": "es",
+    "question": "¿Qué nos dio aquel triunfo sobre Osasuna en la última jornada de 2008?",
+    "story": "archive-0-osasuna-2008",
+    "refs": [
+      "5335-wp-es-176556313-fd8a37156f87da87"
+    ],
+    "answer": "El Racing ganó 1-0 al Osasuna en la última jornada de 2008 y confirmó su primera clasificación para la Copa de la UEFA."
+  }
+]

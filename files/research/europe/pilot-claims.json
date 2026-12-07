@@ -1,0 +1,183 @@
+{
+  "SA-98": {
+    "legend": [
+      [
+        "captain-1963",
+        "Cesare Maldini was Milan’s first European Cup-winning captain.",
+        "Cesare Maldini fu il primo capitano del Milan a vincere la Coppa dei Campioni.",
+        [
+          "cesare"
+        ]
+      ],
+      [
+        "final-1963",
+        "Milan won 2–1 at Wembley on 22 May 1963.",
+        "Il Milan vinse 2–1 a Wembley il 22 maggio 1963.",
+        [
+          "wembley"
+        ]
+      ],
+      [
+        "paolo-captain",
+        "Paolo Maldini lifted the trophy as captain in 2002/03 and 2006/07.",
+        "Paolo Maldini alzò la coppa da capitano nel 2002/03 e nel 2006/07.",
+        [
+          "maldini"
+        ]
+      ]
+    ]
+  },
+  "SA-107": {
+    "rivalry": [
+      [
+        "genoa-tier",
+        "Genoa played in Serie A in 2024/25.",
+        "Il Genoa giocava in Serie A nel 2024/25.",
+        [
+          "division1"
+        ]
+      ],
+      [
+        "samp-tier",
+        "Sampdoria played in Serie B in 2024/25.",
+        "La Sampdoria giocava in Serie B nel 2024/25.",
+        [
+          "division2"
+        ]
+      ],
+      [
+        "cup-derby",
+        "The two clubs met in the Coppa Italia derby.",
+        "Le due squadre si affrontarono nel derby di Coppa Italia.",
+        [
+          "lanterna"
+        ]
+      ],
+      [
+        "gaslini",
+        "Both clubs pledged the proceeds from auctioning the starters’ shirts to the Gaslini project La Cantera.",
+        "I due club destinarono al progetto La Cantera del Gaslini i proventi delle aste delle maglie dei titolari.",
+        [
+          "lanterna"
+        ]
+      ]
+    ]
+  },
+  "PD-559": {
+    "rivalry": [
+      [
+        "home-account",
+        "Sevilla described its win as assured when the competition restarted.",
+        "El Sevilla describió su triunfo en la reanudación como una victoria convincente.",
+        [
+          "sevilla"
+        ]
+      ],
+      [
+        "away-account",
+        "Betis reported a 2–0 defeat.",
+        "El Betis registró una derrota por 2–0.",
+        [
+          "betis"
+        ]
+      ],
+      [
+        "derby-scorers",
+        "Ocampos scored a penalty and Fernando scored the other goal.",
+        "Ocampos marcó de penalti y Fernando hizo el otro gol.",
+        [
+          "betis"
+        ]
+      ]
+    ]
+  },
+  "PD-5335": {
+    "turning_point": [
+      [
+        "promotion-score",
+        "Racing beat Valladolid 4–1 at the Campos de Sport.",
+        "El Racing ganó 4–1 al Valladolid en los Campos de Sport.",
+        [
+          "rival"
+        ]
+      ],
+      [
+        "wait",
+        "Racing Santander returned to Primera after 14 years and 600 games.",
+        "El Racing de Santander volvió a Primera después de 14 años y 600 partidos.",
+        [
+          "racing",
+          "roster-5335"
+        ]
+      ]
+    ]
+  },
+  "DED-678": {
+    "defining_victory": [
+      [
+        "klassieker-result",
+        "Ajax beat Feyenoord 6–0 on 1 November 1975.",
+        "Ajax won op 1 november 1975 met 6–0 van Feyenoord.",
+        [
+          "geels"
+        ]
+      ],
+      [
+        "geels-five",
+        "Ruud Geels scored five times.",
+        "Ruud Geels scoorde vijf keer.",
+        [
+          "geels"
+        ]
+      ]
+    ],
+    "painful_defeat": [
+      [
+        "field-result",
+        "Ajax led 1–0 on the night and the aggregate score was 1–1.",
+        "Ajax leidde die avond met 1–0 en over twee wedstrijden stond het 1–1.",
+        [
+          "awarded"
+        ]
+      ],
+      [
+        "award",
+        "Austria Wien were awarded a 3–0 win.",
+        "Austria Wien kreeg een reglementaire 3–0-zege.",
+        [
+          "awarded"
+        ]
+      ]
+    ],
+    "news_history": [
+      [
+        "dated-injury",
+        "On 18 November 2024 Ajax reported Godts’s injury away at Twente.",
+        "Op 18 november 2024 meldde Ajax de blessure van Godts in de uitwedstrijd tegen Twente.",
+        [
+          "godts"
+        ]
+      ]
+    ]
+  },
+  "DED-1912": {
+    "turning_point": [
+      [
+        "away-win",
+        "Telstar won the play-offs away at Willem II.",
+        "Telstar won de play-offs uit bij Willem II.",
+        [
+          "telstar"
+        ]
+      ],
+      [
+        "return",
+        "Telstar returned to the top flight after 47 years.",
+        "Telstar keerde na 47 jaar terug op het hoogste niveau.",
+        [
+          "velsen"
+        ]
+      ]
+    ]
+  }
+}

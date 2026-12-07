@@ -9,13 +9,13 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
-from . import football_data as fd
+from . import bilingual_intents, football_data as fd
 from .pack_store import journal
 
-with gzip.open(Path(__file__).parent / "packs/football/matchday.json.gz", "rt") as file:
+with gzip.open(Path(__file__).parent / "packs/football/matchday.json.gz", "rt", encoding="utf-8") as file:
     PROGRAMME = json.load(file)
 with gzip.open(
-    Path(__file__).parent / "packs/football/supporter-squads.json.gz", "rt"
+    Path(__file__).parent / "packs/football/supporter-squads.json.gz", "rt", encoding="utf-8"
 ) as file:
     SQUAD_ROWS = json.load(file)
 
@@ -123,22 +123,25 @@ def roster():
 class Snapshots:
     """Share network checks across visitors. Journal immutable rows inside each project."""
 
-    def __init__(self, workspace, envfile, fetch):
+    def __init__(self, workspace, envfile, fetch, groups=None):
         self.workspace, self.envfile, self.fetch = workspace, envfile, fetch
         self.cache = {}
-        self.locks = {code: threading.Lock() for code in PROGRAMME}
+        self.groups = PROGRAMME if groups is None else groups
+        self.locks = {code: threading.Lock() for code in self.groups}
 
-    def prepare(self, project, code):
-        group = PROGRAMME[code]
+    def prepare(self, project, code, *, refresh=True):
+        group = self.groups[code]
         with self.locks[code]:
             for kind, baseline in group["feeds"].items():
                 key = f"matchday-{code}-{group['year']}-{kind}"
                 with journal(self.workspace, project, True) as db:
                     fd.initialize(db)
                     state = fd.status(db).get(key)
-                    if not state or not state["checked"]:
+                    if not state or not state["checked"] or instant(baseline["checked"]) > instant(state["checked"]):
                         fd.store(db, key, baseline["data"], baseline["checked"])
                         state = dict(checked=baseline["checked"])
+                if not refresh:
+                    continue
                 if (
                     instant(fd.utc()) - instant(state["checked"])
                 ).total_seconds() < TTL:
@@ -181,8 +184,25 @@ def fact(text, ref=None):
     return dict(text=text, refs=[ref] if ref else [])
 
 
+def mentioned_serie_a_ids(group, text):
+    """Resolve longest whole team names and unique aliases in this season's roster."""
+    label_ids = {}
+    for team in group["clubs"]:
+        # A provider short name can end with a suffix or founding year.
+        short = re.sub(r"(?:\s+(?:F\.?C\.?|(?:18|19|20)\d{2}))+$", "", team["short"], flags=re.I)
+        for alias in (team["name"], team["short"], short, *group.get("fixture_aliases", {}).get(team["id"], ())):
+            if alias:
+                label_ids.setdefault(alias.casefold(), set()).add(team["id"])
+    if not label_ids:
+        return set()
+    # The city in “Inter Milan” belongs to this name. It is not a second team.
+    pattern = r"(?<!\w)(?:" + "|".join(map(re.escape, sorted(label_ids, key=len, reverse=True))) + r")(?!\w)"
+    matched = (label_ids[name] for name in re.findall(pattern, text.casefold()))
+    return {next(iter(ids)) for ids in matched if len(ids) == 1}
+
+
 def match_context(
-    db, member, entries, timezone, now=None, *, question="", previous=None
+    db, member, entries, timezone, now=None, *, question="", previous=None, outlook=False
 ):
     code, group, club = member
     try:
@@ -223,6 +243,7 @@ def match_context(
         else:
             state = state.replace("_", " ").title()
         return dict(
+            id=m["id"], home_id=home["id"], away_id=away["id"],
             home=fd.club_name(home),
             away=fd.club_name(away),
             opponent=fd.club_name(away if home["id"] == team_id else home),
@@ -266,15 +287,14 @@ def match_context(
     )
     featured = next(iter(today), None) or pending or next_match or last
     # Resolve an explicitly named opponent or a follow-up inside this season.
-    named = [
-        c
-        for c in group["clubs"]
-        if c["id"] != team_id
-        and any(
-            re.search(r"\b" + re.escape(alias) + r"\b", question, re.I)
-            for alias in (c["name"], c["short"])
-        )
-    ]
+    if code == "SA":
+        ids = mentioned_serie_a_ids(group, question)
+        named = [team for team in group["clubs"] if team["id"] != team_id and team["id"] in ids]
+    else:
+        named = [team for team in group["clubs"] if team["id"] != team_id and any(
+            re.search(r"\b" + re.escape(label) + r"\b", question, re.I)
+            for label in (team["short"], team["name"]) if label
+        )]
     opponent = named[0]["short"] if len(named) == 1 else None
     if not opponent and re.search(
         r"\b(draw|them|they|still|a point|that match)\b", question, re.I
@@ -350,7 +370,7 @@ def match_context(
     )
     if not ground and club.get("venue"):
         ground = fact(f"Our listed home ground is {club['venue']}.", roster_ref)
-    return dict(
+    context = dict(
         club=club["name"],
         short=club["short"],
         competition=group["competition"],
@@ -364,6 +384,12 @@ def match_context(
         standing=position,
         rivalries=rivalries,
         ground=ground,
+        as_of=now.isoformat(),
+        played_since=[
+            game["utcDate"] for game in games
+            if game["status"] in {"IN_PLAY", "PAUSED", "LIVE", "FINISHED"}
+            and instant(game["utcDate"]) <= now
+        ],
         observations={
             kind: dict(
                 checked=f["checked"],
@@ -373,6 +399,77 @@ def match_context(
             for kind, f in feeds.items()
         },
     )
+    if outlook:
+        if code == "SA" and len(named) > 1:
+            context["ambiguous_pair"] = True
+        if named:
+            context["named_opponent"] = opponent
+            context["named_result"] = previous_pair
+        context["completed"] = [
+            m for m in fixtures if m["state"] == "Full time" and instant(m["kickoff"]) <= now
+        ][-5:]
+        context["last_opponent_id"] = next(
+            (game["awayTeam" if game["homeTeam"]["id"] == team_id else "homeTeam"]["id"]
+             for game in reversed(games) if last and fd.ref(matches, game["id"]) == last["ref"]), None)
+        if standing:
+            context["table_row"] = {k: standing[k] for k in ("position", "points", "playedGames", "won", "draw", "lost", "goalDifference") if k in standing}
+            neighbor_position = 2 if standing["position"] == 1 else standing["position"] - 1
+            target = next((row for row in table["rows"].values()
+                           if row["position"] == neighbor_position), None)
+            if target:
+                context["table_row"]["neighbor"] = dict(
+                    points=target["points"], name=fd.club_name(target["team"]),
+                    ref=fd.ref(table, target["team"]["id"]))
+        day = bilingual_intents.observation_day(question, group["year"] if code == "SA" else None)
+        # A result played on a date is a durable event. A later feed can verify it.
+        # As-of questions still use only observations available by their cutoff below.
+        query = question.casefold()
+        if (code == "SA" and day and group["year"] <= day.year <= group["year"] + 1
+                and (bilingual_intents.italian_score_request(query) or bilingual_intents.english_score_request(query) or bilingual_intents.mentions(query, r"chi segn\w*|marcator\w*"))
+                and not bilingual_intents.mentions(query, r"as of|through|by|standings|latest|most recent|alla data|fino|al momento|classifica|ultim\w*|più recent\w*|piu recent\w*|coppa|derby|champions|uefa")):
+            played = [
+                game for game in fixtures
+                if game["local_date"] == str(day) and game["state"] == "Full time"
+                and instant(game["kickoff"]) <= now
+                and (not named or len(named) == 1 and game["opponent"] == opponent)
+            ]
+            context["dated_result"] = played[0] if len(played) == 1 else None
+        if day and day <= now.date() and group["year"] <= day.year <= group["year"] + 1:
+            cutoff = min(now, datetime.combine(day, datetime.max.time(), zone))
+            kind = bilingual_intents.fixture_and_table(question.casefold())
+            if not kind and bilingual_intents.result_request(question.casefold()):
+                kind = "last"
+            if kind in ("table", "last"):
+                resource = f"matchday-{code}-{group['year']}-" + ("standings" if kind == "table" else "matches")
+                snapshot = db.execute(
+                    "select id,data,fetched from feed_versions where resource=? and julianday(fetched)<=julianday(?) "
+                    "order by julianday(fetched) desc,id desc limit 1", (resource, cutoff.isoformat())
+                ).fetchone()
+                requested = context["dated_observation"] = dict(day=str(day), kind=kind)
+                if snapshot:
+                    version, raw, checked = snapshot
+                    _, records = fd.unpack(resource, json.loads(raw))
+                    requested["checked"] = checked
+                    if kind == "table" and team_id in records:
+                        standing_row = records[team_id]
+                        requested["table"] = dict(standing_row)
+                        requested["ref"] = fd.ref(dict(version=version), team_id)
+                    elif kind == "last":
+                        eligible = [game for game in records.values() if game["status"] == "FINISHED"
+                                    and instant(game["utcDate"]) <= cutoff and team_id in (game["homeTeam"]["id"], game["awayTeam"]["id"])]
+                        if named:
+                            opponent_ids = {c["id"] for c in named}
+                            eligible = [g for g in eligible if opponent_ids & {g["homeTeam"]["id"], g["awayTeam"]["id"]}]
+                        relative = bilingual_intents.fixture_and_table(question.casefold()) == "last" or bilingual_intents.mentions(
+                            question.casefold(), r"as of|by|through|fino|alla data|hasta|a fecha|tot en met|per"
+                        )
+                        if not relative:
+                            eligible = [g for g in eligible if instant(g["utcDate"]).astimezone(zone).date() == day]
+                        if eligible:
+                            game = max(eligible, key=lambda g: (g["utcDate"], g["id"]))
+                            requested["game"] = dict(row(game), ref=fd.ref(dict(version=version), game["id"]))
+    return context
+
 
 
 def fixture_claim(m):

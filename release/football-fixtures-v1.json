@@ -1,0 +1,377 @@
+{
+  "format": 1,
+  "id": "football-fixtures",
+  "title": "Football · Arsenal and Chelsea fixtures",
+  "primitives": [
+    "fixture",
+    "club",
+    "fixture field"
+  ],
+  "provenance": {
+    "release": "matchday-r1",
+    "archive": "v1.sqlite",
+    "sha256": "3019c75ddd31ebe45de11ef422695c83b627a1ee7e9eac4a15efdcb605287b03",
+    "table": "match_history",
+    "bundle_version": 1
+  },
+  "sources": [
+    {
+      "id": "match_history/225652",
+      "title": "Football-AI · match_history 225652",
+      "origin": "Football-AI@matchday-r1/v1.sqlite#match_history/225652",
+      "fields": {
+        "id": 225652,
+        "division": "E0",
+        "match_date": "2024-11-10",
+        "match_time": "16:30:00",
+        "home_team": "Chelsea",
+        "away_team": "Arsenal",
+        "home_elo": 1862.51,
+        "away_elo": 1969.05,
+        "form3_home": 4.0,
+        "form5_home": 8.0,
+        "form3_away": 1.0,
+        "form5_away": 7.0,
+        "ft_home": 1,
+        "ft_away": 1,
+        "ft_result": "D",
+        "ht_home": 0,
+        "ht_away": 0,
+        "ht_result": "D",
+        "home_shots": 17,
+        "away_shots": 13,
+        "home_target": 3,
+        "away_target": 3,
+        "home_fouls": 12,
+        "away_fouls": 12,
+        "home_corners": 4,
+        "away_corners": 3,
+        "home_yellow": 4,
+        "away_yellow": 2,
+        "home_red": 0,
+        "away_red": 0,
+        "odd_home": 2.75,
+        "odd_draw": 3.49,
+        "odd_away": 2.53
+      },
+      "text": "id = 225652\ndivision = E0\nmatch_date = 2024-11-10\nmatch_time = 16:30:00\nhome_team = Chelsea\naway_team = Arsenal\nhome_elo = 1862.51\naway_elo = 1969.05\nform3_home = 4.0\nform5_home = 8.0\nform3_away = 1.0\nform5_away = 7.0\nft_home = 1\nft_away = 1\nft_result = D\nht_home = 0\nht_away = 0\nht_result = D\nhome_shots = 17\naway_shots = 13\nhome_target = 3\naway_target = 3\nhome_fouls = 12\naway_fouls = 12\nhome_corners = 4\naway_corners = 3\nhome_yellow = 4\naway_yellow = 2\nhome_red = 0\naway_red = 0\nodd_home = 2.75\nodd_draw = 3.49\nodd_away = 2.53"
+    },
+    {
+      "id": "match_history/228920",
+      "title": "Football-AI · match_history 228920",
+      "origin": "Football-AI@matchday-r1/v1.sqlite#match_history/228920",
+      "fields": {
+        "id": 228920,
+        "division": "E0",
+        "match_date": "2025-03-16",
+        "match_time": "13:30:00",
+        "home_team": "Arsenal",
+        "away_team": "Chelsea",
+        "home_elo": 1995.4,
+        "away_elo": 1853.27,
+        "form3_home": 2.0,
+        "form5_home": 8.0,
+        "form3_away": 6.0,
+        "form5_away": 9.0,
+        "ft_home": 1,
+        "ft_away": 0,
+        "ft_result": "H",
+        "ht_home": 1,
+        "ht_away": 0,
+        "ht_result": "H",
+        "home_shots": 12,
+        "away_shots": 8,
+        "home_target": 4,
+        "away_target": 2,
+        "home_fouls": 10,
+        "away_fouls": 13,
+        "home_corners": 5,
+        "away_corners": 4,
+        "home_yellow": 3,
+        "away_yellow": 3,
+        "home_red": 0,
+        "away_red": 0,
+        "odd_home": 1.81,
+        "odd_draw": 3.74,
+        "odd_away": 4.44
+      },
+      "text": "id = 228920\ndivision = E0\nmatch_date = 2025-03-16\nmatch_time = 13:30:00\nhome_team = Arsenal\naway_team = Chelsea\nhome_elo = 1995.4\naway_elo = 1853.27\nform3_home = 2.0\nform5_home = 8.0\nform3_away = 6.0\nform5_away = 9.0\nft_home = 1\nft_away = 0\nft_result = H\nht_home = 1\nht_away = 0\nht_result = H\nhome_shots = 12\naway_shots = 8\nhome_target = 4\naway_target = 2\nhome_fouls = 10\naway_fouls = 13\nhome_corners = 5\naway_corners = 4\nhome_yellow = 3\naway_yellow = 3\nhome_red = 0\naway_red = 0\nodd_home = 1.81\nodd_draw = 3.74\nodd_away = 4.44"
+    }
+  ],
+  "records": [
+    {
+      "id": "225652",
+      "name": "2024-11-10 · Chelsea v Arsenal",
+      "kind": "fixture",
+      "aliases": [],
+      "dimensions": [],
+      "source": "match_history/225652",
+      "passage": "ft_home = 1\nft_away = 1",
+      "fields": [
+        "ft_home",
+        "ft_away"
+      ]
+    },
+    {
+      "id": "chelsea",
+      "name": "Chelsea",
+      "kind": "club",
+      "aliases": [],
+      "dimensions": [],
+      "source": "match_history/225652",
+      "passage": "home_team = Chelsea",
+      "fields": [
+        "home_team"
+      ]
+    },
+    {
+      "id": "arsenal",
+      "name": "Arsenal",
+      "kind": "club",
+      "aliases": [],
+      "dimensions": [],
+      "source": "match_history/225652",
+      "passage": "away_team = Arsenal",
+      "fields": [
+        "away_team"
+      ]
+    },
+    {
+      "id": "228920",
+      "name": "2025-03-16 · Arsenal v Chelsea",
+      "kind": "fixture",
+      "aliases": [],
+      "dimensions": [],
+      "source": "match_history/228920",
+      "passage": "ft_home = 1\nft_away = 0",
+      "fields": [
+        "ft_home",
+        "ft_away"
+      ]
+    },
+    {
+      "id": "225652-home_team",
+      "kind": "fixture field",
+      "name": "2024-11-10 · Chelsea v Arsenal · home_team",
+      "aliases": [],
+      "dimensions": [],
+      "source": "match_history/225652",
+      "fields": [
+        "home_team"
+      ],
+      "passage": "home_team = Chelsea"
+    },
+    {
+      "id": "225652-away_team",
+      "kind": "fixture field",
+      "name": "2024-11-10 · Chelsea v Arsenal · away_team",
+      "aliases": [],
+      "dimensions": [],
+      "source": "match_history/225652",
+      "fields": [
+        "away_team"
+      ],
+      "passage": "away_team = Arsenal"
+    },
+    {
+      "id": "228920-home_team",
+      "kind": "fixture field",
+      "name": "2025-03-16 · Arsenal v Chelsea · home_team",
+      "aliases": [],
+      "dimensions": [],
+      "source": "match_history/228920",
+      "fields": [
+        "home_team"
+      ],
+      "passage": "home_team = Arsenal"
+    },
+    {
+      "id": "228920-away_team",
+      "kind": "fixture field",
+      "name": "2025-03-16 · Arsenal v Chelsea · away_team",
+      "aliases": [],
+      "dimensions": [],
+      "source": "match_history/228920",
+      "fields": [
+        "away_team"
+      ],
+      "passage": "away_team = Chelsea"
+    }
+  ],
+  "relations": [
+    {
+      "name": "home_team",
+      "subject": "fixture",
+      "object": "club",
+      "phrases": [
+        "home team"
+      ]
+    },
+    {
+      "name": "away_team",
+      "subject": "fixture",
+      "object": "club",
+      "phrases": [
+        "away team"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "subject": "225652",
+      "relation": "home_team",
+      "object": "chelsea",
+      "evidence": "225652-home_team"
+    },
+    {
+      "subject": "225652",
+      "relation": "away_team",
+      "object": "arsenal",
+      "evidence": "225652-away_team"
+    },
+    {
+      "subject": "228920",
+      "relation": "home_team",
+      "object": "arsenal",
+      "evidence": "228920-home_team"
+    },
+    {
+      "subject": "228920",
+      "relation": "away_team",
+      "object": "chelsea",
+      "evidence": "228920-away_team"
+    }
+  ],
+  "examples": [
+    {
+      "question": "What was the score when Arsenal hosted Chelsea on 16 March 2025?",
+      "status": "answered",
+      "expected": [
+        "228920"
+      ],
+      "evidence": [
+        {
+          "record": "228920",
+          "revision": "334d24b51699f052634a9c39f5c966b176eb4030b412d8837cdb7b4189fb677f",
+          "fields": [
+            "ft_home",
+            "ft_away"
+          ],
+          "passage": "ft_home = 1\nft_away = 0"
+        }
+      ],
+      "summary": "Arsenal 1–0 Chelsea"
+    },
+    {
+      "question": "What was the Arsenal–Chelsea score?",
+      "status": "clarify",
+      "expected": [
+        "225652",
+        "228920"
+      ],
+      "evidence": [
+        {
+          "record": "225652",
+          "revision": "0b87bea1a86fe10cdcada09457d091fffc586210a3ef7f89d9e773e6cdfd3a1a",
+          "fields": [
+            "ft_home",
+            "ft_away"
+          ],
+          "passage": "ft_home = 1\nft_away = 1"
+        },
+        {
+          "record": "228920",
+          "revision": "334d24b51699f052634a9c39f5c966b176eb4030b412d8837cdb7b4189fb677f",
+          "fields": [
+            "ft_home",
+            "ft_away"
+          ],
+          "passage": "ft_home = 1\nft_away = 0"
+        }
+      ],
+      "summary": "Which fixture? 2024-11-10 · Chelsea v Arsenal / 2025-03-16 · Arsenal v Chelsea"
+    },
+    {
+      "question": "Who scored for Arsenal in the March match?",
+      "status": "missing",
+      "expected": [
+        "228920"
+      ],
+      "evidence": [
+        {
+          "record": "228920",
+          "revision": "334d24b51699f052634a9c39f5c966b176eb4030b412d8837cdb7b4189fb677f",
+          "fields": [
+            "ft_home",
+            "ft_away"
+          ],
+          "passage": "ft_home = 1\nft_away = 0"
+        }
+      ],
+      "summary": "2025-03-16 · Arsenal v Chelsea. The source records the final score but omits scorer events."
+    },
+    {
+      "question": "What was the score when Arsenal hosted Barcelona that day?",
+      "status": "no_match",
+      "expected": [],
+      "evidence": [],
+      "summary": "No matching fixture in this pack."
+    }
+  ],
+  "freshness": {
+    "label": "Two archived Football-AI match_history rows, 2024–25",
+    "valid_until": null
+  },
+  "event_queries": {
+    "kind": "fixture",
+    "attributes": {
+      "home": [
+        "home_team"
+      ],
+      "away": [
+        "away_team"
+      ],
+      "date": [
+        "match_date"
+      ],
+      "club": [
+        "home_team",
+        "away_team"
+      ]
+    },
+    "queries": [
+      {
+        "patterns": [
+          "What was the score when {home} hosted {away} on {date}",
+          "What was the score when {home} hosted {away} {date}",
+          "What was the {home}–{away} score",
+          "What was the {away}–{home} score",
+          "What was the {club} score on {date}"
+        ],
+        "triggers": [
+          "score",
+          "result"
+        ],
+        "answer": "{home_team} {ft_home}–{ft_away} {away_team}",
+        "missing": "The source omits the full-time score."
+      },
+      {
+        "patterns": [
+          "Who scored for {club} in the {date} match",
+          "Who scored for {club} on {date}"
+        ],
+        "triggers": [
+          "scored",
+          "scorer"
+        ],
+        "answer": "{scorer_events}",
+        "missing": "The source records the final score but omits scorer events."
+      }
+    ],
+    "unresolved": {
+      "date": [
+        "that day"
+      ]
+    }
+  }
+}

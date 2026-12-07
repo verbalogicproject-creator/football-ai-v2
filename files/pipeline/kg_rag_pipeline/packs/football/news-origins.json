@@ -1,0 +1,276 @@
+{
+  "PL": {
+    "clubs": {"62":["evertonfc.com","www.evertonfc.com"],"64":["liverpoolfc.com","www.liverpoolfc.com"]},
+    "competitions":["premierleague.com","www.premierleague.com","www.thefa.com"]
+  },
+  "DED": {
+    "clubs": {
+      "1909": [
+        "cambuur.nl",
+        "www.cambuur.nl"
+      ],
+      "1912": [
+        "sctelstar.nl",
+        "www.sctelstar.nl"
+      ],
+      "1915": [
+        "nec-nijmegen.nl",
+        "www.nec-nijmegen.nl"
+      ],
+      "1920": [
+        "fortuna-sittard.nl",
+        "www.fortuna-sittard.nl"
+      ],
+      "666": [
+        "fctwente.nl",
+        "www.fctwente.nl"
+      ],
+      "670": [
+        "sbvexcelsior.nl",
+        "www.sbvexcelsior.nl"
+      ],
+      "672": [
+        "willem-ii.nl",
+        "www.willem-ii.nl"
+      ],
+      "673": [
+        "sc-heerenveen.nl",
+        "www.sc-heerenveen.nl"
+      ],
+      "674": [
+        "psv.nl",
+        "www.psv.nl"
+      ],
+      "675": [
+        "feyenoord.nl",
+        "www.feyenoord.nl"
+      ],
+      "676": [
+        "fc-utrecht.nl",
+        "www.fc-utrecht.nl"
+      ],
+      "677": [
+        "fcgroningen.nl",
+        "www.fcgroningen.nl"
+      ],
+      "678": [
+        "ajax.nl",
+        "www.ajax.nl"
+      ],
+      "680": [
+        "adodenhaag.nl",
+        "www.adodenhaag.nl"
+      ],
+      "6806": [
+        "sparta-rotterdam.nl",
+        "www.sparta-rotterdam.nl"
+      ],
+      "682": [
+        "az.nl",
+        "www.az.nl"
+      ],
+      "684": [
+        "peczwolle.nl",
+        "www.peczwolle.nl"
+      ],
+      "718": [
+        "ga-eagles.nl",
+        "www.ga-eagles.nl"
+      ]
+    },
+    "competitions": [
+      "eredivisie.nl",
+      "knvb.nl",
+      "uefa.com",
+      "www.eredivisie.nl",
+      "www.knvb.nl",
+      "www.uefa.com"
+    ]
+  },
+  "PD": {
+    "clubs": {
+      "263": [
+        "alaves.com",
+        "www.alaves.com"
+      ],
+      "285": [
+        "elchecf.es",
+        "www.elchecf.es"
+      ],
+      "5335": [
+        "realracingclub.com",
+        "realracingclub.es",
+        "www.realracingclub.com",
+        "www.realracingclub.es"
+      ],
+      "558": [
+        "celtavigo.net",
+        "www.celtavigo.net"
+      ],
+      "559": [
+        "sevillafc.es",
+        "www.sevillafc.es"
+      ],
+      "560": [
+        "rcdeportivo.es",
+        "www.rcdeportivo.es"
+      ],
+      "77": [
+        "athletic-club.eus",
+        "www.athletic-club.eus"
+      ],
+      "78": [
+        "clubatleticodemadrid.com",
+        "www.clubatleticodemadrid.com"
+      ],
+      "79": [
+        "osasuna.es",
+        "www.osasuna.es"
+      ],
+      "80": [
+        "rcdespanyol.com",
+        "www.rcdespanyol.com"
+      ],
+      "81": [
+        "fcbarcelona.com",
+        "www.fcbarcelona.com"
+      ],
+      "82": [
+        "getafecf.com",
+        "www.getafecf.com"
+      ],
+      "84": [
+        "malagacf.es",
+        "www.malagacf.es"
+      ],
+      "86": [
+        "realmadrid.com",
+        "www.realmadrid.com"
+      ],
+      "87": [
+        "rayovallecano.es",
+        "www.rayovallecano.es"
+      ],
+      "88": [
+        "levanteud.com",
+        "www.levanteud.com"
+      ],
+      "90": [
+        "realbetisbalompie.es",
+        "www.realbetisbalompie.es"
+      ],
+      "92": [
+        "realsociedad.com",
+        "www.realsociedad.com"
+      ],
+      "94": [
+        "villarrealcf.es",
+        "www.villarrealcf.es"
+      ],
+      "95": [
+        "valenciacf.com",
+        "www.valenciacf.com"
+      ]
+    },
+    "competitions": [
+      "laliga.com",
+      "rfef.es",
+      "uefa.com",
+      "www.laliga.com",
+      "www.rfef.es",
+      "www.uefa.com"
+    ]
+  },
+  "SA": {
+    "clubs": {
+      "100": [
+        "asroma.it",
+        "www.asroma.it"
+      ],
+      "102": [
+        "atalanta.it",
+        "www.atalanta.it"
+      ],
+      "103": [
+        "bolognafc.it",
+        "www.bolognafc.it"
+      ],
+      "104": [
+        "cagliaricalcio.net",
+        "www.cagliaricalcio.net"
+      ],
+      "107": [
+        "genoacfc.it",
+        "www.genoacfc.it"
+      ],
+      "108": [
+        "inter.it",
+        "www.inter.it"
+      ],
+      "109": [
+        "juventus.com",
+        "www.juventus.com"
+      ],
+      "110": [
+        "sslazio.it",
+        "www.sslazio.it"
+      ],
+      "112": [
+        "parmacalcio1913.com",
+        "www.parmacalcio1913.com"
+      ],
+      "113": [
+        "sscnapoli.it",
+        "www.sscnapoli.it"
+      ],
+      "115": [
+        "udinese.it",
+        "www.udinese.it"
+      ],
+      "454": [
+        "veneziafc.club",
+        "www.veneziafc.club"
+      ],
+      "470": [
+        "frosinonecalcio.com",
+        "www.frosinonecalcio.com"
+      ],
+      "471": [
+        "sassuolocalcio.it",
+        "www.sassuolocalcio.it"
+      ],
+      "586": [
+        "torinofc.it",
+        "www.torinofc.it"
+      ],
+      "5890": [
+        "uslecce.it",
+        "www.uslecce.it"
+      ],
+      "5911": [
+        "monza1912.it",
+        "www.monza1912.it"
+      ],
+      "7397": [
+        "como1907.net",
+        "www.como1907.net"
+      ],
+      "98": [
+        "acmilan.com",
+        "www.acmilan.com"
+      ],
+      "99": [
+        "acffiorentina.it",
+        "www.acffiorentina.it"
+      ]
+    },
+    "competitions": [
+      "figc.it",
+      "legaseriea.it",
+      "uefa.com",
+      "www.figc.it",
+      "www.legaseriea.it",
+      "www.uefa.com"
+    ]
+  }
+}

@@ -1,0 +1,763 @@
+{
+  "competition": "SA",
+  "season": 2026,
+  "approved_hosts": [
+    "genoacfc.it",
+    "www.uefa.com",
+    "www.veneziafc.it",
+    "www.legab.it",
+    "cagliaricalcio.com",
+    "staging.lega-pro.com",
+    "www.sassuolocalcio.it",
+    "www.atalanta.it",
+    "en.atalanta.it",
+    "www.parmacalcio1913.com",
+    "www.frosinonecalcio.com"
+  ],
+  "clubs": {
+    "107": [
+      {
+        "publisher": "Genoa CFC",
+        "title": "Storia - Genoa Cricket and Football Club - Official Website",
+        "language": "it",
+        "url": "https://genoacfc.it/storia-e-museo/",
+        "revision": "1711db6198a0d5cf1bb26d413e29c46b9770a7b6d48b0d0fc6f901d2af819e49",
+        "attribution": "Genoa CFC",
+        "selections": [
+          {
+            "block_sha256": "98ee3522422fd6bae5321e277a5a516c51b995108bc1cbb2d46f02a05ec007c8",
+            "start": 0,
+            "end": 434,
+            "sha256": "98ee3522422fd6bae5321e277a5a516c51b995108bc1cbb2d46f02a05ec007c8"
+          },
+          {
+            "block_sha256": "ed6183c4b2141d1e45c3f27bec60bf921f27ab66ac534ab1f43a24ddeecbea6d",
+            "start": 0,
+            "end": 296,
+            "sha256": "bc6e6185f3f27b5efd857242f9107471e016fbdf7f7f5e4658becc56d4cb5521"
+          },
+          {
+            "block_sha256": "81f8d803656f3b630c22a71cdf86fa9b68e286867f267189917d55aac9b26c15",
+            "start": 0,
+            "end": 254,
+            "sha256": "81f8d803656f3b630c22a71cdf86fa9b68e286867f267189917d55aac9b26c15"
+          },
+          {
+            "block_sha256": "66a3b0ebdafc2ea3d1be2ad884ab8ad415bb090671dd988750f9feca25a44d1e",
+            "start": 0,
+            "end": 543,
+            "sha256": "66a3b0ebdafc2ea3d1be2ad884ab8ad415bb090671dd988750f9feca25a44d1e"
+          }
+        ]
+      },
+      {
+        "title": "Roberto Pruzzo",
+        "language": "it",
+        "revision": 153323029,
+        "pageid": 99912,
+        "entity": "Q515901",
+        "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153323029",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "publisher": "Wikipedia",
+        "selections": [
+          {
+            "block_sha256": "004e3b9751c7332d24a367392e358e151c9fe99ece42f26414062a2be16d7de4",
+            "start": 0,
+            "end": 265,
+            "sha256": "004e3b9751c7332d24a367392e358e151c9fe99ece42f26414062a2be16d7de4"
+          },
+          {
+            "block_sha256": "c665be7e25ac2497787678b0d520c7a50356992d84ce0f27cb1d41d532bfcb1f",
+            "start": 0,
+            "end": 472,
+            "sha256": "c665be7e25ac2497787678b0d520c7a50356992d84ce0f27cb1d41d532bfcb1f"
+          }
+        ]
+      },
+      {
+        "title": "Tomáš Skuhravý",
+        "language": "it",
+        "revision": 151457075,
+        "pageid": 116685,
+        "entity": "Q444293",
+        "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/151457075",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "publisher": "Wikipedia",
+        "selections": [
+          {
+            "block_sha256": "c74a1a9e1b9369eff5a5398fee74b6f9c3404780c9962c2f00e104e957b406a1",
+            "start": 0,
+            "end": 350,
+            "sha256": "c74a1a9e1b9369eff5a5398fee74b6f9c3404780c9962c2f00e104e957b406a1"
+          },
+          {
+            "block_sha256": "946885e78b48f3e5300042614ac9e6e4f2e3551e6361886d6b6eedbcec0eabb2",
+            "start": 0,
+            "end": 512,
+            "sha256": "946885e78b48f3e5300042614ac9e6e4f2e3551e6361886d6b6eedbcec0eabb2"
+          }
+        ]
+      },
+      {
+        "title": "Gianluca Signorini",
+        "language": "it",
+        "revision": 152712131,
+        "pageid": 289969,
+        "entity": "Q2738689",
+        "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/152712131",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "publisher": "Wikipedia",
+        "selections": [
+          {
+            "block_sha256": "0b678e6f906431bedeb26474d4f1c5ddd1aa24f8dc61af014257d362a14680ce",
+            "start": 0,
+            "end": 152,
+            "sha256": "0b678e6f906431bedeb26474d4f1c5ddd1aa24f8dc61af014257d362a14680ce"
+          },
+          {
+            "block_sha256": "387029a9be4cb87ee10c1853e16b60178366afa152111224d656315976510a88",
+            "start": 0,
+            "end": 344,
+            "sha256": "387029a9be4cb87ee10c1853e16b60178366afa152111224d656315976510a88"
+          }
+        ]
+      },
+      {
+        "title": "Diego Milito",
+        "language": "it",
+        "revision": 152684324,
+        "pageid": 315259,
+        "entity": "Q76089",
+        "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/152684324",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "publisher": "Wikipedia",
+        "selections": [
+          {
+            "block_sha256": "cd7ef1fb81d8b107ca6ac94ca9f6e27528b0fb08f1b7affc8bdc854b1d17f9fc",
+            "start": 0,
+            "end": 345,
+            "sha256": "cd7ef1fb81d8b107ca6ac94ca9f6e27528b0fb08f1b7affc8bdc854b1d17f9fc"
+          },
+          {
+            "block_sha256": "539626d656b71a1ffc6c9f33dcc3cbe980f8a7bba3e0d15d07dac7b88ba146e1",
+            "start": 0,
+            "end": 998,
+            "sha256": "a2b4b6bee0d097ab0be10906e21f763ecec8690332099ac7a02401d0d1cac5b4"
+          }
+        ]
+      }
+    ],
+    "109": [
+      {
+        "title": "Liverpool and Real Madrid’s previous European Cup/Champions League finals",
+        "publisher": "UEFA",
+        "language": "en",
+        "url": "https://www.uefa.com/news/0275-15201acb75e7-c57250f46a12-1000--liverpool-and-real-madrid-s-finals/",
+        "revision": "a2b88b24d4d3b64bcaf67c1320c62ccec5ad7a6c52115eecaca06d4b23581a9a",
+        "attribution": "UEFA",
+        "selections": [
+          {
+            "block_sha256": "dbb59fca53768979d7f2c64e32623938412a62fa48595de814e439852a1552a7",
+            "start": 0,
+            "end": 43,
+            "sha256": "dbb59fca53768979d7f2c64e32623938412a62fa48595de814e439852a1552a7"
+          },
+          {
+            "block_sha256": "9df6f22fbfa745ca37a553a4de429513f28525b5bbb3f46ccdd4f4a7b4599bb0",
+            "start": 257,
+            "end": 320,
+            "sha256": "aeaeea7c881f6cc8e6b22dd9b980058e7d3fcbf1a4bfbee3a76186055a936b1e"
+          }
+        ]
+      }
+    ],
+    "454": [
+      {
+        "title": "Storia — riorganizzazione e storia recente",
+        "publisher": "Venezia FC",
+        "language": "it",
+        "url": "https://www.veneziafc.it/club/history",
+        "revision": "902567017ade3f9f1986bc43d5ec5e7e87c9ce2540d2f821cc17a1a616de3880",
+        "attribution": "Venezia FC",
+        "selections": [
+          {
+            "block_sha256": "f70aef220705e926dbb06b0e9de73301e0fc2e4bc3d9ddf2af18fc294c421ec4",
+            "start": 707,
+            "end": 812,
+            "sha256": "b231d40fbcffbbcadc11f14b993429fe99c9eaa09bfeedc3d933fb8bfd539d1c"
+          }
+        ]
+      },
+      {
+        "title": "Serie A 21/22: Venezia 3-2 Roma",
+        "publisher": "Venezia FC",
+        "language": "it",
+        "url": "https://www.veneziafc.it/news/serie-a-21-22-venezia-3-2-roma-08-11-21",
+        "revision": "26d5841a7f29ac879b17350741518c1e33b7f739a686184695b72dfb93fc2e17",
+        "attribution": "Venezia FC",
+        "selections": [
+          {
+            "block_sha256": "013053fbc79531a078c811844b386d6c6401330b1831a82a01d0b42263ddd520",
+            "start": 0,
+            "end": 16,
+            "sha256": "013053fbc79531a078c811844b386d6c6401330b1831a82a01d0b42263ddd520"
+          },
+          {
+            "block_sha256": "4de989af4e408349af8635dbd5bec4d7629af4be9708de44d9b87d954699804d",
+            "start": 0,
+            "end": 79,
+            "sha256": "4de989af4e408349af8635dbd5bec4d7629af4be9708de44d9b87d954699804d"
+          }
+        ]
+      },
+      {
+        "title": "Il Venezia torna in Serie A — 2 giugno 2024",
+        "publisher": "Lega B",
+        "language": "it",
+        "url": "https://www.legab.it/news/il-venezia-torna-in-serie-a",
+        "revision": "3de87b6b50aaaa2e814a4cd3594cca693506a525dc15402ccd781503b5b9565b",
+        "attribution": "Lega B",
+        "selections": [
+          {
+            "block_sha256": "d33b779a7e23bd0f04ea35eb4e84e5aa161b14fbd28f45899e160e5b53a891b3",
+            "start": 0,
+            "end": 93,
+            "sha256": "d33b779a7e23bd0f04ea35eb4e84e5aa161b14fbd28f45899e160e5b53a891b3"
+          }
+        ]
+      },
+      {
+        "title": "Joel Pohjanpalo al Palermo — 3 febbraio 2025",
+        "publisher": "Venezia FC",
+        "language": "it",
+        "url": "https://www.veneziafc.it/news/joel-pohjanpalo-al-palermo",
+        "revision": "56d2c4d44cff77da7357b3321aee89eb3b6694fac3cdc92f1022514bf8bd829a",
+        "attribution": "Venezia FC",
+        "selections": [
+          {
+            "block_sha256": "51ae52e4fde562de95d1c27c748b10c785ff9fde76a1b32cef5b0ecb35501012",
+            "start": 0,
+            "end": 170,
+            "sha256": "51ae52e4fde562de95d1c27c748b10c785ff9fde76a1b32cef5b0ecb35501012"
+          }
+        ]
+      },
+      {
+        "title": "Riccardo Bocalon al Trento — 4 febbraio 2022",
+        "publisher": "Venezia FC",
+        "language": "it",
+        "url": "https://www.veneziafc.it/news/riccardo-bocalon-al-trento",
+        "revision": "6b57015a6550b6b4761e1a9c13280b6bd0737764022ac1ef70144781904dd8d8",
+        "attribution": "Venezia FC",
+        "selections": [
+          {
+            "block_sha256": "ccba639a8bcbcab833bf256b0f9a5ec00766ca25d1701192aaaea6afbca6c50e",
+            "start": 0,
+            "end": 144,
+            "sha256": "3b5dbca82f07fffb69c6ca285ec3c75c739742d045e97a0e379822ae55f8927d"
+          }
+        ]
+      },
+      {
+        "title": "Galà del Calcio Triveneto: Ceccaroni è il miglior giocatore del Venezia FC 2021/22",
+        "publisher": "Venezia FC",
+        "language": "it",
+        "url": "https://www.veneziafc.it/news/gala-del-calcio-triveneto-ceccaroni-e-il-miglior-giocatore-del-venezia-fc-2021-22",
+        "revision": "1200cafaa460a6ddcdc3cc707af5d06c6890d7d3916d85b46a2ca2c56520207c",
+        "attribution": "Venezia FC",
+        "selections": [
+          {
+            "block_sha256": "c373f5a91de5d01d99c0c4b554c844e7bd4ce70ad8d4fa3b8280c90bab720cae",
+            "start": 71,
+            "end": 176,
+            "sha256": "99764c89949ca249e19f1d79eb1a97dbc67a18ac8495cb6c2e6621b03fddd14b"
+          }
+        ]
+      },
+      {
+        "title": "Grazie di tutto, Capitano — Marco Modolo, 30 giugno 2024",
+        "publisher": "Venezia FC",
+        "language": "it",
+        "url": "https://www.veneziafc.it/news/grazie-di-tutto-capitano",
+        "revision": "e4c0078a44e96a98215cc3b7ab68d3579b9482f716908c9532988bebd75aa7a7",
+        "attribution": "Venezia FC",
+        "selections": [
+          {
+            "block_sha256": "ac75d69ec2fdc7998e06877d76655c901c289332877ea6a20213e85c38acc049",
+            "start": 93,
+            "end": 203,
+            "sha256": "f14f81629283b321060ca840fa9f76ba28fa7c1659795194f2daae28ecca9967"
+          }
+        ]
+      }
+    ],
+    "104": [
+      {
+        "title": "Storia Rossoblù — la prima volta in A e il debutto di Riva",
+        "publisher": "Cagliari Calcio",
+        "language": "it",
+        "url": "https://cagliaricalcio.com/casteddu/storia-rossoblu/",
+        "revision": "09cfad074f2fbabf24ed343affc2cb61151e4ada3d66cae05a9433ce4768d74a",
+        "attribution": "Cagliari Calcio",
+        "selections": [
+          {
+            "block_sha256": "f05b2bde3bea9c12174888c14e648bebb829867ddc8d8b83629d518e7e0ff207",
+            "start": 164,
+            "end": 265,
+            "sha256": "6aa598a4fd60d1869767c7be908fd5d6df234c5dbe8c5df24a91f2fd5b5576a4"
+          }
+        ],
+        "evidence_note": "Cagliari describes the finish as sixth in its account of the debut Serie A season. Attribute the placing to the club when explaining the conflicting records."
+      },
+      {
+        "title": "Albo d’oro — Coppa Italia Serie C",
+        "publisher": "Lega Pro",
+        "language": "it",
+        "url": "https://staging.lega-pro.com/altre-competizioni/coppa-italia/albo-doro/",
+        "revision": "4519e423edcb0c882df4ef0bd5433d5f68e7c49ae763cd83c2bd2996398e87fe",
+        "attribution": "Lega Pro",
+        "selections": [
+          {
+            "block_sha256": "924904523ab2eb2227c8c093e4959553965514dfbaf5143dbb870db225a0e87f",
+            "start": 598,
+            "end": 614,
+            "sha256": "a615a667cc38f3c1d0123415e00ff55789fb7206091c2d67f0961ba43db797a0"
+          }
+        ]
+      },
+      {
+        "title": "Cagliari–Fiorentina match programme, May 2024 — Coppa Italia di Serie C final",
+        "publisher": "Cagliari Calcio",
+        "language": "it",
+        "url": "https://cagliaricalcio.com/wp-content/uploads/2024/05/19-FIORENTINA-web.pdf",
+        "revision": "50065f91067501788a14f180c4dcfe5174e54da4bc7236242defbb16f381367d",
+        "attribution": "Cagliari Calcio",
+        "selections": [
+          {
+            "block_sha256": "928ca7bd49c7ce7e2769556d531837139cdb2d65a72b74e1b67ac6dc1662f82a",
+            "start": 282,
+            "end": 345,
+            "sha256": "624bab13d0d56cc29a9cf49c490aba7510b97b42de44d6492191d2bf7ec7c0ec"
+          }
+        ],
+        "format": "pdf",
+        "page": 11,
+        "evidence_note": "Page 11 prints 10 June 1988 for the return leg. The league roll of honour places the trophy in 1988–89. Use this page for the two scores and venues; cite the league separately for the edition."
+      }
+    ],
+    "471": [
+      {
+        "title": "Protagonisti in Serie A e in Europa",
+        "language": "it",
+        "revision": "9c6acf43432f6fd00a94a79f952347516e85c758fb45cc2154d9729e393da6ce",
+        "url": "https://www.sassuolocalcio.it/club/la-nostra-storia/serie-a/",
+        "publisher": "US Sassuolo Calcio",
+        "attribution": "US Sassuolo Calcio",
+        "selections": [
+          {
+            "block_sha256": "625160958c0bb3bcc85cac90ae0984ac90bc0a922cad0c02942a92cf60f4aab6",
+            "start": 0,
+            "end": 126,
+            "sha256": "acd174b4904faf261d560c13dedd0c5c94549b6d3ccbdda35e77dec4e7357c06"
+          }
+        ]
+      },
+      {
+        "title": "Domenico Berardi, sono 400 in neroverde!",
+        "language": "it",
+        "revision": "fddf907e068b26225c92f9daa9d6bbcf85ef951119cc5795cda1605b0235f6be",
+        "url": "https://www.sassuolocalcio.it/prima-squadra/domenico-berardi-sono-400-in-neroverde/",
+        "publisher": "US Sassuolo Calcio",
+        "attribution": "US Sassuolo Calcio",
+        "selections": [
+          {
+            "block_sha256": "c7baa156a19c84af8c38497fc77a71c61d9a4b61e73c47b2314bb6275127c8ff",
+            "start": 179,
+            "end": 244,
+            "sha256": "0339fc8b203dd001f5572bf207447b8444972a5f97834487026ea507655916a0"
+          },
+          {
+            "block_sha256": "56208584d1536898d00ca4eb77e0d626d4d980e8cc1055a5d3dba9cbe2c694dd",
+            "start": 0,
+            "end": 66,
+            "sha256": "ad0f7d0a1cddf2bd3b285e21d1fac44a92a0de9cdd012278fd8bbc588eeb5e45"
+          }
+        ]
+      },
+      {
+        "title": "Andrea Consigli",
+        "language": "it",
+        "revision": 153473354,
+        "pageid": 632481,
+        "entity": "Q1873932",
+        "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153473354",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "49329c5fffe774434d73350cea980a7faf7e8e8ad480c8bf855f0095b522b12f",
+            "start": 0,
+            "end": 168,
+            "sha256": "49329c5fffe774434d73350cea980a7faf7e8e8ad480c8bf855f0095b522b12f"
+          },
+          {
+            "block_sha256": "11bb12672b0043ba6abca56e658a74e4a57cc1dd405e463f11a7b909c6e6cbdd",
+            "start": 0,
+            "end": 223,
+            "sha256": "93b262d1671b01ca7014d3e136626036786d804bd6aa9f9ee3b6555aef5f28a0"
+          }
+        ]
+      },
+      {
+        "title": "Simone Missiroli",
+        "language": "it",
+        "revision": 141903458,
+        "pageid": 542981,
+        "entity": "Q3961249",
+        "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/141903458",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "a5c66dde64b9d3c603b649f473a8006d7cc03ddd22b99c548e3114cd8f6323bd",
+            "start": 0,
+            "end": 124,
+            "sha256": "a5c66dde64b9d3c603b649f473a8006d7cc03ddd22b99c548e3114cd8f6323bd"
+          },
+          {
+            "block_sha256": "7e2c0fd0e777a7a7cdd8b927eaba6bd77f9be1ef24e163f54db84d224d8916c2",
+            "start": 0,
+            "end": 147,
+            "sha256": "7e2c0fd0e777a7a7cdd8b927eaba6bd77f9be1ef24e163f54db84d224d8916c2"
+          }
+        ]
+      },
+      {
+        "title": "Unione Sportiva Sassuolo Calcio",
+        "language": "it",
+        "revision": 153672734,
+        "pageid": 1327831,
+        "entity": "Q8603",
+        "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153672734",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "4a4eb47ce0cc63027d3a75236678fed896bcdf2cc24a1f05a31b361634ea7799",
+            "start": 0,
+            "end": 123,
+            "sha256": "5a2e67ee15b9fa51c73f157df6b57e453bfd1ec9871c0edc4f948ca1181bed27"
+          }
+        ]
+      }
+    ],
+    "102": [
+      {
+        "title": "UEL andata quarti – Notte da sogno ad Anfield: 3-0 al Liverpool",
+        "language": "it",
+        "revision": "5c21298967547e9dad47b2ccbfd37e90fafe2923b63764dad45293fab8a9d50f",
+        "url": "https://www.atalanta.it/news/uel-andata-quarti-notte-da-sogno-ad-anfield-3-0-al-liverpool",
+        "publisher": "Atalanta BC",
+        "attribution": "Atalanta BC",
+        "selections": [
+          {
+            "block_sha256": "032cf818fef79ba3d6124d09dd39f64a05b6353a632457d61f764b6ac7b4ad52",
+            "start": 100,
+            "end": 207,
+            "sha256": "4c69c408d7cd68a5f919711400fdb1e1f08c96737c96070cb8bed2fb40b05edd"
+          },
+          {
+            "block_sha256": "032cf818fef79ba3d6124d09dd39f64a05b6353a632457d61f764b6ac7b4ad52",
+            "start": 294,
+            "end": 335,
+            "sha256": "e243e390247c6e780216f8c4dd87498ac499d359dd5d24bf94fdfb070c047cc3"
+          }
+        ]
+      },
+      {
+        "title": "Notte magica in Coppa Italia: 3-0 alla Juve ed è semifinale",
+        "language": "it",
+        "revision": "9f4676e3815c99eba9428a6b27876a2b4eeadfa1637279692de468f5bab1eaf0",
+        "url": "https://www.atalanta.it/news/notte-magica-in-coppa-italia-3-0-alla-juve-ed-e-semifinale",
+        "publisher": "Atalanta BC",
+        "attribution": "Atalanta BC",
+        "selections": [
+          {
+            "block_sha256": "693e10aa97d7fcdb6272cb52486783d6229765ea86df56698c8363ecb66d57e0",
+            "start": 38,
+            "end": 141,
+            "sha256": "54c8441e36ffd3c6e5035c1dc2838d6830381a48424ff6513e4780678a89912d"
+          }
+        ]
+      },
+      {
+        "title": "200 in A con l’Atalanta per Rafael Toloi",
+        "language": "it",
+        "revision": "602c9549dbc5ddef99142c2feab4f00dca1b1f388fb12c49956d2fff81f31358",
+        "url": "https://www.atalanta.it/news/200-in-a-con-latalanta-per-rafael-toloi",
+        "publisher": "Atalanta BC",
+        "attribution": "Atalanta BC",
+        "selections": [
+          {
+            "block_sha256": "e61dda2756ae9096d8b6efd38b6ed1a3cc9b40d2816bc00596316cdc44bb5bb3",
+            "start": 88,
+            "end": 171,
+            "sha256": "be70e85e9e0984f8b6e26efb30e414e6879c1418276262b72b192db240bfac0c"
+          }
+        ]
+      },
+      {
+        "title": "Gianpaolo Bellini ushering in the “La Scuola allo Stadio” 2024/25",
+        "language": "en",
+        "revision": "a5904c71f67d3bb9666af645b0935078434bb9601c53992f090a7144f1ee5585",
+        "url": "https://en.atalanta.it/news/gianpaolo-bellini-ushering-in-the-la-scuola-allo-stadio-2024-25",
+        "publisher": "Atalanta BC",
+        "attribution": "Atalanta BC",
+        "selections": [
+          {
+            "block_sha256": "05edfcdff903452fc7943cb0d38f6dc6f1fa2586aa6bdefb5c9b8def493cfc98",
+            "start": 31,
+            "end": 115,
+            "sha256": "b1ee2480c47534eee21630963fffd03a0543012d8dd0911befbcc15578a03120"
+          }
+        ]
+      },
+      {
+        "title": "Glenn Strömberg",
+        "language": "it",
+        "revision": 149280633,
+        "pageid": 135849,
+        "entity": "Q602845",
+        "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/149280633",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "e80ba2eb358ab4be98a9f1f0edbbed56b03fe53d05e805f17973ad93e3cc42d3",
+            "start": 0,
+            "end": 356,
+            "sha256": "fd46b3a7b26d61ec76e29c8e75c34d90c10bbf7ff70c954134941344709f171c"
+          },
+          {
+            "block_sha256": "f55f53c1b23c060b7dc8bf0b91b9916755a5c3dda303bf565b51012c6b30dcec",
+            "start": 0,
+            "end": 367,
+            "sha256": "f55f53c1b23c060b7dc8bf0b91b9916755a5c3dda303bf565b51012c6b30dcec"
+          }
+        ]
+      },
+      {
+        "title": "Federico Pisani",
+        "language": "it",
+        "revision": 152998308,
+        "pageid": 659503,
+        "entity": "Q659926",
+        "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/152998308",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "d1685c6b24231fd39a703d568427020c65354eee5c13412cd4ee9e6a709ee84d",
+            "start": 0,
+            "end": 278,
+            "sha256": "e67a4a33005eb34e86cd8c499e41ebe3ba40149fa09bd3c090af2a640f4049cd"
+          },
+          {
+            "block_sha256": "35860ef618a198fd9705223968710cc1c1f7c1e99cad20946044b19c537c3a20",
+            "start": 0,
+            "end": 237,
+            "sha256": "043c66cf4ee9dbe4976031ee82ccf0098790e7c3514555e22e8774b8761a7eb2"
+          }
+        ]
+      },
+      {
+        "title": "Cristiano Doni",
+        "language": "it",
+        "revision": 153684596,
+        "pageid": 421156,
+        "entity": "Q350489",
+        "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153684596",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "e5e21dcdf3b20638117b1f62a41e700553fcccfef662987ed46e268bd792d7ed",
+            "start": 0,
+            "end": 200,
+            "sha256": "27295097406c46a18a6ef7e1487c90aba1e2fec8084757b443f1fcd9d7629acc"
+          },
+          {
+            "block_sha256": "9c0b412f84a3a8ade8ef1b3573b6cef02b11bee8f75a8427e66f851f3bd294cc",
+            "start": 0,
+            "end": 124,
+            "sha256": "ccc5ecf12ceb3c787e48ab0095aa052b0bbf756a01c746e6cbb6aa19e20eec1a"
+          }
+        ]
+      }
+    ],
+    "112": [
+      {
+        "title": "History of the club — Parma Calcio",
+        "language": "en",
+        "revision": "01c43bff8fff6492751d3754772308899a722615e66707ecd37a7324c611d0fd",
+        "url": "https://www.parmacalcio1913.com/en/history-of-the-club/",
+        "publisher": "Parma Calcio",
+        "attribution": "Parma Calcio",
+        "selections": [
+          {
+            "block_sha256": "95eea4bec48a71f4a7c9e278dc0f389ec1ee726c6286b0c2cb47d735718319ad",
+            "start": 58,
+            "end": 125,
+            "sha256": "b9281821970f2d280a287aa0a2a657d2a84fea6dd1092d8217de0bc574c71f91"
+          }
+        ]
+      },
+      {
+        "title": "Post match: le statistiche di Reggiana-Parma",
+        "language": "it",
+        "revision": "2dc7e881585a0fb72eee96f8e0057d6f14a7b3a1d1b68d4bf60b5180d7ad2f60",
+        "url": "https://www.parmacalcio1913.com/news/post-match-le-statistiche-di-reggiana-parma/",
+        "publisher": "Parma Calcio",
+        "attribution": "Parma Calcio",
+        "selections": [
+          {
+            "block_sha256": "d9f5fa16444a0fcc8f97c283d38c4d1bda110d37ab6278125d0a67168c61d95d",
+            "start": 755,
+            "end": 898,
+            "sha256": "7ba52b254ec9758cd6eed35ce3b10804cf4764be3f47544146ebb0149859f15a"
+          }
+        ]
+      }
+    ],
+    "115": [
+      {
+        "title": "Iaquinta gives Udinese dream debut",
+        "language": "en",
+        "revision": "76e8246fef352f2f3bd1dea09764dc062008e713e1ebbf0f0e73b2e5d3b39e5d",
+        "url": "https://www.uefa.com/uefachampionsleague/news/025a-0eaa68dc8795-784771d2d02e-1000--iaquinta-gives-udinese-dream-debut/",
+        "publisher": "UEFA",
+        "attribution": "UEFA",
+        "selections": [
+          {
+            "block_sha256": "495118bdac678254ea0642dc4fe30e02c8df16dd79e6d29e31ef8b8162919c3f",
+            "start": 0,
+            "end": 131,
+            "sha256": "495118bdac678254ea0642dc4fe30e02c8df16dd79e6d29e31ef8b8162919c3f"
+          }
+        ]
+      },
+      {
+        "title": "Udinese see off Sporting",
+        "language": "en",
+        "revision": "458e178971afeb76eeadf1df8b770ac6a85423b9aa5c9c716ebeccb60d301217",
+        "url": "https://www.uefa.com/uefachampionsleague/news/01ac-0ea8021b8360-3a42cd180054-1000--udinese-see-off-sporting/",
+        "publisher": "UEFA",
+        "attribution": "UEFA",
+        "selections": [
+          {
+            "block_sha256": "feb4949d87c6a99975ea886c708fa3beb7c6ba657a41c66c6bbce4c022c69a27",
+            "start": 0,
+            "end": 136,
+            "sha256": "feb4949d87c6a99975ea886c708fa3beb7c6ba657a41c66c6bbce4c022c69a27"
+          }
+        ]
+      },
+      {
+        "title": "Van Persie and Walcott take Arsenal past Udinese",
+        "language": "en",
+        "revision": "f3f75772b1b54317c35086c1bab48cda2a28338bbd77a4b9da7eda8947a96d51",
+        "url": "https://www.uefa.com/uefachampionsleague/news/0254-0d7d315ac147-9eaf8390c618-1000--van-persie-and-walcott-take-arsenal-past-udinese/",
+        "publisher": "UEFA",
+        "attribution": "UEFA",
+        "selections": [
+          {
+            "block_sha256": "b942c0fa71621af58b8a77f76b56b7881f3e4f1c022ca74c030cbdf929739698",
+            "start": 0,
+            "end": 40,
+            "sha256": "d48b93f0521ebf7b11499564481a99e1b133dd6f047d791a57d7375d4dcf1c23"
+          },
+          {
+            "block_sha256": "d7521e3e6d6743560a00f54cb6473c61a784a944f75acde29d661f57e44438dd",
+            "start": 196,
+            "end": 242,
+            "sha256": "0dbdfafad63547edf639297b09b2830abadd335cf3fb892caf4bc93980a13668"
+          }
+        ]
+      },
+      {
+        "title": "Antonio Di Natale",
+        "language": "it",
+        "revision": 153254353,
+        "pageid": 2954480,
+        "entity": "Q167281",
+        "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153254353",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "4df63114cf61b2a326c874c1de8f6081d0b5cc821e38a008868058c3e8fa257f",
+            "start": 0,
+            "end": 536,
+            "sha256": "cdc962c596726966d52e01d1a2d663c30d3e6dd7e5b73fa6e20d9bf075fac701"
+          }
+        ]
+      }
+    ],
+    "470": [
+      {
+        "title": "Festa Frosinone, Palermo battuto: è Serie A",
+        "language": "it",
+        "revision": "cff060d65ff9abb5dd2954611a1c9a09b7c89e641ebec40372730040d5e819f4",
+        "url": "https://www.legab.it/news/festa-frosinone-palermo-battuto-e-serie-a",
+        "publisher": "Lega B",
+        "attribution": "Lega B",
+        "selections": [
+          {
+            "block_sha256": "ac31f6ad948a630f5f0cf7e46227e0aebfcac01e3523416e00d0c57deeca3ced",
+            "start": 0,
+            "end": 75,
+            "sha256": "ac31f6ad948a630f5f0cf7e46227e0aebfcac01e3523416e00d0c57deeca3ced"
+          }
+        ]
+      },
+      {
+        "title": "Coppa Italia: Napoli-Frosinone 0-4, il tabellino",
+        "language": "it",
+        "revision": "2c201e68d5f542b618f3ff99c889aef47e6a155573caeac29fbaa7c1126a1475",
+        "url": "https://www.frosinonecalcio.com/coppa-italia-napoli-frosinone-0-4-il-tabellino/",
+        "publisher": "Frosinone Calcio",
+        "attribution": "Frosinone Calcio",
+        "selections": [
+          {
+            "block_sha256": "3a1048f6dd9af7068ea4553753fe6e8ba207456c35e04dbe283a8824e186512d",
+            "start": 9,
+            "end": 148,
+            "sha256": "049e3a78255f9962abc2af980120bd80e7ed00efad2b11ca0de47ce1cf54c502"
+          }
+        ]
+      },
+      {
+        "title": "La Storia — Frosinone Calcio",
+        "language": "it",
+        "revision": "ddae65e7febe2c0098352cde7aa1058679d490cf8d8f7e6e0995247476dc5534",
+        "url": "https://www.frosinonecalcio.com/la-storia/",
+        "publisher": "Frosinone Calcio",
+        "attribution": "Frosinone Calcio",
+        "selections": [
+          {
+            "block_sha256": "086476fd80d53f382520011a8804b4160b62a74f178ec49e3bd1d45c72d31456",
+            "start": 254,
+            "end": 350,
+            "sha256": "1885d72ea65aa0f65a1d2cc56886fc742c97c32fb19cdcc8e91963e77522495f"
+          },
+          {
+            "block_sha256": "086476fd80d53f382520011a8804b4160b62a74f178ec49e3bd1d45c72d31456",
+            "start": 0,
+            "end": 25,
+            "sha256": "43634af92702c3dc22558bd04d2e5e12927e255d0a0d3c6a25f55a75be26ed4a"
+          }
+        ]
+      }
+    ]
+  }
+}

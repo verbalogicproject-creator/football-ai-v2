@@ -1,0 +1,323 @@
+{
+  "competition": "DED",
+  "season": 2026,
+  "clubs": {
+    "666": {
+      "entity": "Q19603",
+      "titles": {
+        "en": "FC Twente",
+        "nl": "FC Twente"
+      },
+      "aliases": [
+        "Football Club Twente",
+        "Twente Enschede",
+        "FC Twente Enschede",
+        "FCT"
+      ],
+      "revisions": {
+        "en": 1387959604,
+        "nl": 72296829
+      },
+      "wikidata_revision": 2575562436
+    },
+    "670": {
+      "entity": "Q370712",
+      "titles": {
+        "en": "Excelsior Rotterdam",
+        "nl": "Excelsior Rotterdam"
+      },
+      "aliases": [
+        "SBV Excelsior Rotterdam",
+        "SBV Excelsior",
+        "Excelsior"
+      ],
+      "revisions": {
+        "en": 1387955854,
+        "nl": 72141800
+      },
+      "wikidata_revision": 2553270511
+    },
+    "672": {
+      "entity": "Q332664",
+      "titles": {
+        "en": "Willem II Tilburg",
+        "nl": "Willem II (voetbalclub)"
+      },
+      "aliases": [
+        "Willem II Tilburg",
+        "Willem II (voetbalclub)"
+      ],
+      "revisions": {
+        "en": 1387960241,
+        "nl": 72333502
+      },
+      "wikidata_revision": 2575563255
+    },
+    "673": {
+      "entity": "Q200321",
+      "titles": {
+        "en": "SC Heerenveen",
+        "nl": "Sc Heerenveen"
+      },
+      "aliases": [
+        "Sportclub Heerenveen",
+        "Scheerenveen",
+        "S.C. Heerenveen"
+      ],
+      "revisions": {
+        "en": 1388694981,
+        "nl": 72333513
+      },
+      "wikidata_revision": 2575562460
+    },
+    "674": {
+      "entity": "Q11938",
+      "titles": {
+        "en": "PSV Eindhoven",
+        "nl": "PSV (voetbalclub)"
+      },
+      "aliases": [
+        "Philips Sport Vereniging",
+        "Eindhoven Football Club"
+      ],
+      "revisions": {
+        "en": 1389009419,
+        "nl": 72208500
+      },
+      "wikidata_revision": 2565443132
+    },
+    "675": {
+      "entity": "Q134241",
+      "titles": {
+        "en": "Feyenoord",
+        "nl": "Feyenoord"
+      },
+      "aliases": [
+        "Feyenoord",
+        "FeyenoordRotterdam",
+        "Feyenoord Rotterdam",
+        "Stadionclub",
+        "Sport Club Feyenoord"
+      ],
+      "revisions": {
+        "en": 1388255785,
+        "nl": 72322101
+      },
+      "wikidata_revision": 2573436866
+    },
+    "676": {
+      "entity": "Q24680",
+      "titles": {
+        "en": "FC Utrecht",
+        "nl": "FC Utrecht"
+      },
+      "aliases": [
+        "Football Club Utrecht"
+      ],
+      "revisions": {
+        "en": 1387960216,
+        "nl": 72333585
+      },
+      "wikidata_revision": 2576343468
+    },
+    "677": {
+      "entity": "Q24711",
+      "titles": {
+        "en": "FC Groningen",
+        "nl": "FC Groningen"
+      },
+      "aliases": [
+        "Football Club Groningen",
+        "Trots van het Noorden",
+        "Logo Fc Groningen"
+      ],
+      "revisions": {
+        "en": 1389427133,
+        "nl": 72223738
+      },
+      "wikidata_revision": 2575562785
+    },
+    "678": {
+      "entity": "Q81888",
+      "titles": {
+        "en": "AFC Ajax",
+        "nl": "AFC Ajax"
+      },
+      "aliases": [
+        "Ajax",
+        "AFC Ajax Amsterdam",
+        "AFCA",
+        "Ajax Amsterdam",
+        "Amsterdamsche Football Club Ajax"
+      ],
+      "revisions": {
+        "en": 1389248722,
+        "nl": 72299289
+      },
+      "wikidata_revision": 2575564738
+    },
+    "680": {
+      "entity": "Q24904",
+      "titles": {
+        "en": "ADO Den Haag",
+        "nl": "ADO Den Haag"
+      },
+      "aliases": [
+        "Alles Door Oefening Den Haag",
+        "FC Den Haag"
+      ],
+      "revisions": {
+        "en": 1389017079,
+        "nl": 72295902
+      },
+      "wikidata_revision": 2576174604
+    },
+    "682": {
+      "entity": "Q191264",
+      "titles": {
+        "en": "AZ Alkmaar",
+        "nl": "AZ (voetbalclub)"
+      },
+      "aliases": [
+        "Alkmaar Zaanstreek",
+        "AZ",
+        "AZ '67",
+        "The Cheese Farmers",
+        "AZ Alkmaar",
+        "AZ (voetbalclub)",
+        "De Kaasboeren"
+      ],
+      "revisions": {
+        "en": 1388952747,
+        "nl": 72338034
+      },
+      "wikidata_revision": 2575562359
+    },
+    "684": {
+      "entity": "Q269151",
+      "titles": {
+        "en": "PEC Zwolle",
+        "nl": "PEC Zwolle"
+      },
+      "aliases": [
+        "PEC",
+        "PEC Zwolle '82",
+        "FC Zwolle",
+        "Prins Hendrik Ende Desespereert Nimmer Combinatie Zwolle"
+      ],
+      "revisions": {
+        "en": 1387960533,
+        "nl": 72333633
+      },
+      "wikidata_revision": 2566435452
+    },
+    "718": {
+      "entity": "Q749589",
+      "titles": {
+        "en": "Go Ahead Eagles",
+        "nl": "Go Ahead Eagles"
+      },
+      "aliases": [
+        "GA Eagles"
+      ],
+      "revisions": {
+        "en": 1387966737,
+        "nl": 72333548
+      },
+      "wikidata_revision": 2574883000
+    },
+    "1909": {
+      "entity": "Q875120",
+      "titles": {
+        "en": "SC Cambuur",
+        "nl": "SC Cambuur"
+      },
+      "aliases": [
+        "SC Cambuur Leeuwarden",
+        "SC Cambuur-Leeuwarden",
+        "Cambuur Leeuwarden",
+        "Cambuur"
+      ],
+      "revisions": {
+        "en": 1387957904,
+        "nl": 72341564
+      },
+      "wikidata_revision": 2575564873
+    },
+    "1912": {
+      "entity": "Q1071713",
+      "titles": {
+        "en": "SC Telstar",
+        "nl": "Telstar (voetbalclub)"
+      },
+      "aliases": [
+        "Stormvogels/Telstar",
+        "Telstar 1963",
+        "Stormvogels Telstar Combinatie",
+        "StormvogelsTelstar",
+        "Stormvogels Telstar",
+        "SC Telstar",
+        "Telstar (voetbalclub)"
+      ],
+      "revisions": {
+        "en": 1387961404,
+        "nl": 72333433
+      },
+      "wikidata_revision": 2575561119
+    },
+    "1915": {
+      "entity": "Q318348",
+      "titles": {
+        "en": "NEC Nijmegen",
+        "nl": "N.E.C."
+      },
+      "aliases": [
+        "NEC Nijmegen",
+        "Nijmegen Eendracht Combinatie",
+        "NEC",
+        "N.E.C. Nijmegen",
+        "Jong N.E.C.",
+        "NEC-Nijmegen"
+      ],
+      "revisions": {
+        "en": 1387960195,
+        "nl": 72333532
+      },
+      "wikidata_revision": 2557734185
+    },
+    "1920": {
+      "entity": "Q854167",
+      "titles": {
+        "en": "Fortuna Sittard",
+        "nl": "Fortuna Sittard"
+      },
+      "aliases": [
+        "Fortuna Geleen",
+        "Fortuna Sittardia Combinatie"
+      ],
+      "revisions": {
+        "en": 1387963554,
+        "nl": 72246532
+      },
+      "wikidata_revision": 2574876618
+    },
+    "6806": {
+      "entity": "Q209895",
+      "titles": {
+        "en": "Sparta Rotterdam",
+        "nl": "Sparta Rotterdam"
+      },
+      "aliases": [
+        "Sparta",
+        "Sparta R'dam",
+        "Rotterdamse Sportvereniging Sparta",
+        "Kasteelheren"
+      ],
+      "revisions": {
+        "en": 1389292847,
+        "nl": 72137161
+      },
+      "wikidata_revision": 2553289055
+    }
+  }
+}

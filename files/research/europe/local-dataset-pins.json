@@ -1,0 +1,649 @@
+{
+  "captured_utc": "2026-12-05T23:16:41+00:00",
+  "clubs": {
+    "DED": {
+      "1909": {
+        "entity": "Q875120",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 7788,
+        "titles": {
+          "en": "SC Cambuur",
+          "nl": "SC Cambuur"
+        },
+        "transfermarkt": "133",
+        "wikidata_revision": 2575564873
+      },
+      "1912": {
+        "entity": "Q1071713",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "titles": {
+          "en": "SC Telstar",
+          "nl": "Telstar (voetbalclub)"
+        },
+        "transfermarkt": "1434",
+        "wikidata_revision": 2575561119
+      },
+      "1915": {
+        "entity": "Q318348",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 8464,
+        "titles": {
+          "en": "NEC Nijmegen",
+          "nl": "N.E.C."
+        },
+        "transfermarkt": "467",
+        "wikidata_revision": 2557734185
+      },
+      "1920": {
+        "entity": "Q854167",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "titles": {
+          "en": "Fortuna Sittard",
+          "nl": "Fortuna Sittard"
+        },
+        "transfermarkt": "385",
+        "wikidata_revision": 2574876618
+      },
+      "666": {
+        "entity": "Q19603",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 8611,
+        "titles": {
+          "en": "FC Twente",
+          "nl": "FC Twente"
+        },
+        "transfermarkt": "317",
+        "wikidata_revision": 2575562436
+      },
+      "670": {
+        "entity": "Q370712",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 10218,
+        "titles": {
+          "en": "Excelsior Rotterdam",
+          "nl": "Excelsior Rotterdam"
+        },
+        "transfermarkt": "798",
+        "wikidata_revision": 2553270511
+      },
+      "672": {
+        "entity": "Q332664",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 8525,
+        "titles": {
+          "en": "Willem II Tilburg",
+          "nl": "Willem II (voetbalclub)"
+        },
+        "transfermarkt": "403",
+        "wikidata_revision": 2575563255
+      },
+      "673": {
+        "entity": "Q200321",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 10228,
+        "titles": {
+          "en": "SC Heerenveen",
+          "nl": "Sc Heerenveen"
+        },
+        "transfermarkt": "306",
+        "wikidata_revision": 2575562460
+      },
+      "674": {
+        "entity": "Q11938",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 8640,
+        "titles": {
+          "en": "PSV Eindhoven",
+          "nl": "PSV (voetbalclub)"
+        },
+        "transfermarkt": "383",
+        "wikidata_revision": 2565443132
+      },
+      "675": {
+        "entity": "Q134241",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 10235,
+        "titles": {
+          "en": "Feyenoord",
+          "nl": "Feyenoord"
+        },
+        "transfermarkt": "234",
+        "wikidata_revision": 2573436866
+      },
+      "676": {
+        "entity": "Q24680",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 9908,
+        "titles": {
+          "en": "FC Utrecht",
+          "nl": "FC Utrecht"
+        },
+        "transfermarkt": "200",
+        "wikidata_revision": 2576343468
+      },
+      "677": {
+        "entity": "Q24711",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 8674,
+        "titles": {
+          "en": "FC Groningen",
+          "nl": "FC Groningen"
+        },
+        "transfermarkt": "202",
+        "wikidata_revision": 2575562785
+      },
+      "678": {
+        "entity": "Q81888",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 8593,
+        "titles": {
+          "en": "AFC Ajax",
+          "nl": "AFC Ajax"
+        },
+        "transfermarkt": "610",
+        "wikidata_revision": 2575564738
+      },
+      "680": {
+        "entity": "Q24904",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 10217,
+        "titles": {
+          "en": "ADO Den Haag",
+          "nl": "ADO Den Haag"
+        },
+        "transfermarkt": "1268",
+        "wikidata_revision": 2576174604
+      },
+      "6806": {
+        "entity": "Q209895",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 8614,
+        "titles": {
+          "en": "Sparta Rotterdam",
+          "nl": "Sparta Rotterdam"
+        },
+        "transfermarkt": "468",
+        "wikidata_revision": 2553289055
+      },
+      "682": {
+        "entity": "Q191264",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 10229,
+        "titles": {
+          "en": "AZ Alkmaar",
+          "nl": "AZ (voetbalclub)"
+        },
+        "transfermarkt": "1090",
+        "wikidata_revision": 2575562359
+      },
+      "684": {
+        "entity": "Q269151",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 6413,
+        "titles": {
+          "en": "PEC Zwolle",
+          "nl": "PEC Zwolle"
+        },
+        "transfermarkt": "1269",
+        "wikidata_revision": 2566435452
+      },
+      "718": {
+        "entity": "Q749589",
+        "identity_checked": "2026-12-05T23:11:26.145337+00:00",
+        "sqlite_team_api_id": 6433,
+        "titles": {
+          "en": "Go Ahead Eagles",
+          "nl": "Go Ahead Eagles"
+        },
+        "transfermarkt": "1435",
+        "wikidata_revision": 2574883000
+      }
+    },
+    "PD": {
+      "263": {
+        "entity": "Q223620",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "titles": {
+          "en": "Deportivo Alavés",
+          "es": "Deportivo Alavés"
+        },
+        "transfermarkt": "1108",
+        "wikidata_revision": 2567816531
+      },
+      "285": {
+        "entity": "Q10512",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 10268,
+        "titles": {
+          "en": "Elche CF",
+          "es": "Elche Club de Fútbol"
+        },
+        "transfermarkt": "1531",
+        "wikidata_revision": 2575560986
+      },
+      "5335": {
+        "entity": "Q12236",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 8696,
+        "titles": {
+          "en": "Racing de Santander",
+          "es": "Real Racing Club de Santander"
+        },
+        "transfermarkt": "630",
+        "wikidata_revision": 2558687281
+      },
+      "558": {
+        "entity": "Q8749",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 9910,
+        "titles": {
+          "en": "RC Celta de Vigo",
+          "es": "Real Club Celta de Vigo"
+        },
+        "transfermarkt": "940",
+        "wikidata_revision": 2567802544
+      },
+      "559": {
+        "entity": "Q10329",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 8302,
+        "titles": {
+          "en": "Sevilla FC",
+          "es": "Sevilla Fútbol Club"
+        },
+        "transfermarkt": "368",
+        "wikidata_revision": 2567752470
+      },
+      "560": {
+        "entity": "Q8760",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 9783,
+        "titles": {
+          "en": "Deportivo de A Coruña",
+          "es": "Real Club Deportivo de La Coruña"
+        },
+        "transfermarkt": "897",
+        "wikidata_revision": 2576086632
+      },
+      "77": {
+        "entity": "Q8687",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 8315,
+        "titles": {
+          "en": "Athletic Bilbao",
+          "es": "Athletic Club"
+        },
+        "transfermarkt": "621",
+        "wikidata_revision": 2549854536
+      },
+      "78": {
+        "entity": "Q8701",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 9906,
+        "titles": {
+          "en": "Atlético Madrid",
+          "es": "Club Atlético de Madrid"
+        },
+        "transfermarkt": "13",
+        "wikidata_revision": 2575564867
+      },
+      "79": {
+        "entity": "Q10286",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 8371,
+        "titles": {
+          "en": "CA Osasuna",
+          "es": "Club Atlético Osasuna"
+        },
+        "transfermarkt": "331",
+        "wikidata_revision": 2567837215
+      },
+      "80": {
+        "entity": "Q8780",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 8558,
+        "titles": {
+          "en": "RCD Espanyol",
+          "es": "Real Club Deportivo Espanyol"
+        },
+        "transfermarkt": "714",
+        "wikidata_revision": 2568035568
+      },
+      "81": {
+        "entity": "Q7156",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 8634,
+        "titles": {
+          "en": "FC Barcelona",
+          "es": "Fútbol Club Barcelona"
+        },
+        "transfermarkt": "131",
+        "wikidata_revision": 2575721873
+      },
+      "82": {
+        "entity": "Q8806",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 8305,
+        "titles": {
+          "en": "Getafe CF",
+          "es": "Getafe Club de Fútbol"
+        },
+        "transfermarkt": "3709",
+        "wikidata_revision": 2575564882
+      },
+      "84": {
+        "entity": "Q8857",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 9864,
+        "titles": {
+          "en": "Málaga CF",
+          "es": "Málaga Club de Fútbol"
+        },
+        "transfermarkt": "1084",
+        "wikidata_revision": 2575564893
+      },
+      "86": {
+        "entity": "Q8682",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 8633,
+        "titles": {
+          "en": "Real Madrid CF",
+          "es": "Real Madrid Club de Fútbol"
+        },
+        "transfermarkt": "418",
+        "wikidata_revision": 2576844981
+      },
+      "87": {
+        "entity": "Q10300",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 8370,
+        "titles": {
+          "en": "Rayo Vallecano",
+          "es": "Rayo Vallecano de Madrid"
+        },
+        "transfermarkt": "367",
+        "wikidata_revision": 2567797196
+      },
+      "88": {
+        "entity": "Q8823",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 8581,
+        "titles": {
+          "en": "Levante UD",
+          "es": "Levante Unión Deportiva"
+        },
+        "transfermarkt": "3368",
+        "wikidata_revision": 2575564885
+      },
+      "90": {
+        "entity": "Q8723",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 8603,
+        "titles": {
+          "en": "Real Betis",
+          "es": "Real Betis Balompié"
+        },
+        "transfermarkt": "150",
+        "wikidata_revision": 2575564871
+      },
+      "92": {
+        "entity": "Q10315",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 8560,
+        "titles": {
+          "en": "Real Sociedad",
+          "es": "Real Sociedad de Fútbol"
+        },
+        "transfermarkt": "681",
+        "wikidata_revision": 2562320643
+      },
+      "94": {
+        "entity": "Q12297",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 10205,
+        "titles": {
+          "en": "Villarreal CF",
+          "es": "Villarreal Club de Fútbol"
+        },
+        "transfermarkt": "1050",
+        "wikidata_revision": 2562321838
+      },
+      "95": {
+        "entity": "Q10333",
+        "identity_checked": "2026-12-05T23:11:23.818761+00:00",
+        "sqlite_team_api_id": 10267,
+        "titles": {
+          "en": "Valencia CF",
+          "es": "Valencia Club de Fútbol"
+        },
+        "transfermarkt": "1049",
+        "wikidata_revision": 2575560871
+      }
+    },
+    "SA": {
+      "100": {
+        "entity": "Q2739",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 8686,
+        "titles": {
+          "en": "AS Roma",
+          "it": "Associazione Sportiva Roma"
+        },
+        "transfermarkt": "12",
+        "wikidata_revision": 2567797169
+      },
+      "102": {
+        "entity": "Q1886",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 8524,
+        "titles": {
+          "en": "Atalanta BC",
+          "it": "Atalanta Bergamasca Calcio"
+        },
+        "transfermarkt": "800",
+        "wikidata_revision": 2575562337
+      },
+      "103": {
+        "entity": "Q1893",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 9857,
+        "titles": {
+          "en": "Bologna FC 1909",
+          "it": "Bologna Football Club 1909"
+        },
+        "transfermarkt": "1025",
+        "wikidata_revision": 2575562345
+      },
+      "104": {
+        "entity": "Q1900",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 8529,
+        "titles": {
+          "en": "Cagliari Calcio",
+          "it": "Cagliari Calcio"
+        },
+        "transfermarkt": "1390",
+        "wikidata_revision": 2575562348
+      },
+      "107": {
+        "entity": "Q2074",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 10233,
+        "titles": {
+          "en": "Genoa CFC",
+          "it": "Genoa Cricket and Football Club"
+        },
+        "transfermarkt": "252",
+        "wikidata_revision": 2570754674
+      },
+      "108": {
+        "entity": "Q631",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 8636,
+        "titles": {
+          "en": "Inter Milan",
+          "it": "Football Club Internazionale Milano"
+        },
+        "transfermarkt": "46",
+        "wikidata_revision": 2576844962
+      },
+      "109": {
+        "entity": "Q1422",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 9885,
+        "titles": {
+          "en": "Juventus FC",
+          "it": "Juventus Football Club"
+        },
+        "transfermarkt": "506",
+        "wikidata_revision": 2564964600
+      },
+      "110": {
+        "entity": "Q2609",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 8543,
+        "titles": {
+          "en": "SS Lazio",
+          "it": "Società Sportiva Lazio"
+        },
+        "transfermarkt": "398",
+        "wikidata_revision": 2576857516
+      },
+      "112": {
+        "entity": "Q2693",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 10167,
+        "titles": {
+          "en": "Parma Calcio 1913",
+          "it": "Parma Calcio 1913"
+        },
+        "transfermarkt": "130",
+        "wikidata_revision": 2575562929
+      },
+      "113": {
+        "entity": "Q2641",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 9875,
+        "titles": {
+          "en": "SSC Napoli",
+          "it": "Società Sportiva Calcio Napoli"
+        },
+        "transfermarkt": "6195",
+        "wikidata_revision": 2564966367
+      },
+      "115": {
+        "entity": "Q2798",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 8600,
+        "titles": {
+          "en": "Udinese Calcio",
+          "it": "Udinese Calcio"
+        },
+        "transfermarkt": "410",
+        "wikidata_revision": 2567519584
+      },
+      "454": {
+        "entity": "Q501245",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "titles": {
+          "en": "Venezia FC",
+          "it": "Venezia Football Club"
+        },
+        "transfermarkt": "607",
+        "wikidata_revision": 2575563758
+      },
+      "470": {
+        "entity": "Q845043",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 9891,
+        "titles": {
+          "en": "Frosinone Calcio",
+          "it": "Frosinone Calcio"
+        },
+        "transfermarkt": "8970",
+        "wikidata_revision": 2575564779
+      },
+      "471": {
+        "entity": "Q8603",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 7943,
+        "titles": {
+          "en": "US Sassuolo Calcio",
+          "it": "Unione Sportiva Sassuolo Calcio"
+        },
+        "transfermarkt": "6574",
+        "wikidata_revision": 2575564847
+      },
+      "586": {
+        "entity": "Q2768",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 9804,
+        "titles": {
+          "en": "Torino FC",
+          "it": "Torino Football Club"
+        },
+        "transfermarkt": "416",
+        "wikidata_revision": 2578216117
+      },
+      "5890": {
+        "entity": "Q13391",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 9888,
+        "titles": {
+          "en": "US Lecce",
+          "it": "Unione Sportiva Lecce"
+        },
+        "transfermarkt": "1005",
+        "wikidata_revision": 2575561740
+      },
+      "5911": {
+        "entity": "Q289482",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "titles": {
+          "en": "AC Monza",
+          "it": "Associazione Calcio Monza"
+        },
+        "transfermarkt": "2919",
+        "wikidata_revision": 2575563075
+      },
+      "7397": {
+        "entity": "Q1120838",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "titles": {
+          "en": "Como 1907",
+          "it": "Como 1907"
+        },
+        "transfermarkt": "1047",
+        "wikidata_revision": 2578042402
+      },
+      "98": {
+        "entity": "Q1543",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 8564,
+        "titles": {
+          "en": "AC Milan",
+          "it": "Associazione Calcio Milan"
+        },
+        "transfermarkt": "5",
+        "wikidata_revision": 2576857494
+      },
+      "99": {
+        "entity": "Q2052",
+        "identity_checked": "2026-12-05T23:11:14.947170+00:00",
+        "sqlite_team_api_id": 8535,
+        "titles": {
+          "en": "ACF Fiorentina",
+          "it": "ACF Fiorentina"
+        },
+        "transfermarkt": "430",
+        "wikidata_revision": 2576796341
+      }
+    }
+  },
+  "sha256": {
+    "database": "4df8569777d59fdd690754b1cc8ca1f7989baf65f2eaddd0f1368285f11139a9",
+    "player_performances": "21eda6556654478fe986de8972d3b94aea6551ebcd74d5eb153b65edb53d132b",
+    "player_profiles": "7ef9afbacf97577d099f21a0ef0ea0d46381bd4806a119f095b9562762a20096",
+    "team_details": "e9096583fe01b3ec0907298e9af703c4cef816f39a6aa211594484d68f84b62c"
+  }
+}

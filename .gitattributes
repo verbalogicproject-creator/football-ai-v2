@@ -1,0 +1,4 @@
+files/pipeline/tests/data/briefing_eval.tsv text eol=lf
+files/research/**/*.json text eol=lf
+release/europe/**/*.json text eol=lf
+files/pipeline/kg_rag_pipeline/packs/football/*.json text eol=lf

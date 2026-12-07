@@ -79,6 +79,7 @@ def test_derby_midnight_status_and_immutable_source(tmp_path, monkeypatch):
             and ctx["featured"]["score"] is None
         )
         assert context("America/New_York")["featured"]["local_date"] == "2026-12-04"
+        assert context("Asia/Jerusalem")["featured"]["local_date"] == "2026-12-05"
         original = ctx["featured"]["ref"]
         now[0] = "2026-12-04T23:55:00Z"
         assert not context()["today"] and context("America/New_York")["today"]

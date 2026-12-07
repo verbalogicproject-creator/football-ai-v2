@@ -1,0 +1,22 @@
+{
+  "season": 2026,
+  "competition": "SA",
+  "first_wave": [
+    {
+      "club_id": 109,
+      "club": "Juventus FC",
+      "sample": "internationally prominent"
+    },
+    {
+      "club_id": 104,
+      "club": "Cagliari Calcio",
+      "sample": "smaller club"
+    },
+    {
+      "club_id": 454,
+      "club": "Venezia FC",
+      "sample": "promoted",
+      "source": "https://www.veneziafc.it/news/venezia-fc-grande-festa-in-piazza-san-marco-per-celebrare-la-promozione-in-serie-a"
+    }
+  ]
+}

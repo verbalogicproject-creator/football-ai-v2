@@ -25,6 +25,8 @@ import {
   type Turn,
 } from "@/components/Chat/matchday";
 import { SourceSheet } from "@/components/Chat/SourceSheet";
+import { EvidenceDates, RecordTime } from "@/components/Chat/EvidenceMetadata";
+import { ForecastRecord } from "@/components/Chat/ForecastRecord";
 import "./matchday.css";
 
 function Claims({
@@ -37,14 +39,14 @@ function Claims({
   return (
     <>
       {claims.map((c, i) => (
-        <div key={i} className="claim">
+        <div key={i} className="claim" dir="auto">
           {c.refs.length ? (
             <>
-              <button className="cited" onClick={() => inspect(c.refs[0])}>
-                {c.text} <BookOpen size={13} />
+              <button type="button" className="cited" onClick={() => inspect(c.refs[0])}>
+                {c.text} <BookOpen size={13} aria-hidden="true" />
               </button>
               {c.refs.slice(1).map((ref, j) => (
-                <button key={ref} onClick={() => inspect(ref)}>
+                <button type="button" key={ref} onClick={() => inspect(ref)}>
                   Source {j + 2}
                 </button>
               ))}
@@ -92,13 +94,15 @@ function Thread({
     () => localStorage.getItem("matchday:stream") !== "false",
   );
   const [busy, setBusy] = useState(false);
+  const [researching, setResearching] = useState(false);
   const [partial, setPartial] = useState<Claim[]>([]);
   const [ready, setReady] = useState(false);
+  const [questions, setQuestions] = useState<string[]>([]);
   const [source, setSource] = useState<string | null>(null);
   const [error, setError] = useState("");
   const [compact, setCompact] = useState(false);
   const log = useRef<HTMLDivElement>(null);
-  const clubApi = api + "/fans/" + club.id;
+  const clubApi = api + "/fans/" + encodeURIComponent(club.id);
   useEffect(() => {
     const controller = new AbortController();
     const options = { signal: controller.signal };
@@ -113,6 +117,7 @@ function Thread({
     const report = (e: unknown) => {
       if (!controller.signal.aborted) setError(String(e));
     };
+    request<string[]>(clubApi + "/research-questions", options).then(setQuestions).catch(report);
     Promise.all([
       refresh(),
       request<{ conversation_id: string | null; turns: Turn[] }>(
@@ -147,10 +152,13 @@ function Thread({
   }
   async function ask(e: React.FormEvent) {
     e.preventDefault();
-    const question = draft.trim();
+    await submit(draft.trim());
+  }
+  async function submit(question: string, research = false) {
     if (!question || busy || !ready) return;
     setError("");
     setBusy(true);
+    setResearching(research);
     try {
       const reply = await sendTurn(
         api + "/fans",
@@ -159,19 +167,23 @@ function Thread({
         thread,
         stream,
         (c) => setPartial((current) => [...current, c]),
+        research,
       );
       setThread(reply.conversation_id);
       setTurns((t) => [...t, { ...reply, question }]);
-      if (reply.context) setContext(reply.context);
-      edit("");
+      const replyContext = reply.context;
+      if (replyContext) setContext((current) => ({ ...current, ...replyContext }));
+      if (question === draft.trim()) edit("");
     } catch (e) {
       setError(String(e));
     } finally {
       setBusy(false);
+      setResearching(false);
       setPartial([]);
     }
   }
   const m = context?.discussed || context?.featured;
+  const history = context?.forecast_history?.filter((record) => record.id !== context.forecast?.id);
   return (
     <main className="programme thread" style={clubStyle(club)}>
       <Brand pack={pack} />
@@ -210,18 +222,62 @@ function Thread({
             <article className="fan-message">
               <span className="speaker">{club.short} supporter</span>
               <Claims claims={opening} inspect={setSource} />
+              {context?.news && <details>
+                <summary>What changed since yesterday?</summary>
+                <p>{context.news.checked
+                  ? <>Last successful check <RecordTime value={context.news.checked} age /></>
+                  : "Awaiting the first successful news check."}</p>
+                {context.news.error && <p>The latest check was incomplete.</p>}
+                {context.news.changes.length ? (
+                  <ul className="matchday-records">
+                    {context.news.changes.map((change, i) => (
+                      <li key={i} className="news-record">
+                        <Claims claims={[change]} inspect={setSource} />
+                        <EvidenceDates published={change.published} />
+                        {change.verified_at && <p>Verified <RecordTime value={change.verified_at} age /></p>}
+                        {change.status && <p>Reported status · {change.status.replaceAll("_", " ")}</p>}
+                      </li>
+                    ))}
+                  </ul>
+                ) : <p>No newly verified reports in the past 24 hours.</p>}
+              </details>}
+              {context?.forecast && <details className="forecast-record">
+                <summary>Forecast · {context.forecast.fixture.home} v {context.forecast.fixture.away}</summary>
+                <ForecastRecord forecast={context.forecast} clubApi={clubApi} inspect={setSource} />
+              </details>}
+              {history && history.length > 0 && (
+                <details className="forecast-record">
+                  <summary>Forecast history</summary>
+                  <ul className="matchday-records">
+                    {history.map((forecast) => (
+                      <li key={forecast.id}>
+                        <details>
+                          <summary>
+                            {forecast.fixture.home} v {forecast.fixture.away} · <RecordTime value={forecast.fixture.kickoff} />
+                          </summary>
+                          <ForecastRecord forecast={forecast} clubApi={clubApi} inspect={setSource} />
+                        </details>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              )}
             </article>
             {turns.map((turn, i) => (
               <div key={i}>
-                <p className="question-bubble">{turn.question}</p>
-                <article className="fan-message">
+                <p className="question-bubble" dir="auto">{turn.question}</p>
+                <article className={turn.persona?.voice_provider ? "fan-message grounded-reply" : "fan-message"}>
                   <span className="speaker">{club.short} supporter</span>
-                  <span className="mode">
-                    {turn.mode === "gpt-6-luna"
+                  <span className="mode" title={
+                    turn.persona?.voice_status === "draft_rejected" ? "The voice check kept the saved answer."
+                    : turn.persona?.voice_status === "unconfigured" ? "The server has no voice credential."
+                    : turn.persona?.voice_status === "provider_unavailable" ? "The voice provider could not complete this reply."
+                    : undefined}>
+                    {turn.persona?.decision === "redirected" ? "Club supporter" : turn.mode === "gpt-6-luna"
                       ? "Luna · medium"
                       : turn.mode === "offline"
                         ? "Offline fan"
-                        : "Saved reply"}
+                        : turn.persona?.voice_provider || "Saved reply"}
                   </span>
                   <Claims
                     claims={
@@ -231,6 +287,17 @@ function Thread({
                     }
                     inspect={setSource}
                   />
+                  {turn.persona?.inputs?.length ? (
+                    <details>
+                      <summary>Matchday mood · {turn.persona.mood}</summary>
+                      <Claims claims={turn.persona.inputs} inspect={setSource} />
+                    </details>
+                  ) : turn.persona?.sources.length === 1 && (
+                    <button type="button" className="strip-label"
+                      onClick={() => setSource(turn.persona!.sources[0])}>
+                      Matchday mood · {turn.persona.mood}
+                    </button>
+                  )}
                 </article>
               </div>
             ))}
@@ -240,13 +307,25 @@ function Thread({
               </article>
             )}
             {busy && !partial.length && (
-              <p role="status">Your supporter is replying…</p>
+              <p role="status">{researching ? "Looking for a cited answer…" : "Your supporter is replying…"}</p>
             )}
           </div>
           {error && <p role="alert">{error}</p>}
+          {questions.length > 0 && (
+            <details><summary>Club history questions</summary>
+              {questions.map(q => <button type="button" key={q} disabled={busy || !ready}
+                onClick={() => submit(q)}>{q}</button>)}
+            </details>
+          )}
+          {(draft.trim() || turns.length > 0) && (
+            <button type="button" disabled={busy || !ready}
+              onClick={() => submit(draft.trim() || turns[turns.length - 1].question, true)}>
+              Research this
+            </button>
+          )}
           <form className="composer" onSubmit={ask}>
             <label className="compose-field">
-              <textarea
+              <textarea dir="auto"
                 rows={1}
                 aria-label="Message your supporter"
                 value={draft}

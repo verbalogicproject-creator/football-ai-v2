@@ -1,0 +1,41 @@
+{
+  "url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2024-25/it.2.json",
+  "competition": "Italian Serie B 2024/25",
+  "revision": "e0819dc1af0f2e38c95e7c402529725d16316b71",
+  "matches": [
+    {
+      "round": "Matchday 1",
+      "date": "2024-08-18",
+      "time": "20:30",
+      "team1": "Frosinone Calcio",
+      "team2": "Sampdoria",
+      "score": {
+        "ht": [
+          1,
+          0
+        ],
+        "ft": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "round": "Matchday 2",
+      "date": "2024-08-24",
+      "time": "20:30",
+      "team1": "Sampdoria",
+      "team2": "AC Reggiana 1919",
+      "score": {
+        "ht": [
+          0,
+          0
+        ],
+        "ft": [
+          0,
+          1
+        ]
+      }
+    }
+  ]
+}

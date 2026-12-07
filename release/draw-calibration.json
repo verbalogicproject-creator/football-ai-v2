@@ -1,0 +1,707 @@
+{
+  "DED": {
+    "frequency": {
+      "validation_draw_odds_multiplier": 1.0750276911748098,
+      "metrics": {
+        "n": 306,
+        "draw_bins": [
+          {
+            "low": 0.25,
+            "high": 0.3,
+            "n": 306,
+            "forecast": 0.26618950521861573,
+            "observed": 0.26143790849673204
+          }
+        ],
+        "draw_top_picks": 0,
+        "draw_hits": 0,
+        "actual_draws": 80,
+        "draw_brier": 0.1930250470896935,
+        "log_loss": 1.0713933487233946,
+        "brier": 0.6478749450032478,
+        "draw_predicted": 0.26618950521861573,
+        "draw_observed": 0.26143790849673204,
+        "accuracy": 0.4444444444444444
+      },
+      "paired_log_loss_delta_ci95": [
+        -0.002691165589422246,
+        0.0023849212232100857
+      ],
+      "log_loss_vs_frequency_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "elo": {
+      "validation_draw_odds_multiplier": 1.385055815674532,
+      "metrics": {
+        "n": 306,
+        "draw_bins": [
+          {
+            "low": 0,
+            "high": 0.15,
+            "n": 6,
+            "forecast": 0.11797332702664305,
+            "observed": 0.16666666666666666
+          },
+          {
+            "low": 0.15,
+            "high": 0.2,
+            "n": 19,
+            "forecast": 0.1742075859506436,
+            "observed": 0.0
+          },
+          {
+            "low": 0.2,
+            "high": 0.25,
+            "n": 47,
+            "forecast": 0.2270511987354349,
+            "observed": 0.23404255319148937
+          },
+          {
+            "low": 0.25,
+            "high": 0.3,
+            "n": 97,
+            "forecast": 0.27900727223539984,
+            "observed": 0.31958762886597936
+          },
+          {
+            "low": 0.3,
+            "high": 0.35,
+            "n": 137,
+            "forecast": 0.31241815530975436,
+            "observed": 0.27007299270072993
+          }
+        ],
+        "draw_top_picks": 0,
+        "draw_hits": 0,
+        "actual_draws": 80,
+        "draw_brier": 0.1900512214068747,
+        "log_loss": 0.9935679495946618,
+        "brier": 0.5921366655320195,
+        "draw_predicted": 0.2763208598694694,
+        "draw_observed": 0.26143790849673204,
+        "accuracy": 0.5032679738562091
+      },
+      "paired_log_loss_delta_ci95": [
+        -0.016850179996083074,
+        0.006679534216602041
+      ],
+      "log_loss_vs_frequency_ci95": [
+        -0.10551540149505181,
+        -0.03981644304066368
+      ]
+    },
+    "poisson": {
+      "validation_draw_odds_multiplier": 1.2759745355040946,
+      "metrics": {
+        "n": 306,
+        "draw_bins": [
+          {
+            "low": 0,
+            "high": 0.15,
+            "n": 24,
+            "forecast": 0.11164690798256804,
+            "observed": 0.041666666666666664
+          },
+          {
+            "low": 0.15,
+            "high": 0.2,
+            "n": 29,
+            "forecast": 0.17996908338274561,
+            "observed": 0.2413793103448276
+          },
+          {
+            "low": 0.2,
+            "high": 0.25,
+            "n": 59,
+            "forecast": 0.2280190187595814,
+            "observed": 0.2711864406779661
+          },
+          {
+            "low": 0.25,
+            "high": 0.3,
+            "n": 140,
+            "forecast": 0.2793529713662555,
+            "observed": 0.30714285714285716
+          },
+          {
+            "low": 0.3,
+            "high": 0.35,
+            "n": 51,
+            "forecast": 0.31272278778627977,
+            "observed": 0.2549019607843137
+          },
+          {
+            "low": 0.35,
+            "high": 0.4,
+            "n": 3,
+            "forecast": 0.36297223715789856,
+            "observed": 0.0
+          }
+        ],
+        "draw_top_picks": 1,
+        "draw_hits": 0,
+        "actual_draws": 80,
+        "draw_brier": 0.19140356525545124,
+        "log_loss": 0.9716342892239177,
+        "brier": 0.5800965638778205,
+        "draw_predicted": 0.2532645300534192,
+        "draw_observed": 0.26143790849673204,
+        "accuracy": 0.5196078431372549
+      },
+      "paired_log_loss_delta_ci95": [
+        -0.0159908347895161,
+        0.0015861590324612296
+      ],
+      "log_loss_vs_frequency_ci95": [
+        -0.14009036264845712,
+        -0.04410370752714515
+      ]
+    },
+    "dixon_coles": {
+      "validation_draw_odds_multiplier": 1.1149635532755289,
+      "metrics": {
+        "n": 306,
+        "draw_bins": [
+          {
+            "low": 0,
+            "high": 0.15,
+            "n": 26,
+            "forecast": 0.11085155799641397,
+            "observed": 0.038461538461538464
+          },
+          {
+            "low": 0.15,
+            "high": 0.2,
+            "n": 38,
+            "forecast": 0.1785233470021196,
+            "observed": 0.2631578947368421
+          },
+          {
+            "low": 0.2,
+            "high": 0.25,
+            "n": 86,
+            "forecast": 0.22927768029076018,
+            "observed": 0.3023255813953488
+          },
+          {
+            "low": 0.25,
+            "high": 0.3,
+            "n": 134,
+            "forecast": 0.27183092577529955,
+            "observed": 0.2835820895522388
+          },
+          {
+            "low": 0.3,
+            "high": 0.35,
+            "n": 21,
+            "forecast": 0.31216140736127607,
+            "observed": 0.23809523809523808
+          },
+          {
+            "low": 0.35,
+            "high": 0.4,
+            "n": 1,
+            "forecast": 0.3545366095972034,
+            "observed": 0.0
+          }
+        ],
+        "draw_top_picks": 1,
+        "draw_hits": 0,
+        "actual_draws": 80,
+        "draw_brier": 0.19238271133748697,
+        "log_loss": 0.9746425456869552,
+        "brier": 0.5820669335477254,
+        "draw_predicted": 0.2376443739119831,
+        "draw_observed": 0.26143790849673204,
+        "accuracy": 0.5098039215686274
+      },
+      "paired_log_loss_delta_ci95": [
+        -0.007605026796786794,
+        0.0003586558787437903
+      ],
+      "log_loss_vs_frequency_ci95": [
+        -0.1391105213956462,
+        -0.04674456145887897
+      ]
+    }
+  },
+  "PL": {
+    "frequency": {
+      "validation_draw_odds_multiplier": 1.1024557385046774,
+      "metrics": {
+        "n": 380,
+        "draw_bins": [
+          {
+            "low": 0.2,
+            "high": 0.25,
+            "n": 156,
+            "forecast": 0.2488055033556637,
+            "observed": 0.2564102564102564
+          },
+          {
+            "low": 0.25,
+            "high": 0.3,
+            "n": 224,
+            "forecast": 0.26546925772727936,
+            "observed": 0.2857142857142857
+          }
+        ],
+        "draw_top_picks": 0,
+        "draw_hits": 0,
+        "actual_draws": 104,
+        "draw_brier": 0.19870618026884992,
+        "log_loss": 1.0802802165968295,
+        "brier": 0.653979443562854,
+        "draw_predicted": 0.25862834803787926,
+        "draw_observed": 0.2736842105263158,
+        "accuracy": 0.4263157894736842
+      },
+      "paired_log_loss_delta_ci95": [
+        -0.007274731716035088,
+        0.002973068345578478
+      ],
+      "log_loss_vs_frequency_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "elo": {
+      "validation_draw_odds_multiplier": 1.3578165113284402,
+      "metrics": {
+        "n": 380,
+        "draw_bins": [
+          {
+            "low": 0,
+            "high": 0.15,
+            "n": 5,
+            "forecast": 0.1254537257470981,
+            "observed": 0.0
+          },
+          {
+            "low": 0.15,
+            "high": 0.2,
+            "n": 24,
+            "forecast": 0.18213807158160877,
+            "observed": 0.25
+          },
+          {
+            "low": 0.2,
+            "high": 0.25,
+            "n": 69,
+            "forecast": 0.22855753022895622,
+            "observed": 0.2898550724637681
+          },
+          {
+            "low": 0.25,
+            "high": 0.3,
+            "n": 219,
+            "forecast": 0.2790325173800033,
+            "observed": 0.2648401826484018
+          },
+          {
+            "low": 0.3,
+            "high": 0.35,
+            "n": 63,
+            "forecast": 0.306898820335286,
+            "observed": 0.31746031746031744
+          }
+        ],
+        "draw_top_picks": 0,
+        "draw_hits": 0,
+        "actual_draws": 104,
+        "draw_brier": 0.19840574463418392,
+        "log_loss": 1.025568186996571,
+        "brier": 0.6154565089311836,
+        "draw_predicted": 0.26634683926272584,
+        "draw_observed": 0.2736842105263158,
+        "accuracy": 0.4921052631578947
+      },
+      "paired_log_loss_delta_ci95": [
+        -0.026186858988997627,
+        0.005997059578688798
+      ],
+      "log_loss_vs_frequency_ci95": [
+        -0.07103822847121476,
+        -0.018412177954114033
+      ]
+    },
+    "poisson": {
+      "validation_draw_odds_multiplier": 1.1578182747991899,
+      "metrics": {
+        "n": 380,
+        "draw_bins": [
+          {
+            "low": 0,
+            "high": 0.15,
+            "n": 5,
+            "forecast": 0.141792205154823,
+            "observed": 0.2
+          },
+          {
+            "low": 0.15,
+            "high": 0.2,
+            "n": 20,
+            "forecast": 0.18357665410701662,
+            "observed": 0.25
+          },
+          {
+            "low": 0.2,
+            "high": 0.25,
+            "n": 97,
+            "forecast": 0.23140161294162123,
+            "observed": 0.2268041237113402
+          },
+          {
+            "low": 0.25,
+            "high": 0.3,
+            "n": 203,
+            "forecast": 0.2693523748206881,
+            "observed": 0.2857142857142857
+          },
+          {
+            "low": 0.3,
+            "high": 0.35,
+            "n": 51,
+            "forecast": 0.3168651808970867,
+            "observed": 0.3137254901960784
+          },
+          {
+            "low": 0.35,
+            "high": 0.4,
+            "n": 4,
+            "forecast": 0.37180756923617386,
+            "observed": 0.5
+          }
+        ],
+        "draw_top_picks": 1,
+        "draw_hits": 0,
+        "actual_draws": 104,
+        "draw_brier": 0.19791312555601456,
+        "log_loss": 1.0278038641404428,
+        "brier": 0.6171668995938343,
+        "draw_predicted": 0.26092720303828293,
+        "draw_observed": 0.2736842105263158,
+        "accuracy": 0.47368421052631576
+      },
+      "paired_log_loss_delta_ci95": [
+        -0.011187095249121676,
+        0.0041422095047963245
+      ],
+      "log_loss_vs_frequency_ci95": [
+        -0.0847794697478809,
+        -0.015207105742828932
+      ]
+    },
+    "dixon_coles": {
+      "validation_draw_odds_multiplier": 1.1158804888528673,
+      "metrics": {
+        "n": 380,
+        "draw_bins": [
+          {
+            "low": 0,
+            "high": 0.15,
+            "n": 3,
+            "forecast": 0.1342006809192411,
+            "observed": 0.0
+          },
+          {
+            "low": 0.15,
+            "high": 0.2,
+            "n": 17,
+            "forecast": 0.18263897448217828,
+            "observed": 0.23529411764705882
+          },
+          {
+            "low": 0.2,
+            "high": 0.25,
+            "n": 75,
+            "forecast": 0.23287614809224905,
+            "observed": 0.29333333333333333
+          },
+          {
+            "low": 0.25,
+            "high": 0.3,
+            "n": 194,
+            "forecast": 0.2731316708861761,
+            "observed": 0.26288659793814434
+          },
+          {
+            "low": 0.3,
+            "high": 0.35,
+            "n": 81,
+            "forecast": 0.3174038332689852,
+            "observed": 0.2962962962962963
+          },
+          {
+            "low": 0.35,
+            "high": 0.4,
+            "n": 10,
+            "forecast": 0.36519655068108103,
+            "observed": 0.3
+          }
+        ],
+        "draw_top_picks": 7,
+        "draw_hits": 2,
+        "actual_draws": 104,
+        "draw_brier": 0.19938063769531217,
+        "log_loss": 1.0282357724567488,
+        "brier": 0.6178299933610378,
+        "draw_predicted": 0.27190104176155316,
+        "draw_observed": 0.2736842105263158,
+        "accuracy": 0.48157894736842105
+      },
+      "paired_log_loss_delta_ci95": [
+        -0.006864363261956899,
+        0.004753232516504568
+      ],
+      "log_loss_vs_frequency_ci95": [
+        -0.08552431393385886,
+        -0.019453755131766087
+      ]
+    }
+  },
+  "SA": {
+    "frequency": {
+      "validation_draw_odds_multiplier": 0.9891172424057205,
+      "metrics": {
+        "n": 380,
+        "draw_bins": [
+          {
+            "low": 0.25,
+            "high": 0.3,
+            "n": 380,
+            "forecast": 0.2897701815835398,
+            "observed": 0.26052631578947366
+          }
+        ],
+        "draw_top_picks": 0,
+        "draw_hits": 0,
+        "actual_draws": 99,
+        "draw_brier": 0.19367362928038426,
+        "log_loss": 1.0888536609305077,
+        "brier": 0.6602662750974119,
+        "draw_predicted": 0.2897701815835398,
+        "draw_observed": 0.26052631578947366,
+        "accuracy": 0.3894736842105263
+      },
+      "paired_log_loss_delta_ci95": [
+        -0.0008320763277400363,
+        0.00017351932799908177
+      ],
+      "log_loss_vs_frequency_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "elo": {
+      "validation_draw_odds_multiplier": 1.2037077447819111,
+      "metrics": {
+        "n": 380,
+        "draw_bins": [
+          {
+            "low": 0,
+            "high": 0.15,
+            "n": 5,
+            "forecast": 0.1268559170644151,
+            "observed": 0.4
+          },
+          {
+            "low": 0.15,
+            "high": 0.2,
+            "n": 25,
+            "forecast": 0.18180575543452926,
+            "observed": 0.2
+          },
+          {
+            "low": 0.2,
+            "high": 0.25,
+            "n": 46,
+            "forecast": 0.22643560722050182,
+            "observed": 0.08695652173913043
+          },
+          {
+            "low": 0.25,
+            "high": 0.3,
+            "n": 105,
+            "forecast": 0.2777491006532072,
+            "observed": 0.2857142857142857
+          },
+          {
+            "low": 0.3,
+            "high": 0.35,
+            "n": 199,
+            "forecast": 0.3223338550293187,
+            "observed": 0.2914572864321608
+          }
+        ],
+        "draw_top_picks": 4,
+        "draw_hits": 1,
+        "actual_draws": 99,
+        "draw_brier": 0.19217164402598294,
+        "log_loss": 1.0131512052643408,
+        "brier": 0.6058267035580174,
+        "draw_predicted": 0.2865883003230252,
+        "draw_observed": 0.26052631578947366,
+        "accuracy": 0.5026315789473684
+      },
+      "paired_log_loss_delta_ci95": [
+        -0.006993791699861768,
+        0.009798414158973881
+      ],
+      "log_loss_vs_frequency_ci95": [
+        -0.10794654719931285,
+        -0.041123150957716445
+      ]
+    },
+    "poisson": {
+      "validation_draw_odds_multiplier": 1.2027642225918023,
+      "metrics": {
+        "n": 380,
+        "draw_bins": [
+          {
+            "low": 0,
+            "high": 0.15,
+            "n": 4,
+            "forecast": 0.12040096630871379,
+            "observed": 0.25
+          },
+          {
+            "low": 0.15,
+            "high": 0.2,
+            "n": 14,
+            "forecast": 0.17716590325442785,
+            "observed": 0.14285714285714285
+          },
+          {
+            "low": 0.2,
+            "high": 0.25,
+            "n": 53,
+            "forecast": 0.23096472711313773,
+            "observed": 0.24528301886792453
+          },
+          {
+            "low": 0.25,
+            "high": 0.3,
+            "n": 150,
+            "forecast": 0.2783429217703431,
+            "observed": 0.24666666666666667
+          },
+          {
+            "low": 0.3,
+            "high": 0.35,
+            "n": 139,
+            "forecast": 0.3197316090341503,
+            "observed": 0.28776978417266186
+          },
+          {
+            "low": 0.35,
+            "high": 0.4,
+            "n": 17,
+            "forecast": 0.37315050759625357,
+            "observed": 0.29411764705882354
+          },
+          {
+            "low": 0.4,
+            "high": 0.5,
+            "n": 3,
+            "forecast": 0.4365066909546653,
+            "observed": 0.3333333333333333
+          }
+        ],
+        "draw_top_picks": 14,
+        "draw_hits": 4,
+        "actual_draws": 99,
+        "draw_brier": 0.19217908538217393,
+        "log_loss": 1.0035963193359785,
+        "brier": 0.5994962087115411,
+        "draw_predicted": 0.28697438860813634,
+        "draw_observed": 0.26052631578947366,
+        "accuracy": 0.5105263157894737
+      },
+      "paired_log_loss_delta_ci95": [
+        -0.00680687648577826,
+        0.009868705729414147
+      ],
+      "log_loss_vs_frequency_ci95": [
+        -0.126710784352268,
+        -0.039300193336895974
+      ]
+    },
+    "dixon_coles": {
+      "validation_draw_odds_multiplier": 1.1164894786338562,
+      "metrics": {
+        "n": 380,
+        "draw_bins": [
+          {
+            "low": 0,
+            "high": 0.15,
+            "n": 3,
+            "forecast": 0.11390750319547714,
+            "observed": 0.3333333333333333
+          },
+          {
+            "low": 0.15,
+            "high": 0.2,
+            "n": 14,
+            "forecast": 0.17908425827401836,
+            "observed": 0.07142857142857142
+          },
+          {
+            "low": 0.2,
+            "high": 0.25,
+            "n": 52,
+            "forecast": 0.23184679311489198,
+            "observed": 0.2692307692307692
+          },
+          {
+            "low": 0.25,
+            "high": 0.3,
+            "n": 136,
+            "forecast": 0.2782234350552288,
+            "observed": 0.21323529411764705
+          },
+          {
+            "low": 0.3,
+            "high": 0.35,
+            "n": 146,
+            "forecast": 0.318892400977346,
+            "observed": 0.3150684931506849
+          },
+          {
+            "low": 0.35,
+            "high": 0.4,
+            "n": 25,
+            "forecast": 0.3672167560653547,
+            "observed": 0.28
+          },
+          {
+            "low": 0.4,
+            "high": 0.5,
+            "n": 4,
+            "forecast": 0.42795858855076396,
+            "observed": 0.25
+          }
+        ],
+        "draw_top_picks": 19,
+        "draw_hits": 5,
+        "actual_draws": 99,
+        "draw_brier": 0.1921852036078072,
+        "log_loss": 1.0013297547841546,
+        "brier": 0.5977365110807402,
+        "draw_predicted": 0.2899838587722043,
+        "draw_observed": 0.26052631578947366,
+        "accuracy": 0.5105263157894737
+      },
+      "paired_log_loss_delta_ci95": [
+        -0.0029882878711153093,
+        0.007030221851367807
+      ],
+      "log_loss_vs_frequency_ci95": [
+        -0.12966984731254483,
+        -0.042237351029471286
+      ]
+    }
+  }
+}

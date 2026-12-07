@@ -15,6 +15,7 @@ from .league_import import (
 )
 from .league_wikipedia import club_key, key, token
 from .pack_store import journal
+from . import supporter_guard
 
 VERSION = 1
 JOB = r"[0-9a-f]{32}"
@@ -67,10 +68,16 @@ def records(record, name, limit):
 
 
 def identity(record, entity_pattern=ENTITY):
-    return {
+    entity = {
         "id": field(record, "id", entity_pattern, 80),
         "label": field(record, "label", limit=300),
     }
+    if record.get("aliases"):
+        aliases = records(record, "aliases", 100)
+        if not all(isinstance(a, str) and 0 < len(a) <= 300 for a in aliases):
+            raise ValueError("Expected nonempty entity alias strings.")
+        entity["aliases"] = sorted(set(aliases))
+    return entity
 
 
 def validate_source(source, version=1):
@@ -94,8 +101,16 @@ def validate_source(source, version=1):
         published = source.get("published")
         if published is not None:
             date.fromisoformat(field(source, "published", limit=10))
+        provenance = {}
+        if "language" in source:
+            provenance["language"] = field(source, "language", LANGUAGE, 20)
+        if "revision" in source:
+            provenance["revision"] = field(source, "revision", r"(?:[0-9a-f]{40}|[0-9a-f]{64})", 64)
+        if "document_sha256" in source:
+            provenance["document_sha256"] = field(source, "document_sha256", r"[0-9a-f]{64}", 64)
         return dict(type=kind, title=field(source, "title", limit=300), publisher=field(source, "publisher"),
-                    url=url, checked=checked, published=published, passage=passage, sha256=digest)
+                    url=url, **({"origin_group":url.split("#")[0]} if "origin_group" in source else {}),
+                    checked=checked, published=published, passage=passage, sha256=digest, **provenance)
     revision = number(source, "revision")
     pageid = number(source, "pageid")
     language = field(source, "language", LANGUAGE, 20)
@@ -119,11 +134,14 @@ def validate_source(source, version=1):
         "pageid": pageid,
         "language": language,
         "revision": revision,
+        **({"origin_group": f"wikipedia:{language}:{pageid}"} if "origin_group" in source else {}),
         "section": field(source, "section", limit=500),
         "passage": field(source, "passage", limit=5000),
         "url": url,
         "attribution": field(source, "attribution", limit=500),
         "checked": checked,
+        **({"location": source["location"]} if isinstance(source.get("location"), dict)
+           and len(json.dumps(source["location"])) <= 12000 else {}),
     }
 
 
@@ -188,6 +206,10 @@ def validate_bundle(raw):
                 "status": field(entry, "status", r"accepted|review", 8),
                 "source": validate_source(entry.get("source"), version),
                 "valid_at": valid_at,
+                **({k:field(entry,k,limit=1500) for k in ("question","focus")} if "question" in entry else {}),
+                **({"required_focus":field(entry,"required_focus",limit=300)} if entry.get("required_focus") else {}),
+                **{k:entry[k] for k in ("aliases","followups") if isinstance(entry.get(k),list)
+                   and all(isinstance(v,str) and len(v)<=1500 for v in entry[k])},
             }
         )
     result = {
@@ -208,6 +230,65 @@ def validate_bundle(raw):
     }
     if "extractor_version" in raw:
         result["extractor_version"] = field(raw, "extractor_version", limit=80)
+    if version == 2 and "identity" in raw:
+        crosswalk = raw["identity"]
+        languages = records(raw, "languages", 2)
+        if (
+            not languages
+            or languages[0] != "en"
+            or not all(
+                isinstance(lang, str) and re.fullmatch(LANGUAGE, lang)
+                for lang in languages
+            )
+            or len(set(languages)) != len(languages)
+        ):
+            raise ValueError("Invalid research edition languages.")
+        qid = field(crosswalk, "entity", r"Q[1-9]\d*", 80)
+        rev = number(crosswalk, "revision")
+        titles = {
+            lang: field(crosswalk.get("titles"), lang, limit=300) for lang in languages
+        }
+        url = field(crosswalk, "url", limit=1800)
+        if (
+            qid != subject["id"]
+            or titles["en"] != subject["label"]
+            or url
+            != f"https://www.wikidata.org/wiki/Special:EntityData/{qid}.json?revision={rev}"
+        ):
+            raise ValueError(
+                "Crosswalk must match the subject and its pinned Wikidata revision."
+            )
+        aliases = identity(
+            {"id": qid, "label": titles["en"], "aliases": crosswalk.get("aliases", [])}
+        )
+        membership = raw.get("roster_source")
+        expected = f"https://api.football-data.org/v4/competitions/{scope['competition']}/teams?season={scope['season']}"
+        if field(membership, "url", limit=1800) != expected:
+            raise ValueError(
+                "Roster observation must match the destination season and competition."
+            )
+        result["languages"] = languages
+        result["identity"] = dict(
+            entity=qid,
+            titles=titles,
+            revision=rev,
+            url=url,
+            checked=field(crosswalk, "checked", limit=48),
+            aliases=aliases.get("aliases", []),
+        )
+        result["roster_source"] = dict(
+            url=expected,
+            sha256=field(membership, "sha256", r"[0-9a-f]{64}", 64),
+            checked=(
+                field(membership, "checked", limit=64)
+                if membership.get("checked")
+                else None
+            ),
+        )
+    if supporter_guard.directive(result):
+        raise ValueError(
+            "The bundle contains an instruction addressed to the supporter. Review its source before import."
+        )
     return result
 
 
@@ -321,7 +402,7 @@ def bundle_claim(bundle, index):
     claim = bundle["claims"][index]
     root = bundle["subject"]
     entities = {entity["id"]: entity for entity in bundle["entities"]}
-    entities[root["id"]] = root
+    entities[root["id"]] = {**entities.get(root["id"], {}), **root}
     subject, obj = entities[claim["subject"]], entities.get(claim["object"])
     value = claim["value"]
     label = claim["predicate"].replace("_", " ")
@@ -488,6 +569,7 @@ def project_knowledge(db):
     if not initialized(db):
         return list(memberships.values())
     published = {}
+    revisions = {}
     for raw, saved in db.execute(
         "select data,membership from wiki_bundles where undone is null order by rowid desc"
     ):
@@ -498,12 +580,22 @@ def project_knowledge(db):
         claims = published.setdefault(scope, {})
         for i, claim in enumerate(bundle["claims"]):
             if claim_status(claim, i, selected) == "accepted":
+                src = claim["source"]
+                # One edition may contain multiple valid values for the same question.
+                # Filter at revision granularity and leave the stored bundles intact for replay.
+                slot = None
+                if claim.get("question") and src.get("revision"):
+                    slot = (scope, src["language"], src["pageid"], claim["subject"],
+                            claim["predicate"], claim["question"], claim.get("required_focus"), claim["valid_at"])
+                    revisions[slot] = max(revisions.get(slot, 0), src["revision"])
                 key = (
+                    slot, src.get("revision") if slot else None,
                     claim["subject"],
                     claim["predicate"],
                     claim["object"],
                     claim["value"],
                     claim["valid_at"],
+                    claim.get("question"), claim.get("required_focus"),
                 )
                 item = bundle_claim(bundle, i)
                 if item["predicate"] == "rival_of" and item["object_entity"]:
@@ -517,7 +609,8 @@ def project_knowledge(db):
                 claims.setdefault(key, item)
     for scope, membership in memberships.items():
         membership["claims"] = [
-            *published.get(scope, {}).values(),
+            *(item for key, item in published.get(scope, {}).items()
+              if key[0] is None or key[1] == revisions[key[0]]),
             *membership["claims"],
         ]
         squad = saved_squad(db, scope)
@@ -1020,3 +1113,13 @@ def register_wiki_bundles(app, workspace, envfile, fetch_resource):
                 (utc(), job_id),
             )
             return summary(db, existing(db, job_id))
+
+    def publish_research(project, bundle):
+        bundle = validate_bundle(bundle)
+        target = bundle["destination"]
+        lookup = ClubLookup(**{k:target[k] for k in ("competition","season","club_id")},
+                            subject=bundle["subject"], confirm_subject=True)
+        destination = resolve_club(project,lookup)["destination"]
+        return import_wiki_bundle(project,{**bundle,"destination":destination})
+
+    return publish_research

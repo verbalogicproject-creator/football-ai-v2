@@ -1,0 +1,1779 @@
+{
+  "code": "SA",
+  "name": "Serie A",
+  "season": 2026,
+  "language": "it",
+  "clubs": [
+    {
+      "id": 98,
+      "name": "AC Milan",
+      "entity": "Q1543",
+      "aliases": [
+        "A.C. Milan",
+        "A.C.Milan",
+        "Milan",
+        "Associazione Calcio Milan",
+        "A.C.M.",
+        "Associazione Milan",
+        "Il Milan",
+        "ACMilan"
+      ],
+      "stories": [
+        {
+          "id": "legend",
+          "topic": "legend",
+          "refs": [
+            "cesare",
+            "maldini",
+            "wembley"
+          ],
+          "questions": {
+            "en": [
+              "Which Maldini lifted our first European Cup?"
+            ],
+            "it": [
+              "Quale Maldini alzò la nostra prima Coppa dei Campioni?"
+            ]
+          },
+          "answer": {
+            "en": "Cesare Maldini lifted the cup at Wembley in 1963. He was the first Milan captain to do it.",
+            "it": "A Wembley nel 1963 fu Cesare Maldini ad alzare la coppa, il primo capitano del Milan a riuscirci."
+          },
+          "followup": {
+            "en": "The final ended 2–1. Paolo also lifted the trophy as captain, in 2002/03 and 2006/07.",
+            "it": "La finale finì 2–1. Anche Paolo alzò la coppa da capitano, nelle stagioni 2002/03 e 2006/07."
+          },
+          "claims": [
+            {
+              "id": "captain-1963",
+              "text": {
+                "en": "Cesare Maldini was Milan’s first European Cup-winning captain.",
+                "it": "Cesare Maldini fu il primo capitano del Milan a vincere la Coppa dei Campioni."
+              },
+              "refs": [
+                "cesare"
+              ]
+            },
+            {
+              "id": "final-1963",
+              "text": {
+                "en": "Milan won 2–1 at Wembley on 22 May 1963.",
+                "it": "Il Milan vinse 2–1 a Wembley il 22 maggio 1963."
+              },
+              "refs": [
+                "wembley"
+              ]
+            },
+            {
+              "id": "paolo-captain",
+              "text": {
+                "en": "Paolo Maldini lifted the trophy as captain in 2002/03 and 2006/07.",
+                "it": "Paolo Maldini alzò la coppa da capitano nel 2002/03 e nel 2006/07."
+              },
+              "refs": [
+                "maldini"
+              ]
+            }
+          ]
+        },
+        {
+          "answer": {
+            "en": "Milan moved to San Siro in 1926, giving supporters a home built with president Piero Pirelli's funding.",
+            "it": "Il Milan si trasferì a San Siro nel 1926, dando ai tifosi una casa costruita con i fondi del presidente Piero Pirelli."
+          },
+          "era": 1920,
+          "followup": {
+            "en": "The stadium has been shared with Inter since 1947.",
+            "it": "Lo stadio è condiviso con l'Inter dal 1947."
+          },
+          "id": "archive-0-san-siro",
+          "questions": {
+            "en": [
+              "How did San Siro become Milan's home?",
+              "What is the story behind Milan's stadium?"
+            ],
+            "it": [
+              "Come è diventato San Siro la casa del Milan?",
+              "Qual è la storia dello stadio del Milan?"
+            ]
+          },
+          "refs": [
+            "98-wp-en-1389811783-99a899e4efe8067f",
+            "98-wp-it-153627681-ca12aeb1fdafbf4b"
+          ],
+          "subject": "San Siro",
+          "topic": "ground"
+        },
+        {
+          "answer": {
+            "en": "The Fossa dei Leoni was founded in 1968 among the early organized supporter groups in San Siro's Curva Sud.",
+            "it": "La Fossa dei Leoni nacque nel 1968 tra i primi gruppi del tifo organizzato nella Curva Sud di San Siro."
+          },
+          "era": 1960,
+          "followup": {
+            "en": "The group dissolved in 2005 after disputes with other Milan ultras groups.",
+            "it": "Il gruppo si sciolse nel 2005 dopo dissidi con altri gruppi ultrà milanisti."
+          },
+          "id": "archive-0-fossa-dei-leoni",
+          "questions": {
+            "en": [
+              "What was the Fossa dei Leoni?",
+              "How did organized support grow in Milan's Curva Sud?"
+            ],
+            "it": [
+              "Che cos'era la Fossa dei Leoni?",
+              "Come nacque il tifo organizzato nella Curva Sud milanista?"
+            ]
+          },
+          "refs": [
+            "98-wp-it-153627681-f51276a163461340"
+          ],
+          "subject": "Fossa dei Leoni",
+          "topic": "tradition"
+        },
+        {
+          "answer": {
+            "en": "Inter emerged from a 1908 split over signing foreign players, creating the city rivalry celebrated in the Derby della Madonnina.",
+            "it": "L'Inter nacque da una scissione del 1908 sui tesseramenti di giocatori stranieri, dando origine alla rivalità cittadina del Derby della Madonnina."
+          },
+          "era": 1900,
+          "followup": {
+            "en": "Milan won the clubs' first meeting 2–1 in the 1908 Chiasso Cup final.",
+            "it": "Il Milan vinse il primo incontro tra i club per 2-1 nella finale della Coppa Chiasso del 1908."
+          },
+          "id": "archive-0-inter-derby",
+          "questions": {
+            "en": [
+              "Why is Inter Milan's great city rival?",
+              "Where did the Derby della Madonnina rivalry begin?"
+            ],
+            "it": [
+              "Perché l'Inter è la grande rivale cittadina del Milan?",
+              "Come nacque la rivalità del Derby della Madonnina?"
+            ]
+          },
+          "refs": [
+            "98-wp-en-1389811783-acc52885a56302d6",
+            "98-wp-en-1389811783-44599f4d984bd57c"
+          ],
+          "subject": "Inter and the Derby della Madonnina",
+          "topic": "rivalry"
+        },
+        {
+          "answer": {
+            "en": "According to Wikipedia's club records, Gunnar Nordahl is Milan's all-time leading scorer with 221 goals in 268 games.",
+            "it": "Secondo i record del club riportati da Wikipedia, Gunnar Nordahl è il miglior marcatore di sempre del Milan con 221 gol in 268 partite."
+          },
+          "era": 1950,
+          "followup": {
+            "en": "He was part of the Swedish Gre-No-Li trio during Milan's successful 1950s.",
+            "it": "Fece parte del trio svedese Gre-No-Li durante i successi milanisti degli anni cinquanta."
+          },
+          "id": "archive-0-gunnar-nordahl",
+          "questions": {
+            "en": [
+              "Why is Gunnar Nordahl remembered at Milan?",
+              "Who is Milan's all-time leading scorer?"
+            ],
+            "it": [
+              "Perché Gunnar Nordahl è ricordato al Milan?",
+              "Chi è il miglior marcatore di sempre del Milan?"
+            ]
+          },
+          "refs": [
+            "98-wp-en-1389811783-71dd2c6641f09439",
+            "98-wp-en-1389811783-b2e0b0206e52658f"
+          ],
+          "subject": "Gunnar Nordahl",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Gianni Rivera debuted for Milan in 1960 and stayed for the remaining 19 seasons of his career.",
+            "it": "Gianni Rivera esordì nel Milan nel 1960 e vi rimase per le successive 19 stagioni della sua carriera."
+          },
+          "era": 1960,
+          "followup": {
+            "en": "In 1969 he became the first Italian to win the Ballon d'Or.",
+            "it": "Nel 1969 divenne il primo italiano a vincere il Pallone d'oro."
+          },
+          "id": "archive-0-gianni-rivera",
+          "questions": {
+            "en": [
+              "What made Gianni Rivera a Milan legend?",
+              "How long did Gianni Rivera play for Milan?"
+            ],
+            "it": [
+              "Cosa ha reso Gianni Rivera una leggenda del Milan?",
+              "Per quanto tempo Gianni Rivera ha giocato nel Milan?"
+            ]
+          },
+          "refs": [
+            "98-wp-en-1389811783-226bb2a7575cf852",
+            "98-wp-it-153627681-c53fd33fed99cfca"
+          ],
+          "subject": "Gianni Rivera",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Franco Baresi played 719 matches for Milan across 20 seasons and captained its European Cup winners in 1989 and 1990.",
+            "it": "Franco Baresi disputò 719 partite con il Milan in 20 stagioni e fu capitano delle squadre vincitrici della Coppa dei Campioni nel 1989 e nel 1990."
+          },
+          "era": 1980,
+          "followup": {
+            "en": "His 719 appearances place him behind Paolo Maldini in Wikipedia's Milan appearance list.",
+            "it": "Le sue 719 presenze lo collocano dietro Paolo Maldini nella lista dei milanisti più presenti riportata da Wikipedia."
+          },
+          "id": "archive-0-franco-baresi",
+          "questions": {
+            "en": [
+              "Why is Franco Baresi central to Milan's history?",
+              "How did Franco Baresi leave his mark at Milan?"
+            ],
+            "it": [
+              "Perché Franco Baresi è centrale nella storia del Milan?",
+              "Che segno ha lasciato Franco Baresi nel Milan?"
+            ]
+          },
+          "refs": [
+            "98-archive-f3e938b32ce27029f224af9d",
+            "98-wp-it-153627681-8ba3e5c023593af2"
+          ],
+          "subject": "Franco Baresi",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "According to Wikipedia's club records, Paolo Maldini holds Milan's appearance record with 902 official matches.",
+            "it": "Secondo i record del club riportati da Wikipedia, Paolo Maldini detiene il primato di presenze nel Milan con 902 partite ufficiali."
+          },
+          "era": 2000,
+          "followup": {
+            "en": "He captained Milan to Champions League titles in 2003 and 2007.",
+            "it": "Fu capitano del Milan vincitore della Champions League nel 2003 e nel 2007."
+          },
+          "id": "archive-0-paolo-maldini",
+          "questions": {
+            "en": [
+              "What is Paolo Maldini's Milan appearance record?",
+              "Why does Paolo Maldini stand out in Milan's history?"
+            ],
+            "it": [
+              "Qual è il record di presenze di Paolo Maldini nel Milan?",
+              "Perché Paolo Maldini spicca nella storia del Milan?"
+            ]
+          },
+          "refs": [
+            "98-wp-en-1389811783-2f0f7ab641c04298",
+            "98-archive-f3e938b32ce27029f224af9d"
+          ],
+          "subject": "Paolo Maldini",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Milan beat Genoa 3–0 in the 1901 final to win its first Italian championship.",
+            "it": "Il Milan batté il Genoa 3-0 nella finale del 1901, conquistando il suo primo campionato italiano."
+          },
+          "era": 1900,
+          "followup": {
+            "en": "The victory ended Genoa's run of three consecutive championships.",
+            "it": "La vittoria interruppe la serie di tre campionati consecutivi del Genoa."
+          },
+          "id": "archive-0-genoa-1901",
+          "questions": {
+            "en": [
+              "How did Milan win its first Italian championship?",
+              "What happened against Genoa in the 1901 final?"
+            ],
+            "it": [
+              "Come vinse il Milan il suo primo campionato italiano?",
+              "Cosa accadde contro il Genoa nella finale del 1901?"
+            ]
+          },
+          "refs": [
+            "98-wp-it-153627681-3c20f6417aaeb868",
+            "98-wp-en-1389811783-ad436819040d44a6"
+          ],
+          "subject": "Genoa final, 1901",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Milan beat Lille 5–0 in the 1951 Latin Cup final, adding a major international trophy to its championship season.",
+            "it": "Il Milan batté il Lille 5-0 nella finale di Coppa Latina del 1951, aggiungendo un importante trofeo internazionale alla stagione dello scudetto."
+          },
+          "era": 1950,
+          "followup": {
+            "en": "The Swedish Gre-No-Li trio supplied the goals.",
+            "it": "I gol furono segnati dal celebre trio svedese Gre-No-Li."
+          },
+          "id": "archive-0-lille-1951",
+          "questions": {
+            "en": [
+              "How did Milan win the 1951 Latin Cup?",
+              "What happened against Lille in the 1951 Latin Cup final?"
+            ],
+            "it": [
+              "Come vinse il Milan la Coppa Latina del 1951?",
+              "Cosa accadde contro il Lille nella finale di Coppa Latina del 1951?"
+            ]
+          },
+          "refs": [
+            "98-wp-it-153627681-d5a13713e7541167"
+          ],
+          "subject": "Lille Latin Cup final, 1951",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Milan beat Benfica 2–1 at Wembley in 1963 to win its first European Cup.",
+            "it": "Il Milan batté il Benfica 2-1 a Wembley nel 1963, conquistando la sua prima Coppa dei Campioni."
+          },
+          "era": 1960,
+          "followup": {
+            "en": "José Altafini scored both Milan goals.",
+            "it": "José Altafini segnò entrambe le reti del Milan."
+          },
+          "id": "archive-0-benfica-1963",
+          "questions": {
+            "en": [
+              "How did Milan win its first European Cup?",
+              "What happened against Benfica at Wembley in 1963?"
+            ],
+            "it": [
+              "Come vinse il Milan la sua prima Coppa dei Campioni?",
+              "Cosa accadde contro il Benfica a Wembley nel 1963?"
+            ]
+          },
+          "refs": [
+            "98-wp-it-153627681-8856790b1fed24d5",
+            "98-archive-98ed47a20b4a3fa454a5b3f7"
+          ],
+          "subject": "Benfica European Cup final, 1963",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Milan beat Ajax 4–1 in Madrid in 1969 to win its second European Cup.",
+            "it": "Il Milan batté l'Ajax 4-1 a Madrid nel 1969, conquistando la sua seconda Coppa dei Campioni."
+          },
+          "era": 1960,
+          "followup": {
+            "en": "Milan also won the Intercontinental Cup later that year against Estudiantes.",
+            "it": "Nello stesso anno il Milan vinse anche la Coppa Intercontinentale contro l'Estudiantes."
+          },
+          "id": "archive-0-ajax-1969",
+          "questions": {
+            "en": [
+              "How did Milan win its second European Cup?",
+              "What happened against Ajax in the 1969 final?"
+            ],
+            "it": [
+              "Come vinse il Milan la sua seconda Coppa dei Campioni?",
+              "Cosa accadde contro l'Ajax nella finale del 1969?"
+            ]
+          },
+          "refs": [
+            "98-wp-it-153627681-c53fd33fed99cfca"
+          ],
+          "subject": "Ajax European Cup final, 1969",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Milan beat Steaua București 4–0 in the 1989 final, winning its first European Cup in 20 years.",
+            "it": "Il Milan batté la Steaua Bucarest 4-0 nella finale del 1989, vincendo la sua prima Coppa dei Campioni dopo 20 anni."
+          },
+          "era": 1980,
+          "followup": {
+            "en": "Milan retained the trophy the following year by beating Benfica 1–0.",
+            "it": "Il Milan conservò il trofeo l'anno seguente battendo il Benfica 1-0."
+          },
+          "id": "archive-0-steaua-1989",
+          "questions": {
+            "en": [
+              "How did Sacchi's Milan return to the top of Europe?",
+              "What happened against Steaua in the 1989 European Cup final?"
+            ],
+            "it": [
+              "Come tornò sul tetto d'Europa il Milan di Sacchi?",
+              "Cosa accadde contro la Steaua nella finale di Coppa dei Campioni del 1989?"
+            ]
+          },
+          "refs": [
+            "98-wp-en-1389811783-ee26ed29031300ea"
+          ],
+          "subject": "Steaua București European Cup final, 1989",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Milan beat Barcelona 4–0 in the 1994 Champions League final, completing a league and European Cup double.",
+            "it": "Il Milan batté il Barcellona 4-0 nella finale di Champions League del 1994, completando la doppietta campionato e coppa europea."
+          },
+          "era": 1990,
+          "followup": {
+            "en": "Franco Baresi and Alessandro Costacurta missed the final through suspension.",
+            "it": "Franco Baresi e Alessandro Costacurta saltarono la finale per squalifica."
+          },
+          "id": "archive-0-barcelona-1994",
+          "questions": {
+            "en": [
+              "Why is Milan's 1994 final against Barcelona remembered?",
+              "How did Milan win the 1994 Champions League final?"
+            ],
+            "it": [
+              "Perché si ricorda la finale del 1994 contro il Barcellona?",
+              "Come vinse il Milan la finale di Champions League del 1994?"
+            ]
+          },
+          "refs": [
+            "98-wp-en-1389811783-43a162d238a43afa",
+            "98-wp-it-153627681-846992550b379650"
+          ],
+          "subject": "Barcelona Champions League final, 1994",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Milan beat Juventus 3–2 on penalties in the 2003 final to win its sixth European Cup.",
+            "it": "Il Milan batté la Juventus 3-2 ai rigori nella finale del 2003, conquistando la sua sesta Coppa dei Campioni."
+          },
+          "era": 2000,
+          "followup": {
+            "en": "The final was played at Old Trafford in Manchester.",
+            "it": "La finale si giocò all'Old Trafford di Manchester."
+          },
+          "id": "archive-0-juventus-2003",
+          "questions": {
+            "en": [
+              "How did Milan beat Juventus in the 2003 Champions League final?",
+              "What made the 2003 final against Juventus significant?"
+            ],
+            "it": [
+              "Come batté il Milan la Juventus nella finale di Champions League del 2003?",
+              "Perché fu importante la finale del 2003 contro la Juventus?"
+            ]
+          },
+          "refs": [
+            "98-wp-en-1389811783-adec1bcb81a20aef",
+            "98-wp-it-153627681-bee12451ed6652aa"
+          ],
+          "subject": "Juventus Champions League final, 2003",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Milan lost the 2005 Champions League final to Liverpool on penalties after leading 3–0 at half-time.",
+            "it": "Il Milan perse ai rigori la finale di Champions League del 2005 contro il Liverpool dopo essere stato avanti 3-0 all'intervallo."
+          },
+          "era": 2000,
+          "followup": {
+            "en": "Liverpool erased the deficit in six second-half minutes.",
+            "it": "Il Liverpool rimontò lo svantaggio in sei minuti del secondo tempo."
+          },
+          "id": "archive-0-liverpool-2005",
+          "questions": {
+            "en": [
+              "Why is the 2005 final against Liverpool painful for Milan supporters?",
+              "What happened after Milan led Liverpool 3–0 in 2005?"
+            ],
+            "it": [
+              "Perché la finale del 2005 contro il Liverpool è dolorosa per i milanisti?",
+              "Cosa accadde dopo il vantaggio del Milan per 3-0 sul Liverpool nel 2005?"
+            ]
+          },
+          "refs": [
+            "98-wp-en-1389811783-adec1bcb81a20aef",
+            "98-wp-it-153627681-b4f1bb3b44adeae0"
+          ],
+          "subject": "Liverpool Champions League final, 2005",
+          "topic": "painful_defeat"
+        },
+        {
+          "answer": {
+            "en": "Milan won Serie B in 1980–81 and again in 1982–83, returning to Serie A immediately after each relegation.",
+            "it": "Il Milan vinse la Serie B nel 1980-81 e di nuovo nel 1982-83, tornando subito in Serie A dopo entrambe le retrocessioni."
+          },
+          "era": 1980,
+          "followup": {
+            "en": "The first relegation was a punishment for involvement in the Totonero scandal.",
+            "it": "La prima retrocessione fu una punizione per il coinvolgimento nello scandalo Totonero."
+          },
+          "id": "archive-0-serie-b-return",
+          "questions": {
+            "en": [
+              "How did Milan return from its Serie B seasons?",
+              "What happened after Milan's relegations in the early 1980s?"
+            ],
+            "it": [
+              "Come tornò il Milan dalla Serie B?",
+              "Cosa accadde dopo le retrocessioni del Milan nei primi anni ottanta?"
+            ]
+          },
+          "refs": [
+            "98-wp-en-1389811783-503c4c1886df56a9"
+          ],
+          "subject": "Serie B promotions, 1981 and 1983",
+          "topic": "turning_point"
+        },
+        {
+          "answer": {
+            "en": "Founded in 1899, Milan retained the English spelling of the city's name to honour its English origins and became known as the Rossoneri for its red and black shirts.",
+            "it": "Fondato nel 1899, il Milan mantenne la grafia inglese del nome della città in omaggio alle sue origini inglesi e divenne noto come Rossoneri per le sue maglie rosse e nere."
+          },
+          "era": 1890,
+          "followup": {
+            "en": "Founder Herbert Kilpin associated red with fiery ardour and black with opponents' fear.",
+            "it": "Il fondatore Herbert Kilpin associava il rosso all'ardore e il nero alla paura degli avversari."
+          },
+          "id": "archive-1-red-black-identity",
+          "questions": {
+            "en": [
+              "Why are Milan called the Rossoneri?",
+              "Where do Milan's name and colours come from?"
+            ],
+            "it": [
+              "Perché il Milan è chiamato Rossoneri?",
+              "Da dove vengono il nome e i colori del Milan?"
+            ]
+          },
+          "refs": [
+            "98-wp-en-1389811783-ad436819040d44a6",
+            "98-wp-en-1389811783-b9c42ef162ac42ed",
+            "98-wp-en-1389811783-bb543dcac2f1d907"
+          ],
+          "subject": "Milan's name and colours",
+          "topic": "identity"
+        },
+        {
+          "answer": {
+            "en": "Youth product Alessandro Costacurta made 663 appearances in 21 Milan seasons, placing him among the club's three leading appearance makers.",
+            "it": "Cresciuto nel settore giovanile, Alessandro Costacurta disputò 663 partite in 21 stagioni al Milan, entrando tra i tre rossoneri con più presenze."
+          },
+          "era": 1990,
+          "followup": {
+            "en": "He ranks third on the club's appearance list, behind Paolo Maldini and Franco Baresi.",
+            "it": "È terzo nella classifica delle presenze rossonere, dietro Paolo Maldini e Franco Baresi."
+          },
+          "id": "archive-1-alessandro-costacurta",
+          "questions": {
+            "en": [
+              "Why is Alessandro Costacurta remembered at Milan?",
+              "How much of his career did Costacurta spend with Milan?"
+            ],
+            "it": [
+              "Perché Alessandro Costacurta è ricordato al Milan?",
+              "Quanto durò la carriera di Costacurta al Milan?"
+            ]
+          },
+          "refs": [
+            "98-wp-it-153627681-3a7b898b3e6a2775",
+            "98-wp-it-153627681-8ba3e5c023593af2"
+          ],
+          "subject": "Alessandro Costacurta",
+          "topic": "legend"
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "name": "Genoa CFC",
+      "entity": "Q2074",
+      "aliases": [
+        "Genoa",
+        "Genoa C.F.C.",
+        "Genova 1893",
+        "Genoa 1893",
+        "Genoa Cricket and Athletic Club",
+        "Genoa Calcio",
+        "Genoa Cricket and Football Club"
+      ],
+      "stories": [
+        {
+          "id": "rivalry",
+          "topic": "rivalry",
+          "refs": [
+            "lanterna",
+            "division1",
+            "division2"
+          ],
+          "questions": {
+            "en": [
+              "How could we play Sampdoria in 2024?"
+            ],
+            "it": [
+              "Come mai abbiamo affrontato la Sampdoria nel 2024?"
+            ]
+          },
+          "answer": {
+            "en": "The Derby della Lanterna brought us together in the Coppa Italia. In 2024/25 Genoa played in Serie A and Sampdoria in Serie B.",
+            "it": "Ci siamo ritrovati nel derby della Lanterna in Coppa Italia. Nel 2024/25 il Genoa giocava in Serie A e la Sampdoria in Serie B."
+          },
+          "followup": {
+            "en": "Both clubs pledged the proceeds from auctions of the starters’ shirts to the Gaslini hospital project La Cantera.",
+            "it": "I due club decisero di destinare al progetto La Cantera del Gaslini il ricavato delle aste delle maglie dei titolari."
+          },
+          "rivalIds": [
+            584
+          ],
+          "claims": [
+            {
+              "id": "genoa-tier",
+              "text": {
+                "en": "Genoa played in Serie A in 2024/25.",
+                "it": "Il Genoa giocava in Serie A nel 2024/25."
+              },
+              "refs": [
+                "division1"
+              ]
+            },
+            {
+              "id": "samp-tier",
+              "text": {
+                "en": "Sampdoria played in Serie B in 2024/25.",
+                "it": "La Sampdoria giocava in Serie B nel 2024/25."
+              },
+              "refs": [
+                "division2"
+              ]
+            },
+            {
+              "id": "cup-derby",
+              "text": {
+                "en": "The two clubs met in the Coppa Italia derby.",
+                "it": "Le due squadre si affrontarono nel derby di Coppa Italia."
+              },
+              "refs": [
+                "lanterna"
+              ]
+            },
+            {
+              "id": "gaslini",
+              "text": {
+                "en": "Both clubs pledged the proceeds from auctioning the starters’ shirts to the Gaslini project La Cantera.",
+                "it": "I due club destinarono al progetto La Cantera del Gaslini i proventi delle aste delle maglie dei titolari."
+              },
+              "refs": [
+                "lanterna"
+              ]
+            }
+          ]
+        },
+        {
+          "answer": {
+            "en": "Founded in 1893 as Genoa Cricket and Athletic Club, the club is known as Il Grifone after the griffins on Genoa's coat of arms.",
+            "it": "Fondato nel 1893 come Genoa Cricket and Athletic Club, il club è detto Il Grifone dai grifoni dello stemma di Genova."
+          },
+          "era": 1890,
+          "followup": {
+            "en": "Its other nicknames include I Rossoblù and Il Vecchio Balordo.",
+            "it": "Gli altri soprannomi comprendono I Rossoblù e Il Vecchio Balordo."
+          },
+          "id": "archive-0-genoa-origins",
+          "questions": {
+            "en": [
+              "How did Genoa begin?",
+              "Where did the club's Griffin nickname come from?"
+            ],
+            "it": [
+              "Come è nato il Genoa?",
+              "Da dove viene il soprannome Grifone?"
+            ]
+          },
+          "refs": [
+            "107-wp-en-1388100484-ce26c28f8a14bd1f",
+            "107-wp-en-1388100484-ca04a8de7b915634",
+            "107-wp-en-1388100484-609575d1dbe167c8"
+          ],
+          "subject": "Genoa Cricket and Athletic Club",
+          "topic": "identity"
+        },
+        {
+          "answer": {
+            "en": "Genoa's home opened in Marassi in 1911 and was named in 1933 for captain Luigi Ferraris, who died in the First World War.",
+            "it": "Lo stadio del Genoa aprì a Marassi nel 1911 e nel 1933 fu intitolato al capitano Luigi Ferraris, caduto nella Prima guerra mondiale."
+          },
+          "era": 1910,
+          "followup": {
+            "en": "It is shared with Sampdoria.",
+            "it": "È condiviso con la Sampdoria."
+          },
+          "id": "archive-0-luigi-ferraris",
+          "questions": {
+            "en": [
+              "What is the story of Genoa's ground?",
+              "Who gave the Ferraris its name?"
+            ],
+            "it": [
+              "Qual è la storia dello stadio del Genoa?",
+              "A chi è intitolato il Ferraris?"
+            ]
+          },
+          "refs": [
+            "107-wp-en-1388100484-df9efd15a367762b",
+            "107-wp-it-153637120-70fb65132697fbfb"
+          ],
+          "subject": "Stadio Luigi Ferraris",
+          "topic": "ground"
+        },
+        {
+          "answer": {
+            "en": "Genoa's anthem, Un Cantico per il mio Grifone, won a city competition for a new Rossoblù anthem in 1972.",
+            "it": "L'inno del Genoa, Un Cantico per il mio Grifone, vinse nel 1972 un concorso cittadino per il nuovo inno rossoblù."
+          },
+          "era": 1970,
+          "followup": {
+            "en": "Piero Campodonico and Gian Piero Reverberi composed it.",
+            "it": "Lo composero Piero Campodonico e Gian Piero Reverberi."
+          },
+          "id": "archive-0-genoas-anthem",
+          "questions": {
+            "en": [
+              "What is Genoa's anthem?",
+              "How was the Genoa anthem chosen?"
+            ],
+            "it": [
+              "Qual è l'inno del Genoa?",
+              "Come fu scelto l'inno del Genoa?"
+            ]
+          },
+          "refs": [
+            "107-wp-it-153637120-b0ec60e2cd10dc87"
+          ],
+          "subject": "Un Cantico per il mio Grifone",
+          "topic": "tradition"
+        },
+        {
+          "answer": {
+            "en": "Genoa's rivalry with ground-sharing Sampdoria is played out in the Derby della Lanterna, first held in 1946.",
+            "it": "La rivalità del Genoa con la Sampdoria, con cui condivide lo stadio, si vive nel derby della Lanterna, disputato per la prima volta nel 1946."
+          },
+          "era": 1940,
+          "followup": {
+            "en": "The derby takes its name from Genoa's lighthouse.",
+            "it": "Il derby prende il nome dal faro di Genova."
+          },
+          "id": "archive-0-derby-lanterna",
+          "questions": {
+            "en": [
+              "Why is Sampdoria Genoa's derby rival?",
+              "What does the Derby della Lanterna mean to Genoa?"
+            ],
+            "it": [
+              "Perché la Sampdoria è la rivale nel derby del Genoa?",
+              "Che cosa rappresenta per il Genoa il derby della Lanterna?"
+            ]
+          },
+          "refs": [
+            "107-wp-en-1388100484-0621df5f27c66ae2",
+            "107-wp-en-1388100484-df9efd15a367762b",
+            "107-wp-en-1388100484-8dbd861bc6b4a049"
+          ],
+          "subject": "Sampdoria",
+          "topic": "rivalry"
+        },
+        {
+          "answer": {
+            "en": "James Richardson Spensley helped make football predominant at Genoa in 1897, shaping the club's future.",
+            "it": "James Richardson Spensley contribuì a rendere il calcio predominante nel Genoa nel 1897, segnando il futuro del club."
+          },
+          "era": 1890,
+          "followup": {
+            "en": "He was killed in Germany during the First World War.",
+            "it": "Fu ucciso in Germania durante la Prima guerra mondiale."
+          },
+          "id": "archive-0-james-spensley",
+          "questions": {
+            "en": [
+              "What did James Richardson Spensley do for Genoa?",
+              "Who helped make football Genoa's main activity?"
+            ],
+            "it": [
+              "Che cosa fece James Richardson Spensley per il Genoa?",
+              "Chi contribuì a rendere il calcio l'attività principale del Genoa?"
+            ]
+          },
+          "refs": [
+            "107-wp-en-1388100484-80198776841745de",
+            "107-wp-en-1388100484-6827f1c0f9ac1052"
+          ],
+          "subject": "James Richardson Spensley",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "William Garbutt coached Genoa to the 1922–23 championship, beating Lazio in the final.",
+            "it": "William Garbutt guidò il Genoa al campionato 1922-23, battendo la Lazio in finale."
+          },
+          "era": 1920,
+          "followup": {
+            "en": "His players called him Mister, a term later used for coaches across Italy.",
+            "it": "I suoi giocatori lo chiamavano Mister, termine poi usato per gli allenatori in tutta Italia."
+          },
+          "id": "archive-0-william-garbutt",
+          "questions": {
+            "en": [
+              "Why is William Garbutt remembered at Genoa?",
+              "Who coached Genoa to the 1922–23 title?"
+            ],
+            "it": [
+              "Perché William Garbutt è ricordato al Genoa?",
+              "Chi allenava il Genoa campione nel 1922-23?"
+            ]
+          },
+          "refs": [
+            "107-wp-en-1388100484-fa2ddcfd420cc976",
+            "107-wp-en-1388100484-59aaff3297ac68c4"
+          ],
+          "subject": "William Garbutt",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Mario Faccenda's late equaliser against Napoli secured the point Genoa needed to stay in Serie A.",
+            "it": "Il pareggio nel finale di Mario Faccenda contro il Napoli regalò al Genoa il punto necessario per restare in Serie A."
+          },
+          "era": 1980,
+          "followup": {
+            "en": "His 85th-minute goal also began a friendship between the clubs' supporters.",
+            "it": "Il suo gol all'85º minuto diede anche inizio a un'amicizia tra le tifoserie."
+          },
+          "id": "archive-0-mario-faccenda",
+          "questions": {
+            "en": [
+              "How did Mario Faccenda help Genoa stay up?",
+              "Who scored Genoa's crucial equaliser against Napoli?"
+            ],
+            "it": [
+              "Come aiutò Mario Faccenda il Genoa a salvarsi?",
+              "Chi segnò il decisivo pareggio del Genoa contro il Napoli?"
+            ]
+          },
+          "refs": [
+            "107-wp-en-1388100484-ce73fb604ec5ceb1"
+          ],
+          "subject": "Mario Faccenda",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Former captain Gianluca Signorini, a noted player during Genoa's European era, is honoured in the name of the training centre.",
+            "it": "L'ex capitano Gianluca Signorini, giocatore di rilievo del Genoa europeo, è ricordato nel nome del centro sportivo."
+          },
+          "era": 1990,
+          "followup": {
+            "en": "The centre is at Villa Rostan in Pegli.",
+            "it": "Il centro si trova a Villa Rostan, a Pegli."
+          },
+          "id": "archive-0-gianluca-signorini",
+          "questions": {
+            "en": [
+              "How is Gianluca Signorini remembered by Genoa?",
+              "Which former Genoa captain is honoured at the training ground?"
+            ],
+            "it": [
+              "Come viene ricordato Gianluca Signorini dal Genoa?",
+              "Quale ex capitano del Genoa è ricordato nel nome del centro sportivo?"
+            ]
+          },
+          "refs": [
+            "107-wp-en-1388100484-cd386653a75cf484",
+            "107-wp-it-153637120-208dbd93ad7b92b6"
+          ],
+          "subject": "Gianluca Signorini",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Genoa won the inaugural Italian championship in 1898 by beating Internazionale Torino 3–1 after extra time.",
+            "it": "Il Genoa vinse il primo campionato italiano nel 1898 battendo l'Internazionale Torino 3-1 dopo i tempi supplementari."
+          },
+          "era": 1890,
+          "followup": {
+            "en": "Earlier that day, Genoa had beaten Ginnastica Torino 2–1.",
+            "it": "Quel giorno il Genoa aveva già battuto la Ginnastica Torino per 2-1."
+          },
+          "id": "archive-0-first-title-1898",
+          "questions": {
+            "en": [
+              "How did Genoa win Italy's first championship?",
+              "Who did Genoa beat for the inaugural Italian title?"
+            ],
+            "it": [
+              "Come vinse il Genoa il primo campionato italiano?",
+              "Chi batté il Genoa per il primo titolo italiano?"
+            ]
+          },
+          "refs": [
+            "107-wp-en-1388100484-1eb9b912be200e53"
+          ],
+          "subject": "Internazionale Torino, 1898",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Genoa beat Savoia 4–1 over two legs in 1924 to win their ninth Italian championship.",
+            "it": "Il Genoa batté il Savoia 4-1 nel doppio confronto del 1924, vincendo il suo nono campionato italiano."
+          },
+          "era": 1920,
+          "followup": {
+            "en": "The championship was associated with the introduction of the scudetto patch.",
+            "it": "A quel campionato si legò l'introduzione dello scudetto sulla maglia."
+          },
+          "id": "archive-0-savoia-title-1924",
+          "questions": {
+            "en": [
+              "How did Genoa win their ninth championship?",
+              "Who did Genoa beat for the 1923–24 title?"
+            ],
+            "it": [
+              "Come vinse il Genoa il suo nono scudetto?",
+              "Chi batté il Genoa per il titolo del 1923-24?"
+            ]
+          },
+          "refs": [
+            "107-wp-en-1388100484-fa2ddcfd420cc976",
+            "107-wp-en-1388100484-d3735631328f675e"
+          ],
+          "subject": "Savoia, 1924",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Genoa beat Roma 1–0 in 1937 to win the club's first Coppa Italia.",
+            "it": "Il Genoa batté la Roma 1-0 nel 1937, vincendo la prima Coppa Italia del club."
+          },
+          "era": 1930,
+          "followup": {
+            "en": "Mario Torti scored the goal.",
+            "it": "Il gol fu segnato da Mario Torti."
+          },
+          "id": "archive-0-roma-cup-1937",
+          "questions": {
+            "en": [
+              "How did Genoa win the Coppa Italia in 1937?",
+              "Who scored Genoa's winner against Roma in the cup?"
+            ],
+            "it": [
+              "Come vinse il Genoa la Coppa Italia nel 1937?",
+              "Chi segnò il gol decisivo del Genoa contro la Roma in coppa?"
+            ]
+          },
+          "refs": [
+            "107-wp-en-1388100484-a1623f5eb6cb0bb1",
+            "107-wp-it-153637120-ef1c3f47197ffbcb"
+          ],
+          "subject": "Roma, 1937",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Genoa beat Catania 2–0 in 1964 to win the Coppa delle Alpi for a second time.",
+            "it": "Il Genoa batté il Catania 2-0 nel 1964, vincendo per la seconda volta la Coppa delle Alpi."
+          },
+          "era": 1960,
+          "followup": {
+            "en": "Giampaolo Piaceri scored both goals in Bern.",
+            "it": "Giampaolo Piaceri segnò entrambi i gol a Berna."
+          },
+          "id": "archive-0-catania-alps-1964",
+          "questions": {
+            "en": [
+              "How did Genoa win the 1964 Coppa delle Alpi?",
+              "Who scored against Catania in the Coppa delle Alpi final?"
+            ],
+            "it": [
+              "Come vinse il Genoa la Coppa delle Alpi del 1964?",
+              "Chi segnò contro il Catania nella finale di Coppa delle Alpi?"
+            ]
+          },
+          "refs": [
+            "107-wp-en-1388100484-f2c569cff90849d2"
+          ],
+          "subject": "Catania, 1964",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Genoa beat Monza 2–1 on aggregate in 2006 to return to Serie B through the play-offs.",
+            "it": "Il Genoa batté il Monza 2-1 nel doppio confronto del 2006, tornando in Serie B attraverso i play-off."
+          },
+          "era": 2000,
+          "followup": {
+            "en": "The following season brought another promotion, to Serie A.",
+            "it": "La stagione successiva arrivò un'altra promozione, in Serie A."
+          },
+          "id": "archive-0-monza-promotion-2006",
+          "questions": {
+            "en": [
+              "How did Genoa escape Serie C1 in 2006?",
+              "Who did Genoa beat in the 2006 promotion play-offs?"
+            ],
+            "it": [
+              "Come uscì il Genoa dalla Serie C1 nel 2006?",
+              "Chi batté il Genoa nei play-off promozione del 2006?"
+            ]
+          },
+          "refs": [
+            "107-wp-en-1388100484-ea1fed574ce5a5d6",
+            "107-wp-it-153637120-964846704f13b509"
+          ],
+          "subject": "Monza, 2006",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Genoa lost the 1995 relegation play-out to Padova 5–4 on penalties after a 1–1 draw, dropping into Serie B.",
+            "it": "Il Genoa perse lo spareggio salvezza del 1995 contro il Padova per 5-4 ai rigori dopo l'1-1, scendendo in Serie B."
+          },
+          "era": 1990,
+          "followup": {
+            "en": "The play-out was held in Florence after the clubs finished level on points.",
+            "it": "Lo spareggio si giocò a Firenze dopo che le squadre avevano chiuso a pari punti."
+          },
+          "id": "archive-0-padova-playout-1995",
+          "questions": {
+            "en": [
+              "How did Genoa go down against Padova in 1995?",
+              "What happened in Genoa's relegation play-out with Padova?"
+            ],
+            "it": [
+              "Come retrocesse il Genoa contro il Padova nel 1995?",
+              "Che cosa accadde nello spareggio salvezza tra Genoa e Padova?"
+            ]
+          },
+          "refs": [
+            "107-wp-en-1388100484-fbeed663aaf4ded5"
+          ],
+          "subject": "Padova relegation play-out, 1995",
+          "topic": "painful_defeat"
+        },
+        {
+          "answer": {
+            "en": "After Genoa won Serie B in 2005, the FIGC disciplinary committee placed them bottom and relegated them to Serie C1 over the Venezia match.",
+            "it": "Dopo la vittoria della Serie B nel 2005, la commissione disciplinare della FIGC mise il Genoa ultimo e lo retrocesse in Serie C1 per la partita contro il Venezia."
+          },
+          "era": 2000,
+          "followup": {
+            "en": "Genoa returned to Serie B through the play-offs the following season.",
+            "it": "Il Genoa tornò in Serie B attraverso i play-off nella stagione successiva."
+          },
+          "id": "archive-0-serie-c-demotion-2005",
+          "questions": {
+            "en": [
+              "Why did Genoa fall into Serie C1 in 2005?",
+              "What happened after Genoa won Serie B in 2005?"
+            ],
+            "it": [
+              "Perché il Genoa finì in Serie C1 nel 2005?",
+              "Che cosa accadde dopo la vittoria del Genoa in Serie B nel 2005?"
+            ]
+          },
+          "refs": [
+            "107-wp-en-1388100484-656902407d3c4f83",
+            "107-wp-en-1388100484-ea1fed574ce5a5d6"
+          ],
+          "subject": "2005 demotion to Serie C1",
+          "topic": "turning_point"
+        },
+        {
+          "answer": {
+            "en": "Genoa youth product Roberto Pruzzo scored 57 goals in 143 appearances and was Serie B's top scorer in 1975–76.",
+            "it": "Cresciuto nel vivaio del Genoa, Roberto Pruzzo segnò 57 gol in 143 presenze e fu capocannoniere della Serie B nel 1975–76."
+          },
+          "era": 1970,
+          "followup": {
+            "en": "At Genoa he earned the nickname “O Rey di Crocefieschi”.",
+            "it": "Al Genoa si guadagnò il soprannome «O Rey di Crocefieschi»."
+          },
+          "id": "archive-2-roberto-pruzzo",
+          "questions": {
+            "en": [
+              "Why is Roberto Pruzzo remembered at Genoa?",
+              "What did Roberto Pruzzo achieve with the Grifone?"
+            ],
+            "it": [
+              "Perché Roberto Pruzzo è ricordato al Genoa?",
+              "Che cosa ha ottenuto Roberto Pruzzo con il Grifone?"
+            ]
+          },
+          "refs": [
+            "107-supp-7eecaffb006a2002e5782dbf",
+            "107-supp-4ac805fd332fe863d2dd6f38"
+          ],
+          "subject": "Roberto Pruzzo",
+          "topic": "legend"
+        }
+      ]
+    }
+  ],
+  "passages": {
+    "cesare": {
+      "publisher": "AC Milan",
+      "language": "en",
+      "url": "https://www.acmilan.com/en/club/legends/players/cesare-maldini",
+      "revision": "20bf2c0a41d36261db82c06c4379c1ece856c2c65e702890f782c90672ea02b6",
+      "checked": "2026-12-05T22:14:59.137533+00:00",
+      "title": "AC Milan · AC Milan",
+      "passage": "In 1963 he became the first Milan captain to lift the European Champion Clubs’ Cup trophy."
+    },
+    "maldini": {
+      "publisher": "AC Milan",
+      "language": "en",
+      "url": "https://www.acmilan.com/en/club/uefa-champions-league",
+      "revision": "cf709c789735075aef6b30200a525462175c4bed539113ef5a03c7885bc7ca03",
+      "checked": "2026-12-05T22:14:59.146185+00:00",
+      "title": "AC Milan · AC Milan",
+      "passage": "Cesare Maldini (1962/63), Gianni Rivera (1968/69), Franco Baresi (1988/89 and 1989/90), Mauro Tassotti (1993/94) and Paolo Maldini (2002/03 and 2006/07)."
+    },
+    "wembley": {
+      "publisher": "AC Milan",
+      "language": "it",
+      "url": "https://www.acmilan.com/it/club/palmares/champions-league-1962-63",
+      "revision": "88c0eeeb9ba46e528ca89274d82a58a8ac779bb2bb20ffd966d49e8a3b63dd96",
+      "checked": "2026-12-05T22:14:59.199035+00:00",
+      "title": "AC Milan · AC Milan",
+      "passage": "Il 22 maggio 1963 il Milan batte 2-1 i portoghesi, vincendo la Coppa allo stadio imperiale di Wembley."
+    },
+    "roster-98": {
+      "publisher": "football-data.org",
+      "language": "en",
+      "url": "https://api.football-data.org/v4/competitions/SA/teams?season=2026",
+      "revision": "e263f7f74540968d0ea81e8732600549a86f90a18c3c4e1c346658f3422ea5b2",
+      "checked": "Sat, 05 Dec 2026 22:12:45 GMT",
+      "title": "football-data.org · AC Milan",
+      "passage": "SA 2026/27 | 98 | AC Milan | Stadio Giuseppe Meazza"
+    },
+    "lanterna": {
+      "publisher": "Genoa CFC",
+      "language": "it",
+      "url": "https://genoacfc.it/2024/09/23/genoa-e-sampdoria-insieme-per-listituto-gaslini/",
+      "revision": "be0ceb1c8b76019e1c3aa794026e6c56624f31030c902464f2a78c1622e89b40",
+      "checked": "2026-12-05T22:14:59.928847+00:00",
+      "title": "Genoa e Sampdoria insieme per l’Istituto Gaslini · derby della Lanterna · Coppa Italia",
+      "published": "2024-09-23",
+      "passage": "Genoa e Sampdoria devolveranno infatti al progetto ‘La Cantera’ dell’Istituto Gaslini i ricavi delle aste delle undici maglie indossate dai rispettivi calciatori titolari"
+    },
+    "division1": {
+      "publisher": "OpenFootball",
+      "url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2024-25/it.1.json",
+      "revision": "e0819dc1af0f2e38c95e7c402529725d16316b71",
+      "language": "en",
+      "checked": "2026-12-05",
+      "published": "2024-08-17",
+      "title": "OpenFootball · Genoa CFC",
+      "passage": "Italian Serie A 2024/25 | {\"round\": \"Matchday 1\", \"date\": \"2024-08-17\", \"time\": \"18:30\", \"team1\": \"Genoa CFC\", \"team2\": \"FC Internazionale Milano\", \"score\": {\"ht\": [1, 1], \"ft\": [2, 2]}}"
+    },
+    "division2": {
+      "publisher": "OpenFootball",
+      "url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2024-25/it.2.json",
+      "revision": "e0819dc1af0f2e38c95e7c402529725d16316b71",
+      "language": "en",
+      "checked": "2026-12-05",
+      "published": "2024-08-18",
+      "title": "OpenFootball · Genoa CFC",
+      "passage": "Italian Serie B 2024/25 | {\"round\": \"Matchday 1\", \"date\": \"2024-08-18\", \"time\": \"20:30\", \"team1\": \"Frosinone Calcio\", \"team2\": \"Sampdoria\", \"score\": {\"ht\": [1, 0], \"ft\": [2, 2]}}"
+    },
+    "roster-107": {
+      "publisher": "football-data.org",
+      "language": "en",
+      "url": "https://api.football-data.org/v4/competitions/SA/teams?season=2026",
+      "revision": "e263f7f74540968d0ea81e8732600549a86f90a18c3c4e1c346658f3422ea5b2",
+      "checked": "Sat, 05 Dec 2026 22:12:45 GMT",
+      "title": "football-data.org · Genoa CFC",
+      "passage": "SA 2026/27 | 107 | Genoa CFC | Stadio Comunale Luigi Ferraris"
+    },
+    "107-supp-4ac805fd332fe863d2dd6f38": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:36:21.803503+00:00",
+      "language": "it",
+      "origin_group": "wikipedia:it:99912",
+      "passage": "Con il Grifone disputò 5 stagioni di cui 3 nella massima serie e 2 in Serie B, collezionando 143 presenze e 57 gol (media 0,4 gol/partita) e divenendo anche capocannoniere della Serie B nella stagione 1975-1976. Rimane tuttora uno dei marcatori del Genoa più prolifici di tutti i tempi, insieme a Diego Milito (media 0,59 g/p), Tomáš Skuhravý (media 0,36 g/p) e Carlos Aguilera (media 0,34 g/p). Fu proprio nel Genoa che si guadagnò l'appellativo di O Rey di Crocefieschi.",
+      "publisher": "Wikipedia",
+      "revision": 153323029,
+      "section": "Genoa",
+      "title": "Roberto Pruzzo",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153323029"
+    },
+    "107-supp-7eecaffb006a2002e5782dbf": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:36:21.803503+00:00",
+      "language": "it",
+      "origin_group": "wikipedia:it:99912",
+      "passage": "Cresciuto nelle giovanili del Genoa, fece il suo esordio in Serie A il 2 dicembre 1973 nella partita contro il Cesena, terminata 1-1. Da giovane non pensava di divenire calciatore, tanto che l'allora presidente Fossati faticò per convincerlo a firmare il contratto.",
+      "publisher": "Wikipedia",
+      "revision": 153323029,
+      "section": "Genoa",
+      "title": "Roberto Pruzzo",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153323029"
+    },
+    "107-wp-en-1388100484-0621df5f27c66ae2": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "The most significant and traditional rivalry for Genoa, is the inner-city one with the club with whom they share a ground; Sampdoria. The two clubs compete together in the heated Derby della Lanterna (\"Derby of the Lantern\"); a reference to the Lighthouse of Genoa. Genoa's supporters also have a strong distaste for AC Milan. A clash between opposing supporters in January 1995 resulted in the death of Genoese Vincenzo Spagnolo, who was stabbed to death by Milanese Simone Barbaglia. The assailant was a member of an informal group of football hooligans dubbed \"The Barbour Ones\", who used to routinely carry bladed weapons to matches, a practice made possible by the relaxed security measures of the time.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "Supporters and rivalries",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-1eb9b912be200e53": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "Football in Italy stepped up a level with the creation of the Italian Football Federation and the Italian Football Championship. Genoa competed in the first Italian Championship in 1898 at Velodrome Humbert I in Turin. They defeated Ginnastica Torino 2–1 in their first official game on 8 May, before winning the first championship later that day by beating Internazionale Torino 3–1 after extra-time.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "History / Championship dominance",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-59aaff3297ac68c4": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "With the introduction of the Italy national football team, Genoa played an important part, with the likes of Renzo De Vecchi; who was azzurri captain for some time, Edoardo Mariani and Enrico Sardi earning call-ups. Englishman William Garbutt was brought in as head coach to help revive the club; Garbutt was the first professional manager in Italy and was renowned for being highly charismatic, and also for constantly smoking his tobacco pipe. He was dubbed \"Mister\" by the players; since then Italians have referred to coaches in general by the term.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "History / Garbutt revival",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-609575d1dbe167c8": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "One of the nicknames of Genoa is Il Grifone which means \"the griffin\"; this is derived from the coat of arms belonging to the city of Genoa. The coat of arms features two golden griffins, either side of the Saint George's Cross. The actual club badge of Genoa Cricket and Football Club is heavily derived from the city coat of arms, but also incorporated the club's red and blue colours.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "Colours, badge and nicknames",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-656902407d3c4f83": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "Preziosi took over in 2003, when Genoa should have been relegated to C1 series after a dismal season, but was instead \"saved\" along with Catania and Salernitana by the football federation's controversial decision to extend Serie B to 24 teams. Things started to look up for Genoa; they won Serie B in 2004–05. However, allegations were raised that the club had fixed a match on the last day of the season between themselves and Venezia. The 3–2 victory in the match saw Genoa win the league, with a draw having been good enough to maintain its position in the end. The Disciplinary Committee of FIGC saw fit to instead place Genoa bottom of the league and relegate them down to Serie C1 with a three-point deduction on 27 July 2005.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "History / Recent times",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-6827f1c0f9ac1052": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "Finally by 1914–15, Genoa had restored themselves as the top club from Northern Italy, winning the final round of the Northern section. However, this particular year, the national final could not be played because of the outbreak of World War I, the finals of the Southern Italian section could not be decided and thus Genoa did not have a team to play. Genoa would be awarded the title in 1919 after the end of the war, it would be their first for eleven seasons. The war took a harsh toll on Genoa as players Luigi Ferraris, Adolfo Gnecco, Carlo Marassi, Alberto Sussone and Claudio Casanova all died while on military duty in Italy; while footballing founder James Richardson Spensley was killed in Germany.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "History / Garbutt revival",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-80198776841745de": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "On 10 April 1897, the footballing section of the club, already in existence since 1893, became predominant thanks to James Richardson Spensley. It was among the oldest in Italian football at the time, only four other clubs—all in Turin—had been founded. Italians were allowed to join and found a new ground in the form of Ponte Carrega. The first friendly match took place at home, against a mixed team of Internazionale Torino and F.B.C. Torinese; Genoa lost 1–0. Not long after, Genoa recorded its first victory away against UPS Alessandria winning 2–0. Friendly games also took place against various British sailors such as those from HMS Revenge.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "History",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-8dbd861bc6b4a049": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "World War II affected dramatically the entire Italian football movement, but Genova did not recover as well as other clubs. In 1945, the club chose to revert their name to Genoa Cricket and Foot-Ball Club, the one which they had used in the very early days of the Italian championship. In the years just after the war, the club were still popular with the fans, with people previously associated with the club such as Ottavio Barbieri and William Garbutt returning for managerial spells. Genoa also had a new rival in the form of Sampdoria, who were founded by a merger of Associazione Calcio Andrea Doria and Sampierdarenese in 1946 and would groundshare at Stadio Luigi Ferraris.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "History / Genova 1893 period",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-a1623f5eb6cb0bb1": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "The club's league form became highly erratic during the early 1930s, with varying league positions; it was during the 1933–34 season that Genova suffered their first ever relegation to Serie B, the second league of Italian football. Thankfully for the club, they were able to bounce back under the management of Vittorio Faroppa, winning promotion by finishing top of their group ahead of Novara. In 1936, the ambitious Juan Culiolo took over as chairman of the club; in 1936–37 they achieved a 6th-place finish and also won the Coppa Italia by beating Roma 1–0 with a goal from Mario Torti.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "History / Genova 1893 period",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-ca04a8de7b915634": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "The club was founded on 7 September 1893 as Genoa Cricket & Athletic Club. In its earliest years, it principally competed in athletics and cricket. Association football was only a secondary concern. Since the club was set up to represent England abroad, the original shirts worn by the organisation were white, the same colour as the Cricket section of the club (white shirt, black trousers and socks). At first Italians were not permitted to join as it was a British sporting club abroad. Genoa's activities took place in the north-west of the city in the Campasso area, at the Piazza d'Armi. The men who initially handled the management of the club were;",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "History",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-cd386653a75cf484": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "Subsequently, the club gained entry to the UEFA Cup in the 1991–92 season. Genoa had a good run, making it to the semi-finals before being knocked out by Ajax, that season's winners of the competition; notably Genoa did the double over Liverpool in the quarter-finals, becoming the first Italian side to beat the Reds at Anfield. Unfortunately for Genoa, this success was soon followed by a 'Dark Age' following the departure of Osvaldo Bagnoli (who chose to move away from Genoa to spend more time with his daughter, whose health was rapidly declining) and the failure of the management to replace key players as they grew old or were ceded to other teams. Noted Genoa players during this period included Gianluca Signorini, Carlos Aguilera, Stefano Eranio, Roberto Onorati and John van 't Schip. Chairman Spinelli had a very different management approach from that of most businessmen turned football club owners. While his colleagues saw football as a marketing and public relation investment and were quite ready to siphon funds out of their main business to keep their teams afloat and replenish their player roster Spinelli saw Genoa as another business whose main aim was that of generating revenue for its owner (namely, himself) and so was more than happy to sell esteemed players for hefty revenues of which just a minimal fraction was then re-invested in the team, often for the",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "History / European experience",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-ce26c28f8a14bd1f": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "Nicknames | Il Grifone (The Griffin) I Rossoblù (The Red and Blues) Il Vecchio Balordo (The Old Fool)",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "Infobox / Nicknames",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-ce73fb604ec5ceb1": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "Still with Simoni at the helm as manager, Genoa were able to survive in Serie A for their returning season, finishing just one point ahead of the relegated AC Milan. In a dramatic last day of the season, Genoa were trailing 2–1 to Napoli with five minutes left, until on the 85th minute Mario Faccenda scored the goal that secured the point needed by Genoa, starting an owing friendship between the two club's fans. A couple of seasons later in 1983–84, Genoa would not be so lucky, despite beating champions Juventus on the final day of the season, the club were relegated even though they finished the season with the same number of points as surviving Lazio; this was because Lazio had recorded better results in matches against Genoa.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "History / Mixed times",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-d3735631328f675e": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "The squad during these two championship victories included; Giovanni De Prà, Ottavio Barbieri, Luigi Burlando and Renzo De Vecchi. With Genoa's championship victory in 1923–24 came the introduction of the scudetto patch; which means following the season within which a club wins an Italian league championship, they are allowed to wear a shield shaped patch on their shirt which features the colours of the Italian flag. For the rest of the 1920s, the club's highest finish was in second place: the 1927–28 season when Genoa finished runners-up to Torino, with striker Felice Levratto scoring 20 goals in 27 games.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "History / Garbutt revival",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-df9efd15a367762b": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "Established in 1893, Genoa is Italy's oldest existing football team. The club has won the Italian Championship nine times, with their first being Italy's inaugural national championship in 1898, and their most recent coming after the 1923–24 season. They have also won one Coppa Italia title. Overall, Genoa are the fourth most successful Italian club in terms of championships won. Il Grifone have played their home games at the Stadio Luigi Ferraris since 1911, sharing with local rivals Sampdoria. The fixture between the two teams, known as the Derby della Lanterna, was first played in 1946.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "Lead",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-ea1fed574ce5a5d6": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "For their season in Serie C1 for 2005–06, Genoa were hit with a six-point penalty from the previous season. After leading for much of the season, they eventually finished as runners-up and were entered into the play-offs, beating Monza 2–1 on aggregate to achieve promotion back into Serie B. During the summer break Gian Piero Gasperini was brought in as the new manager, he helped the club to gain promotion during the 2006–07 season, it was ensured on the last day of the season where they drew a 0–0 with Napoli, both clubs were happily promoted back into Serie A.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "History / Recent times",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-f2c569cff90849d2": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "Despite suffering a relegation in 1959–60 and then a promotion back up to Serie A in 1961–62, Genoa had a respectable amount of cup success in the first half of the 1960s. The club won the Coppa delle Alpi in 1962; it was the first time the competition had been competed between club teams instead of international ones, the final was played at home while Genoa beat French club Grenoble Foot 38 by 1–0 with a goal from Nizza. Genoa won the same competition again two years later, the final was held at the Wankdorf Stadium in Bern, Switzerland; Genoa defeated Catania 2–0, with both goals from Giampaolo Piaceri to take the trophy.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "History / Post-war period",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-fa2ddcfd420cc976": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "In the early part of the 1920s, Genoa remained strong contenders in the Northern section. Garbutt led Genoa to championship success in 1922–23; beating Lazio 6–1 in the final, over the course of two legs. The following season, Genoa made their way past Bologna in the Northern finals, but not without controversy; after riots in the second leg during the game in Bologna, the game was called off and FIGC awarded Genoa a 2–0 victory. Bologna won their first championship In Great controversy, with the shadow of the fascist regime (Leandro Arpinati, a prominent and influential fascist gerarca form Bologna was a key figure), and the British news paper \"the Guardian\", described the events of what went down in history as the \"scudetto delle pistole\" (the pistols' scudetto) as the greatest injustice ever suffered by a football team. In the national final that season, Genoa beat Savoia 4–1 over the course of two legs; this would be their ninth and to date final Italian championship.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "History / Garbutt revival",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-en-1388100484-fbeed663aaf4ded5": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:18:13.458586+00:00",
+      "language": "en",
+      "passage": "During the 1994–95 season, Genoa were narrowly relegated; they finished level on points with Padova after the normal season period. This meant a relegation play-out was to be played between the two in Florence. The game was tied 1–1 at full-time and went to a penalty shoot-out. Genoa eventually lost the shoot-out 5–4. While back down in Serie B, the club had another taste of international cup success when they became the final winners of the Anglo-Italian Cup by beating Port Vale 5–2 with Gennaro Ruotolo scoring a hat-trick. Chairman Spinelli sold Genoa in 1997, moving onto other clubs (Alessandria and, then Livorno). The late 1990s and early 2000s would be the most trying time in the history of the club, with constant managerial changes, a poor financial situation and little hope of gaining promotion, outside of a decent 6th-place finish in 1999–00. From 1997 until 2003, Genoa had a total of three different owners and four different chairmen, before the club was passed on to the toys and games tycoon from Irpinia, Enrico Preziosi, already chairman of Como, a football club he previously owned.",
+      "publisher": "Wikipedia",
+      "revision": 1388100484,
+      "section": "History / European experience",
+      "title": "Genoa CFC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388100484"
+    },
+    "107-wp-it-153637120-208dbd93ad7b92b6": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:19:02.829629+00:00",
+      "language": "it",
+      "passage": "Il quartier generale per gli allenamenti è il complesso sportivo Pio XII, attualmente intitolato all'ex capitano rossoblù Gianluca Signorini, situato presso Villa Rostan, nel quartiere di Pegli; è dotato di palestra e centro benessere. Nell’estate del 2019 il centro ha avuto delle ristrutturazioni con un rifacimento della struttura riguardante la palestra e un raddoppio dei campi a 11 che sono passati da 1 a 2.",
+      "publisher": "Wikipedia",
+      "revision": 153637120,
+      "section": "Strutture / Centro di allenamento",
+      "title": "Genoa Cricket and Football Club",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153637120"
+    },
+    "107-wp-it-153637120-70fb65132697fbfb": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:19:02.829629+00:00",
+      "language": "it",
+      "passage": "Il 1º luglio 1910 il socio Musso Piantelli propone di allestire il campo in un suo terreno di Marassi, accanto alla propria villa, lo stadio viene inaugurato il 22 gennaio 1911 in occasione della partita tra Genoa e Inter. Il 1º gennaio 1933, durante la festa per il quarantennale del Genoa, lo stadio viene intitolato a Luigi Ferraris, storico capitano della squadra genovese caduto durante la Prima guerra mondiale. In occasione del Mondiale 1990 lo stadio viene totalmente demolito e ricostruito: per consentire al Genoa e alla Sampdoria di continuare a giocare le partite casalinghe, i lavori vengono eseguiti \"per singoli settori\" e durano più di due anni.",
+      "publisher": "Wikipedia",
+      "revision": 153637120,
+      "section": "Strutture / Stadio",
+      "title": "Genoa Cricket and Football Club",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153637120"
+    },
+    "107-wp-it-153637120-964846704f13b509": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:19:02.829629+00:00",
+      "language": "it",
+      "passage": "L'anno dopo inizia l'immediata risalita: vincendo i play-off di Serie C1 2005-2006, il Genoa torna in B e, nel successivo campionato cadetto, completa il \"doppio salto\" riguadagnando la A grazie al terzo posto finale. Nella Serie A 2008-09 i liguri si classificano al quinto posto, garanzia di accesso alla successiva edizione di UEFA Europa League, tornando nelle competizioni continentali dopo diciotto anni. Con la stagione 2015-2016 il Genoa stabilisce il proprio record di permanenza in A, ossia dieci anni consecutivi: il primato viene migliorato coi campionati seguenti, tuttavia non esaltanti e circoscritti all'obiettivo minimo della salvezza, finché nel 2022 la squadra retrocedede in B dopo quindici stagioni. Nell'annata successiva, chiudendo al secondo posto il torneo cadetto, il Genoa riconquista immediatamente la massima categoria, dove milita da allora.",
+      "publisher": "Wikipedia",
+      "revision": 153637120,
+      "section": "Storia",
+      "title": "Genoa Cricket and Football Club",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153637120"
+    },
+    "107-wp-it-153637120-b0ec60e2cd10dc87": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:19:02.829629+00:00",
+      "language": "it",
+      "passage": "L'inno del Genoa è Un Cantico per il mio Grifone, composto da Piero Campodonico e Gian Piero Reverberi nel 1972 e vincitore, nel dicembre di quell'anno, del concorso cittadino indetto per la scelta del nuovo inno rossoblù.",
+      "publisher": "Wikipedia",
+      "revision": 153637120,
+      "section": "Colori e simboli / Simboli ufficiali / Inno",
+      "title": "Genoa Cricket and Football Club",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153637120"
+    },
+    "107-wp-it-153637120-ef1c3f47197ffbcb": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:19:02.829629+00:00",
+      "language": "it",
+      "passage": "Al ritorno in campo, nella stagione 1919-20 il Genoa raggiunge le finali nazionali. Tre anni dopo rivince il campionato; titolo bissato l'annata seguente quando incamera il suo nono e, fino ad oggi, ultimo scudetto nella finalissima contro il Savoia. Al primo campionato di Serie A a girone unico i rossoblù sfiorano lo scudetto, classificandosi al secondo posto. Nella stagione 1933-34 il Genoa retrocede in Serie B per la prima volta: ritorna in A appena l'anno dopo. Due stagioni dopo vince la prima e fin qui unica Coppa Italia della sua storia.",
+      "publisher": "Wikipedia",
+      "revision": 153637120,
+      "section": "Storia",
+      "title": "Genoa Cricket and Football Club",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153637120"
+    },
+    "98-archive-98ed47a20b4a3fa454a5b3f7": {
+      "attribution": "AC Milan",
+      "checked": "2026-12-05T22:14:59.199035+00:00",
+      "language": "it",
+      "origin_group": "https://www.acmilan.com/it/club/palmares/champions-league-1962-63",
+      "passage": "Il 22 maggio 1963 il Milan batte 2-1 i portoghesi, vincendo la Coppa allo stadio imperiale di Wembley.",
+      "published": null,
+      "publisher": "AC Milan",
+      "revision": "88c0eeeb9ba46e528ca89274d82a58a8ac779bb2bb20ffd966d49e8a3b63dd96",
+      "section": "history",
+      "title": "AC Milan · AC Milan",
+      "url": "https://www.acmilan.com/it/club/palmares/champions-league-1962-63"
+    },
+    "98-archive-f3e938b32ce27029f224af9d": {
+      "attribution": "AC Milan",
+      "checked": "2026-12-05T22:14:59.146185+00:00",
+      "language": "en",
+      "origin_group": "https://www.acmilan.com/en/club/uefa-champions-league",
+      "passage": "Cesare Maldini (1962/63), Gianni Rivera (1968/69), Franco Baresi (1988/89 and 1989/90), Mauro Tassotti (1993/94) and Paolo Maldini (2002/03 and 2006/07).",
+      "published": null,
+      "publisher": "AC Milan",
+      "revision": "cf709c789735075aef6b30200a525462175c4bed539113ef5a03c7885bc7ca03",
+      "section": "history",
+      "title": "AC Milan · AC Milan",
+      "url": "https://www.acmilan.com/en/club/uefa-champions-league"
+    },
+    "98-wp-en-1389811783-226bb2a7575cf852": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.071633+00:00",
+      "language": "en",
+      "passage": "The 1960s began with the debut of Milan's legend Gianni Rivera in 1960: he would remain with the club for the rest of his career for the following 19 seasons. In 1961, Nereo Rocco was appointed as new coach of the club, which under his leadership won immediately a scudetto in 1961–62, followed, in the next season, by Milan's first European Cup triumph, achieved after beating Benfica in the final. This success was repeated in 1969, with a 4–1 win over Ajax in the final, which was followed by the Intercontinental Cup title the same year. During this period Milan also won its ninth scudetto, its first Coppa Italia, with victory over Padova in the 1967 final, and two European Cup Winners' Cups in 1967–68 and 1972–73, after defeating in the last match Hamburg and Leeds United respectively.",
+      "publisher": "Wikipedia",
+      "revision": 1389811783,
+      "section": "History / Return to victory and international affirmation (1950–1970)",
+      "title": "AC Milan",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389811783"
+    },
+    "98-wp-en-1389811783-2f0f7ab641c04298": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.071633+00:00",
+      "language": "en",
+      "passage": "Paolo Maldini holds the records for both total appearances and Serie A appearances for Milan, with 902 official games played in total and 647 in Serie A (as of 31 May 2009, not including playoff matches), the latter being an all-time Serie A record.",
+      "publisher": "Wikipedia",
+      "revision": 1389811783,
+      "section": "Club statistics and records",
+      "title": "AC Milan",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389811783"
+    },
+    "98-wp-en-1389811783-43a162d238a43afa": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.071633+00:00",
+      "language": "en",
+      "passage": "After Sacchi left Milan in 1991, he was replaced by the club's former player Fabio Capello whose team won three consecutive Serie A titles between 1992 and 1994, a spell which included a 58-match unbeaten run in Serie A (which earned the team the label \"the Invincibles\"), and back-to-back UEFA Champions League final appearances in 1993, 1994 and 1995. A year after losing 1–0 to Marseille in the 1993 Champions League final, Capello's team reached its peak in one of Milan's most memorable matches of all time, the famous 4–0 win over Barcelona in the 1994 Champions League final. Capello's side went on to win the 1995–96 league title before he left to manage Real Madrid in 1996. In 1998–99, after a two-year period of decline, Milan lifted its 16th championship in the club's centenary season.",
+      "publisher": "Wikipedia",
+      "revision": 1389811783,
+      "section": "History / Berlusconi's ownership and international glory (1986–2012)",
+      "title": "AC Milan",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389811783"
+    },
+    "98-wp-en-1389811783-44599f4d984bd57c": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.071633+00:00",
+      "language": "en",
+      "passage": "Milan's main rivalry is with its neighbour club, Inter Milan. Both clubs meet in the widely anticipated Derby della Madonnina twice every Serie A season. The name of the derby refers to the Blessed Virgin Mary, whose statue atop the Milan Cathedral is one of the city's main attractions. The first match was held in the final of the Chiasso Cup of 1908, a football tournament played in Canton Ticino, Switzerland, on 18 October of that year; the Rossoneri won 2–1. The rivalry reached its highest point in the 1960s, when the two clubs dominated the scene both domestically and internationally. In Italy, they cumulatively won five Serie A titles, while internationally they collected four European cups. On the bench it showcased the clash of two different approaches to Catenaccio by the two managers: Nereo Rocco for Milan and Helenio Herrera for Inter. On the pitch, the stage was taken by some of the biggest stars the Italian Serie A could offer: players such as Gianni Rivera, Giovanni Trapattoni and José Altafini for Milan and Sandro Mazzola, Giacinto Facchetti and Luis Suárez for Inter. The match usually creates a lively atmosphere, with numerous (often humorous or offensive) banners unfolded before the start of the game. Flares are commonly present and contribute to the spectacle, but they have occasionally led to problems, including the abandonment of the second leg of the 2004–05",
+      "publisher": "Wikipedia",
+      "revision": 1389811783,
+      "section": "Club rivalries",
+      "title": "AC Milan",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389811783"
+    },
+    "98-wp-en-1389811783-503c4c1886df56a9": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.071633+00:00",
+      "language": "en",
+      "passage": "After this success, the team went into a period of decline. The club in 1980 was involved in the Totonero scandal and as punishment was relegated to Serie B for the first time in its history. The scandal was centred around a betting syndicate paying players and officials to fix the outcome of matches. Milan achieved promotion back to Serie A at the first attempt, winning the 1980–81 Serie B title, but were again relegated a year later as the team ended its 1981–82 campaign in third-last place. In 1983, Milan won the Serie B title for the second time in three seasons to return to Serie A, where they achieved a sixth-place finish in 1983–84.",
+      "publisher": "Wikipedia",
+      "revision": 1389811783,
+      "section": "History / 10th Scudetto and decline (1970–1986)",
+      "title": "AC Milan",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389811783"
+    },
+    "98-wp-en-1389811783-71dd2c6641f09439": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.071633+00:00",
+      "language": "en",
+      "passage": "Swedish forward Gunnar Nordahl scored 38 goals in the 1950–51 season, 35 of which were in Serie A, setting an Italian football and club record. He went on to become Milan's all-time top goalscorer, scoring 221 goals for the club in 268 games. He is followed in second place by Andriy Shevchenko with 175 goals in 322 games, and Gianni Rivera in third place, who has scored 164 goals in 658 games. Rivera is also Milan's youngest ever goalscorer, scoring in a league match against Juventus at just 17 years.",
+      "publisher": "Wikipedia",
+      "revision": 1389811783,
+      "section": "Club statistics and records",
+      "title": "AC Milan",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389811783"
+    },
+    "98-wp-en-1389811783-99a899e4efe8067f": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.071633+00:00",
+      "language": "en",
+      "passage": "In 1926, Milan moved to the stadium where they still play nowadays: the San Siro. The stadium, officially known as the Stadio Giuseppe Meazza after the former player who represented both Milan and Internazionale, has 75,923 seats. The more commonly used name, \"San Siro\", is the name of the district where it is located. The San Siro was privately built by funding from Milan's president at the time, Piero Pirelli. Construction was performed by 120 workers, and took 13+1⁄2 months to complete. The stadium was owned by the club until it was sold to the city in 1935, and since 1947 it has been shared with Internazionale when the other major Milanese club was accepted as joint tenant.",
+      "publisher": "Wikipedia",
+      "revision": 1389811783,
+      "section": "Stadiums",
+      "title": "AC Milan",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389811783"
+    },
+    "98-wp-en-1389811783-acc52885a56302d6": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.071633+00:00",
+      "language": "en",
+      "passage": "In 1908, Milan experienced a split caused by internal disagreements over the signing of foreign players, which led to the forming of another Milan-based team, Internazionale. Following these events, Milan did not manage to win a single domestic title until 1950–51, with some exceptions represented by the 1915–16 Coppa Federale and the 1917–18 Coppa Mauro, two tournaments played during the First World War which, especially the former, received a lot of attention and proved to be highly competitive, despite them not being officially recognized by the Italian federation.",
+      "publisher": "Wikipedia",
+      "revision": 1389811783,
+      "section": "History / Foundation and early years (1899–1950)",
+      "title": "AC Milan",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389811783"
+    },
+    "98-wp-en-1389811783-ad436819040d44a6": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.071633+00:00",
+      "language": "en",
+      "passage": "In honour of its English origins, the club has retained the English spelling of the city's name, as opposed to the Italian spelling Milano, which it was forced to bear under the fascist regime. Milan won its first Italian championship in 1901, interrupting a three-year hegemony of Genoa, and a further two in succession in 1906 and 1907. The club proved successful in the first decade of its existence, with several important trophies won, including, among others, the Medaglia del Re three times, the Palla Dapples 23 times and the FGNI tournament five times, a competition organized by the Italian Gymnastics Federation but not officially recognized by the Italian Football Federation.",
+      "publisher": "Wikipedia",
+      "revision": 1389811783,
+      "section": "History / Foundation and early years (1899–1950)",
+      "title": "AC Milan",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389811783"
+    },
+    "98-wp-en-1389811783-adec1bcb81a20aef": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.071633+00:00",
+      "language": "en",
+      "passage": "Milan's next period of success came under another former player, Carlo Ancelotti. After his appointment in November 2001, Ancelotti took Milan to the 2003 Champions League final, where they defeated Juventus on penalties to win the club's sixth European Cup. The team then won the Scudetto in 2003–04 before reaching the 2005 Champions League final, where they were beaten by Liverpool on penalties despite leading 3–0 at half-time. Two years later, the two teams met again in the 2007 Champions League final, with Milan winning 2–1 to lift the title for a seventh time. The team then won its first FIFA Club World Cup in December 2007. In 2009, after becoming Milan's second longest serving manager with 420 matches overseen, Ancelotti left the club to take over as manager at Chelsea.",
+      "publisher": "Wikipedia",
+      "revision": 1389811783,
+      "section": "History / Berlusconi's ownership and international glory (1986–2012)",
+      "title": "AC Milan",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389811783"
+    },
+    "98-wp-en-1389811783-b2e0b0206e52658f": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.071633+00:00",
+      "language": "en",
+      "passage": "The 1950s saw the club return to the top of Italian football, headed by the famous Gre-No-Li Swedish trio Gunnar Gren, Gunnar Nordahl and Nils Liedholm. This was one of the club's most successful periods domestically, with the Scudetto going to Milan in 1951, 1955, 1957 and 1959. This decade witnessed also the first European successes of Milan, with the 1951 and 1956 Latin Cup triumphs against Lille and Athletic Bilbao. Milan was also the first Italian club to take part to the newly born European Cup in the 1955–56 season, and reached the final two years later, when they were defeated by Real Madrid.",
+      "publisher": "Wikipedia",
+      "revision": 1389811783,
+      "section": "History / Return to victory and international affirmation (1950–1970)",
+      "title": "AC Milan",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389811783"
+    },
+    "98-wp-en-1389811783-b9c42ef162ac42ed": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.071633+00:00",
+      "language": "en",
+      "passage": "Red and black are the colours which have represented the club throughout its entire history. They were chosen by its founder Herbert Kilpin, who took a set of black and red shirts from his former club Notts Olympic with him when moving to Milan, and he claimed the colours represented the players' fiery ardour (red) and the opponents' fear to challenge the team (black). Rossoneri, the team's widely used nickname, literally means \"the red & blacks\" in Italian, in reference to the colours of the stripes on its jersey.",
+      "publisher": "Wikipedia",
+      "revision": 1389811783,
+      "section": "Colours and badge",
+      "title": "AC Milan",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389811783"
+    },
+    "98-wp-en-1389811783-bb543dcac2f1d907": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.071633+00:00",
+      "language": "en",
+      "passage": "AC Milan was founded as Milan Foot-Ball and Cricket Club in 1899 by English expatriate Herbert Kilpin. The club claims 16 December of that year as their foundation date, but historical evidence seems to suggest that the club was actually founded a few days after, most likely on 18 December. However, with the club's charter being lost, the exact date remains open to debate.",
+      "publisher": "Wikipedia",
+      "revision": 1389811783,
+      "section": "History / Foundation and early years (1899–1950)",
+      "title": "AC Milan",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389811783"
+    },
+    "98-wp-en-1389811783-ee26ed29031300ea": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.071633+00:00",
+      "language": "en",
+      "passage": "On 20 February 1986, entrepreneur Silvio Berlusconi (who owned Fininvest and Mediaset) acquired the club and saved it from bankruptcy; he invested vast amounts of money, appointed rising manager Arrigo Sacchi at the helm of the Rossoneri and signed Dutch internationals Ruud Gullit, Marco van Basten and Frank Rijkaard. The Dutch trio added an attacking impetus to the team, and complemented the club's Italian internationals Paolo Maldini, Franco Baresi, Alessandro Costacurta and Roberto Donadoni. Under Sacchi, Milan won its first Scudetto in nine years in the 1987–88 season. The following year, the club won its first European Cup in two decades, beating Romanian club Steaua București 4–0 in the final. Milan retained their title with a 1–0 win over Benfica a year later and was the last team to win back-to-back European Cups until Real Madrid's win in 2017. The Milan team of 1988–1990, nicknamed the \"Immortals\" in the Italian media, has been voted the best club side of all time in a global poll of experts conducted by World Soccer magazine.",
+      "publisher": "Wikipedia",
+      "revision": 1389811783,
+      "section": "History / Berlusconi's ownership and international glory (1986–2012)",
+      "title": "AC Milan",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389811783"
+    },
+    "98-wp-it-153627681-3a7b898b3e6a2775": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:08.391916+00:00",
+      "language": "it",
+      "passage": "Nel corso degli anni il sistema giovanile è stato inoltre responsabile della formazione di alcuni dei più importanti giocatori rossoneri della storia, tra i quali spiccano i primi tre calciatori per numero di presenze con la maglia del Milan, ovvero Paolo Maldini, Franco Baresi e Alessandro Costacurta.",
+      "publisher": "Wikipedia",
+      "revision": 153627681,
+      "section": "Società / Settore giovanile",
+      "title": "Associazione Calcio Milan",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153627681"
+    },
+    "98-wp-it-153627681-3c20f6417aaeb868": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:08.391916+00:00",
+      "language": "it",
+      "passage": "L'anno seguente il Milan si laureò campione d'Italia, interrompendo la serie di vittorie consecutive del Genoa, sconfitto in finale per 3-0. Per il bis occorse aspettare il 1906, quando ad essere battuta fu la Juventus che rifiutò di disputare la ripetizione della gara di spareggio sul campo dell'US Milanese, non condividendo la decisione della FIF sulla scelta della sede della partita. Nel 1907 arrivò il terzo successo, grazie al primo posto nel girone finale a cui parteciparono Torino e Andrea Doria.",
+      "publisher": "Wikipedia",
+      "revision": 153627681,
+      "section": "Storia / Dagli esordi al secondo dopoguerra",
+      "title": "Associazione Calcio Milan",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153627681"
+    },
+    "98-wp-it-153627681-846992550b379650": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:08.391916+00:00",
+      "language": "it",
+      "passage": "Subentrati al Marsiglia, squalificato a seguito del caso Valenciennes-Olympique Marsiglia, i rossoneri persero ambedue le gare che assegnavano la Supercoppa UEFA 1993 (per 2-1 complessivo contro il Parma) e la Coppa Intercontinentale 1993 (per 3-2 contro il San Paolo). L'annata 1993-94 fu invece memorabile, impreziosita dal double scudetto-UEFA Champions League, coppa vinta in finale per 4-0 contro il Barça allenato da Johan Cruijff malgrado le assenze di Franco Baresi e Alessandro Costacurta per squalifica; si aggiudicò, poi, la Supercoppa italiana 1994 e la Supercoppa UEFA 1994, ma fu sconfitto per 2-0 nella Coppa Intercontinentale 1994 dagli argentini del Vélez Sarsfield e per 1-0 nella finale di UEFA Champions League 1994-1995, raggiunta per il terzo anno consecutivo, dal giovane Ajax del tecnico Louis van Gaal. Al termine della stagione 1995-96, conclusa con la vittoria del quarto scudetto in cinque anni, Capello lasciò la panchina all'uruguaiano Óscar Tabárez.",
+      "publisher": "Wikipedia",
+      "revision": 153627681,
+      "section": "Storia / Gli anni novanta e duemila",
+      "title": "Associazione Calcio Milan",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153627681"
+    },
+    "98-wp-it-153627681-8856790b1fed24d5": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:08.391916+00:00",
+      "language": "it",
+      "passage": "Nel 1961-62 il Milan vinse il suo ottavo titolo con Nereo Rocco in panchina, il capocannoniere José Altafini in attacco e un giovane Gianni Rivera in campo. Cambiata, all'inizio della stagione seguente, la denominazione in Milan Associazione Calcio, il club ottenne il primo successo nella massima competizione continentale trionfando per 2-1, grazie a una doppietta di Altafini, nella finale di Wembley contro il Benfica e Cesare Maldini fu il primo capitano di una squadra italiana a sollevare la Coppa dei Campioni. Il 16 novembre 1963 i rossoneri, con Giuseppe Viani in panchina dopo il passaggio di Rocco al Torino, persero però per 1-0 in maniera piuttosto controversa lo spareggio della Coppa Intercontinentale giocato allo Stadio Maracanã contro il Santos di Pelé. Questa fu l'ultima stagione sotto la presidenza di Andrea Rizzoli, che si dimise dopo nove anni in cui vinse 4 scudetti, una Coppa Latina, una Coppa dei Campioni ed edificò il centro sportivo di Milanello.",
+      "publisher": "Wikipedia",
+      "revision": 153627681,
+      "section": "Storia / Gli anni cinquanta e sessanta",
+      "title": "Associazione Calcio Milan",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153627681"
+    },
+    "98-wp-it-153627681-8ba3e5c023593af2": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:08.391916+00:00",
+      "language": "it",
+      "passage": "A livello individuale, il giocatore con il maggior numero di presenze in rossonero è Paolo Maldini, con 902 partite disputate in 25 stagioni dal 1984 al 2009. Seguono Franco Baresi (719 presenze, 20 stagioni), Alessandro Costacurta (663 presenze, 21 stagioni), Gianni Rivera (658 presenze, 19 stagioni) e Mauro Tassotti (583 presenze, 17 stagioni). Il capocannoniere di tutti i tempi è invece lo svedese Gunnar Nordahl con 221 gol segnati in 8 stagioni. Alle sue spalle Andrij Ševčenko (175 gol in 8 stagioni), Gianni Rivera (164 in 19 stagioni), José Altafini (161 in 7 stagioni) e Aldo Boffi (136 in 9 stagioni).",
+      "publisher": "Wikipedia",
+      "revision": 153627681,
+      "section": "Statistiche e record / Statistiche individuali",
+      "title": "Associazione Calcio Milan",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153627681"
+    },
+    "98-wp-it-153627681-b4f1bb3b44adeae0": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:08.391916+00:00",
+      "language": "it",
+      "passage": "Nel 2004-2005 la squadra fu artefice di un'altra stagione ad alti livelli, aperta con la vittoria della Supercoppa italiana 2004 contro la Lazio e chiusa con il secondo posto in campionato e la sconfitta-beffa nella finale di UEFA Champions League contro il Liverpool, che nel secondo tempo rimontò in soli sei minuti dallo 0-3 e vinse la coppa ai rigori. Nel 2005-2006 i rossoneri si fermarono in semifinale in UEFA Champions League e conclusero il campionato al secondo posto. Nell'estate seguente il club fu coinvolto nello \"scandalo Calciopoli\" e subì una penalizzazione di 30 punti che lo relegò al terzo posto e un'ulteriore penalizzazione di 8 punti da scontare nel campionato successivo.",
+      "publisher": "Wikipedia",
+      "revision": 153627681,
+      "section": "Storia / Gli anni novanta e duemila",
+      "title": "Associazione Calcio Milan",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153627681"
+    },
+    "98-wp-it-153627681-bee12451ed6652aa": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:08.391916+00:00",
+      "language": "it",
+      "passage": "La più grande rivale del Milan è l'altra compagine meneghina, l'Inter, il cui derby è detto della Madonnina per la relativa statua posta in cima al Duomo; anche con la Juventus, nonostante alcuni accordi passati stipulati a livello di società, vi è da sempre una rivalità molto accesa, essendo le squadre italiane più titolate. Le due squadre hanno pure disputato una finale di Champions League, il 28 maggio 2003 all'Old Trafford, vinta ai rigori dai rossoneri per 3-2.",
+      "publisher": "Wikipedia",
+      "revision": 153627681,
+      "section": "Tifoseria / Gemellaggi e rivalità",
+      "title": "Associazione Calcio Milan",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153627681"
+    },
+    "98-wp-it-153627681-c53fd33fed99cfca": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:08.391916+00:00",
+      "language": "it",
+      "passage": "Dopo alcune stagioni opache, che videro come unico successo la Coppa Italia 1966-1967, il ritorno in panchina di Rocco portò, l'annata seguente, a vincere il nono scudetto e la Coppa delle Coppe, messa in bacheca battendo al De Kuip di Rotterdam l'Amburgo grazie ad una doppietta di Kurt Hamrin. Nel campionato successivo il Milan giunse secondo a pari punti con il Cagliari, alle spalle della Fiorentina, ma vinse la sua seconda Coppa dei Campioni battendo per 4-1 nella finale di Madrid l'Ajax di Rinus Michels. In quell'anno il Milan si aggiudicò la Coppa Intercontinentale, in virtù del successo nella doppia finale contro gli argentini dell'Estudiantes (3-0; 1-2). A questi allori di squadra si aggiunse anche la vittoria di Rivera nel Pallone d'oro 1969, primo italiano a riuscirvi.",
+      "publisher": "Wikipedia",
+      "revision": 153627681,
+      "section": "Storia / Gli anni cinquanta e sessanta",
+      "title": "Associazione Calcio Milan",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153627681"
+    },
+    "98-wp-it-153627681-ca12aeb1fdafbf4b": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:08.391916+00:00",
+      "language": "it",
+      "passage": "Nel dicembre 1925 iniziò, a spese di Piero Pirelli, allora presidente rossonero, la costruzione dello stadio di San Siro, così chiamato dal nome del quartiere di Milano in cui sorgeva. Il nuovo impianto fu ufficialmente inaugurato il 19 settembre dell'anno seguente con una partita tra Milan e Inter, vincitrice per 6-3. Da quel momento il Milan vi gioca, tranne poche eccezioni, le partite interne: San Siro era infatti raggiungibile con difficoltà dai tifosi per via della penuria di energia elettrica, necessaria a far funzionare i tram che portavano i tifosi allo stadio. Nell'aprile 1935 il comune di Milano acquisì la proprietà dello stadio di San Siro che, dalla stagione 1947-48, divenne anche l'impianto casalingo dei nerazzurri. Nel 1980 lo stadio, che ha una capienza di 75 923 posti, fu intitolato a Giuseppe Meazza, ex calciatore di entrambe le società milanesi nonché della Nazionale italiana di calcio.",
+      "publisher": "Wikipedia",
+      "revision": 153627681,
+      "section": "Strutture / Stadio",
+      "title": "Associazione Calcio Milan",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153627681"
+    },
+    "98-wp-it-153627681-d5a13713e7541167": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:08.391916+00:00",
+      "language": "it",
+      "passage": "Il quarto scudetto arrivò nel 1950-1951, dopo 44 anni di attesa, insieme alla prestigiosa Coppa Latina 1951, vinta battendo in finale i francesi del Lille per 5-0, grazie ai gol del celebre trio svedese Gre-No-Li e alle parate di Lorenzo Buffon, sotto la guida tecnica dell'ungherese Lajos Czeizler. Negli anni seguenti si unirono alla squadra altri campioni come Juan Alberto Schiaffino, Osvaldo Bagnoli, Luigi Radice e Cesare Maldini che, capitanati da Nils Liedholm, furono fra i protagonisti delle vittorie nella Coppa Latina 1956, conquistata ai danni dell'Athletic Bilbao, e di altri 3 campionati (1954-1955, 1956-1957 e 1958-1959). Nel 1958 il Milan raggiunse la sua prima finale di Coppa dei Campioni, perdendo però per 3-2 ai supplementari contro il grande Real Madrid, vincitore delle prime cinque edizioni del trofeo.",
+      "publisher": "Wikipedia",
+      "revision": 153627681,
+      "section": "Storia / Gli anni cinquanta e sessanta",
+      "title": "Associazione Calcio Milan",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153627681"
+    },
+    "98-wp-it-153627681-f51276a163461340": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:08.391916+00:00",
+      "language": "it",
+      "passage": "Negli anni sessanta si stabilirono in vari settori della curva sud dello stadio San Siro i primi nuclei del tifo organizzato rossonero, fra cui la Fossa dei Leoni, il gruppo ultras più antico del calcio italiano, nato a Milano nel 1968 e scioltosi nel 2005 a seguito di aspri dissidi con altri gruppi ultrà rossoneri, le Brigate Rossonere, fondate nel 1975 e il Commandos Tigre, poi confluiti tutti nel gruppo Curva Sud Milano. Politicamente gli ultras del Milan, che nelle partite casalinghe occupano la Curva Sud, non hanno mai espresso una preferenza marcata, anche se tradizionalmente venivano associati alla sinistra, fino in tempi più recenti quando, sotto la presidenza di Silvio Berlusconi, sono stati avvicinati alla destra.",
+      "publisher": "Wikipedia",
+      "revision": 153627681,
+      "section": "Tifoseria / Storia",
+      "title": "Associazione Calcio Milan",
+      "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153627681"
+    }
+  }
+}

@@ -91,7 +91,7 @@ def initialize(db):
 
 
 def unpack(resource, data):
-    scoped = re.fullmatch(r"matchday-(PL|SA)-(\d{4})-(matches|standings)", resource)
+    scoped = re.fullmatch(r"matchday-(PL|SA|PD|DED)-(\d{4})-(matches|standings)", resource)
     if scoped:
         resource = scoped[3]
     if data["competition"]["code"] != (scoped[1] if scoped else "PL"):
@@ -216,7 +216,7 @@ def evidence(db, key):
         fetched=fetched,
         season=season.get("startDate"),
         original=row,
-        matchId=identity if name == "matches" or name.startswith("detail-") else None,
+        matchId=identity if name == "matches" or name.startswith("detail-") or name.endswith("-matches") else None,
         effective=row,
         corrections=[],
     )

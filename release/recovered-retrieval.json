@@ -1,0 +1,69 @@
+{
+  "table": "match_history",
+  "division": "E0",
+  "rows": 9410,
+  "archive_sha256": "4858858f578f2cac0da12d18a10204c02d79728522173c5a50ecc86757b19d3c",
+  "scope": "Resolved team labels and optional ISO date. Four exact fixtures, one absent date, one ambiguous pair.",
+  "seconds": 0.31,
+  "cases": [
+    {
+      "question": "What was the score when Man City played QPR on 2012-05-13?",
+      "expected": 77484,
+      "retrieved": {
+        "structured": 77484,
+        "graph": 77484,
+        "lexical": 77484
+      }
+    },
+    {
+      "question": "Who won Liverpool v Man United on 2023-03-05?",
+      "expected": 205699,
+      "retrieved": {
+        "structured": 205699,
+        "graph": 205699,
+        "lexical": 205699
+      }
+    },
+    {
+      "question": "How did Everton get on against Liverpool on 2024-04-24?",
+      "expected": 220139,
+      "retrieved": {
+        "structured": 220139,
+        "graph": 220139,
+        "lexical": 220139
+      }
+    },
+    {
+      "question": "Did Chelsea beat Tottenham on 2016-05-02?",
+      "expected": 124594,
+      "retrieved": {
+        "structured": 124594,
+        "graph": 124594,
+        "lexical": 124594
+      }
+    },
+    {
+      "question": "What was the Everton v Liverpool score on 2024-04-23?",
+      "expected": null,
+      "retrieved": {
+        "structured": null,
+        "graph": null,
+        "lexical": null
+      }
+    },
+    {
+      "question": "Which league match do you mean by Liverpool versus Everton?",
+      "expected": "ambiguous",
+      "retrieved": {
+        "structured": "ambiguous",
+        "graph": "ambiguous",
+        "lexical": "ambiguous"
+      }
+    }
+  ],
+  "correct": {
+    "structured": 6,
+    "graph": 6,
+    "lexical": 6
+  }
+}

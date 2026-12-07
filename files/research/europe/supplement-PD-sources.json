@@ -1,0 +1,792 @@
+{
+  "competition": "PD",
+  "season": 2026,
+  "approved_hosts": [
+    "www.realracingclub.es",
+    "www.osasuna.es",
+    "www.uefa.com",
+    "www.valenciacf.com",
+    "www.fcbarcelona.es",
+    "www.elchecf.es"
+  ],
+  "clubs": {
+    "5335": [
+      {
+        "publisher": "Real Racing Club",
+        "title": "Una década sin Nando Yosu, la mayor leyenda del Real Racing Club - Real Racing Club",
+        "language": "es",
+        "url": "https://www.realracingclub.es/noticias/una-decada-sin-nando-yosu-la-mayor-leyenda-del-real-racing-club",
+        "revision": "53bb4eb738fecdef09a27155cdf08ce67edbc87babc7f2e3f4cedfbc23a0d0cc",
+        "attribution": "Real Racing Club",
+        "selections": [
+          {
+            "block_sha256": "9c4179dc9de39a87ef2f69a02eaedc4710196755a2364dc72af4ef5298e2e163",
+            "start": 308,
+            "end": 748,
+            "sha256": "93baff47cc70fb1ed99627e6fc6cb0ff34dd7a2034ad878bc64d96bc2ec6b01a"
+          },
+          {
+            "block_sha256": "1f4adb5749c84c5d40cbc4d5cd28ea0b9808979d2b96853e37e13f9254a98447",
+            "start": 0,
+            "end": 657,
+            "sha256": "1f4adb5749c84c5d40cbc4d5cd28ea0b9808979d2b96853e37e13f9254a98447"
+          }
+        ]
+      },
+      {
+        "publisher": "Real Racing Club",
+        "title": "Juan Antonio Sañudo pone fin a su etapa en el Real Racing Club al expresar su deseo de concluir su vida laboral - Real Racing Club",
+        "language": "es",
+        "url": "https://www.realracingclub.es/noticias/juan-antonio-sanudo-pone-fin-a-su-etapa-en-el-real-racing-club-al-expresar-su-deseo-de-concluir-su-vida-laboral",
+        "revision": "c345b2c4976b12b4bd55243b4968c95f950dda43622d5ec6845668ba759bd14b",
+        "attribution": "Real Racing Club",
+        "selections": [
+          {
+            "block_sha256": "cfda2bf6931e800eed5fae29009753617bc3e0136915f4803ca1639fbe2b0563",
+            "start": 587,
+            "end": 977,
+            "sha256": "932033521343bcf0d64e6b374af12d284b5de12d95c43e25330ef55b108ba626"
+          }
+        ]
+      },
+      {
+        "title": "Pedro Munitis",
+        "language": "es",
+        "revision": 176441456,
+        "pageid": 259661,
+        "entity": "Q372326",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176441456",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "publisher": "Wikipedia",
+        "selections": [
+          {
+            "block_sha256": "23486675868f9affb4265067b437c9f8276c2dd926fad169301513c6ac9b360d",
+            "start": 0,
+            "end": 417,
+            "sha256": "23486675868f9affb4265067b437c9f8276c2dd926fad169301513c6ac9b360d"
+          },
+          {
+            "block_sha256": "bc243bb20c3a133d90c8cfaa3159da1878a557130e93c907e70391643c4d0e75",
+            "start": 0,
+            "end": 1008,
+            "sha256": "bc243bb20c3a133d90c8cfaa3159da1878a557130e93c907e70391643c4d0e75"
+          }
+        ]
+      },
+      {
+        "title": "Nando Yosu",
+        "language": "es",
+        "revision": 169201109,
+        "pageid": 379891,
+        "entity": "Q1749041",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/169201109",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "publisher": "Wikipedia",
+        "selections": [
+          {
+            "block_sha256": "ec9ca3cf3d08b7f2b75db15c5805b172495a023582560f3e85eb8b564f61dd20",
+            "start": 0,
+            "end": 833,
+            "sha256": "ec9ca3cf3d08b7f2b75db15c5805b172495a023582560f3e85eb8b564f61dd20"
+          }
+        ]
+      },
+      {
+        "title": "José María Ceballos",
+        "language": "es",
+        "revision": 164935725,
+        "pageid": 1210900,
+        "entity": "Q9014378",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/164935725",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "publisher": "Wikipedia",
+        "selections": [
+          {
+            "block_sha256": "e5a3074026e3877dddb3b7073cdb5cb0486c2f1fb43935c2e33e3c173395edeb",
+            "start": 0,
+            "end": 97,
+            "sha256": "e5a3074026e3877dddb3b7073cdb5cb0486c2f1fb43935c2e33e3c173395edeb"
+          },
+          {
+            "block_sha256": "bd62bb693bd982c34abb4295abc4565c8aace2999f081626f9f11b2d0930e5e0",
+            "start": 0,
+            "end": 562,
+            "sha256": "bd62bb693bd982c34abb4295abc4565c8aace2999f081626f9f11b2d0930e5e0"
+          },
+          {
+            "block_sha256": "b4968321e5998664cb7f77e5733242998f41633226e9549fdafbff234f965765",
+            "start": 0,
+            "end": 376,
+            "sha256": "b4968321e5998664cb7f77e5733242998f41633226e9549fdafbff234f965765"
+          }
+        ]
+      },
+      {
+        "title": "Tuto Sañudo",
+        "language": "es",
+        "revision": 175042344,
+        "pageid": 3432184,
+        "entity": "Q9090647",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/175042344",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "publisher": "Wikipedia",
+        "selections": [
+          {
+            "block_sha256": "0aa263752f0112ea5c5b1caf2f911a9b0106434225af1bc697deb4459c87a8ff",
+            "start": 0,
+            "end": 232,
+            "sha256": "0aa263752f0112ea5c5b1caf2f911a9b0106434225af1bc697deb4459c87a8ff"
+          }
+        ]
+      }
+    ],
+    "77": [
+      {
+        "title": "Athletic Club",
+        "language": "es",
+        "revision": 176550034,
+        "pageid": 31120,
+        "entity": "Q8687",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176550034",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "c5b4b05b0d75cbe23f5713c72fa61fb86e97700e8f8625370030339df8222a9e",
+            "start": 0,
+            "end": 376,
+            "sha256": "2f9638c579438480f1b3633eaafc2a673d6be5ecad60ca9c117edf139a3d3224"
+          },
+          {
+            "block_sha256": "3191768e2564d30f676d70c26d79978fe783da70dae3f3b57775a63399f4ecf9",
+            "start": 602,
+            "end": 810,
+            "sha256": "f45a7bd4a89cf157360751978a7f7bbccff880b4884fc5ea90472e7e1e20cd3d"
+          },
+          {
+            "block_sha256": "4df790d7fbfacfa992254abf4ed54f733c28b6741f31e1df9d22a2031ee124d4",
+            "start": 0,
+            "end": 734,
+            "sha256": "6e2e82bdd7d1cf09a53bfd6dca600bade164b9e3eeb3c075446095811e033be3"
+          }
+        ]
+      },
+      {
+        "title": "Derbi vasco",
+        "language": "es",
+        "revision": 176323048,
+        "pageid": 1629000,
+        "entity": "Q3023610",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176323048",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "c2959aa0241112c7c3a1ce78b8720098568064bf67d57952fc535df07a5ed737",
+            "start": 0,
+            "end": 226,
+            "sha256": "29d69275411aaa3c783f808ec67aded2b0cc45b799cd9609bc31941ffb87ce54"
+          },
+          {
+            "block_sha256": "11e5ef038a5490caf7c42250f975fab6676dcab1b9be2e7db23183b9457f2da8",
+            "start": 0,
+            "end": 413,
+            "sha256": "11e5ef038a5490caf7c42250f975fab6676dcab1b9be2e7db23183b9457f2da8"
+          }
+        ]
+      }
+    ],
+    "78": [
+      {
+        "title": "Club Atlético de Madrid",
+        "language": "es",
+        "revision": 176539963,
+        "pageid": 97193,
+        "entity": "Q8701",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176539963",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "919faf6de9ffd09c7c1f5a6457a1b34e92b5e464523e65dc3ceb9b5467e2fdd5",
+            "start": 0,
+            "end": 427,
+            "sha256": "919faf6de9ffd09c7c1f5a6457a1b34e92b5e464523e65dc3ceb9b5467e2fdd5"
+          },
+          {
+            "block_sha256": "7a29280cf5f905b7d1420c4d71398dd25df7308b24059c8bfb4335940ea2290d",
+            "start": 717,
+            "end": 1149,
+            "sha256": "c52e1c44d8e6103af8d66c5b820db17565b5daa31bb3719546964c027964d809"
+          }
+        ]
+      },
+      {
+        "title": "Germán Gómez Gómez",
+        "language": "es",
+        "revision": 159259549,
+        "pageid": 1636265,
+        "entity": "Q5552304",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/159259549",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "208bf519cf3a2bb27c39b8c893be41009be2561d1b6a72372106c5b185967eb0",
+            "start": 0,
+            "end": 261,
+            "sha256": "208bf519cf3a2bb27c39b8c893be41009be2561d1b6a72372106c5b185967eb0"
+          },
+          {
+            "block_sha256": "19a1cd20ecc2cedb6885455bd8f396ad2a6c986da0bb1fe8fcf89f0c6545694c",
+            "start": 0,
+            "end": 266,
+            "sha256": "19a1cd20ecc2cedb6885455bd8f396ad2a6c986da0bb1fe8fcf89f0c6545694c"
+          }
+        ]
+      },
+      {
+        "title": "Diego Forlán",
+        "language": "es",
+        "revision": 176349927,
+        "pageid": 153809,
+        "entity": "Q261534",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176349927",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "3e0eae21181166d430afc25704a82847b5b5cd93ca49b852c25ccb4bdb0cd318",
+            "start": 0,
+            "end": 262,
+            "sha256": "3e0eae21181166d430afc25704a82847b5b5cd93ca49b852c25ccb4bdb0cd318"
+          }
+        ]
+      }
+    ],
+    "79": [
+      {
+        "title": "Club Atlético Osasuna",
+        "language": "es",
+        "revision": 176586928,
+        "pageid": 78835,
+        "entity": "Q10286",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176586928",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "52f51cf38fe011d814630a0febea922f7a54ae3630fd443c0fae968fdf9556ce",
+            "start": 0,
+            "end": 223,
+            "sha256": "52f51cf38fe011d814630a0febea922f7a54ae3630fd443c0fae968fdf9556ce"
+          },
+          {
+            "block_sha256": "f05bda396ea63d1bea5ce8214a4360c40a4fca4df206f53bb4a3f365a1a3749a",
+            "start": 0,
+            "end": 282,
+            "sha256": "67e59790e9dbac81aed633f142863b104aca01535816f5d40c3a28b93beaa427"
+          },
+          {
+            "block_sha256": "5662ef7a353d267bb6111bf680143de879fbcff1c4aa54c36d6b80192e1ae7c2",
+            "start": 0,
+            "end": 362,
+            "sha256": "604195cf5877430f7808c67061e801c3a760b849efff02367b70a8f4aef9a50e"
+          }
+        ]
+      },
+      {
+        "title": "Oier Sanjurjo",
+        "language": "es",
+        "revision": 172944761,
+        "pageid": 2214586,
+        "entity": "Q2499826",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/172944761",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "058b4656b41fb59d7687d1234174485a5ce8dd8a0804e9cb5694293c95daa400",
+            "start": 597,
+            "end": 700,
+            "sha256": "4e2967127990c62fef97d87d26ecbdb23378b057d9702ed2a8a969901014bbab"
+          },
+          {
+            "block_sha256": "8b044e19e2701819e23b6d579d422fed9cea8f6ddb6a063e6a392b481caa8790",
+            "start": 0,
+            "end": 245,
+            "sha256": "8b044e19e2701819e23b6d579d422fed9cea8f6ddb6a063e6a392b481caa8790"
+          }
+        ]
+      },
+      {
+        "title": "Años 2000",
+        "language": "es",
+        "revision": "29e838ea4850d9ab51989f97dc742ef0ee9474c3eacec4f2e0622818d7ce9144",
+        "url": "https://www.osasuna.es/anos-2000",
+        "publisher": "CA Osasuna",
+        "attribution": "CA Osasuna",
+        "selections": [
+          {
+            "block_sha256": "9217b8bf3337e0e577eaa15c172d6c762a89fd142690dd12e2ca18ca4754f5e7",
+            "start": 369,
+            "end": 494,
+            "sha256": "bd674916fe07d12930f72ca51cd757434c95d540847710da0667e5bc1dc65286"
+          }
+        ]
+      }
+    ],
+    "80": [
+      {
+        "title": "Estadio de Sarriá",
+        "language": "es",
+        "revision": 174794254,
+        "pageid": 332912,
+        "entity": "Q1325234",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/174794254",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "d0db9d972b96be2e33071f8196dd9a5521f20b2e107ae97fa9f5237f81853218",
+            "start": 0,
+            "end": 310,
+            "sha256": "d0db9d972b96be2e33071f8196dd9a5521f20b2e107ae97fa9f5237f81853218"
+          },
+          {
+            "block_sha256": "519149739c492232b18bdf31f677e84d63d78965be6f81bcd6ba6fd51e144bb9",
+            "start": 0,
+            "end": 201,
+            "sha256": "bec93e9c960722235f58d14be89f7b4ffa12293d34dfdac2d922674d89b28d06"
+          }
+        ]
+      },
+      {
+        "title": "Raúl Tamudo",
+        "language": "es",
+        "revision": 175980154,
+        "pageid": 373367,
+        "entity": "Q312946",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/175980154",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "77ab9e6750a8f8b863491c513c3b4524fc02b287be706085c456c0af1f7f7ee1",
+            "start": 0,
+            "end": 592,
+            "sha256": "fe5b110ff50cba8d6246d88f8aaecf5b23f8ea47e6c3b14fcdf7f7222d01fc78"
+          }
+        ]
+      }
+    ],
+    "82": [
+      {
+        "title": "Albín fires Getafe into last eight",
+        "language": "en",
+        "revision": "455f900a0bcfa5f4e942f132dd1d2a1c690faf8c0a0f0a69004579a08787aa29",
+        "url": "https://www.uefa.com/uefaeuropaleague/news/01cb-0e6f2539ee9a-d667bcbb7833-1000--albin-fires-getafe-into-last-eight/",
+        "publisher": "UEFA",
+        "attribution": "UEFA",
+        "selections": [
+          {
+            "block_sha256": "680c7205a0d8bcb48926a4ab2768fed138139e114ceacbcecf809fa41b73e0a2",
+            "start": 0,
+            "end": 137,
+            "sha256": "680c7205a0d8bcb48926a4ab2768fed138139e114ceacbcecf809fa41b73e0a2"
+          }
+        ]
+      }
+    ],
+    "84": [
+      {
+        "title": "Isco",
+        "language": "es",
+        "revision": 176429683,
+        "pageid": 4655010,
+        "entity": "Q80892",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176429683",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "a3fe7c1bc9c37bfba2e04183d0585b020e902309e08532acc9439e305f15cb11",
+            "start": 0,
+            "end": 352,
+            "sha256": "cbbc13151064f72695f30445e357f6849654ba74c3cb370a2529c0f2a689c25c"
+          },
+          {
+            "block_sha256": "fad4195118c51a05440322141e5e46b6f58c885cda76fa0417e39bd86fbfcb4a",
+            "start": 0,
+            "end": 478,
+            "sha256": "40a2b09c3a121a3b73f409856d63b3189f3b0330eac45618f5c601c7927ad008"
+          }
+        ]
+      },
+      {
+        "title": "Pablo Guede",
+        "language": "es",
+        "revision": 176589432,
+        "pageid": 160436,
+        "entity": "Q6056049",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176589432",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "bd87076dcf953c7d50213704711532c12117b9b4b8ef929ee782a58c07dd6aac",
+            "start": 0,
+            "end": 538,
+            "sha256": "bd87076dcf953c7d50213704711532c12117b9b4b8ef929ee782a58c07dd6aac"
+          },
+          {
+            "block_sha256": "75eb60d1f581ed55711afd22144ccec6905f560c0e03718b19c58207b4e2a9b8",
+            "start": 0,
+            "end": 127,
+            "sha256": "75eb60d1f581ed55711afd22144ccec6905f560c0e03718b19c58207b4e2a9b8"
+          },
+          {
+            "block_sha256": "389210912b6bcb4a7ca7080d1ea500dfe607b6e19e38375932d245c6229a7acc",
+            "start": 0,
+            "end": 242,
+            "sha256": "389210912b6bcb4a7ca7080d1ea500dfe607b6e19e38375932d245c6229a7acc"
+          }
+        ]
+      }
+    ],
+    "86": [
+      {
+        "title": "Real Madrid Club de Fútbol",
+        "language": "es",
+        "revision": 176595596,
+        "pageid": 10627,
+        "entity": "Q8682",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176595596",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "5bf090470f0124b31f6e762ab8a46e64d7e266a4953f4aed323e3360675066e4",
+            "start": 0,
+            "end": 312,
+            "sha256": "5bf090470f0124b31f6e762ab8a46e64d7e266a4953f4aed323e3360675066e4"
+          },
+          {
+            "block_sha256": "a76fe2e7e590a558a920241b3f1a045c855ca2beaed8180a2078347e71d9a8d4",
+            "start": 0,
+            "end": 281,
+            "sha256": "a76fe2e7e590a558a920241b3f1a045c855ca2beaed8180a2078347e71d9a8d4"
+          }
+        ]
+      }
+    ],
+    "87": [
+      {
+        "title": "Rayo Vallecano de Madrid",
+        "language": "es",
+        "revision": 176577529,
+        "pageid": 91526,
+        "entity": "Q10300",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176577529",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "f8a66e8f2db710c55a453dd182c0e85d52d72c7cb8e6282c0ba302d219f7c102",
+            "start": 0,
+            "end": 369,
+            "sha256": "f8a66e8f2db710c55a453dd182c0e85d52d72c7cb8e6282c0ba302d219f7c102"
+          }
+        ]
+      },
+      {
+        "title": "Strasbourg 0-1 Rayo Vallecano (agg: 0-2)",
+        "language": "en",
+        "revision": "1691e6117910bf797c6b867d0f6e8e9631a77186df8f190bd726f3afde13805a",
+        "url": "https://www.uefa.com/uefaconferenceleague/news/02a5-20921b385c29-3aad830cbbda-1000--strasbourg-0-1-rayo-vallecano-agg-0-2-rayo-vallecano-book/",
+        "publisher": "UEFA",
+        "attribution": "UEFA",
+        "selections": [
+          {
+            "block_sha256": "c3e699b59c34ec686529a17f64c23df57c5463ffd375003732e29d5c27595afc",
+            "start": 0,
+            "end": 92,
+            "sha256": "c3e699b59c34ec686529a17f64c23df57c5463ffd375003732e29d5c27595afc"
+          },
+          {
+            "block_sha256": "aac0c7caee902a4e7ef18f08f128dd025294546dc874c48b412f45f289dfb0be",
+            "start": 131,
+            "end": 176,
+            "sha256": "43896e43a323e47bd92df23c9f3f851aaca3c87ea6e511dea821f2226a27b197"
+          }
+        ]
+      }
+    ],
+    "88": [
+      {
+        "title": "Levante Unión Deportiva",
+        "language": "es",
+        "revision": 176557149,
+        "pageid": 119570,
+        "entity": "Q8823",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176557149",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "c77d704d8a392ffa942be5d061185ff18da551565304c8e370d03f3f5e3b47f1",
+            "start": 0,
+            "end": 1190,
+            "sha256": "c77d704d8a392ffa942be5d061185ff18da551565304c8e370d03f3f5e3b47f1"
+          },
+          {
+            "block_sha256": "0a0294caccef4882a54712198b98e0a03d408c8b91114212643d5b74caac6048",
+            "start": 0,
+            "end": 344,
+            "sha256": "8236c0d2dd1259fe7066f3c419720ed0bf5e4ef0b972c4a3ed876a94966610b3"
+          }
+        ]
+      }
+    ],
+    "95": [
+      {
+        "title": "Nuestra Historia",
+        "language": "es",
+        "revision": "241898a15c0bead8bb715ac04892d80649625b779c6e8c982d27fccc87245df5",
+        "url": "https://www.valenciacf.com/es/nuestra-historia",
+        "publisher": "Valencia CF",
+        "attribution": "Valencia CF",
+        "selections": [
+          {
+            "block_sha256": "b1a73213a56612a581566105ed7b326ab7e493c2c10c834d3318ce3f9c473a9e",
+            "start": 292,
+            "end": 398,
+            "sha256": "ffdefddb0cce249df4733cb9a8981bc86d42cbb4cb7d9ae48103f6b91398fc06"
+          },
+          {
+            "block_sha256": "b1a73213a56612a581566105ed7b326ab7e493c2c10c834d3318ce3f9c473a9e",
+            "start": 520,
+            "end": 548,
+            "sha256": "2cc35e4c8e2d54d46b82414ed7416eed26b3fa43afc1a6a3a11199aaeedc577f"
+          }
+        ]
+      },
+      {
+        "title": "Valencia Club de Fútbol",
+        "language": "es",
+        "revision": 176322133,
+        "pageid": 46848,
+        "entity": "Q10333",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176322133",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "2c2244a3adc54a772bf5244ddce9a26504a29789a3383bd4262bfa5f2eaa7050",
+            "start": 0,
+            "end": 444,
+            "sha256": "2c2244a3adc54a772bf5244ddce9a26504a29789a3383bd4262bfa5f2eaa7050"
+          }
+        ]
+      }
+    ],
+    "263": [
+      {
+        "title": "Deportivo Alavés",
+        "language": "es",
+        "revision": 176601590,
+        "pageid": 4576747,
+        "entity": "Q223620",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176601590",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "72c96d68f1370a629c992fd4a09cde1346af80f0db3c9bfa90e342081c77f4cf",
+            "start": 0,
+            "end": 865,
+            "sha256": "72c96d68f1370a629c992fd4a09cde1346af80f0db3c9bfa90e342081c77f4cf"
+          },
+          {
+            "block_sha256": "224662e14faffa78afc396d860d63b23601d67e495534522bff607af8c423f96",
+            "start": 0,
+            "end": 365,
+            "sha256": "224662e14faffa78afc396d860d63b23601d67e495534522bff607af8c423f96"
+          },
+          {
+            "block_sha256": "cfe35149d314fbbfbafedb1fd281029b98ce25f859e67551755b486d4cf21365",
+            "start": 0,
+            "end": 171,
+            "sha256": "cfe35149d314fbbfbafedb1fd281029b98ce25f859e67551755b486d4cf21365"
+          }
+        ]
+      },
+      {
+        "title": "Estadio de Mendizorroza",
+        "language": "es",
+        "revision": 172683052,
+        "pageid": 1691571,
+        "entity": "Q1369390",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/172683052",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "d1b9154e721d5bae1b246e6f39b18a3a2ad188b2b17776026e33b3b40404fd63",
+            "start": 0,
+            "end": 260,
+            "sha256": "d1b9154e721d5bae1b246e6f39b18a3a2ad188b2b17776026e33b3b40404fd63"
+          }
+        ]
+      },
+      {
+        "title": "Basque football derbies",
+        "pageid": 54641508,
+        "language": "en",
+        "revision": 1370333578,
+        "entity": "Q39088031",
+        "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1370333578",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "7ae76c939cb587b060774b53afee892ece4fe5511fa7b2bb32ed1ea174f8382c",
+            "start": 0,
+            "end": 417,
+            "sha256": "7ae76c939cb587b060774b53afee892ece4fe5511fa7b2bb32ed1ea174f8382c"
+          }
+        ]
+      }
+    ],
+    "558": [
+      {
+        "title": "Real Club Celta de Vigo",
+        "language": "es",
+        "revision": 176601875,
+        "pageid": 2237279,
+        "entity": "Q8749",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176601875",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "a345c2868fb9f21317d1da224bb0bc94b9d4738abda9d664777d5709601078b1",
+            "start": 1157,
+            "end": 1341,
+            "sha256": "d658858974067e116999eb3baa9e05da00885a86cbcab8b14ba612ad52530423"
+          }
+        ]
+      }
+    ],
+    "560": [
+      {
+        "title": "Lucas Pérez",
+        "language": "es",
+        "revision": 176546844,
+        "pageid": 6298393,
+        "entity": "Q2586675",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176546844",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "2688fd296731ee7d94b78cf398ae6a70777c86364ac2d3b10ff5b8278239342d",
+            "start": 0,
+            "end": 218,
+            "sha256": "2688fd296731ee7d94b78cf398ae6a70777c86364ac2d3b10ff5b8278239342d"
+          },
+          {
+            "block_sha256": "191a47eeac741f116a32bb53a91f918207699862edf9a31cdc2be5ce4ccaedb8",
+            "start": 0,
+            "end": 182,
+            "sha256": "191a47eeac741f116a32bb53a91f918207699862edf9a31cdc2be5ce4ccaedb8"
+          }
+        ]
+      }
+    ],
+    "81": [
+      {
+        "title": "Cien años de la primera transcripción escrita del nombre más popular de nuestro Club",
+        "language": "es",
+        "revision": "e513bed18d278b9d60d7c4c8f8446a22d7ff99f459b6cdf15c8f1bd7dccec13e",
+        "url": "https://www.fcbarcelona.es/es/club/noticias/2921108/100-years-since-fc-barcelona-was-first-written-barca",
+        "publisher": "FC Barcelona",
+        "attribution": "FC Barcelona",
+        "selections": [
+          {
+            "block_sha256": "c7b70d25daf5d992e6d4612e53a9659168e68269aed32b91a7fa4007cc2df38a",
+            "start": 25,
+            "end": 81,
+            "sha256": "2a1a2403815cabd42884e99dfa4b2c95ea75952c9524835d12d81cb349bd935f"
+          },
+          {
+            "block_sha256": "5a34532450ece896fb375cc000d32cc2ea10f3cff556f607dda8c2ce94e03ed5",
+            "start": 0,
+            "end": 45,
+            "sha256": "56f7b1d425f4a74758d210a3625e324981bfeef98271490f7d2d5ccc1c69515c"
+          },
+          {
+            "block_sha256": "5a34532450ece896fb375cc000d32cc2ea10f3cff556f607dda8c2ce94e03ed5",
+            "start": 119,
+            "end": 141,
+            "sha256": "1bbe5e76413bbd90b700f232d4694c6ece5233844842ad88adfd022b04023bb6"
+          }
+        ]
+      }
+    ],
+    "285": [
+      {
+        "title": "Nino (futbolista)",
+        "language": "es",
+        "revision": 174177366,
+        "pageid": 1346579,
+        "entity": "Q513299",
+        "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/174177366",
+        "publisher": "Wikipedia",
+        "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+        "selections": [
+          {
+            "block_sha256": "26f4f5b27a024ca4b8e1133fecf69bbdd3dd8a5d0640eb3bf802de4fbfcc3b6d",
+            "start": 0,
+            "end": 191,
+            "sha256": "57cb7c04022f6ce4e6599a07f5aa878ffd5f74e78639566c82dc7d83bc2bbea0"
+          },
+          {
+            "block_sha256": "54bfbe15e05584d9e19d61f081904b5bd7ccdace1e1426944ff735c08dd4f343",
+            "start": 0,
+            "end": 88,
+            "sha256": "54bfbe15e05584d9e19d61f081904b5bd7ccdace1e1426944ff735c08dd4f343"
+          },
+          {
+            "block_sha256": "b25e5c69a3c467378f1b9947809310fddda971192807a03aedc1318ef18e9bbf",
+            "start": 0,
+            "end": 113,
+            "sha256": "b25e5c69a3c467378f1b9947809310fddda971192807a03aedc1318ef18e9bbf"
+          },
+          {
+            "block_sha256": "9afb70577ae2cf8e465acbe8436e99ce11af780e7e31b33fa1262f2dd5ca03a6",
+            "start": 0,
+            "end": 354,
+            "sha256": "9afb70577ae2cf8e465acbe8436e99ce11af780e7e31b33fa1262f2dd5ca03a6"
+          }
+        ]
+      },
+      {
+        "title": "Partido enorme en el Martínez Valero (2-0)",
+        "language": "es",
+        "revision": "19ab1231b077eb38e4d68ab8112d402c3ce49dca90492c9bc3d31fab87de1f24",
+        "url": "https://www.elchecf.es/noticias/cronica-partido-enorme-en-el-martinez-valero-2-0",
+        "publisher": "Elche CF",
+        "attribution": "Elche CF",
+        "selections": [
+          {
+            "block_sha256": "dad03073d1dd35c6522a94680d9443cf71400495d4f43bc171d60324a8c28b37",
+            "start": 0,
+            "end": 112,
+            "sha256": "dad03073d1dd35c6522a94680d9443cf71400495d4f43bc171d60324a8c28b37"
+          }
+        ]
+      }
+    ]
+  }
+}

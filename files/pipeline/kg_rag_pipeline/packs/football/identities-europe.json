@@ -1,0 +1,1225 @@
+{
+  "DED-2026-1909": {
+    "aliases": [
+      "SC Cambuur Leeuwarden",
+      "SC Cambuur-Leeuwarden",
+      "Cambuur Leeuwarden",
+      "Cambuur"
+    ],
+    "entity": "Q875120",
+    "revisions": {
+      "en": 1387957904,
+      "nl": 72341564
+    },
+    "titles": {
+      "en": "SC Cambuur",
+      "nl": "SC Cambuur"
+    },
+    "wikidata_revision": 2575564873
+  },
+  "DED-2026-1912": {
+    "aliases": [
+      "Stormvogels/Telstar",
+      "Telstar 1963",
+      "Stormvogels Telstar Combinatie",
+      "StormvogelsTelstar",
+      "Stormvogels Telstar",
+      "SC Telstar",
+      "Telstar (voetbalclub)"
+    ],
+    "entity": "Q1071713",
+    "revisions": {
+      "en": 1387961404,
+      "nl": 72333433
+    },
+    "titles": {
+      "en": "SC Telstar",
+      "nl": "Telstar (voetbalclub)"
+    },
+    "wikidata_revision": 2575561119
+  },
+  "DED-2026-1915": {
+    "aliases": [
+      "NEC Nijmegen",
+      "Nijmegen Eendracht Combinatie",
+      "NEC",
+      "N.E.C. Nijmegen",
+      "Jong N.E.C.",
+      "NEC-Nijmegen"
+    ],
+    "entity": "Q318348",
+    "revisions": {
+      "en": 1387960195,
+      "nl": 72333532
+    },
+    "titles": {
+      "en": "NEC Nijmegen",
+      "nl": "N.E.C."
+    },
+    "wikidata_revision": 2557734185
+  },
+  "DED-2026-1920": {
+    "aliases": [
+      "Fortuna Geleen",
+      "Fortuna Sittardia Combinatie"
+    ],
+    "entity": "Q854167",
+    "revisions": {
+      "en": 1387963554,
+      "nl": 72246532
+    },
+    "titles": {
+      "en": "Fortuna Sittard",
+      "nl": "Fortuna Sittard"
+    },
+    "wikidata_revision": 2574876618
+  },
+  "DED-2026-666": {
+    "aliases": [
+      "Football Club Twente",
+      "Twente Enschede",
+      "FC Twente Enschede",
+      "FCT"
+    ],
+    "entity": "Q19603",
+    "revisions": {
+      "en": 1387959604,
+      "nl": 72296829
+    },
+    "titles": {
+      "en": "FC Twente",
+      "nl": "FC Twente"
+    },
+    "wikidata_revision": 2575562436
+  },
+  "DED-2026-670": {
+    "aliases": [
+      "SBV Excelsior Rotterdam",
+      "SBV Excelsior",
+      "Excelsior"
+    ],
+    "entity": "Q370712",
+    "revisions": {
+      "en": 1387955854,
+      "nl": 72141800
+    },
+    "titles": {
+      "en": "Excelsior Rotterdam",
+      "nl": "Excelsior Rotterdam"
+    },
+    "wikidata_revision": 2553270511
+  },
+  "DED-2026-672": {
+    "aliases": [
+      "Willem II Tilburg",
+      "Willem II (voetbalclub)"
+    ],
+    "entity": "Q332664",
+    "revisions": {
+      "en": 1387960241,
+      "nl": 72333502
+    },
+    "titles": {
+      "en": "Willem II Tilburg",
+      "nl": "Willem II (voetbalclub)"
+    },
+    "wikidata_revision": 2575563255
+  },
+  "DED-2026-673": {
+    "aliases": [
+      "Sportclub Heerenveen",
+      "Scheerenveen",
+      "S.C. Heerenveen"
+    ],
+    "entity": "Q200321",
+    "revisions": {
+      "en": 1388694981,
+      "nl": 72333513
+    },
+    "titles": {
+      "en": "SC Heerenveen",
+      "nl": "Sc Heerenveen"
+    },
+    "wikidata_revision": 2575562460
+  },
+  "DED-2026-674": {
+    "aliases": [
+      "Philips Sport Vereniging",
+      "Eindhoven Football Club"
+    ],
+    "entity": "Q11938",
+    "revisions": {
+      "en": 1389009419,
+      "nl": 72208500
+    },
+    "titles": {
+      "en": "PSV Eindhoven",
+      "nl": "PSV (voetbalclub)"
+    },
+    "wikidata_revision": 2565443132
+  },
+  "DED-2026-675": {
+    "aliases": [
+      "Feyenoord",
+      "FeyenoordRotterdam",
+      "Feyenoord Rotterdam",
+      "Stadionclub",
+      "Sport Club Feyenoord"
+    ],
+    "entity": "Q134241",
+    "revisions": {
+      "en": 1388255785,
+      "nl": 72322101
+    },
+    "titles": {
+      "en": "Feyenoord",
+      "nl": "Feyenoord"
+    },
+    "wikidata_revision": 2573436866
+  },
+  "DED-2026-676": {
+    "aliases": [
+      "Football Club Utrecht"
+    ],
+    "entity": "Q24680",
+    "revisions": {
+      "en": 1387960216,
+      "nl": 72333585
+    },
+    "titles": {
+      "en": "FC Utrecht",
+      "nl": "FC Utrecht"
+    },
+    "wikidata_revision": 2576343468
+  },
+  "DED-2026-677": {
+    "aliases": [
+      "Football Club Groningen",
+      "Trots van het Noorden",
+      "Logo Fc Groningen"
+    ],
+    "entity": "Q24711",
+    "revisions": {
+      "en": 1389427133,
+      "nl": 72223738
+    },
+    "titles": {
+      "en": "FC Groningen",
+      "nl": "FC Groningen"
+    },
+    "wikidata_revision": 2575562785
+  },
+  "DED-2026-678": {
+    "aliases": [
+      "Ajax",
+      "AFC Ajax Amsterdam",
+      "AFCA",
+      "Ajax Amsterdam",
+      "Amsterdamsche Football Club Ajax"
+    ],
+    "entity": "Q81888",
+    "revisions": {
+      "en": 1389248722,
+      "nl": 72299289
+    },
+    "titles": {
+      "en": "AFC Ajax",
+      "nl": "AFC Ajax"
+    },
+    "wikidata_revision": 2575564738
+  },
+  "DED-2026-680": {
+    "aliases": [
+      "Alles Door Oefening Den Haag",
+      "FC Den Haag"
+    ],
+    "entity": "Q24904",
+    "revisions": {
+      "en": 1389017079,
+      "nl": 72295902
+    },
+    "titles": {
+      "en": "ADO Den Haag",
+      "nl": "ADO Den Haag"
+    },
+    "wikidata_revision": 2576174604
+  },
+  "DED-2026-6806": {
+    "aliases": [
+      "Sparta",
+      "Sparta R'dam",
+      "Rotterdamse Sportvereniging Sparta",
+      "Kasteelheren"
+    ],
+    "entity": "Q209895",
+    "revisions": {
+      "en": 1389292847,
+      "nl": 72137161
+    },
+    "titles": {
+      "en": "Sparta Rotterdam",
+      "nl": "Sparta Rotterdam"
+    },
+    "wikidata_revision": 2553289055
+  },
+  "DED-2026-682": {
+    "aliases": [
+      "Alkmaar Zaanstreek",
+      "AZ",
+      "AZ '67",
+      "The Cheese Farmers",
+      "AZ Alkmaar",
+      "AZ (voetbalclub)",
+      "De Kaasboeren"
+    ],
+    "entity": "Q191264",
+    "revisions": {
+      "en": 1388952747,
+      "nl": 72338034
+    },
+    "titles": {
+      "en": "AZ Alkmaar",
+      "nl": "AZ (voetbalclub)"
+    },
+    "wikidata_revision": 2575562359
+  },
+  "DED-2026-684": {
+    "aliases": [
+      "PEC",
+      "PEC Zwolle '82",
+      "FC Zwolle",
+      "Prins Hendrik Ende Desespereert Nimmer Combinatie Zwolle"
+    ],
+    "entity": "Q269151",
+    "revisions": {
+      "en": 1387960533,
+      "nl": 72333633
+    },
+    "titles": {
+      "en": "PEC Zwolle",
+      "nl": "PEC Zwolle"
+    },
+    "wikidata_revision": 2566435452
+  },
+  "DED-2026-718": {
+    "aliases": [
+      "GA Eagles"
+    ],
+    "entity": "Q749589",
+    "revisions": {
+      "en": 1387966737,
+      "nl": 72333548
+    },
+    "titles": {
+      "en": "Go Ahead Eagles",
+      "nl": "Go Ahead Eagles"
+    },
+    "wikidata_revision": 2574883000
+  },
+  "PD-2026-263": {
+    "aliases": [
+      "Alavés",
+      "Alaves",
+      "Deportivo Alaves",
+      "Deportivo Alaves Soccer",
+      "Alaves Football",
+      "Alaves Soccer",
+      "El Glorioso",
+      "Club Deportivo Alavés",
+      "CD Alavés",
+      "Club Deportivo Alaves",
+      "CD Alaves"
+    ],
+    "entity": "Q223620",
+    "revisions": {
+      "en": 1387961134,
+      "es": 176601590
+    },
+    "titles": {
+      "en": "Deportivo Alavés",
+      "es": "Deportivo Alavés"
+    },
+    "wikidata_revision": 2567816531
+  },
+  "PD-2026-285": {
+    "aliases": [
+      "Elche Club de Fútbol, S.A.D.",
+      "Elche Club de Futbol"
+    ],
+    "entity": "Q10512",
+    "revisions": {
+      "en": 1387968151,
+      "es": 176557121
+    },
+    "titles": {
+      "en": "Elche CF",
+      "es": "Elche Club de Fútbol"
+    },
+    "wikidata_revision": 2575560986
+  },
+  "PD-2026-5335": {
+    "aliases": [
+      "Real Racing Club",
+      "Real Racing Club de Santander",
+      "Racing Santander",
+      "Racing Club de Santander",
+      "Real Santander SD"
+    ],
+    "entity": "Q12236",
+    "revisions": {
+      "en": 1389551703,
+      "es": 176556313
+    },
+    "titles": {
+      "en": "Racing de Santander",
+      "es": "Real Racing Club de Santander"
+    },
+    "wikidata_revision": 2558687281
+  },
+  "PD-2026-558": {
+    "aliases": [
+      "Real Club Celta S.A.D.",
+      "RC Celta",
+      "Real Club Celta",
+      "R.C. Celta de Vigo",
+      "RCCV",
+      "Celta Vigo",
+      "Celta",
+      "Celta de Vigo"
+    ],
+    "entity": "Q8749",
+    "revisions": {
+      "en": 1389815715,
+      "es": 176601875
+    },
+    "titles": {
+      "en": "RC Celta de Vigo",
+      "es": "Real Club Celta de Vigo"
+    },
+    "wikidata_revision": 2567802544
+  },
+  "PD-2026-559": {
+    "aliases": [
+      "Sevilla Futbol Club",
+      "Sevilla FC",
+      "Sevilla F.C.",
+      "SevillaFC",
+      "SFC",
+      "S.F.C."
+    ],
+    "entity": "Q10329",
+    "revisions": {
+      "en": 1387956725,
+      "es": 176380018
+    },
+    "titles": {
+      "en": "Sevilla FC",
+      "es": "Sevilla Fútbol Club"
+    },
+    "wikidata_revision": 2567752470
+  },
+  "PD-2026-560": {
+    "aliases": [
+      "Real Club Deportivo de La Coruña",
+      "Dépor",
+      "Deportivo",
+      "Real Club Deportivo de La Coruña S.A.D.",
+      "Club Deportivo de la Sala Calvet, Turcos",
+      "Depor",
+      "R.C. Deportivo de La Coruña",
+      "Real Club Deportivo de A Coruña"
+    ],
+    "entity": "Q8760",
+    "revisions": {
+      "en": 1387956505,
+      "es": 176601824
+    },
+    "titles": {
+      "en": "Deportivo de A Coruña",
+      "es": "Real Club Deportivo de La Coruña"
+    },
+    "wikidata_revision": 2576086632
+  },
+  "PD-2026-77": {
+    "aliases": [
+      "Athletic",
+      "Athletic Bilbao",
+      "Athletic Club de Bilbao",
+      "Athletic de Bilbao"
+    ],
+    "entity": "Q8687",
+    "revisions": {
+      "en": 1388535250,
+      "es": 176550034
+    },
+    "titles": {
+      "en": "Athletic Bilbao",
+      "es": "Athletic Club"
+    },
+    "wikidata_revision": 2549854536
+  },
+  "PD-2026-78": {
+    "aliases": [
+      "Club Atlético de Madrid, SAD",
+      "Club Atlético de Madrid",
+      "Atletico",
+      "El Atleti",
+      "ATM Football Club",
+      "Atletico of Madrid",
+      "Atleti de Madrid",
+      "ATM",
+      "Atl. de Madrid",
+      "The Atletico",
+      "Atlético",
+      "AtléticoDeMadrid"
+    ],
+    "entity": "Q8701",
+    "revisions": {
+      "en": 1389001536,
+      "es": 176539963
+    },
+    "titles": {
+      "en": "Atlético Madrid",
+      "es": "Club Atlético de Madrid"
+    },
+    "wikidata_revision": 2575564867
+  },
+  "PD-2026-79": {
+    "aliases": [
+      "CA Osasuna",
+      "Club Atletico Osasuna",
+      "Osasuna"
+    ],
+    "entity": "Q10286",
+    "revisions": {
+      "en": 1387961102,
+      "es": 176586928
+    },
+    "titles": {
+      "en": "CA Osasuna",
+      "es": "Club Atlético Osasuna"
+    },
+    "wikidata_revision": 2567837215
+  },
+  "PD-2026-80": {
+    "aliases": [
+      "RCDE",
+      "RCD Espanyol",
+      "Reial Club Deportiu Espanyol de Barcelona",
+      "Espanyol",
+      "R.C.D. Espanyol de Barcelona",
+      "R.C.D. Espanyol of Barcelona",
+      "R.C.D. Espanyol",
+      "RCD Espanyol of Barcelona",
+      "Espanyol of Barcelona",
+      "Espanyol Barcelona",
+      "RCD Espanyol de Barcelona"
+    ],
+    "entity": "Q8780",
+    "revisions": {
+      "en": 1388703303,
+      "es": 176405313
+    },
+    "titles": {
+      "en": "RCD Espanyol",
+      "es": "Real Club Deportivo Espanyol"
+    },
+    "wikidata_revision": 2568035568
+  },
+  "PD-2026-81": {
+    "aliases": [
+      "Fútbol Club Barcelona",
+      "Barcelona FC",
+      "F.C. Barcelona",
+      "Barcelona Football Club",
+      "Football Club of Barcelona",
+      "FC Barcelona Football",
+      "FCBarcelona",
+      "F.C.B.",
+      "F.C.Barcelona",
+      "Football Club Barcelona"
+    ],
+    "entity": "Q7156",
+    "revisions": {
+      "en": 1388972622,
+      "es": 176584245
+    },
+    "titles": {
+      "en": "FC Barcelona",
+      "es": "Fútbol Club Barcelona"
+    },
+    "wikidata_revision": 2575721873
+  },
+  "PD-2026-82": {
+    "aliases": [
+      "Getafe Club de Fútbol",
+      "Getafe Club de Futbol",
+      "Getafe Club de Fútbol Team",
+      "Getafe",
+      "Getafe Football Club",
+      "Getafe Club of Football",
+      "Getafe C.F.",
+      "Getafe Club de Futbol S.A.D.",
+      "Getafe Club de Fútbol SAD",
+      "Getafe CF",
+      "GetafeCF"
+    ],
+    "entity": "Q8806",
+    "revisions": {
+      "en": 1389474022,
+      "es": 176609601
+    },
+    "titles": {
+      "en": "Getafe CF",
+      "es": "Getafe Club de Fútbol"
+    },
+    "wikidata_revision": 2575564882
+  },
+  "PD-2026-84": {
+    "aliases": [
+      "Málaga Club of Football",
+      "Málaga C.F.",
+      "MálagaCF",
+      "MCF",
+      "Malaga CF",
+      "Malaga Football Club",
+      "Malaga C.F.",
+      "M.C.F.",
+      "Malaga Club de Futbol",
+      "MCF1904"
+    ],
+    "entity": "Q8857",
+    "revisions": {
+      "en": 1389787012,
+      "es": 176513480
+    },
+    "titles": {
+      "en": "Málaga CF",
+      "es": "Málaga Club de Fútbol"
+    },
+    "wikidata_revision": 2575564893
+  },
+  "PD-2026-86": {
+    "aliases": [
+      "Real Madrid",
+      "Real Madrid Football Club",
+      "Real Madrid C.F.",
+      "RMCF",
+      "Real FC",
+      "Royal Madrid Football Club",
+      "Real Madrid Club of Football",
+      "Real Football Club",
+      "Royal Madrid",
+      "Madrid Football Club",
+      "Madrid FC",
+      "Real Madrid CF"
+    ],
+    "entity": "Q8682",
+    "revisions": {
+      "en": 1389077262,
+      "es": 176595596
+    },
+    "titles": {
+      "en": "Real Madrid CF",
+      "es": "Real Madrid Club de Fútbol"
+    },
+    "wikidata_revision": 2576844981
+  },
+  "PD-2026-87": {
+    "aliases": [
+      "Rayo Vallecano de Madrid",
+      "Rayo Football",
+      "Rayo Vellecano Football",
+      "Rayo Vellecano Soccer Club",
+      "Rayo",
+      "Vallecano",
+      "Rayo Vallecano de Madrid, S.A.D."
+    ],
+    "entity": "Q10300",
+    "revisions": {
+      "en": 1388137437,
+      "es": 176577529
+    },
+    "titles": {
+      "en": "Rayo Vallecano",
+      "es": "Rayo Vallecano de Madrid"
+    },
+    "wikidata_revision": 2567797196
+  },
+  "PD-2026-88": {
+    "aliases": [
+      "Levante Unión Deportiva",
+      "Levante Union Deportiva",
+      "Levante UD Football",
+      "Levante",
+      "Levante U.D.",
+      "Levante Football Club",
+      "Levante FC",
+      "Levante Sports Union",
+      "Levante Unión Deportiva, SAD",
+      "Levante Unión Deportiva, S.A.D.",
+      "Levante Union Deportiva, SAD",
+      "Levante Union Deportiva, S.A.D."
+    ],
+    "entity": "Q8823",
+    "revisions": {
+      "en": 1387957016,
+      "es": 176557149
+    },
+    "titles": {
+      "en": "Levante UD",
+      "es": "Levante Unión Deportiva"
+    },
+    "wikidata_revision": 2575564885
+  },
+  "PD-2026-90": {
+    "aliases": [
+      "balompédicos",
+      "Real Betis football",
+      "Real Betis Soccer",
+      "Real Betis",
+      "Beticos, verdiblancos",
+      "Real Betis Balompié S.A.D.",
+      "Betis"
+    ],
+    "entity": "Q8723",
+    "revisions": {
+      "en": 1387960250,
+      "es": 176274034
+    },
+    "titles": {
+      "en": "Real Betis",
+      "es": "Real Betis Balompié"
+    },
+    "wikidata_revision": 2575564871
+  },
+  "PD-2026-92": {
+    "aliases": [
+      "Real Sociedad de Fútbol, S.A.D.",
+      "Real Sociedad de Fútbol",
+      "Donostia Football Club",
+      "San Sebastián Foot-Ball Club",
+      "Real Sociedad de Futbol",
+      "San Sebastian Foot-Ball Club"
+    ],
+    "entity": "Q10315",
+    "revisions": {
+      "en": 1387956102,
+      "es": 176437672
+    },
+    "titles": {
+      "en": "Real Sociedad",
+      "es": "Real Sociedad de Fútbol"
+    },
+    "wikidata_revision": 2562320643
+  },
+  "PD-2026-94": {
+    "aliases": [
+      "Villarreal Club de Fútbol, S.A.D.",
+      "Villarreal Club de Futbol",
+      "Villarreal Club Football",
+      "Villarreal 1923",
+      "Villarreal Club de Fútbol 1923",
+      "Villarreal Club of Football",
+      "Villarreal CF 1923",
+      "Villarreal C.F.",
+      "Villarreal",
+      "VCF"
+    ],
+    "entity": "Q12297",
+    "revisions": {
+      "en": 1387961117,
+      "es": 176518506
+    },
+    "titles": {
+      "en": "Villarreal CF",
+      "es": "Villarreal Club de Fútbol"
+    },
+    "wikidata_revision": 2562321838
+  },
+  "PD-2026-95": {
+    "aliases": [
+      "Valencia Club de Fútbol",
+      "Valencia",
+      "Valencia Club de Futbol",
+      "Valencia Club de Fútbol team",
+      "Valencia C.F.",
+      "Valencia Football Club",
+      "Valencia Club of Football",
+      "ValenciaCF",
+      "ValenciaC.F.",
+      "VCF",
+      "V.C.F.",
+      "Valencia CF"
+    ],
+    "entity": "Q10333",
+    "revisions": {
+      "en": 1388529229,
+      "es": 176322133
+    },
+    "titles": {
+      "en": "Valencia CF",
+      "es": "Valencia Club de Fútbol"
+    },
+    "wikidata_revision": 2575560871
+  },
+  "SA-2026-100": {
+    "aliases": [
+      "Associazione Sportiva Roma",
+      "ASR",
+      "ASRoma",
+      "A.S.R",
+      "La Roma",
+      "A.S.Roma",
+      "ASR 1927",
+      "A.S.R 1927",
+      "The Wolfs",
+      "Rome Sport Association",
+      "A.S. Rome",
+      "A.S.Rome"
+    ],
+    "entity": "Q2739",
+    "revisions": {
+      "en": 1388365813,
+      "it": 153650021
+    },
+    "titles": {
+      "en": "AS Roma",
+      "it": "Associazione Sportiva Roma"
+    },
+    "wikidata_revision": 2567797169
+  },
+  "SA-2026-102": {
+    "aliases": [
+      "Atalanta Bergamasca Calcio",
+      "Atalanta Bergamo",
+      "Atalanta",
+      "Atalanta B.C.",
+      "AtalantaBC",
+      "AtalantaB.C.",
+      "Atalanta BC",
+      "A.B.C."
+    ],
+    "entity": "Q1886",
+    "revisions": {
+      "en": 1387956554,
+      "it": 153616628
+    },
+    "titles": {
+      "en": "Atalanta BC",
+      "it": "Atalanta Bergamasca Calcio"
+    },
+    "wikidata_revision": 2575562337
+  },
+  "SA-2026-103": {
+    "aliases": [
+      "Bologna Football Club 1909",
+      "Bologna Football Club",
+      "BFC1909",
+      "Bologna FC 1909",
+      "BolognaFC1909",
+      "Bologna",
+      "Bologna FC",
+      "Bologna Calcio"
+    ],
+    "entity": "Q1893",
+    "revisions": {
+      "en": 1389254001,
+      "it": 153609824
+    },
+    "titles": {
+      "en": "Bologna FC 1909",
+      "it": "Bologna Football Club 1909"
+    },
+    "wikidata_revision": 2575562345
+  },
+  "SA-2026-104": {
+    "aliases": [
+      "Cagliari",
+      "Unione Sportiva Cagliari",
+      "Club Sportivo Cagliari",
+      "Cagliari Football Club",
+      "Casteddu"
+    ],
+    "entity": "Q1900",
+    "revisions": {
+      "en": 1388267311,
+      "it": 153606033
+    },
+    "titles": {
+      "en": "Cagliari Calcio",
+      "it": "Cagliari Calcio"
+    },
+    "wikidata_revision": 2575562348
+  },
+  "SA-2026-107": {
+    "aliases": [
+      "Genoa",
+      "Genoa C.F.C.",
+      "Genova 1893",
+      "Genoa 1893",
+      "Genoa Cricket and Athletic Club",
+      "Genoa Calcio",
+      "Genoa Cricket and Football Club"
+    ],
+    "entity": "Q2074",
+    "revisions": {
+      "en": 1388100484,
+      "it": 153637120
+    },
+    "titles": {
+      "en": "Genoa CFC",
+      "it": "Genoa Cricket and Football Club"
+    },
+    "wikidata_revision": 2570754674
+  },
+  "SA-2026-108": {
+    "aliases": [
+      "Internazionale Milano",
+      "The Inter",
+      "Internazionale",
+      "FC Internazionale Milano",
+      "Football Club Inter Milan",
+      "I M",
+      "FCIM",
+      "F.C. Inter Milan",
+      "Inter Milano",
+      "F.C. Inter",
+      "Football Club Inter",
+      "Inter of Milan"
+    ],
+    "entity": "Q631",
+    "revisions": {
+      "en": 1388218614,
+      "it": 153635847
+    },
+    "titles": {
+      "en": "Inter Milan",
+      "it": "Football Club Internazionale Milano"
+    },
+    "wikidata_revision": 2576844962
+  },
+  "SA-2026-109": {
+    "aliases": [
+      "Juventus Turin",
+      "Juventus of Turin",
+      "Juventus F.C.",
+      "JuventusFC",
+      "J.F.C.",
+      "JuventusF.C.",
+      "JuventusFootballClub"
+    ],
+    "entity": "Q1422",
+    "revisions": {
+      "en": 1389019796,
+      "it": 153691282
+    },
+    "titles": {
+      "en": "Juventus FC",
+      "it": "Juventus Football Club"
+    },
+    "wikidata_revision": 2564964600
+  },
+  "SA-2026-110": {
+    "aliases": [
+      "Società Sportiva Lazio",
+      "Societa Sportiva Lazio",
+      "SSLazio",
+      "Lazio Sports Society",
+      "Sport Society Lazio",
+      "Sports Society Lazio",
+      "Lazio Sport Society",
+      "SSL",
+      "S.S.L.",
+      "S.S. Lazio",
+      "Lazio Calcio",
+      "S.S.Lazio"
+    ],
+    "entity": "Q2609",
+    "revisions": {
+      "en": 1387955588,
+      "it": 153586481
+    },
+    "titles": {
+      "en": "SS Lazio",
+      "it": "Società Sportiva Lazio"
+    },
+    "wikidata_revision": 2576857516
+  },
+  "SA-2026-112": {
+    "aliases": [
+      "Parma FC",
+      "Parma F.C.",
+      "Parma Associazione Calcio",
+      "Parma Foot Ball Club",
+      "Parma",
+      "Parma Football Club",
+      "Parma A.C.",
+      "AC Parma",
+      "Parma Associazione Sportiva",
+      "Crociati",
+      "Parma Calcio"
+    ],
+    "entity": "Q2693",
+    "revisions": {
+      "en": 1389076822,
+      "it": 153668359
+    },
+    "titles": {
+      "en": "Parma Calcio 1913",
+      "it": "Parma Calcio 1913"
+    },
+    "wikidata_revision": 2575562929
+  },
+  "SA-2026-113": {
+    "aliases": [
+      "Società Sportiva Calcio Napoli",
+      "Societa Sportiva Calcio Napoli",
+      "Napoli",
+      "SSCN",
+      "SSC Naples",
+      "S.S.C. Napoli",
+      "S.S.C.N.",
+      "Napoli Soccer",
+      "S.S.C.Napoli",
+      "SSCNapoli"
+    ],
+    "entity": "Q2641",
+    "revisions": {
+      "en": 1388858204,
+      "it": 153692548
+    },
+    "titles": {
+      "en": "SSC Napoli",
+      "it": "Società Sportiva Calcio Napoli"
+    },
+    "wikidata_revision": 2564966367
+  },
+  "SA-2026-115": {
+    "aliases": [
+      "Udinese Football",
+      "Udinese Football Club",
+      "Udinese FC",
+      "First Bianconeri of Italy",
+      "Udinese",
+      "I Primi Bianconeri d'Italia",
+      "I Bianconeri",
+      "Le Zebrette"
+    ],
+    "entity": "Q2798",
+    "revisions": {
+      "en": 1387956110,
+      "it": 153510282
+    },
+    "titles": {
+      "en": "Udinese Calcio",
+      "it": "Udinese Calcio"
+    },
+    "wikidata_revision": 2567519584
+  },
+  "SA-2026-454": {
+    "aliases": [
+      "Venezia Football Club",
+      "Venezia FC",
+      "Venice Football Club",
+      "Venice FC",
+      "VFC",
+      "VeneziaMestre FC",
+      "VeneziaMestre",
+      "Arancioneroverdi",
+      "S.S.C. Venezia",
+      "Unione Venezia",
+      "Società Sportiva Venezia",
+      "Associazione Calcio Venezia"
+    ],
+    "entity": "Q501245",
+    "revisions": {
+      "en": 1388100499,
+      "it": 153630145
+    },
+    "titles": {
+      "en": "Venezia FC",
+      "it": "Venezia Football Club"
+    },
+    "wikidata_revision": 2575563758
+  },
+  "SA-2026-470": {
+    "aliases": [
+      "Frosinone Football Club",
+      "Frosinone FC",
+      "Frosinone 1928",
+      "Unione Sportiva Frusinate",
+      "U.S. Frusinate",
+      "Unione Sportiva Frosinone",
+      "U.S. Frosinone",
+      "Associazione Sportiva Frosinone",
+      "A.S. Frosinone",
+      "Frosinone Calcio 1928"
+    ],
+    "entity": "Q845043",
+    "revisions": {
+      "en": 1387971662,
+      "it": 153510443
+    },
+    "titles": {
+      "en": "Frosinone Calcio",
+      "it": "Frosinone Calcio"
+    },
+    "wikidata_revision": 2575564779
+  },
+  "SA-2026-471": {
+    "aliases": [
+      "Sassuolo Calcio",
+      "Sassuolo",
+      "Unione Sportiva Sassuolo Calcio",
+      "U.S. Sassuolo Calcio",
+      "USSassuoloCalcio",
+      "US Sassuolo Calcio"
+    ],
+    "entity": "Q8603",
+    "revisions": {
+      "en": 1387972292,
+      "it": 153672734
+    },
+    "titles": {
+      "en": "US Sassuolo Calcio",
+      "it": "Unione Sportiva Sassuolo Calcio"
+    },
+    "wikidata_revision": 2575564847
+  },
+  "SA-2026-586": {
+    "aliases": [
+      "Turin FC",
+      "Turin F.C.",
+      "Torino",
+      "Torino F.C.",
+      "Turin Football Club",
+      "TorinoF.C.",
+      "TorinoFC",
+      "Torino Football Club",
+      "Torino Calcio"
+    ],
+    "entity": "Q2768",
+    "revisions": {
+      "en": 1388074516,
+      "it": 153510328
+    },
+    "titles": {
+      "en": "Torino FC",
+      "it": "Torino Football Club"
+    },
+    "wikidata_revision": 2578216117
+  },
+  "SA-2026-5890": {
+    "aliases": [
+      "Unione Sportiva Lecce",
+      "USLecce",
+      "U.S.Lecce",
+      "U.S.L.",
+      "Lecce Sports Union",
+      "Lecce",
+      "U.S. Lecce"
+    ],
+    "entity": "Q13391",
+    "revisions": {
+      "en": 1389098427,
+      "it": 153667158
+    },
+    "titles": {
+      "en": "US Lecce",
+      "it": "Unione Sportiva Lecce"
+    },
+    "wikidata_revision": 2575561740
+  },
+  "SA-2026-5911": {
+    "aliases": [
+      "A.C. Monza Brianza",
+      "A.C. Monza",
+      "A C Monza Brianza 1912",
+      "A. C. Monza Brianza 1912",
+      "AC Monza Brianza 1912",
+      "Associazione Calcio Monza Brianza 1912",
+      "Monza Calcio",
+      "A.C. Monza Brianza 1912",
+      "S.S. Monza 1912 Srl",
+      "Società Sportiva Monza 1912",
+      "Monza",
+      "S.S. Monza"
+    ],
+    "entity": "Q289482",
+    "revisions": {
+      "en": 1388748060,
+      "it": 153562193
+    },
+    "titles": {
+      "en": "AC Monza",
+      "it": "Associazione Calcio Monza"
+    },
+    "wikidata_revision": 2575563075
+  },
+  "SA-2026-7397": {
+    "aliases": [
+      "Calcio Como",
+      "F.C. Como",
+      "Como Calcio",
+      "Como",
+      "Associazione Calcio Como",
+      "Associazione Calcio Comense",
+      "Comense",
+      "Como Foot-Ball Club",
+      "Associazione Sportiva Como"
+    ],
+    "entity": "Q1120838",
+    "revisions": {
+      "en": 1389351698,
+      "it": 153656189
+    },
+    "titles": {
+      "en": "Como 1907",
+      "it": "Como 1907"
+    },
+    "wikidata_revision": 2578042402
+  },
+  "SA-2026-98": {
+    "aliases": [
+      "A.C. Milan",
+      "A.C.Milan",
+      "Milan",
+      "Associazione Calcio Milan",
+      "A.C.M.",
+      "Associazione Milan",
+      "Il Milan",
+      "ACMilan"
+    ],
+    "entity": "Q1543",
+    "revisions": {
+      "en": 1389811783,
+      "it": 153627681
+    },
+    "titles": {
+      "en": "AC Milan",
+      "it": "Associazione Calcio Milan"
+    },
+    "wikidata_revision": 2576857494
+  },
+  "SA-2026-99": {
+    "aliases": [
+      "Fiorentina",
+      "Associazione Calcio Fiorentina",
+      "A.C. Fiorentina",
+      "AC Fiorentina",
+      "A.C.F.Fiorentina",
+      "Florentia Viola"
+    ],
+    "entity": "Q2052",
+    "revisions": {
+      "en": 1389748591,
+      "it": 153510308
+    },
+    "titles": {
+      "en": "ACF Fiorentina",
+      "it": "ACF Fiorentina"
+    },
+    "wikidata_revision": 2576796341
+  }
+}

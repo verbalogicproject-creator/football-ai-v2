@@ -1,0 +1,201 @@
+{
+  "study": "six fresh source-authored independent questions; each starts a separate project",
+  "timestamp": "2026-12-06T21:29:42.072322+00:00",
+  "edition_sha256": {
+    "SA": "11432311b8403df8314b631d30214d763f9454e9b4f2ca82f8261e23cf83497e",
+    "DED": "c73b5cdd864dc0e8f201a4eea4664dfd306dab871e39bf12cbee4e3d56efa79e"
+  },
+  "cases": [
+    {
+      "club": "SA-2026-103",
+      "category": "cup / distinguish opponents",
+      "question": "Was it Milan or Palermo that Bologna faced in the 1974 cup final, and how was the winner decided?",
+      "expected_source": "103-wp-en-1389254001-63db513dbc8d0963",
+      "expected_revision": 1389254001,
+      "expected_passage": "It was not all doom and gloom for the club, however; in the 1970s, they won the Italian Cup twice, the second final of which was against Palermo. The game was tense and finished 1–1 before going to a penalty shootout, where Bologna won 4–3.",
+      "expected_terms": [
+        "palermo",
+        "penalt"
+      ],
+      "response": "On 14 May 2025, Bologna won their third Coppa Italia—their first since 1974—after defeating Milan 1–0 in the final.",
+      "http_status": 200,
+      "sources": [
+        {
+          "reference": "history-eu-48ed6e4b9b30a8272688a07bb113f40c7ff0ff4bfbdf86656db263741f65e1e9",
+          "http_status": 200,
+          "payload_sha256": "8d7481c88bf051b1e3ed16db26083b00a3140187e5b887d96fbafcb87c04d167",
+          "revision": 1389254001,
+          "passage": "Motta was succeeded by Vincenzo Italiano ahead of the 2024–25 season. Bologna had one win, three draws and four losses in their Champions League campaign, ultimately finishing 28th out of 36 in the league phase. On 14 May 2025, Bologna won their third Coppa Italia—their first since 1974—after defeating Milan 1–0 in the final.",
+          "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389254001",
+          "source_language": "en"
+        }
+      ],
+      "expected_reference": "history-eu-2c81a11a386b15aea3e770602dd791db86970cc03f6d1c977250e71d5f9e43be",
+      "expected_language": "en",
+      "all_returned_sources_reopened": true,
+      "result": "wrong season and opponent",
+      "passed": false
+    },
+    {
+      "club": "SA-2026-103",
+      "category": "identity / distinguish records",
+      "question": "Chi ha il primato delle presenze nel Bologna: Bulgarelli o Schiavio? Quante partite ha giocato?",
+      "expected_source": "103-wp-it-153609824-70dbff19c6f5d583",
+      "expected_revision": 153609824,
+      "expected_passage": "Il calciatore più presente in assoluto nella storia felsinea è Giacomo Bulgarelli, che detiene il record di 488 presenze, divise tra Serie A (391), record anche in questo caso, coppe nazionali (56) e competizioni europee (40); il secondo con più presenze è Tazio Roversi che ne annovera 459. Roversi è anche il calciatore più presente nelle coppe nazionali (80) seguito da Franco Cresci (73) e Giuseppe Savoldi (57). Per quanto riguarda le competizioni europee il primatista è Marino Perani (42), Francesco Janich ne ha 41.",
+      "expected_terms": [
+        "bulgarelli",
+        "488"
+      ],
+      "response": "I calciatori italiani più rilevanti e rappresentativi della storia del Bologna sono Giacomo Bulgarelli, il primatista di presenze, Angelo Schiavio, primatista di reti e campione del mondo nel 1934, e Giuseppe Della Valle, capitano dei felsinei per undici stagioni.",
+      "http_status": 200,
+      "sources": [
+        {
+          "reference": "history-eu-2aeba0e7ee2e5f8a2de24c1bcd85bf8a1ee5ee34c8f5ef0c288b6fe321cd4ea4",
+          "http_status": 200,
+          "payload_sha256": "8082a513c3d734484a191b126d44404bc0fe577151631c70d1a1c14fd07e1527",
+          "revision": 153609824,
+          "passage": "I calciatori italiani più rilevanti e rappresentativi della storia del Bologna sono Giacomo Bulgarelli, il primatista di presenze, Angelo Schiavio, primatista di reti e campione del mondo nel 1934, e Giuseppe Della Valle, capitano dei felsinei per undici stagioni. Grazie all'invenzione del doppio passo, alle innumerevoli presenze e al record di reti in nazionale anche Amedeo Biavati divenne un calciatore molto rilevante nella storia veltra. Successivamente sono diventati rappresentativi altri calciatori come Giuseppe Signori, Carlo Nervo, Gianluca Pagliuca e Marco Di Vaio. Seppur militante una sola stagione nel Bologna, anche Roberto Baggio — grazie alla propria fama e alla vincita del Pallone d'oro 1993 — divenne uno dei simboli rossoblù.",
+          "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153609824",
+          "source_language": "it"
+        }
+      ],
+      "expected_reference": "history-eu-97302fcfc43f36b79f0c20e251f3cf1781096cdf860d629ff665979612f783d5",
+      "expected_language": "it",
+      "all_returned_sources_reopened": true,
+      "result": "correct person, missing total",
+      "passed": false
+    },
+    {
+      "club": "SA-2026-471",
+      "category": "wrong season",
+      "question": "A friend dates Caputo's 21 league goals for Sassuolo to 2018-19 or 2019-20. Which season was it?",
+      "expected_source": "471-wp-en-1387972292-84191ba4e96e5ec0",
+      "expected_revision": 1387972292,
+      "expected_passage": "The 2019–20 season oversaw an improvement in Sassuolo's fortunes. The club concluded the season in 8th position, just outside the final qualifying position for the UEFA Europa League, marking only the second top-half Serie A finish in its history. A primary reason for Sassuolo's growth was due to De Zerbi's innovative, attack-minded style of play, which began to flourish and led to a record-breaking Serie A goal return of 69, the most prolific the club has been since promotion in 2013. The transfer of Francesco Caputo from Empoli in the preceding off-season was particularly crucial to this, as the striker ended the campaign with 21 league goals, and wingers Jérémie Boga and Domenico Berardi also achieved double-figure goal tallies.",
+      "expected_terms": [
+        "caputo",
+        "2019",
+        "20"
+      ],
+      "response": "Francesco Caputo scored 21 league goals in 2019–20, helping Sassuolo finish eighth and score a club-record 69 Serie A goals. Wikipedia lists him second among Sassuolo's Serie A scorers with 32 goals.",
+      "http_status": 200,
+      "sources": [
+        {
+          "reference": "history-eu-9cc97c643d0841b6b6ea38d2d73f847435911ad44f231e378ab63d545d4b7cba",
+          "http_status": 200,
+          "payload_sha256": "04899627421139511a9b79edfc207a828da891d4454e4153ec33e0e8c222a486",
+          "revision": 1387972292,
+          "passage": "The 2019–20 season oversaw an improvement in Sassuolo's fortunes. The club concluded the season in 8th position, just outside the final qualifying position for the UEFA Europa League, marking only the second top-half Serie A finish in its history. A primary reason for Sassuolo's growth was due to De Zerbi's innovative, attack-minded style of play, which began to flourish and led to a record-breaking Serie A goal return of 69, the most prolific the club has been since promotion in 2013. The transfer of Francesco Caputo from Empoli in the preceding off-season was particularly crucial to this, as the striker ended the campaign with 21 league goals, and wingers Jérémie Boga and Domenico Berardi also achieved double-figure goal tallies.",
+          "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387972292",
+          "source_language": "en"
+        },
+        {
+          "reference": "history-eu-fce3cd64ec37465d44601db8a3e367b6d533bba911a5bd78511be86977bb3165",
+          "http_status": 200,
+          "payload_sha256": "a9395e5bec61ad288b40c90f9eb0295a99c7ebe46d84ebf85a8875c9c5d2020a",
+          "revision": 153672734,
+          "passage": "Il giocatore del Sassuolo che detiene il record di maggior numero di reti segnate è Berardi con 157 gol, a cui seguono Cristiano Luconi (44), Gaetano Masucci (44) e Alessandro Noselli (38) mentre, per quanto riguarda la sola Serie A, al primo posto troviamo Berardi con 122 marcature, seguito da Francesco Caputo con 32 e Grégoire Defrel con 27.",
+          "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153672734",
+          "source_language": "it"
+        }
+      ],
+      "expected_reference": "history-eu-9cc97c643d0841b6b6ea38d2d73f847435911ad44f231e378ab63d545d4b7cba",
+      "expected_language": "en",
+      "all_returned_sources_reopened": true,
+      "result": "pass",
+      "passed": true
+    },
+    {
+      "club": "SA-2026-471",
+      "category": "distinguish opposing club",
+      "question": "Il primo gol del Sassuolo in Serie A fu di Zaza contro il Livorno o contro il Lazio?",
+      "expected_source": "471-wp-en-1387972292-1be5e553cde50eeb",
+      "expected_revision": 1387972292,
+      "expected_passage": "On 25 August 2013, Sassuolo played their first-ever Serie A match, a 2–0 loss away at Torino. The team's second match was their first at home, against Livorno, where striker Simone Zaza scored Sassuolo's first top-flight goal as they lost 4–1. On 22 September 2013, Sassuolo endured a heavy 7–0 defeat at home to Inter. The team earned their first point in their fifth match, on 25 September away to Napoli. Zaza equalised as the game finished 1–1, ending the hosts' perfect start to the season. This was followed by a first home point on 29 September, a 2–2 draw with Lazio. On 20 October 2013, Sassuolo won their first Serie A game, defeating Bologna 2–1 at home with goals from Domenico Berardi and Antonio Floro Flores, moving the club off bottom place. Sassuolo won away for the first time in Serie A on 3 November against Sampdoria, with Berardi scoring their first top-flight hat-trick to win 4–3. Since the following match, a 1–1 draw at Roma on 10 November, the club was outside the relegation zone. On 12 January 2014, Berardi was the only player in the season to score four goals in a game, as Sassuolo came from 2–0 down to win 4–3 against Milan. Towards the end of January 2014, Sassuolo were in bottom place and so manager Di Francesco was relieved of his duties and Alberto Malesani was brought in. The managerial change did not have the desired effects and so in early March,",
+      "expected_terms": [
+        "zaza",
+        "livorno"
+      ],
+      "response": "Simone Zaza segnò lo storico primo gol del Sassuolo in Serie A contro il Livorno nel 2013. Segnò anche il pareggio nell'1-1 sul campo del Napoli che diede al Sassuolo il suo primo punto in Serie A.",
+      "http_status": 200,
+      "sources": [
+        {
+          "reference": "history-eu-38456c11af82895d7e81f44c4afab6e1e24fa64cfe3a846716e32b1602ed1389",
+          "http_status": 200,
+          "payload_sha256": "62d59af2522b4d7423f87f5ae7b2309c03f128dea2938a3898bc36b0b1d1dd92",
+          "revision": 1387972292,
+          "passage": "On 25 August 2013, Sassuolo played their first-ever Serie A match, a 2–0 loss away at Torino. The team's second match was their first at home, against Livorno, where striker Simone Zaza scored Sassuolo's first top-flight goal as they lost 4–1. On 22 September 2013, Sassuolo endured a heavy 7–0 defeat at home to Inter. The team earned their first point in their fifth match, on 25 September away to Napoli. Zaza equalised as the game finished 1–1, ending the hosts' perfect start to the season. This was followed by a first home point on 29 September, a 2–2 draw with Lazio. On 20 October 2013, Sassuolo won their first Serie A game, defeating Bologna 2–1 at home with goals from Domenico Berardi and Antonio Floro Flores, moving the club off bottom place. Sassuolo won away for the first time in Serie A on 3 November against Sampdoria, with Berardi scoring their first top-flight hat-trick to win 4–3. Since the following match, a 1–1 draw at Roma on 10 November, the club was outside the relegation zone. On 12 January 2014, Berardi was the only player in the season to score four goals in a game, as Sassuolo came from 2–0 down to win 4–3 against Milan. Towards the end of January 2014, Sassuolo were in bottom place and so manager Di Francesco was relieved of his duties and Alberto Malesani was brought in. The managerial change did not have the desired effects and so in early March,",
+          "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387972292",
+          "source_language": "en"
+        },
+        {
+          "reference": "history-eu-69e58cd2dec6069ca66ffe85c03a1e2e371bdcd118431901b6d341680e61ebae",
+          "http_status": 200,
+          "payload_sha256": "322f199ec5ce620bfa103c024133301a49c09acfe77bac1082872ea5dfa5cfb3",
+          "revision": 153672734,
+          "passage": "L'esordio nella massima serie, con il trasferimento nello stadio di Reggio Emilia, è abbastanza traumatico per la matricola sassolese, che nelle prime quattro giornate incappa in altrettante sconfitte (tra cui spicca il pesante 0-7 subito in casa dall'Inter); nell'1-4 da parte del Livorno alla seconda giornata, Simone Zaza ha comunque l'occasione di mettere a segno lo storico primo gol dei neroverdi in A. Il primo punto in massima divisione del Sasòl arriva il 25 settembre 2013, al quinto turno, grazie all'1-1 maturato sul campo del Napoli. La prima vittoria assoluta in Serie A si fa invece attendere fino al 20 ottobre 2013, quando all'ottava giornata il Sassuolo ha la meglio in casa per 2-1 sul Bologna; il 3 novembre arriva poi anche il primo successo esterno, nella gara contro la Sampdoria battuta 4-3. Nonostante alcuni risultati di rilievo, tra cui i pareggi sui campi di Napoli e Roma e la vittoria interna per 4-3 contro il Milan con la quaterna di Berardi, il girone d'andata vede il club neroverde nella parte bassa della classifica, situazione che alla fine del gennaio 2014 porta all'esonero del tecnico Di Francesco e all'arrivo in panchina di Alberto Malesani; la mossa non ha l'esito sperato, con cinque sconfitte in altrettante partite, così, ai primi di marzo, la società solleva quest'ultimo dall'incarico e riaffida le redini della squadra a Di Francesco, il quale, a",
+          "url": "https://it.wikipedia.org/wiki/Special:PermanentLink/153672734",
+          "source_language": "it"
+        }
+      ],
+      "expected_reference": "history-eu-38456c11af82895d7e81f44c4afab6e1e24fa64cfe3a846716e32b1602ed1389",
+      "expected_language": "it",
+      "all_returned_sources_reopened": true,
+      "result": "pass",
+      "passed": true
+    },
+    {
+      "club": "DED-2026-666",
+      "category": "distinguish cup and league",
+      "question": "Twente played Ajax in two competitions in 2011. Who scored our extra-time winner in the cup final?",
+      "expected_source": "666-wp-en-1387959604-cbbaa26b527f9b2f",
+      "expected_revision": 1387959604,
+      "expected_passage": "The 2009–10 season started with Twente being knocked out of the 2009–10 UEFA Champions League third qualifying round after a 1–1 aggregate draw against Sporting CP, which sent the Portuguese side through on away goals. The club was then admitted to the Europa League, where it enjoyed a relatively successful path that ended in a 4–2 aggregate defeat at the hands of Werder Bremen in the round of 32. At the domestic level, Twente won its first Eredivisie title at the end of a campaign in which they lost just twice, winning 16 of 17 at home. The championship was confirmed on the final day of the season when they beat NAC 2–0 away, making Steve McClaren the first Englishman to guide a Dutch team to a national title since Bobby Robson in 1992. The victory qualified Twente for the 2010–11 UEFA Champions League group stage, the club's first appearance in the competition. At the end of the season, McClaren resigned as the manager, moving to German side VfL Wolfsburg, and was replaced by the Belgian Michel Preud'homme. Twente continued their success by having a good run during the 2010–11 KNVB Cup, reaching the final on 8 May 2011 at De Kuip. Twente recovered from 2–0 down to defeat Ajax 3–2 in extra time with a winner from Marc Janko, which claimed the club's third KNVB Cup title. One week later, the two teams faced each other in Amsterdam in the final round of matches in the",
+      "expected_terms": [
+        "janko"
+      ],
+      "response": "Marc Janko scored the extra-time winner as Twente beat Ajax 3-2 in the 2010-11 KNVB Cup final. It was Twente's third KNVB Cup title.",
+      "http_status": 200,
+      "sources": [
+        {
+          "reference": "history-eu-2986f33152492bcefe262924fb5940c5872e4b20a325eba5cbd51ed6e98e3f31",
+          "http_status": 200,
+          "payload_sha256": "ed2a3da5eacdd38b40cda2ca2ca329a88fee5719888acfa493857b63e9d4f1f8",
+          "revision": 1387959604,
+          "passage": "The 2009–10 season started with Twente being knocked out of the 2009–10 UEFA Champions League third qualifying round after a 1–1 aggregate draw against Sporting CP, which sent the Portuguese side through on away goals. The club was then admitted to the Europa League, where it enjoyed a relatively successful path that ended in a 4–2 aggregate defeat at the hands of Werder Bremen in the round of 32. At the domestic level, Twente won its first Eredivisie title at the end of a campaign in which they lost just twice, winning 16 of 17 at home. The championship was confirmed on the final day of the season when they beat NAC 2–0 away, making Steve McClaren the first Englishman to guide a Dutch team to a national title since Bobby Robson in 1992. The victory qualified Twente for the 2010–11 UEFA Champions League group stage, the club's first appearance in the competition. At the end of the season, McClaren resigned as the manager, moving to German side VfL Wolfsburg, and was replaced by the Belgian Michel Preud'homme. Twente continued their success by having a good run during the 2010–11 KNVB Cup, reaching the final on 8 May 2011 at De Kuip. Twente recovered from 2–0 down to defeat Ajax 3–2 in extra time with a winner from Marc Janko, which claimed the club's third KNVB Cup title. One week later, the two teams faced each other in Amsterdam in the final round of matches in the",
+          "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387959604",
+          "source_language": "en"
+        }
+      ],
+      "expected_reference": "history-eu-2986f33152492bcefe262924fb5940c5872e4b20a325eba5cbd51ed6e98e3f31",
+      "expected_language": "en",
+      "all_returned_sources_reopened": true,
+      "result": "pass",
+      "passed": true
+    },
+    {
+      "club": "DED-2026-666",
+      "category": "wrong cup opponent",
+      "question": "Klopt het dat Twente in 1977 de beker tegen PSV won, of was PEC Zwolle de tegenstander?",
+      "expected_source": "666-wp-en-1387959604-bdb12b36ff319aa7",
+      "expected_revision": 1387959604,
+      "expected_passage": "In 1977, Twente won their first trophy, the KNVB Cup, after beating PEC Zwolle 3–0.",
+      "expected_terms": [
+        "zwolle",
+        "1977"
+      ],
+      "response": "I need another verified passage for that detail.",
+      "http_status": 200,
+      "sources": [],
+      "expected_reference": "history-eu-e102252797e13dff71f0a883e42d1bdf53d3bbf2b924cabba7ee33f5f4ae1e40",
+      "expected_language": "nl",
+      "all_returned_sources_reopened": false,
+      "result": "unanswered; language switched to English",
+      "passed": false
+    }
+  ],
+  "scoring": "Independent six-case diagnostic; both requested facts and a reopened passage that supports them are required. Equivalent pinned passages are accepted. Failed cases remain visible. Existing qualification gates unchanged.",
+  "passed": 3,
+  "total": 6
+}

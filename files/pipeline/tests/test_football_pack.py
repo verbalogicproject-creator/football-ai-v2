@@ -1,6 +1,47 @@
+import hashlib
+import json
+from pathlib import Path
+
 import pytest
+
 from kg_rag_pipeline.football import FIELDS, answer, fixtures, graph, parse_csv
 from kg_rag_pipeline.pack_store import install
+
+
+def test_frozen_reference_exam(tmp_path):
+    pytest.importorskip("fastapi")
+    from kg_rag_pipeline.pack_server import create_app
+    from test_league_import import ASGIClient
+
+    bundle = Path(__file__).resolve().parents[3] / "release/football-fixtures-v1.json"
+    reference = json.loads(bundle.read_text(encoding="utf-8"))
+    archive = install("football", tmp_path) / "v1.sqlite"
+    assert hashlib.sha256(archive.read_bytes()).hexdigest() == reference["provenance"]["sha256"]
+    expected = {str(s["fields"]["id"]): s["fields"] for s in reference["sources"]}
+    client = ASGIClient(create_app(tmp_path))
+    api = "/api/projects/exam"
+    statuses = dict(answered="answered", clarify="clarification_needed",
+                    missing="insufficient_evidence", no_match="insufficient_evidence")
+    for case in reference["examples"]:
+        payload = {"question": case["question"]}
+        result = client.post(api + "/ask", json=payload).json()
+        assert result["status"] == statuses[case["status"]]
+        assert sorted(result["refs"]) == case["expected"]
+        for key in result["refs"]:
+            source = client.get(api + "/source/" + key).json()
+            assert source["table"] == "match_history"
+            assert source["original"] == expected[key] == source["effective"]
+        if case["status"] == "answered":
+            assert result["text"] == case["summary"]
+        elif case["status"] == "clarify":
+            for key, label in result["labels"].items():
+                assert expected[key]["match_date"] in label
+                chosen = client.post(api + "/ask", json={**payload, "selected": key}).json()
+                assert chosen["refs"] == [key] and chosen["status"] == "answered"
+        elif case["status"] == "missing":
+            assert "2025-03-16" in result["text"] and "Scorer events are missing" in result["text"]
+        else:
+            assert "No matching fixture" in result["text"]
 
 
 def test_install_references_and_limits(tmp_path):

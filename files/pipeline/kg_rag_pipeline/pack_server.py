@@ -5,7 +5,7 @@ import json
 import os
 import threading
 from . import football_data as fd
-from . import matchday, supporter_history
+from . import club_bulletins, matchday, supporter_history
 from .fan_graph import enrich_graph
 from .league_import import register_league_import
 from .fan import register_fans, legacy_source
@@ -18,6 +18,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from .football import FIELDS, answer, fixtures, graph, parse_csv, score
 from .pack_store import append, history, journal
+from .verification_review import register_verification_review
 
 
 class BriefingContext(BaseModel):
@@ -83,7 +84,7 @@ def replay(base, events):
 def create_app(workspace, fetch_resource=fd.fetch):
     pack = workspace / "football"
     base = fixtures(pack)
-    manifest = json.loads((pack / "manifest.json").read_text())
+    manifest = json.loads((pack / "manifest.json").read_text(encoding="utf-8"))
     graph(base)
     app = FastAPI(docs_url=None, redoc_url=None)
     app.add_middleware(
@@ -316,8 +317,13 @@ def create_app(workspace, fetch_resource=fd.fetch):
                 if not evidence:
                     raise HTTPException(404, "Unknown source reference")
                 table = evidence["source"].get("publisher", table)
-                return dict(ref=ref, table=table, provider=True, original=evidence, effective=evidence,
-                            citation=evidence["source"], corrections=[])
+                source = dict(ref=ref, table=table, provider=True, original=evidence, effective=evidence,
+                              citation=evidence["source"], corrections=[])
+                if ref.startswith("history-"):
+                    bulletins = club_bulletins.source_status(db, ref, fd.utc())
+                    if bulletins:
+                        source["bulletins"] = bulletins
+                return source
             if ref in matchday.SQUAD_ROWS:
                 record = matchday.SQUAD_ROWS[ref]
                 return dict(ref=ref, table="football-data.org / season squad", original=record,
@@ -448,8 +454,10 @@ def create_app(workspace, fetch_resource=fd.fetch):
             return append(db, action, dict(draft=number))
 
     register_league_import(app, workspace, envfile, fetch_resource)
-    register_wiki_bundles(app, workspace, envfile, fetch_resource)
-    register_fans(app, workspace, materialize, project_knowledge, envfile, fetch_resource)
+    publish_research = register_wiki_bundles(app, workspace, envfile, fetch_resource)
+    register_fans(app, workspace, materialize, project_knowledge, envfile, fetch_resource, publish_research)
+    if os.environ.get("FOOTBALL_PACK_VERIFY") == "1":
+        register_verification_review(app, workspace)
     ui = Path(__file__).parent / "pack_ui"
     if ui.is_dir():
         app.mount("/pack", StaticFiles(directory=ui, html=True), name="pack")

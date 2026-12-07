@@ -1,0 +1,29 @@
+{
+  "freeze_sha256": "03869bde8524c46a416e82e6525763b7e6ba3875a033505fd3c7053cb89e51b1",
+  "competitions": {
+    "SA": {
+      "provider_sha256": {
+        "teams": "e263f7f74540968d0ea81e8732600549a86f90a18c3c4e1c346658f3422ea5b2",
+        "matches": "e80470e7353d58a5bf9ed096fa7687f97ac95c82133e6937891135e41dc538fc",
+        "standings": "7fa46d8f1cd7c1950c33b8828f8b09038c15fdf4459c9254e5785d0a91b5499f"
+      },
+      "evidence_sha256": "b7aa5fe28aab28c0e5022ee675a4836023bb6ba7438b020d8abe8be095cd9f89"
+    },
+    "PD": {
+      "provider_sha256": {
+        "teams": "25b321f716df6919c204d4c80483f64e25ee0503c676d06b2421619bea80f432",
+        "matches": "47898b8b3623d90d033bfd87ab00d77e46a1a4ac6be71ab4c96f83573983a1fb",
+        "standings": "07699dfa78da82517d182aee3835180a81273cf7c0b50053f6d180f35e01bd97"
+      },
+      "evidence_sha256": "7f92796e1f0372601962ffa8fe89da1b67d42568d61d0f8165e5c401bf6d9709"
+    },
+    "DED": {
+      "provider_sha256": {
+        "teams": "a2180add821a0799276302f0ff81022c4eb5baaf60aa33e117f628e3f51833f5",
+        "matches": "aa38afc7eddbf859c7f2c4b4f93e3ac17e98017397b3d59f1007dd48879938e6",
+        "standings": "db5246e688df55baa5cc3368dd63a27353687c0dbdb2bc5a6f4b7a33f443aab9"
+      },
+      "evidence_sha256": "70a7ff1e8b47f53dca3e476099fdaf4121917c2b05777fdd5a80bdafd5dd4835"
+    }
+  }
+}

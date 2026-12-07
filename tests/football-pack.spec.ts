@@ -1,5 +1,5 @@
 import { test as base, expect } from "@playwright/test";
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync, realpathSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { execFileSync, spawn } from "node:child_process";
@@ -8,17 +8,21 @@ import { once } from "node:events";
 
 const test = base.extend<{
   fixedMatchday: boolean;
+  verifyReceipts: boolean;
   pack: {
     workspace: string;
     url: string;
-    start: () => Promise<void>;
+    start: (asOf?: string) => Promise<void>;
     stop: () => Promise<void>;
   };
 }>({
   fixedMatchday: [false, { option:true }],
-  pack: async ({ request, fixedMatchday }, use, info) => {
-    const workspace = mkdtempSync(join(tmpdir(), "football-acceptance-"));
+  verifyReceipts: [false, { option: true }],
+  pack: async ({ request, fixedMatchday, verifyReceipts }, use, info) => {
+    const temp = realpathSync(tmpdir());
+    const workspace = mkdtempSync(join(temp, "football-acceptance-"));
     const cli = process.env.KG_RAG_CLI || "kg-rag";
+    const python = process.env.KG_RAG_CLI ? join(dirname(cli), "python") : "python";
     const port = String(
       Number(process.env.PACK_TEST_PORT || 18942) + info.parallelIndex,
     );
@@ -26,16 +30,19 @@ const test = base.extend<{
     let server: ChildProcess | undefined;
     async function stop() {
       if (server && server.exitCode === null && !server.signalCode) {
-        const exit = once(server, "exit");
+        const closed = once(server, "close");
         server.kill();
-        await exit;
+        await closed;
       }
     }
-    async function start() {
-      const command = fixedMatchday ? (process.env.KG_RAG_CLI ? join(dirname(cli),"python") : "python") : cli;
-      const args = fixedMatchday ? ["tests/serve_reference.py",workspace,port] : ["serve","--workspace",workspace,"--port",port];
-      server = spawn(command, args, {
+    async function start(asOf?: string) {
+      const args = fixedMatchday
+        ? ["tests/serve_reference.py", workspace, port]
+        : ["-m", "kg_rag_pipeline.cli", "serve", "--workspace", workspace, "--port", port];
+      if (fixedMatchday && asOf) args.push(asOf);
+      server = spawn(python, args, {
         stdio: "inherit",
+        env: { ...process.env, FOOTBALL_PACK_VERIFY: verifyReceipts ? "1" : "" },
       });
       await expect
         .poll(
@@ -65,7 +72,10 @@ const test = base.extend<{
       await use({ workspace, url, start, stop });
     } finally {
       await stop();
-      rmSync(workspace, { recursive: true, force: true });
+      if (dirname(realpathSync(workspace)) !== temp) {
+        throw new Error("Temporary pack workspace moved outside its test directory");
+      }
+      rmSync(workspace, { recursive: true, force: true, maxRetries: 5, retryDelay: 80 });
     }
   },
 });
@@ -110,6 +120,7 @@ test("offline pack acceptance and project isolation", async ({
   ).toBeVisible();
   await page.getByRole("button", { name: /228920/ }).click();
   await expect(page.getByText("Source · match_history / 228920")).toBeVisible();
+  await expect(page.getByRole("button", { name: "Verification" })).toHaveCount(0);
   await page.getByLabel("Stream answer").uncheck();
   await ask(
     "Across the two 2024–25 Arsenal and Chelsea fixtures, who scored more goals?",
@@ -167,6 +178,7 @@ test("offline pack acceptance and project isolation", async ({
   await expect(scoreAt("Current project score")).toHaveText(
     "Arsenal 3–0 Chelsea",
   );
+  await expect(page.getByText("Corrected in this project")).toBeVisible();
   await expect(scoreAt("Supporting evidence")).toContainText(
     "Synthetic worksheet",
   );
@@ -503,6 +515,15 @@ test.describe("Matchday reference programme",()=>{
     await expect(page.getByRole('dialog')).toContainText('1389112488')
     await capture('evidence')
     await page.keyboard.press('Escape')
+    await expect(page.getByRole('button', {name:/Matchday mood/})).toHaveCount(0)
+    stage('today-ft')
+    await draft.fill('How do you feel today?')
+    await select('Send message')
+    const mood=page.getByRole('button', {name:/Matchday mood/})
+    await expect(mood).toBeVisible()
+    await mood.click()
+    await expect(page.getByRole('dialog')).toContainText('9000001')
+    await page.keyboard.press('Escape')
     await page.goto(url+'/la-liga-chat?project='+project)
     await expect(page.getByRole('heading',{name:'Pick your side.'})).toBeVisible()
   }
@@ -559,4 +580,240 @@ test("supporter history stays with the club and opens its exact passage", async 
   await button("AFC Bournemouth").click();
   await page.reload();
   await expect(page.locator(".fan-message").last()).toContainText("terraces");
+});
+
+test("United research keeps the group in focus and reopens the pinned source", async ({page, pack:{url}}) => {
+  await page.goto(url + "/?project=research-browser");
+  await page.getByRole("button", {name:"Premier League",exact:true}).click();
+  await page.getByRole("button", {name:"Manchester United FC",exact:true}).click();
+  for (const [question,expected] of [
+    ["Who were the Busby Babes?", "Joe Armstrong"],
+    ["What did they win?", "league"],
+    ["Who else was in that team?", "Foulkes"],
+  ]) {
+    await page.getByLabel("Message your supporter").fill(question);
+    await page.getByRole("button",{name:"Send message",exact:true}).click();
+    const reply=page.locator(".fan-message").last();
+    await expect(reply).toContainText(new RegExp(expected,"i"));
+    await reply.getByRole("button").first().click();
+    await expect(page.getByRole("dialog")).toContainText("1386950530");
+    await page.keyboard.press("Escape");
+  }
+  await page.getByLabel("Message your supporter").fill("Where do we play?");
+  await page.getByRole("button",{name:"Research this",exact:true}).click();
+  await expect(page.locator(".fan-message").last()).toContainText("Old Trafford");
+});
+
+test("Israeli pilot reopens bilingual evidence on a phone-sized screen", async ({page,pack:{url}}) => {
+  await page.setViewportSize({width:390,height:844});
+  await page.goto(url+"/?project=ifa-browser");
+  const button=(name:string)=>page.getByRole("button",{name,exact:true});
+  await button("Israeli Premier League").click();
+  await button("Maccabi Haifa").click();
+  const draft=page.getByLabel("Message your supporter");
+  async function ask(question:string,expected:string){
+    await draft.fill(question);
+    await button("Send message").click();
+    const reply=page.locator(".fan-message").last();
+    await expect(reply).toContainText(expected);
+    return reply;
+  }
+  await ask("מתי זכינו באליפות הראשונה?", "1983");
+  const coach=await ask("Who coached that side?", "Shlomo Sharf");
+  await draft.fill("טיוטה");
+  await coach.getByRole("button").first().click();
+  await expect(page.getByRole("dialog")).toContainText("1389381589");
+  await page.keyboard.press("Escape");
+  await button("Change club").click();
+  await button("Beitar Jerusalem").click();
+  await ask("Which of our scorers came off the bench?", "Ori Natan AZO");
+  const conflict=await ask("מי הוביל במחצית?", "סתירה");
+  await conflict.getByRole("button",{name:"Source 2"}).click();
+  await expect(page.getByRole("dialog")).toContainText("Eugene ANSAH");
+  await page.keyboard.press("Escape");
+  await button("Change club").click();
+  await button("Maccabi Haifa").click();
+  await expect(draft).toHaveValue("טיוטה");
+  await page.reload();
+  await expect(page.locator(".fan-message").last()).toContainText("Shlomo Sharf");
+});
+
+test("bilingual pilot keeps the passage across language changes and reloads", async ({page, pack:{url}}) => {
+  await page.setViewportSize({width: 390, height: 820});
+  await page.goto(url + "/?project=bilingual-browser");
+  const button = (name: string) => page.getByRole("button", {name, exact: true});
+  await button("Serie A").click();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
+  await page.getByLabel("Search clubs").fill("Associazione Calcio Milan");
+  await button("AC Milan").click();
+  const ask = async (question: string, expected: string) => {
+    await page.getByLabel("Message your supporter").fill(question);
+    await button("Send message").click();
+    const answer = page.locator(".fan-message").last();
+    await expect(answer).toContainText(expected);
+    return answer;
+  };
+  const italian = await ask("Quale Maldini alzò la nostra prima Coppa dei Campioni?", "A Wembley nel 1963");
+  await italian.locator(".cited").first().click();
+  const source = page.getByRole("dialog");
+  const ref = await source.locator("code").first().innerText();
+  await expect(source.locator("blockquote")).toContainText("first Milan captain");
+  expect(await source.evaluate(el => el.scrollWidth <= el.clientWidth)).toBeTruthy();
+  await page.keyboard.press("Escape");
+  await page.getByLabel("Stream replies").uncheck();
+  await ask("Tell me more", "The final ended");
+  await page.reload();
+  const translated = await ask("In italiano", "La finale finì");
+  await translated.locator(".cited").first().click();
+  await expect(source.locator("code").first()).toHaveText(ref);
+  await page.keyboard.press("Escape");
+  await ask("Come ti senti oggi?", "partite di campionato");
+  await expect(page.locator(".fan-message").last().locator("summary")).toContainText("Matchday mood");
+  await button("Change club").click();
+  await button("Serie A").click();
+  await button("Genoa CFC").click();
+  const vintage = await ask("What was Genoa's home result against Inter in 2011/12?", "Genoa 0–1 Inter");
+  await vintage.locator(".cited").first().click();
+  await expect(source).toContainText("Local football-datasets SQLite archive");
+  await expect(source).toContainText("Dataset record");
+  await expect(source.locator("blockquote")).toContainText("match_api_id");
+  expect(await source.evaluate(el => el.scrollWidth <= el.clientWidth)).toBeTruthy();
+
+});
+
+test.describe("pack reviewer", () => {
+  test.use({ verifyReceipts: true });
+
+  test("opens project receipts by keyboard and keeps states isolated on mobile", async ({
+    page, pack: { url, workspace },
+  }) => {
+    const cli = process.env.KG_RAG_CLI;
+    execFileSync(cli ? join(dirname(cli), "python") : "python", ["tests/seed_verification.py", workspace]);
+    await page.setViewportSize({ width: 360, height: 780 });
+    await page.goto(url + "/pack/");
+    const navigation = page.getByRole("navigation", { name: "Match evidence views" });
+    const verification = navigation.getByRole("button", { name: "Verification", exact: true });
+    const panel = page.getByRole("region", { name: "Pack verification" });
+    const project = page.getByLabel("Workspace project");
+
+    async function openVerification() {
+      await expect(verification).toBeVisible();
+      await verification.focus();
+      await page.keyboard.press("Enter");
+      await expect(verification).toBeFocused();
+      await expect(verification).toHaveAttribute("aria-pressed", "true");
+    }
+
+    await openVerification();
+    await expect(panel.getByRole("status")).toHaveText("Verification receipt is current.");
+    await expect(panel.getByText("reference-current", { exact: true })).toBeVisible();
+    await expect(panel.getByText("0 of 2 passed")).toBeVisible();
+    await expect(panel.getByText("1 of 2 passed")).toBeVisible();
+    await expect(panel.getByRole("row", { name: /confirmed-result Fail Pass/ })).toBeVisible();
+    await expect(panel.getByRole("row", { name: /match-prerequisite-edge Skipped Skipped/ })).toBeVisible();
+    await expect(panel.getByText("league-source", { exact: true })).toBeVisible();
+    await expect(panel.getByRole("row", { name: /Cold 1510 ms 1381 ms/ })).toBeVisible();
+    await expect(panel.getByRole("row", { name: /Warm 1010 ms 804 ms/ })).toBeVisible();
+    await expect(panel.getByText("Warm diagnostic limit · 1000 ms")).toBeVisible();
+    const fingerprints = panel.getByText("Receipt fingerprints");
+    await fingerprints.focus();
+    await page.keyboard.press("Enter");
+    await expect(panel.getByText("Edition SHA-256", { exact: true })).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
+
+    for (const [name, status] of [
+      ["isolated-check", "No verification receipt is available for this project."],
+      ["archived-check", "This verification receipt is stale."],
+      ["invalid-check", "The verification receipt for this project is invalid."],
+    ]) {
+      await project.fill(name);
+      await project.press("Enter");
+      await openVerification();
+      await expect(panel.getByRole("status")).toHaveText(status);
+      await expect(panel.getByText("reference-current", { exact: true })).toHaveCount(0);
+      if (name === "archived-check") {
+        await expect(panel.getByText("reference-previous", { exact: true })).toBeVisible();
+      } else {
+        await expect(panel.getByRole("table")).toHaveCount(0);
+      }
+    }
+    await expect(page.getByRole("link", { name: "Supporter chat" })).toHaveAttribute("href", "/chat?project=invalid-check");
+  });
+});
+
+test.describe("supporter records", () => {
+  test.use({ fixedMatchday: true });
+
+  test("reopens a superseded bulletin and the result of an issued forecast", async ({
+    page, request, pack: { url, workspace, start, stop },
+  }) => {
+    const project = "supporter-records";
+    const cli = process.env.KG_RAG_CLI;
+    const python = cli ? join(dirname(cli), "python") : "python";
+    const issueClock = "2026-12-06T23:00:00Z";
+    const resultClock = "2027-01-01T00:00:00Z";
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.clock.setFixedTime(new Date(issueClock));
+    await stop();
+    execFileSync(python, ["tests/seed_matchday_records.py", workspace, project, "bulletins"]);
+    await start(issueClock);
+
+    await page.goto(url + "/chat?project=" + project);
+    await page.getByRole("button", { name: "Premier League", exact: true }).click();
+    await page.getByRole("button", { name: "Liverpool FC", exact: true }).click();
+    const news = page.getByText("What changed since yesterday?", { exact: true });
+    await news.click();
+    await expect(page.getByText("Reported status · available", { exact: true })).toBeVisible();
+    await expect(page.getByText(/Verified .*hours? ago/)).toBeVisible();
+
+    const activeForecast = page.locator("summary").filter({ hasText: /^Forecast ·/ });
+    await activeForecast.click();
+    const receipt = page.getByRole("link", { name: "Open forecast receipt" });
+    const issuedHref = await receipt.getAttribute("href");
+    const receiptId = issuedHref?.split("/").at(-2);
+    expect(issuedHref).toMatch(new RegExp(`^/api/projects/${project}/fans/PL-2026-64/forecasts/[a-f0-9]{64}/view$`));
+    await expect(page.getByText("Awaiting a confirmed result")).toBeVisible();
+
+    await page.getByLabel("Message your supporter").fill("What did the team news bulletin say on 2026-12-05?");
+    await page.getByRole("button", { name: "Send message", exact: true }).click();
+    const oldReport = page.getByRole("button", { name: /A\. Player was ruled out/ });
+    await expect(oldReport).toBeVisible();
+    await oldReport.focus();
+    await page.keyboard.press("Enter");
+    const source = page.getByRole("dialog", { name: "The source" });
+    await expect(source.getByText("Reported status · ruled out")).toBeVisible();
+    await expect(source.getByText(/Superseded by a newer bulletin/)).toBeVisible();
+    await expect(source.getByText(/Source checked .*yesterday/)).toBeVisible();
+    const newer = source.getByRole("button", { name: "Open newer bulletin" });
+    await newer.focus();
+    await page.keyboard.press("Enter");
+    await expect(source.locator("blockquote")).toHaveText("A. Player returned to full training.");
+    await expect(source.getByText("Reported status · available")).toBeVisible();
+    await source.getByRole("button", { name: "Back to previous source" }).click();
+    await expect(source.locator("blockquote")).toHaveText("A. Player was ruled out.");
+    await page.keyboard.press("Escape");
+    await expect(source).toHaveCount(0);
+    await expect(oldReport).toBeFocused();
+
+    await stop();
+    execFileSync(python, ["tests/seed_matchday_records.py", workspace, project, "settle", receiptId!]);
+    await start(resultClock);
+    await page.clock.setFixedTime(new Date(resultClock));
+    await page.reload();
+    const history = page.getByText("Forecast history", { exact: true });
+    await history.click();
+    const issued = page.locator(".matchday-records li summary").first();
+    await issued.click();
+    await expect(page.getByText(/Full time · .* 1–1 /)).toBeVisible();
+    await expect(receipt).toHaveAttribute("href", issuedHref!);
+    const resultSource = page.getByRole("button", { name: "Open result source" });
+    await resultSource.click();
+    await expect(source).toContainText("FINISHED");
+    expect(await source.evaluate((element) => element.scrollWidth <= element.clientWidth)).toBeTruthy();
+    await page.keyboard.press("Escape");
+    await receipt.click();
+    await expect(page.getByRole("link", { name: "Full time 1–1" })).toBeVisible();
+    const isolated = (issuedHref ?? "").replace("/" + project + "/", "/isolated-records/");
+    expect((await request.get(url + isolated)).status()).toBe(404);
+  });
 });

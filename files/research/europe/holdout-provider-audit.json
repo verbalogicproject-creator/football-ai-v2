@@ -1,0 +1,38 @@
+{
+  "SA": {
+    "clubs": 20,
+    "source_observed": {
+      "teams": "Sat, 05 Dec 2026 22:12:45 GMT",
+      "matches": "Sat, 05 Dec 2026 22:12:52 GMT",
+      "standings": "Sat, 05 Dec 2026 22:12:59 GMT"
+    },
+    "verified_rows": {
+      "result": 40,
+      "standing": 40
+    }
+  },
+  "PD": {
+    "clubs": 20,
+    "source_observed": {
+      "teams": "Sat, 05 Dec 2026 22:13:05 GMT",
+      "matches": "Sat, 05 Dec 2026 22:13:12 GMT",
+      "standings": "Sat, 05 Dec 2026 22:13:19 GMT"
+    },
+    "verified_rows": {
+      "result": 40,
+      "standing": 40
+    }
+  },
+  "DED": {
+    "clubs": 18,
+    "source_observed": {
+      "teams": "Sat, 05 Dec 2026 22:13:26 GMT",
+      "matches": "Sat, 05 Dec 2026 22:13:33 GMT",
+      "standings": "Sat, 05 Dec 2026 22:13:39 GMT"
+    },
+    "verified_rows": {
+      "result": 36,
+      "standing": 36
+    }
+  }
+}

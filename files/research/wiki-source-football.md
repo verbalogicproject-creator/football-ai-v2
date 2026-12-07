@@ -44,3 +44,17 @@ Schema 2 can carry primary sources and named historical fixtures or traditions. 
 | records | A `record_margin` claim needs an explicit ranking in the source and coverage of the requested period. The pilot's shortlist supports personal favourites. |
 
 Packaged editions are portable wiki-source exports in `packs/football/history-CLUB_ID.json`. Their immutable job ID and claim index identify the passage. Project refreshes use a new job ID. An old conversation keeps its stored wording, voice mode and source references.
+
+## Serie A, La Liga and Eredivisie research editions
+
+The 2026–27 inputs under `files/research/europe` use competition codes `SA`, `PD` and `DED`. The football-data.org teams observation fixes edition membership. Each provider ID maps to one reviewed Wikidata entity, a Wikidata revision and numbered English and local-language Wikipedia revisions. Names and aliases can overlap across clubs. The compiler checks the page IDs, revisions and the entity's language-specific sitelinks before combining evidence.
+
+Install the adjacent wiki-source checkout in the serving environment after updating it. From the Football-AI directory, this example rebuilds the full Italian research archive.
+
+```sh
+python scripts/research-league.py SA --season 2026 --languages en,it --roster files/research/europe/observations/SA-teams.json --crosswalk files/research/europe/SA-identities.json --sources files/research/europe/SA-sources.json --edition pilot-2026-27 --state .runtime/europe-wiki --max-pages 1 --output files/research/europe/research-SA.json.gz --archive-output files/research/europe/archive-SA.json.gz
+```
+
+Use `en,es` for PD and `en,nl` for DED. Repeat `--pilot-club` to produce a separate subset from the same roster. The research edition contains extracted questions, passages and explicit gaps. The archive contains the original paragraphs with stable passage IDs, source language, section, revision, URL, observation time and attribution. Workers read the saved archives offline. Release qualification is a separate step.
+
+Each archive selector in `CODE-sources.json` identifies a reviewed exact excerpt, approved publisher host and full document digest. OpenFootball selectors bind a game by date, home team and away team inside a file at a full Git commit. The source preserves the exact result record, including provider spelling and score fields. The compiler checks saved captures before issuing network requests. Workers using the same state directory share a SQLite cache, request spacing and provider cooldowns. A changed document digest or mismatched club identity stops publication and preserves the previous output.

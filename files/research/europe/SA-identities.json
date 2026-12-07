@@ -1,0 +1,465 @@
+{
+  "competition": "SA",
+  "season": 2026,
+  "clubs": {
+    "98": {
+      "entity": "Q1543",
+      "titles": {
+        "en": "AC Milan",
+        "it": "Associazione Calcio Milan"
+      },
+      "aliases": [
+        "A.C. Milan",
+        "A.C.Milan",
+        "Milan",
+        "Associazione Calcio Milan",
+        "A.C.M.",
+        "Associazione Milan",
+        "Il Milan",
+        "ACMilan"
+      ],
+      "revisions": {
+        "en": 1389811783,
+        "it": 153627681
+      },
+      "wikidata_revision": 2576857494
+    },
+    "99": {
+      "entity": "Q2052",
+      "titles": {
+        "en": "ACF Fiorentina",
+        "it": "ACF Fiorentina"
+      },
+      "aliases": [
+        "Fiorentina",
+        "Associazione Calcio Fiorentina",
+        "A.C. Fiorentina",
+        "AC Fiorentina",
+        "A.C.F.Fiorentina",
+        "Florentia Viola"
+      ],
+      "revisions": {
+        "en": 1389748591,
+        "it": 153510308
+      },
+      "wikidata_revision": 2576796341
+    },
+    "100": {
+      "entity": "Q2739",
+      "titles": {
+        "en": "AS Roma",
+        "it": "Associazione Sportiva Roma"
+      },
+      "aliases": [
+        "Associazione Sportiva Roma",
+        "ASR",
+        "ASRoma",
+        "A.S.R",
+        "La Roma",
+        "A.S.Roma",
+        "ASR 1927",
+        "A.S.R 1927",
+        "The Wolfs",
+        "Rome Sport Association",
+        "A.S. Rome",
+        "A.S.Rome"
+      ],
+      "revisions": {
+        "en": 1388365813,
+        "it": 153650021
+      },
+      "wikidata_revision": 2567797169
+    },
+    "102": {
+      "entity": "Q1886",
+      "titles": {
+        "en": "Atalanta BC",
+        "it": "Atalanta Bergamasca Calcio"
+      },
+      "aliases": [
+        "Atalanta Bergamasca Calcio",
+        "Atalanta Bergamo",
+        "Atalanta",
+        "Atalanta B.C.",
+        "AtalantaBC",
+        "AtalantaB.C.",
+        "Atalanta BC",
+        "A.B.C."
+      ],
+      "revisions": {
+        "en": 1387956554,
+        "it": 153616628
+      },
+      "wikidata_revision": 2575562337
+    },
+    "103": {
+      "entity": "Q1893",
+      "titles": {
+        "en": "Bologna FC 1909",
+        "it": "Bologna Football Club 1909"
+      },
+      "aliases": [
+        "Bologna Football Club 1909",
+        "Bologna Football Club",
+        "BFC1909",
+        "Bologna FC 1909",
+        "BolognaFC1909",
+        "Bologna",
+        "Bologna FC",
+        "Bologna Calcio"
+      ],
+      "revisions": {
+        "en": 1389254001,
+        "it": 153609824
+      },
+      "wikidata_revision": 2575562345
+    },
+    "104": {
+      "entity": "Q1900",
+      "titles": {
+        "en": "Cagliari Calcio",
+        "it": "Cagliari Calcio"
+      },
+      "aliases": [
+        "Cagliari",
+        "Unione Sportiva Cagliari",
+        "Club Sportivo Cagliari",
+        "Cagliari Football Club",
+        "Casteddu"
+      ],
+      "revisions": {
+        "en": 1388267311,
+        "it": 153606033
+      },
+      "wikidata_revision": 2575562348
+    },
+    "107": {
+      "entity": "Q2074",
+      "titles": {
+        "en": "Genoa CFC",
+        "it": "Genoa Cricket and Football Club"
+      },
+      "aliases": [
+        "Genoa",
+        "Genoa C.F.C.",
+        "Genova 1893",
+        "Genoa 1893",
+        "Genoa Cricket and Athletic Club",
+        "Genoa Calcio",
+        "Genoa Cricket and Football Club"
+      ],
+      "revisions": {
+        "en": 1388100484,
+        "it": 153637120
+      },
+      "wikidata_revision": 2570754674
+    },
+    "108": {
+      "entity": "Q631",
+      "titles": {
+        "en": "Inter Milan",
+        "it": "Football Club Internazionale Milano"
+      },
+      "aliases": [
+        "Internazionale Milano",
+        "The Inter",
+        "Internazionale",
+        "FC Internazionale Milano",
+        "Football Club Inter Milan",
+        "I M",
+        "FCIM",
+        "F.C. Inter Milan",
+        "Inter Milano",
+        "F.C. Inter",
+        "Football Club Inter",
+        "Inter of Milan"
+      ],
+      "revisions": {
+        "en": 1388218614,
+        "it": 153635847
+      },
+      "wikidata_revision": 2576844962
+    },
+    "109": {
+      "entity": "Q1422",
+      "titles": {
+        "en": "Juventus FC",
+        "it": "Juventus Football Club"
+      },
+      "aliases": [
+        "Juventus Turin",
+        "Juventus of Turin",
+        "Juventus F.C.",
+        "JuventusFC",
+        "J.F.C.",
+        "JuventusF.C.",
+        "JuventusFootballClub"
+      ],
+      "revisions": {
+        "en": 1389019796,
+        "it": 153691282
+      },
+      "wikidata_revision": 2564964600
+    },
+    "110": {
+      "entity": "Q2609",
+      "titles": {
+        "en": "SS Lazio",
+        "it": "Società Sportiva Lazio"
+      },
+      "aliases": [
+        "Società Sportiva Lazio",
+        "Societa Sportiva Lazio",
+        "SSLazio",
+        "Lazio Sports Society",
+        "Sport Society Lazio",
+        "Sports Society Lazio",
+        "Lazio Sport Society",
+        "SSL",
+        "S.S.L.",
+        "S.S. Lazio",
+        "Lazio Calcio",
+        "S.S.Lazio"
+      ],
+      "revisions": {
+        "en": 1387955588,
+        "it": 153586481
+      },
+      "wikidata_revision": 2576857516
+    },
+    "112": {
+      "entity": "Q2693",
+      "titles": {
+        "en": "Parma Calcio 1913",
+        "it": "Parma Calcio 1913"
+      },
+      "aliases": [
+        "Parma FC",
+        "Parma F.C.",
+        "Parma Associazione Calcio",
+        "Parma Foot Ball Club",
+        "Parma",
+        "Parma Football Club",
+        "Parma A.C.",
+        "AC Parma",
+        "Parma Associazione Sportiva",
+        "Crociati",
+        "Parma Calcio"
+      ],
+      "revisions": {
+        "en": 1389076822,
+        "it": 153668359
+      },
+      "wikidata_revision": 2575562929
+    },
+    "113": {
+      "entity": "Q2641",
+      "titles": {
+        "en": "SSC Napoli",
+        "it": "Società Sportiva Calcio Napoli"
+      },
+      "aliases": [
+        "Società Sportiva Calcio Napoli",
+        "Societa Sportiva Calcio Napoli",
+        "Napoli",
+        "SSCN",
+        "SSC Naples",
+        "S.S.C. Napoli",
+        "S.S.C.N.",
+        "Napoli Soccer",
+        "S.S.C.Napoli",
+        "SSCNapoli"
+      ],
+      "revisions": {
+        "en": 1388858204,
+        "it": 153692548
+      },
+      "wikidata_revision": 2564966367
+    },
+    "115": {
+      "entity": "Q2798",
+      "titles": {
+        "en": "Udinese Calcio",
+        "it": "Udinese Calcio"
+      },
+      "aliases": [
+        "Udinese Football",
+        "Udinese Football Club",
+        "Udinese FC",
+        "First Bianconeri of Italy",
+        "Udinese",
+        "I Primi Bianconeri d'Italia",
+        "I Bianconeri",
+        "Le Zebrette"
+      ],
+      "revisions": {
+        "en": 1387956110,
+        "it": 153510282
+      },
+      "wikidata_revision": 2567519584
+    },
+    "454": {
+      "entity": "Q501245",
+      "titles": {
+        "en": "Venezia FC",
+        "it": "Venezia Football Club"
+      },
+      "aliases": [
+        "Venezia Football Club",
+        "Venezia FC",
+        "Venice Football Club",
+        "Venice FC",
+        "VFC",
+        "VeneziaMestre FC",
+        "VeneziaMestre",
+        "Arancioneroverdi",
+        "S.S.C. Venezia",
+        "Unione Venezia",
+        "Società Sportiva Venezia",
+        "Associazione Calcio Venezia"
+      ],
+      "revisions": {
+        "en": 1388100499,
+        "it": 153630145
+      },
+      "wikidata_revision": 2575563758
+    },
+    "470": {
+      "entity": "Q845043",
+      "titles": {
+        "en": "Frosinone Calcio",
+        "it": "Frosinone Calcio"
+      },
+      "aliases": [
+        "Frosinone Football Club",
+        "Frosinone FC",
+        "Frosinone 1928",
+        "Unione Sportiva Frusinate",
+        "U.S. Frusinate",
+        "Unione Sportiva Frosinone",
+        "U.S. Frosinone",
+        "Associazione Sportiva Frosinone",
+        "A.S. Frosinone",
+        "Frosinone Calcio 1928"
+      ],
+      "revisions": {
+        "en": 1387971662,
+        "it": 153510443
+      },
+      "wikidata_revision": 2575564779
+    },
+    "471": {
+      "entity": "Q8603",
+      "titles": {
+        "en": "US Sassuolo Calcio",
+        "it": "Unione Sportiva Sassuolo Calcio"
+      },
+      "aliases": [
+        "Sassuolo Calcio",
+        "Sassuolo",
+        "Unione Sportiva Sassuolo Calcio",
+        "U.S. Sassuolo Calcio",
+        "USSassuoloCalcio",
+        "US Sassuolo Calcio"
+      ],
+      "revisions": {
+        "en": 1387972292,
+        "it": 153672734
+      },
+      "wikidata_revision": 2575564847
+    },
+    "586": {
+      "entity": "Q2768",
+      "titles": {
+        "en": "Torino FC",
+        "it": "Torino Football Club"
+      },
+      "aliases": [
+        "Turin FC",
+        "Turin F.C.",
+        "Torino",
+        "Torino F.C.",
+        "Turin Football Club",
+        "TorinoF.C.",
+        "TorinoFC",
+        "Torino Football Club",
+        "Torino Calcio"
+      ],
+      "revisions": {
+        "en": 1388074516,
+        "it": 153510328
+      },
+      "wikidata_revision": 2578216117
+    },
+    "5890": {
+      "entity": "Q13391",
+      "titles": {
+        "en": "US Lecce",
+        "it": "Unione Sportiva Lecce"
+      },
+      "aliases": [
+        "Unione Sportiva Lecce",
+        "USLecce",
+        "U.S.Lecce",
+        "U.S.L.",
+        "Lecce Sports Union",
+        "Lecce",
+        "U.S. Lecce"
+      ],
+      "revisions": {
+        "en": 1389098427,
+        "it": 153667158
+      },
+      "wikidata_revision": 2575561740
+    },
+    "5911": {
+      "entity": "Q289482",
+      "titles": {
+        "en": "AC Monza",
+        "it": "Associazione Calcio Monza"
+      },
+      "aliases": [
+        "A.C. Monza Brianza",
+        "A.C. Monza",
+        "A C Monza Brianza 1912",
+        "A. C. Monza Brianza 1912",
+        "AC Monza Brianza 1912",
+        "Associazione Calcio Monza Brianza 1912",
+        "Monza Calcio",
+        "A.C. Monza Brianza 1912",
+        "S.S. Monza 1912 Srl",
+        "Società Sportiva Monza 1912",
+        "Monza",
+        "S.S. Monza"
+      ],
+      "revisions": {
+        "en": 1388748060,
+        "it": 153562193
+      },
+      "wikidata_revision": 2575563075
+    },
+    "7397": {
+      "entity": "Q1120838",
+      "titles": {
+        "en": "Como 1907",
+        "it": "Como 1907"
+      },
+      "aliases": [
+        "Calcio Como",
+        "F.C. Como",
+        "Como Calcio",
+        "Como",
+        "Associazione Calcio Como",
+        "Associazione Calcio Comense",
+        "Comense",
+        "Como Foot-Ball Club",
+        "Associazione Sportiva Como"
+      ],
+      "revisions": {
+        "en": 1389351698,
+        "it": 153656189
+      },
+      "wikidata_revision": 2578042402
+    }
+  }
+}

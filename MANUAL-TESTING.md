@@ -36,3 +36,15 @@ The standalone workflow also exported three claims about the Sagrada Família wi
 Open the supporter programme in a phone browser. Pick Milan, ask about Inter, then ask “Would you take a draw?” Type a draft, open a cited claim with the keyboard visible, and dismiss the source. Record focus, scroll, draft and whether the composer was reachable. Switch to Inter and ask the same questions. Repeat with Liverpool and Everton. Identify which replies used Luna or Offline fan and whether each sounds like the same supporter across turns. Revisit tomorrow and compare the thread and observation time. Give a second person a different CSV match and observe their unaided import at /pack/.
 
 For each human finding record device, browser, action, expected outcome, observed outcome, source or reproduction, and the responsible app or skill.
+
+### December 4 phone pilot
+
+| Observation | Result |
+| --- | --- |
+| Open the programme on a physical phone | The participant reported seeing **Offline fan**. The phone project received matchday requests with `Asia/Jerusalem`. |
+| Switch clubs and ask questions | The server stored two turns each for Milan and Inter under their respective club IDs. Each turn has one source. The participant's observations about the visible club identity, draft, focus and scroll are pending. |
+| Use Luna | The pilot initially ran without the provider configuration. After connecting the configured server credential, a new supporter-project turn was saved as `gpt-6-luna`. Earlier turns retain their original mode. |
+| Open a citation, assess the voice, and revisit the next day | Awaiting device/browser details, the reopened source, the participant's wording judgment, and the day-two thread and draft observations. |
+| Independent CSV import | Awaiting the second participant. Give them the fixture below and the Import screen. Record their completion, any help they needed, and the ID and fields of the source they reopened. |
+
+The CSV pilot uses a fictional scorecard from Harbour Cup programme 17. On 12 September 2026, Harbour City hosted Cedar Vale and won 3–2. Use project `csv-pilot` for the importer and `supporter-pilot` for the returning supporter.

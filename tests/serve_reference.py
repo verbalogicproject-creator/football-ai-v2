@@ -5,6 +5,6 @@ from unittest.mock import patch
 
 from kg_rag_pipeline.pack_server import serve
 
-workspace, port = sys.argv[1:]
-with patch("kg_rag_pipeline.football_data.utc", return_value="2026-12-04T16:00:00Z"):
+workspace, port, *clock = sys.argv[1:]
+with patch("kg_rag_pipeline.football_data.utc", return_value=clock[0] if clock else "2026-12-04T16:00:00Z"):
     serve(Path(workspace), int(port))

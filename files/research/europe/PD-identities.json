@@ -1,0 +1,453 @@
+{
+  "competition": "PD",
+  "season": 2026,
+  "clubs": {
+    "77": {
+      "entity": "Q8687",
+      "titles": {
+        "en": "Athletic Bilbao",
+        "es": "Athletic Club"
+      },
+      "aliases": [
+        "Athletic",
+        "Athletic Bilbao",
+        "Athletic Club de Bilbao",
+        "Athletic de Bilbao"
+      ],
+      "revisions": {
+        "en": 1388535250,
+        "es": 176550034
+      },
+      "wikidata_revision": 2549854536
+    },
+    "78": {
+      "entity": "Q8701",
+      "titles": {
+        "en": "Atlético Madrid",
+        "es": "Club Atlético de Madrid"
+      },
+      "aliases": [
+        "Club Atlético de Madrid, SAD",
+        "Club Atlético de Madrid",
+        "Atletico",
+        "El Atleti",
+        "ATM Football Club",
+        "Atletico of Madrid",
+        "Atleti de Madrid",
+        "ATM",
+        "Atl. de Madrid",
+        "The Atletico",
+        "Atlético",
+        "AtléticoDeMadrid"
+      ],
+      "revisions": {
+        "en": 1389001536,
+        "es": 176539963
+      },
+      "wikidata_revision": 2575564867
+    },
+    "79": {
+      "entity": "Q10286",
+      "titles": {
+        "en": "CA Osasuna",
+        "es": "Club Atlético Osasuna"
+      },
+      "aliases": [
+        "CA Osasuna",
+        "Club Atletico Osasuna",
+        "Osasuna"
+      ],
+      "revisions": {
+        "en": 1387961102,
+        "es": 176586928
+      },
+      "wikidata_revision": 2567837215
+    },
+    "80": {
+      "entity": "Q8780",
+      "titles": {
+        "en": "RCD Espanyol",
+        "es": "Real Club Deportivo Espanyol"
+      },
+      "aliases": [
+        "RCDE",
+        "RCD Espanyol",
+        "Reial Club Deportiu Espanyol de Barcelona",
+        "Espanyol",
+        "R.C.D. Espanyol de Barcelona",
+        "R.C.D. Espanyol of Barcelona",
+        "R.C.D. Espanyol",
+        "RCD Espanyol of Barcelona",
+        "Espanyol of Barcelona",
+        "Espanyol Barcelona",
+        "RCD Espanyol de Barcelona"
+      ],
+      "revisions": {
+        "en": 1388703303,
+        "es": 176405313
+      },
+      "wikidata_revision": 2568035568
+    },
+    "81": {
+      "entity": "Q7156",
+      "titles": {
+        "en": "FC Barcelona",
+        "es": "Fútbol Club Barcelona"
+      },
+      "aliases": [
+        "Fútbol Club Barcelona",
+        "Barcelona FC",
+        "F.C. Barcelona",
+        "Barcelona Football Club",
+        "Football Club of Barcelona",
+        "FC Barcelona Football",
+        "FCBarcelona",
+        "F.C.B.",
+        "F.C.Barcelona",
+        "Football Club Barcelona"
+      ],
+      "revisions": {
+        "en": 1388972622,
+        "es": 176584245
+      },
+      "wikidata_revision": 2575721873
+    },
+    "82": {
+      "entity": "Q8806",
+      "titles": {
+        "en": "Getafe CF",
+        "es": "Getafe Club de Fútbol"
+      },
+      "aliases": [
+        "Getafe Club de Fútbol",
+        "Getafe Club de Futbol",
+        "Getafe Club de Fútbol Team",
+        "Getafe",
+        "Getafe Football Club",
+        "Getafe Club of Football",
+        "Getafe C.F.",
+        "Getafe Club de Futbol S.A.D.",
+        "Getafe Club de Fútbol SAD",
+        "Getafe CF",
+        "GetafeCF"
+      ],
+      "revisions": {
+        "en": 1389474022,
+        "es": 176609601
+      },
+      "wikidata_revision": 2575564882
+    },
+    "84": {
+      "entity": "Q8857",
+      "titles": {
+        "en": "Málaga CF",
+        "es": "Málaga Club de Fútbol"
+      },
+      "aliases": [
+        "Málaga Club of Football",
+        "Málaga C.F.",
+        "MálagaCF",
+        "MCF",
+        "Malaga CF",
+        "Malaga Football Club",
+        "Malaga C.F.",
+        "M.C.F.",
+        "Malaga Club de Futbol",
+        "MCF1904"
+      ],
+      "revisions": {
+        "en": 1389787012,
+        "es": 176513480
+      },
+      "wikidata_revision": 2575564893
+    },
+    "86": {
+      "entity": "Q8682",
+      "titles": {
+        "en": "Real Madrid CF",
+        "es": "Real Madrid Club de Fútbol"
+      },
+      "aliases": [
+        "Real Madrid",
+        "Real Madrid Football Club",
+        "Real Madrid C.F.",
+        "RMCF",
+        "Real FC",
+        "Royal Madrid Football Club",
+        "Real Madrid Club of Football",
+        "Real Football Club",
+        "Royal Madrid",
+        "Madrid Football Club",
+        "Madrid FC",
+        "Real Madrid CF"
+      ],
+      "revisions": {
+        "en": 1389077262,
+        "es": 176595596
+      },
+      "wikidata_revision": 2576844981
+    },
+    "87": {
+      "entity": "Q10300",
+      "titles": {
+        "en": "Rayo Vallecano",
+        "es": "Rayo Vallecano de Madrid"
+      },
+      "aliases": [
+        "Rayo Vallecano de Madrid",
+        "Rayo Football",
+        "Rayo Vellecano Football",
+        "Rayo Vellecano Soccer Club",
+        "Rayo",
+        "Vallecano",
+        "Rayo Vallecano de Madrid, S.A.D."
+      ],
+      "revisions": {
+        "en": 1388137437,
+        "es": 176577529
+      },
+      "wikidata_revision": 2567797196
+    },
+    "88": {
+      "entity": "Q8823",
+      "titles": {
+        "en": "Levante UD",
+        "es": "Levante Unión Deportiva"
+      },
+      "aliases": [
+        "Levante Unión Deportiva",
+        "Levante Union Deportiva",
+        "Levante UD Football",
+        "Levante",
+        "Levante U.D.",
+        "Levante Football Club",
+        "Levante FC",
+        "Levante Sports Union",
+        "Levante Unión Deportiva, SAD",
+        "Levante Unión Deportiva, S.A.D.",
+        "Levante Union Deportiva, SAD",
+        "Levante Union Deportiva, S.A.D."
+      ],
+      "revisions": {
+        "en": 1387957016,
+        "es": 176557149
+      },
+      "wikidata_revision": 2575564885
+    },
+    "90": {
+      "entity": "Q8723",
+      "titles": {
+        "en": "Real Betis",
+        "es": "Real Betis Balompié"
+      },
+      "aliases": [
+        "balompédicos",
+        "Real Betis football",
+        "Real Betis Soccer",
+        "Real Betis",
+        "Beticos, verdiblancos",
+        "Real Betis Balompié S.A.D.",
+        "Betis"
+      ],
+      "revisions": {
+        "en": 1387960250,
+        "es": 176274034
+      },
+      "wikidata_revision": 2575564871
+    },
+    "92": {
+      "entity": "Q10315",
+      "titles": {
+        "en": "Real Sociedad",
+        "es": "Real Sociedad de Fútbol"
+      },
+      "aliases": [
+        "Real Sociedad de Fútbol, S.A.D.",
+        "Real Sociedad de Fútbol",
+        "Donostia Football Club",
+        "San Sebastián Foot-Ball Club",
+        "Real Sociedad de Futbol",
+        "San Sebastian Foot-Ball Club"
+      ],
+      "revisions": {
+        "en": 1387956102,
+        "es": 176437672
+      },
+      "wikidata_revision": 2562320643
+    },
+    "94": {
+      "entity": "Q12297",
+      "titles": {
+        "en": "Villarreal CF",
+        "es": "Villarreal Club de Fútbol"
+      },
+      "aliases": [
+        "Villarreal Club de Fútbol, S.A.D.",
+        "Villarreal Club de Futbol",
+        "Villarreal Club Football",
+        "Villarreal 1923",
+        "Villarreal Club de Fútbol 1923",
+        "Villarreal Club of Football",
+        "Villarreal CF 1923",
+        "Villarreal C.F.",
+        "Villarreal",
+        "VCF"
+      ],
+      "revisions": {
+        "en": 1387961117,
+        "es": 176518506
+      },
+      "wikidata_revision": 2562321838
+    },
+    "95": {
+      "entity": "Q10333",
+      "titles": {
+        "en": "Valencia CF",
+        "es": "Valencia Club de Fútbol"
+      },
+      "aliases": [
+        "Valencia Club de Fútbol",
+        "Valencia",
+        "Valencia Club de Futbol",
+        "Valencia Club de Fútbol team",
+        "Valencia C.F.",
+        "Valencia Football Club",
+        "Valencia Club of Football",
+        "ValenciaCF",
+        "ValenciaC.F.",
+        "VCF",
+        "V.C.F.",
+        "Valencia CF"
+      ],
+      "revisions": {
+        "en": 1388529229,
+        "es": 176322133
+      },
+      "wikidata_revision": 2575560871
+    },
+    "263": {
+      "entity": "Q223620",
+      "titles": {
+        "en": "Deportivo Alavés",
+        "es": "Deportivo Alavés"
+      },
+      "aliases": [
+        "Alavés",
+        "Alaves",
+        "Deportivo Alaves",
+        "Deportivo Alaves Soccer",
+        "Alaves Football",
+        "Alaves Soccer",
+        "El Glorioso",
+        "Club Deportivo Alavés",
+        "CD Alavés",
+        "Club Deportivo Alaves",
+        "CD Alaves"
+      ],
+      "revisions": {
+        "en": 1387961134,
+        "es": 176601590
+      },
+      "wikidata_revision": 2567816531
+    },
+    "285": {
+      "entity": "Q10512",
+      "titles": {
+        "en": "Elche CF",
+        "es": "Elche Club de Fútbol"
+      },
+      "aliases": [
+        "Elche Club de Fútbol, S.A.D.",
+        "Elche Club de Futbol"
+      ],
+      "revisions": {
+        "en": 1387968151,
+        "es": 176557121
+      },
+      "wikidata_revision": 2575560986
+    },
+    "558": {
+      "entity": "Q8749",
+      "titles": {
+        "en": "RC Celta de Vigo",
+        "es": "Real Club Celta de Vigo"
+      },
+      "aliases": [
+        "Real Club Celta S.A.D.",
+        "RC Celta",
+        "Real Club Celta",
+        "R.C. Celta de Vigo",
+        "RCCV",
+        "Celta Vigo",
+        "Celta",
+        "Celta de Vigo"
+      ],
+      "revisions": {
+        "en": 1389815715,
+        "es": 176601875
+      },
+      "wikidata_revision": 2567802544
+    },
+    "559": {
+      "entity": "Q10329",
+      "titles": {
+        "en": "Sevilla FC",
+        "es": "Sevilla Fútbol Club"
+      },
+      "aliases": [
+        "Sevilla Futbol Club",
+        "Sevilla FC",
+        "Sevilla F.C.",
+        "SevillaFC",
+        "SFC",
+        "S.F.C."
+      ],
+      "revisions": {
+        "en": 1387956725,
+        "es": 176380018
+      },
+      "wikidata_revision": 2567752470
+    },
+    "560": {
+      "entity": "Q8760",
+      "titles": {
+        "en": "Deportivo de A Coruña",
+        "es": "Real Club Deportivo de La Coruña"
+      },
+      "aliases": [
+        "Real Club Deportivo de La Coruña",
+        "Dépor",
+        "Deportivo",
+        "Real Club Deportivo de La Coruña S.A.D.",
+        "Club Deportivo de la Sala Calvet, Turcos",
+        "Depor",
+        "R.C. Deportivo de La Coruña",
+        "Real Club Deportivo de A Coruña"
+      ],
+      "revisions": {
+        "en": 1387956505,
+        "es": 176601824
+      },
+      "wikidata_revision": 2576086632
+    },
+    "5335": {
+      "entity": "Q12236",
+      "titles": {
+        "en": "Racing de Santander",
+        "es": "Real Racing Club de Santander"
+      },
+      "aliases": [
+        "Real Racing Club",
+        "Real Racing Club de Santander",
+        "Racing Santander",
+        "Racing Club de Santander",
+        "Real Santander SD"
+      ],
+      "revisions": {
+        "en": 1389551703,
+        "es": 176556313
+      },
+      "wikidata_revision": 2558687281
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "competition": "DED",
+  "season": 2026,
+  "approved_hosts": [
+    "www.uefa.com",
+    "english.ajax.nl",
+    "sctelstar.nl"
+  ],
+  "clubs": {
+    "678": [
+      {
+        "publisher": "UEFA",
+        "title": "1989/90 UEFA Cup second leg against Austria Wien",
+        "url": "https://www.uefa.com/uefaeuropaleague/news/01f6-0e7a916cae11-68434e83fdb2-1000--austria-wien-out-to-recover-lost-az-points/",
+        "language": "en",
+        "published": null,
+        "question": "What was the official result against Austria Wien?",
+        "topic": "history",
+        "kind": "archive",
+        "passage": "with the score at 1-0 to Ajax on the night and 1-1 on aggregate. The game was subsequently awarded as a 3-0 win for Austria.",
+        "document_sha256": "1e7721611269ef9e3302317006ab32722b2ac9d91442f96de6b33ca24a638c82"
+      },
+      {
+        "publisher": "AFC Ajax",
+        "title": "Mika Godts on the injury he suffered at Twente · 18 November 2024",
+        "url": "https://english.ajax.nl/articles/godts-i-was-really-looking-forward-to-extending-my-contract",
+        "language": "en",
+        "published": "2024-11-18",
+        "question": "What did the November 2024 report say about Godts?",
+        "topic": "history",
+        "document_sha256": "e2e44b68b9cdb94aee176464f3277a53a39e3f15de91d16ba224b54ba565f442",
+        "kind": "archive",
+        "passage": "The Belgian winger sustained an injury during the away match against FC Twente."
+      },
+      {
+        "publisher": "AFC Ajax",
+        "title": "Geels scores five in 'unique' Ajax – Feyenoord · 1 November 1975",
+        "url": "https://english.ajax.nl/articles/otd-geels-scores-five-in-unique-ajax-feyenoord/",
+        "language": "en",
+        "published": "2025-11-01",
+        "question": "How did Geels contribute against Feyenoord?",
+        "topic": "history",
+        "document_sha256": "47a114967c3b8336bc0a07a535d113e46790add7dacfcb4f26a278166e666a07",
+        "kind": "archive",
+        "passage": "Ajax won 6–0 and Ruud Geels scored five times."
+      }
+    ],
+    "1912": [
+      {
+        "publisher": "SC Telstar",
+        "title": "SC Telstar · Telstar 1963",
+        "url": "https://sctelstar.nl/nieuws/eredivisie-here-we-come",
+        "language": "nl",
+        "published": null,
+        "question": "Waar speelde Telstar de beslissende wedstrijd?",
+        "topic": "history",
+        "document_sha256": "77b0643aceaf551ed6c7595379c8376a273cfd7918515653592c1e3526397730",
+        "kind": "archive",
+        "passage": "Afgelopen zondag wonnen we uit bij Willem II en kroonden we ons tot winnaar van de play-offs."
+      },
+      {
+        "publisher": "SC Telstar",
+        "title": "SC Telstar · Telstar 1963",
+        "url": "https://sctelstar.nl/de-club/over-telstar/historie",
+        "language": "nl",
+        "published": null,
+        "question": "Na hoeveel jaar keerde Telstar terug?",
+        "topic": "history",
+        "document_sha256": "c0b16eff4739144da95671818c056b5f906c6385fe3437a8ccb2c39a81336e47",
+        "kind": "archive",
+        "passage": "Na 47 jaar, maar liefst 17.200 dagen, keren we terug op het hoogste niveau."
+      }
+    ]
+  }
+}

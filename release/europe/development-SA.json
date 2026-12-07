@@ -1,0 +1,902 @@
+[
+  {
+    "club": "98",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Who did we dethrone in the 1901 title match?",
+    "story": "archive-0-genoa-1901",
+    "refs": [
+      "98-wp-it-153627681-3c20f6417aaeb868",
+      "98-wp-en-1389811783-ad436819040d44a6"
+    ],
+    "answer": "Milan beat Genoa 3–0 in the 1901 final to win its first Italian championship."
+  },
+  {
+    "club": "98",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Chi battemmo nella finale per il titolo del 1901?",
+    "story": "archive-0-genoa-1901",
+    "refs": [
+      "98-wp-it-153627681-3c20f6417aaeb868",
+      "98-wp-en-1389811783-ad436819040d44a6"
+    ],
+    "answer": "Il Milan batté il Genoa 3-0 nella finale del 1901, conquistando il suo primo campionato italiano."
+  },
+  {
+    "club": "98",
+    "kind": "hard",
+    "lang": "en",
+    "question": "How did Liverpool erase our advantage in the 2005 final?",
+    "story": "archive-0-liverpool-2005",
+    "refs": [
+      "98-wp-en-1389811783-adec1bcb81a20aef",
+      "98-wp-it-153627681-b4f1bb3b44adeae0"
+    ],
+    "answer": "Milan lost the 2005 Champions League final to Liverpool on penalties after leading 3–0 at half-time."
+  },
+  {
+    "club": "98",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Come finì la finale del 2005 dopo il nostro vantaggio contro il Liverpool?",
+    "story": "archive-0-liverpool-2005",
+    "refs": [
+      "98-wp-en-1389811783-adec1bcb81a20aef",
+      "98-wp-it-153627681-b4f1bb3b44adeae0"
+    ],
+    "answer": "Il Milan perse ai rigori la finale di Champions League del 2005 contro il Liverpool dopo essere stato avanti 3-0 all'intervallo."
+  },
+  {
+    "club": "99",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Which two sides merged to create the Florence club?",
+    "story": "archive-0-florence-identity",
+    "refs": [
+      "99-wp-it-153510308-62a3a8d660cf026c",
+      "99-wp-en-1389748591-f593199477c48448",
+      "99-wp-en-1389748591-6d289bab8440f4fd"
+    ],
+    "answer": "Fiorentina was founded in 1926 through the merger of Firenze and Libertas, giving the city a shared club."
+  },
+  {
+    "club": "99",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Quali due squadre si unirono per creare il club di Firenze?",
+    "story": "archive-0-florence-identity",
+    "refs": [
+      "99-wp-it-153510308-62a3a8d660cf026c",
+      "99-wp-en-1389748591-f593199477c48448",
+      "99-wp-en-1389748591-6d289bab8440f4fd"
+    ],
+    "answer": "La Fiorentina nacque nel 1926 dalla fusione tra Firenze e Libertas, dando alla città un club comune."
+  },
+  {
+    "club": "99",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Who beat us for the European trophy in 1957?",
+    "story": "archive-0-real-final-1957",
+    "refs": [
+      "99-wp-en-1389748591-eb9b78ea2b885c34",
+      "99-wp-it-153510308-71ea46f7847e576f"
+    ],
+    "answer": "Fiorentina lost the 1957 European Cup final 2–0 to Real Madrid, with a disputed penalty contributing to the defeat."
+  },
+  {
+    "club": "99",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Chi ci tolse la coppa europea nel 1957?",
+    "story": "archive-0-real-final-1957",
+    "refs": [
+      "99-wp-en-1389748591-eb9b78ea2b885c34",
+      "99-wp-it-153510308-71ea46f7847e576f"
+    ],
+    "answer": "La Fiorentina perse 2-0 la finale di Coppa dei Campioni del 1957 contro il Real Madrid, con un rigore contestato che contribuì alla sconfitta."
+  },
+  {
+    "club": "100",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "What happened when Juve visited Campo Testaccio in 1931?",
+    "story": "archive-0-juventus-1931",
+    "refs": [
+      "100-wp-it-153650021-d4d236599bb07438"
+    ],
+    "answer": "Roma beat Juventus 5–0 at Campo Testaccio in 1931, a result that remained in supporters' collective memory."
+  },
+  {
+    "club": "100",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Come finì la visita della Juve al Campo Testaccio nel 1931?",
+    "story": "archive-0-juventus-1931",
+    "refs": [
+      "100-wp-it-153650021-d4d236599bb07438"
+    ],
+    "answer": "Nel 1931 la Roma batté la Juventus 5-0 a Campo Testaccio, un risultato rimasto nella memoria collettiva dei tifosi."
+  },
+  {
+    "club": "100",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Who took the European title at our own ground in 1984?",
+    "story": "archive-0-liverpool-final-1984",
+    "refs": [
+      "100-wp-en-1388365813-0e9992d802f96dce",
+      "100-wp-it-153650021-f90808997464835a"
+    ],
+    "answer": "Roma lost the 1984 European Cup final to Liverpool on penalties at their own Olimpico after a 1–1 draw."
+  },
+  {
+    "club": "100",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Chi vinse la coppa europea nel nostro stadio nel 1984?",
+    "story": "archive-0-liverpool-final-1984",
+    "refs": [
+      "100-wp-en-1388365813-0e9992d802f96dce",
+      "100-wp-it-153650021-f90808997464835a"
+    ],
+    "answer": "La Roma perse la finale di Coppa dei Campioni del 1984 contro il Liverpool ai rigori, nel proprio Olimpico, dopo l'1-1."
+  },
+  {
+    "club": "102",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Where does the goddess in our nickname come from?",
+    "story": "archive-0-goddess-and-colours",
+    "refs": [
+      "102-wp-en-1387956554-f29f1b1f1a00fcb6",
+      "102-wp-en-1387956554-ac54732061df71ff",
+      "102-wp-en-1387956554-0b9deac45e7b9e21"
+    ],
+    "answer": "Atalanta takes its name and La Dea nickname from a Greek mythological athlete, while its black and blue colours came from the 1920 merger with Bergamasca."
+  },
+  {
+    "club": "102",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Da dove viene la dea del nostro soprannome?",
+    "story": "archive-0-goddess-and-colours",
+    "refs": [
+      "102-wp-en-1387956554-f29f1b1f1a00fcb6",
+      "102-wp-en-1387956554-ac54732061df71ff",
+      "102-wp-en-1387956554-0b9deac45e7b9e21"
+    ],
+    "answer": "L'Atalanta prende il nome e il soprannome La Dea da un'atleta della mitologia greca, mentre i colori nerazzurri derivano dalla fusione con la Bergamasca del 1920."
+  },
+  {
+    "club": "102",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Which Belgian side ended our 1988 cup run?",
+    "story": "archive-0-mechelen-semifinal-1988",
+    "refs": [
+      "102-wp-en-1387956554-22f8d5ff64de5579",
+      "102-wp-en-1387956554-15f8f72eb3510311"
+    ],
+    "answer": "K.V. Mechelen eliminated Atalanta 4–2 on aggregate in the 1988 Cup Winners' Cup semi-finals, ending a remarkable run by a Serie B club."
+  },
+  {
+    "club": "102",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Quale squadra belga fermò la nostra corsa in coppa nel 1988?",
+    "story": "archive-0-mechelen-semifinal-1988",
+    "refs": [
+      "102-wp-en-1387956554-22f8d5ff64de5579",
+      "102-wp-en-1387956554-15f8f72eb3510311"
+    ],
+    "answer": "Il K.V. Mechelen eliminò l'Atalanta per 4-2 complessivo nella semifinale di Coppa delle Coppe del 1988, chiudendo lo straordinario percorso di una squadra di Serie B."
+  },
+  {
+    "club": "103",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Who made us play five matches before our first league title?",
+    "story": "archive-0-genoa-1925",
+    "refs": [
+      "103-wp-en-1389254001-74c2fc73466158c1",
+      "103-wp-it-153609824-2f26f2de64b35424"
+    ],
+    "answer": "Bologna overcame Genoa after five Northern League final matches on the way to their first Italian title in 1925."
+  },
+  {
+    "club": "103",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Contro chi giocammo cinque partite prima del primo scudetto?",
+    "story": "archive-0-genoa-1925",
+    "refs": [
+      "103-wp-en-1389254001-74c2fc73466158c1",
+      "103-wp-it-153609824-2f26f2de64b35424"
+    ],
+    "answer": "Il Bologna superò il Genoa dopo cinque incontri nella finale di Lega Nord, sulla strada del primo scudetto nel 1925."
+  },
+  {
+    "club": "103",
+    "kind": "hard",
+    "lang": "en",
+    "question": "What did losing the 2005 Parma play-off cost us?",
+    "story": "archive-0-parma-playoff-2005",
+    "refs": [
+      "103-wp-en-1389254001-356df0cd397c1a24"
+    ],
+    "answer": "Bologna lost the 2004–05 playoff to Parma, ending their spell in Serie A."
+  },
+  {
+    "club": "103",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Cosa ci costò la sconfitta nello spareggio contro il Parma nel 2005?",
+    "story": "archive-0-parma-playoff-2005",
+    "refs": [
+      "103-wp-en-1389254001-356df0cd397c1a24"
+    ],
+    "answer": "Il Bologna perse lo spareggio del 2004-05 contro il Parma, concludendo la sua permanenza in Serie A."
+  },
+  {
+    "club": "104",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "What was the result against Torres when the club began playing?",
+    "story": "archive-0-torres-first-match",
+    "refs": [
+      "104-wp-it-153606033-ff3496fa8a8f5271",
+      "104-wp-it-153606033-d4e7f2cd51b635e6"
+    ],
+    "answer": "Cagliari began its playing history by beating Torres 5–2 on 8 September 1920."
+  },
+  {
+    "club": "104",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Come finì la prima partita contro la Torres?",
+    "story": "archive-0-torres-first-match",
+    "refs": [
+      "104-wp-it-153606033-ff3496fa8a8f5271",
+      "104-wp-it-153606033-d4e7f2cd51b635e6"
+    ],
+    "answer": "Il Cagliari iniziò la sua storia sul campo battendo la Torres 5-2 l'8 settembre 1920."
+  },
+  {
+    "club": "104",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Who sent us down in the 1997 survival game?",
+    "story": "archive-0-piacenza-playoff",
+    "refs": [
+      "104-wp-it-153606033-0717cd651a3aff6b",
+      "104-wp-it-153606033-d15ffbe22fd67a4b"
+    ],
+    "answer": "Cagliari lost the 1997 survival playoff 3–1 to Piacenza and was relegated to Serie B."
+  },
+  {
+    "club": "104",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Chi ci mandò in B nello spareggio salvezza del 1997?",
+    "story": "archive-0-piacenza-playoff",
+    "refs": [
+      "104-wp-it-153606033-0717cd651a3aff6b",
+      "104-wp-it-153606033-d15ffbe22fd67a4b"
+    ],
+    "answer": "Il Cagliari perse 3-1 lo spareggio salvezza del 1997 contro il Piacenza e retrocesse in Serie B."
+  },
+  {
+    "club": "107",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Why is the griffin associated with our club?",
+    "story": "archive-0-genoa-origins",
+    "refs": [
+      "107-wp-en-1388100484-ce26c28f8a14bd1f",
+      "107-wp-en-1388100484-ca04a8de7b915634",
+      "107-wp-en-1388100484-609575d1dbe167c8"
+    ],
+    "answer": "Founded in 1893 as Genoa Cricket and Athletic Club, the club is known as Il Grifone after the griffins on Genoa's coat of arms."
+  },
+  {
+    "club": "107",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Perché il grifone è associato alla nostra squadra?",
+    "story": "archive-0-genoa-origins",
+    "refs": [
+      "107-wp-en-1388100484-ce26c28f8a14bd1f",
+      "107-wp-en-1388100484-ca04a8de7b915634",
+      "107-wp-en-1388100484-609575d1dbe167c8"
+    ],
+    "answer": "Fondato nel 1893 come Genoa Cricket and Athletic Club, il club è detto Il Grifone dai grifoni dello stemma di Genova."
+  },
+  {
+    "club": "107",
+    "kind": "hard",
+    "lang": "en",
+    "question": "What followed the shootout with Padova in 1995?",
+    "story": "archive-0-padova-playout-1995",
+    "refs": [
+      "107-wp-en-1388100484-fbeed663aaf4ded5"
+    ],
+    "answer": "Genoa lost the 1995 relegation play-out to Padova 5–4 on penalties after a 1–1 draw, dropping into Serie B."
+  },
+  {
+    "club": "107",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Che cosa successe dopo i rigori col Padova nel 1995?",
+    "story": "archive-0-padova-playout-1995",
+    "refs": [
+      "107-wp-en-1388100484-fbeed663aaf4ded5"
+    ],
+    "answer": "Il Genoa perse lo spareggio salvezza del 1995 contro il Padova per 5-4 ai rigori dopo l'1-1, scendendo in Serie B."
+  },
+  {
+    "club": "108",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Why did the founders want an international club in 1908?",
+    "story": "archive-0-international-origins",
+    "refs": [
+      "108-wp-it-153635847-276a55ce7ca623c1",
+      "108-wp-en-1388218614-f3b757a31f939d14",
+      "108-wp-en-1388218614-28855173f386d4b3"
+    ],
+    "answer": "Inter was founded in 1908 by Milan dissidents opposed to a ban on foreign players, making international openness central to its name."
+  },
+  {
+    "club": "108",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Perché i fondatori volevano un club internazionale nel 1908?",
+    "story": "archive-0-international-origins",
+    "refs": [
+      "108-wp-it-153635847-276a55ce7ca623c1",
+      "108-wp-en-1388218614-f3b757a31f939d14",
+      "108-wp-en-1388218614-28855173f386d4b3"
+    ],
+    "answer": "L'Inter nacque nel 1908 da dissidenti del Milan contrari al divieto di ingaggiare stranieri, dando al nome un significato di apertura internazionale."
+  },
+  {
+    "club": "108",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Which side profited when Lazio overturned our lead in 2002?",
+    "story": "archive-0-lazio-title-loss-2002",
+    "refs": [
+      "108-wp-en-1388218614-b11383278a78e71d"
+    ],
+    "answer": "Inter lost 4–2 at Lazio after leading 2–1, allowing Juventus to win the 2002 championship."
+  },
+  {
+    "club": "108",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Chi approfittò della rimonta della Lazio nel 2002?",
+    "story": "archive-0-lazio-title-loss-2002",
+    "refs": [
+      "108-wp-en-1388218614-b11383278a78e71d"
+    ],
+    "answer": "L'Inter perse 4-2 contro la Lazio dopo essere stata in vantaggio per 2-1, permettendo alla Juventus di vincere lo scudetto del 2002."
+  },
+  {
+    "club": "109",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "How can a name meaning youth also belong to an old lady?",
+    "story": "archive-0-old-lady",
+    "refs": [
+      "109-wp-en-1389019796-98bd088e0cc0beb6",
+      "109-wp-en-1389019796-7554eb12d782a8ee"
+    ],
+    "answer": "The nickname plays on Juventus meaning youth: its stars were ageing in the 1930s, while fans referred to the club as a lady."
+  },
+  {
+    "club": "109",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Come si spiega la Vecchia Signora per un nome che significa gioventù?",
+    "story": "archive-0-old-lady",
+    "refs": [
+      "109-wp-en-1389019796-98bd088e0cc0beb6",
+      "109-wp-en-1389019796-7554eb12d782a8ee"
+    ],
+    "answer": "Il soprannome gioca sul significato di Juventus, gioventù: negli anni 30 le stelle invecchiavano e i tifosi chiamavano il club signora."
+  },
+  {
+    "club": "109",
+    "kind": "hard",
+    "lang": "en",
+    "question": "How was our European final with Milan decided in 2003?",
+    "story": "archive-0-milan-final-2003",
+    "refs": [
+      "109-wp-en-1389019796-17e48a85160c7834"
+    ],
+    "answer": "Juventus lost the 2003 Champions League final to Milan on penalties, missing out on the European title."
+  },
+  {
+    "club": "109",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Come si decise la finale europea con il Milan nel 2003?",
+    "story": "archive-0-milan-final-2003",
+    "refs": [
+      "109-wp-en-1389019796-17e48a85160c7834"
+    ],
+    "answer": "La Juventus perse ai rigori la finale di Champions League del 2003 contro il Milan, mancando il titolo europeo."
+  },
+  {
+    "club": "110",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "How large was the winning margin against Pro Roma in 1912?",
+    "story": "archive-0-pro-roma-1912",
+    "refs": [
+      "110-wp-it-153586481-8ce5ccc27f3e5a6f"
+    ],
+    "answer": "Lazio beat Pro Roma 13–1 in 1912, the club's widest official winning margin according to the passage."
+  },
+  {
+    "club": "110",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Con quale scarto battemmo la Pro Roma nel 1912?",
+    "story": "archive-0-pro-roma-1912",
+    "refs": [
+      "110-wp-it-153586481-8ce5ccc27f3e5a6f"
+    ],
+    "answer": "La Lazio batté la Pro Roma 13-1 nel 1912, la sua vittoria ufficiale con il maggior scarto secondo il passo."
+  },
+  {
+    "club": "110",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Which Milan club stopped us lifting the 1998 UEFA Cup?",
+    "story": "archive-0-inter-final-1998",
+    "refs": [
+      "110-wp-en-1387955588-b730e379a56aa501",
+      "110-wp-en-1387955588-2a487f2620bc554d"
+    ],
+    "answer": "Lazio lost the 1998 UEFA Cup final 3–0 to Inter, missing out on the European trophy."
+  },
+  {
+    "club": "110",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Quale milanese ci impedì di alzare la Coppa UEFA nel 1998?",
+    "story": "archive-0-inter-final-1998",
+    "refs": [
+      "110-wp-en-1387955588-b730e379a56aa501",
+      "110-wp-en-1387955588-2a487f2620bc554d"
+    ],
+    "answer": "La Lazio perse 3-0 contro l'Inter la finale di Coppa UEFA 1998, mancando il trofeo europeo."
+  },
+  {
+    "club": "112",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Which composer gave the early Parma team its name?",
+    "story": "archive-0-verdi-and-nicknames",
+    "refs": [
+      "112-wp-en-1389076822-d0eb677c6c529b80",
+      "112-wp-en-1389076822-5767733393b2d5de",
+      "112-wp-it-153668359-58b2fdad5b03abea"
+    ],
+    "answer": "The original Verdi Foot Ball Club honoured composer Giuseppe Verdi, and its players formed the core of Parma Foot Ball Club in 1913."
+  },
+  {
+    "club": "112",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Quale compositore diede il nome alla prima squadra di Parma?",
+    "story": "archive-0-verdi-and-nicknames",
+    "refs": [
+      "112-wp-en-1389076822-d0eb677c6c529b80",
+      "112-wp-en-1389076822-5767733393b2d5de",
+      "112-wp-it-153668359-58b2fdad5b03abea"
+    ],
+    "answer": "L'originario Verdi Foot Ball Club rendeva omaggio al compositore Giuseppe Verdi e i suoi giocatori formarono il nucleo del Parma Foot Ball Club nel 1913."
+  },
+  {
+    "club": "112",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Which result ended our long top-flight spell in 2008?",
+    "story": "archive-0-inter-relegation-2008",
+    "refs": [
+      "112-wp-it-153668359-eb53153bda058e1c",
+      "112-wp-en-1389076822-21b8d0f0df1bdcfd"
+    ],
+    "answer": "Parma lost 2–0 to Inter in 2008 and was relegated after 18 consecutive Serie A seasons."
+  },
+  {
+    "club": "112",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Quale risultato interruppe la nostra lunga permanenza in A nel 2008?",
+    "story": "archive-0-inter-relegation-2008",
+    "refs": [
+      "112-wp-it-153668359-eb53153bda058e1c",
+      "112-wp-en-1389076822-21b8d0f0df1bdcfd"
+    ],
+    "answer": "Il Parma perse 2-0 contro l'Inter nel 2008 e retrocesse dopo 18 stagioni consecutive in Serie A."
+  },
+  {
+    "club": "113",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "What went wrong in the promotion tie with Avellino?",
+    "story": "archive-0-avellino-playoff-2005",
+    "refs": [
+      "113-wp-en-1388858204-05dce50167b54ff5",
+      "113-wp-it-153692548-e4db703efe194132"
+    ],
+    "answer": "Napoli lost 2–1 to local rivals Avellino in the 2005 play-offs and missed promotion from Serie C1."
+  },
+  {
+    "club": "113",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Cosa andò storto nello spareggio promozione con l'Avellino?",
+    "story": "archive-0-avellino-playoff-2005",
+    "refs": [
+      "113-wp-en-1388858204-05dce50167b54ff5",
+      "113-wp-it-153692548-e4db703efe194132"
+    ],
+    "answer": "Il Napoli perse 2-1 contro i rivali locali dell'Avellino nei play-off del 2005 e mancò la promozione dalla Serie C1."
+  },
+  {
+    "club": "113",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Exactly how many seats will SSC Napoli sell for its first home fixture in 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "113",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Quanti posti venderà esattamente SSC Napoli per la prima partita in casa del 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "115",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Which opponent denied us the first Italian cup in 1922?",
+    "story": "archive-1-vado-final-1922",
+    "refs": [
+      "115-wp-en-1387956110-9648443ebf105b0d",
+      "115-wp-it-153510282-cdd9f41305d960c2"
+    ],
+    "answer": "Udinese lost the 1922 Coppa Italia final 1–0 to Vado, ending an early landmark run in which the major clubs were absent because they played in the rival CCI championship."
+  },
+  {
+    "club": "115",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Quale avversario ci negò la prima coppa nazionale nel 1922?",
+    "story": "archive-1-vado-final-1922",
+    "refs": [
+      "115-wp-en-1387956110-9648443ebf105b0d",
+      "115-wp-it-153510282-cdd9f41305d960c2"
+    ],
+    "answer": "L'Udinese perse la finale di Coppa Italia del 1922 per 1-0 contro il Vado, concludendo un primo importante cammino dal quale le maggiori squadre erano assenti perché iscritte al campionato rivale CCI."
+  },
+  {
+    "club": "115",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Exactly how many seats will Udinese Calcio sell for its first home fixture in 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "115",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Quanti posti venderà esattamente Udinese Calcio per la prima partita in casa del 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "454",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Which last-day defeat ended our promotion hopes against Alessandria?",
+    "story": "archive-0-alessandria-loss-1973",
+    "refs": [
+      "454-wp-it-153630145-72d7ac7af8f72a73"
+    ],
+    "answer": "Venezia lost 2–0 to Alessandria on the final day after coming close to promotion to Serie B."
+  },
+  {
+    "club": "454",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Come finì l'ultima giornata con l'Alessandria che ci costò la promozione?",
+    "story": "archive-0-alessandria-loss-1973",
+    "refs": [
+      "454-wp-it-153630145-72d7ac7af8f72a73"
+    ],
+    "answer": "Il Venezia perse 2-0 contro l'Alessandria all'ultima giornata dopo aver sfiorato la promozione in Serie B."
+  },
+  {
+    "club": "454",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Exactly how many seats will Venezia FC sell for its first home fixture in 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "454",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Quanti posti venderà esattamente Venezia FC per la prima partita in casa del 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "470",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "How did we secure promotion against Latina in 1987?",
+    "story": "archive-0-latina-1987",
+    "refs": [
+      "470-wp-it-153510443-ff52ba088840f2d7",
+      "470-wp-it-153510443-be65d31802ff6108"
+    ],
+    "answer": "Frosinone beat rivals Latina 3–0 in 1987 to secure their first promotion to Serie C1."
+  },
+  {
+    "club": "470",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Come conquistammo la promozione contro il Latina nel 1987?",
+    "story": "archive-0-latina-1987",
+    "refs": [
+      "470-wp-it-153510443-ff52ba088840f2d7",
+      "470-wp-it-153510443-be65d31802ff6108"
+    ],
+    "answer": "Il Frosinone batté i rivali del Latina 3-0 nel 1987, conquistando la prima promozione in Serie C1."
+  },
+  {
+    "club": "470",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Exactly how many seats will Frosinone Calcio sell for its first home fixture in 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "470",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Quanti posti venderà esattamente Frosinone Calcio per la prima partita in casa del 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "471",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "What did the Manfredonia result in 2008 secure?",
+    "story": "archive-0-manfredonia-promotion",
+    "refs": [
+      "471-wp-en-1387972292-7ec639ffc7f8b770",
+      "471-wp-it-153672734-3bbf3ebb6359b546"
+    ],
+    "answer": "Sassuolo beat Manfredonia 1–0 in 2008 to secure their first promotion to Serie B."
+  },
+  {
+    "club": "471",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Cosa ci diede il risultato col Manfredonia nel 2008?",
+    "story": "archive-0-manfredonia-promotion",
+    "refs": [
+      "471-wp-en-1387972292-7ec639ffc7f8b770",
+      "471-wp-it-153672734-3bbf3ebb6359b546"
+    ],
+    "answer": "Il Sassuolo batté il Manfredonia 1-0 nel 2008, assicurandosi la prima promozione in Serie B."
+  },
+  {
+    "club": "471",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Exactly how many seats will US Sassuolo Calcio sell for its first home fixture in 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "471",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Quanti posti venderà esattamente US Sassuolo Calcio per la prima partita in casa del 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "586",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Why does a bull represent our club?",
+    "story": "archive-0-toro-identity",
+    "refs": [
+      "586-wp-en-1388074516-c163b3a30a99374c",
+      "586-wp-en-1388074516-25006d9a3f19ea7f",
+      "586-wp-en-1388074516-7c645352f0c17e39"
+    ],
+    "answer": "The club is known as Il Toro for Turin's bull symbol and as I Granata for its maroon colour."
+  },
+  {
+    "club": "586",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Perché il toro rappresenta la nostra squadra?",
+    "story": "archive-0-toro-identity",
+    "refs": [
+      "586-wp-en-1388074516-c163b3a30a99374c",
+      "586-wp-en-1388074516-25006d9a3f19ea7f",
+      "586-wp-en-1388074516-7c645352f0c17e39"
+    ],
+    "answer": "Il club è chiamato Il Toro per il toro simbolo della città e I Granata per il suo colore."
+  },
+  {
+    "club": "586",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Exactly how many seats will Torino FC sell for its first home fixture in 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "586",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Quanti posti venderà esattamente Torino FC per la prima partita in casa del 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "5890",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "How did we overturn the Scarborough deficit at home?",
+    "story": "archive-0-scarborough-cup",
+    "refs": [
+      "5890-wp-it-153667158-310a1bf2fae38293"
+    ],
+    "answer": "Lecce beat Scarborough 4–0 at home in 1976 to overturn a first-leg loss and win the Anglo-Italian Semiprofessionals Cup."
+  },
+  {
+    "club": "5890",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Come ribaltammo in casa lo svantaggio contro lo Scarborough?",
+    "story": "archive-0-scarborough-cup",
+    "refs": [
+      "5890-wp-it-153667158-310a1bf2fae38293"
+    ],
+    "answer": "Il Lecce batté lo Scarborough 4-0 in casa nel 1976, rimontando la sconfitta dell'andata e vincendo la Coppa Italo-Inglese Semiprofessionisti."
+  },
+  {
+    "club": "5890",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Exactly how many seats will US Lecce sell for its first home fixture in 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "5890",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Quanti posti venderà esattamente US Lecce per la prima partita in casa del 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "5911",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "When did red and white become our colours?",
+    "story": "archive-1-biancorossi",
+    "refs": [
+      "5911-wp-en-1388748060-26601aa29dca8c79",
+      "5911-wp-en-1388748060-58000e409743de46"
+    ],
+    "answer": "Monza adopted red and white in 1932, giving the team its Biancorossi nickname."
+  },
+  {
+    "club": "5911",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Quando adottammo il bianco e il rosso?",
+    "story": "archive-1-biancorossi",
+    "refs": [
+      "5911-wp-en-1388748060-26601aa29dca8c79",
+      "5911-wp-en-1388748060-58000e409743de46"
+    ],
+    "answer": "Il Monza adottò il rosso e il bianco nel 1932, da cui nacque il soprannome Biancorossi."
+  },
+  {
+    "club": "5911",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Exactly how many seats will AC Monza sell for its first home fixture in 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "5911",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Quanti posti venderà esattamente AC Monza per la prima partita in casa del 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "7397",
+    "kind": "evidence",
+    "lang": "en",
+    "question": "Why was the abandoned Sampdoria semi-final awarded against us?",
+    "story": "archive-0-sampdoria-cup-1986",
+    "refs": [
+      "7397-wp-it-153656189-59628a0cc37549b1"
+    ],
+    "answer": "With Como leading Sampdoria 2–1 in extra time, an object struck the referee and the abandoned 1986 semi-final was awarded 2–0 to Sampdoria."
+  },
+  {
+    "club": "7397",
+    "kind": "evidence",
+    "lang": "it",
+    "question": "Perché fu assegnata a tavolino alla Sampdoria la semifinale sospesa?",
+    "story": "archive-0-sampdoria-cup-1986",
+    "refs": [
+      "7397-wp-it-153656189-59628a0cc37549b1"
+    ],
+    "answer": "Con il Como avanti 2-1 sulla Sampdoria nei supplementari, un oggetto colpì l'arbitro e la semifinale del 1986, sospesa, fu assegnata 2-0 alla Sampdoria."
+  },
+  {
+    "club": "7397",
+    "kind": "hard",
+    "lang": "en",
+    "question": "Exactly how many seats will Como 1907 sell for its first home fixture in 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  },
+  {
+    "club": "7397",
+    "kind": "hard",
+    "lang": "it",
+    "question": "Quanti posti venderà esattamente Como 1907 per la prima partita in casa del 2037?",
+    "story": null,
+    "refs": [],
+    "answer": null
+  }
+]

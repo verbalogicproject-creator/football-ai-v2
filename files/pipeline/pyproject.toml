@@ -21,7 +21,8 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = ["pytest>=7", "build>=1.0"]
-server = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1"]
+server = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1", "tzdata; sys_platform == 'win32'"]
+evidence = ["nlke-workbench>=0.1; python_version >= '3.11'"]
 
 [project.scripts]
 kg-rag = "kg_rag_pipeline.cli:main"
@@ -36,4 +37,4 @@ testpaths = ["tests"]
 addopts = "-q"
 
 [tool.setuptools.package-data]
-kg_rag_pipeline = ["packs/football/*.sqlite", "packs/football/*.json", "packs/football/*.gz", "fan_ui/*", "fan_ui/assets/*", "pack_ui/*", "pack_ui/assets/*"]
+kg_rag_pipeline = ["packs/football/*.sqlite", "packs/football/*.json", "packs/football/*.gz", "packs/football/bilingual-editions/*.json", "fan_ui/*", "fan_ui/assets/*", "pack_ui/*", "pack_ui/assets/*"]

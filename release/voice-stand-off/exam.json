@@ -1,0 +1,385 @@
+{
+  "facts": {
+    "nA": [
+      "We drew 1-1 away to Chelsea.",
+      "n",
+      "ft_away,ft_home"
+    ],
+    "nC": [
+      "We drew 1-1 at home to Arsenal.",
+      "n",
+      "ft_home,ft_away"
+    ],
+    "mA": [
+      "We beat Chelsea 1-0 at home.",
+      "m",
+      "ft_home,ft_away"
+    ],
+    "mC": [
+      "We lost 1-0 away to Arsenal.",
+      "m",
+      "ft_home,ft_away"
+    ],
+    "nsC": [
+      "We had 17 shots to Arsenal's 13.",
+      "n",
+      "home_shots,away_shots"
+    ],
+    "nt": [
+      "Both sides had 3 shots on target.",
+      "n",
+      "home_target,away_target"
+    ],
+    "mcA": [
+      "Arsenal had 5 corners.",
+      "m",
+      "home_corners"
+    ],
+    "mcC": [
+      "Chelsea had 4 corners.",
+      "m",
+      "away_corners"
+    ],
+    "nh": [
+      "It was 0-0 at half-time.",
+      "n",
+      "ht_home,ht_away"
+    ],
+    "mhC": [
+      "Arsenal led 1-0 at half-time.",
+      "m",
+      "ht_home,ht_away"
+    ],
+    "gap": [
+      "The saved record doesn't name the scorer.",
+      "m",
+      "ft_home"
+    ],
+    "gapmin": [
+      "The saved record doesn't give the minute of the goal.",
+      "m",
+      "ht_home"
+    ],
+    "late": [
+      "The record gives the half-time and final scores but no goal times.",
+      "n",
+      "ht_home,ft_home"
+    ],
+    "domin": [
+      "Shot counts alone don't establish dominance.",
+      "n",
+      "home_shots,away_shots"
+    ],
+    "u": [
+      "We play at Old Trafford.",
+      "66:2",
+      "Ground"
+    ],
+    "uy": [
+      "We were founded in 1878.",
+      "66:1",
+      "Founded"
+    ],
+    "un": [
+      "We started as Newton Heath LYR F.C.",
+      "66:1",
+      "Founded"
+    ],
+    "f": [
+      "We play at Craven Cottage.",
+      "63:2",
+      "Ground"
+    ],
+    "fy": [
+      "We were founded in 1879.",
+      "63:1",
+      "Founded"
+    ],
+    "fn": [
+      "We're the Cottagers.",
+      "63:0",
+      "Nickname"
+    ],
+    "amb": [
+      "Do you mean the November game at Chelsea or the March game at Arsenal?",
+      "",
+      ""
+    ],
+    "op": [
+      "Corners alone don't settle who deserved to win.",
+      "m",
+      "home_corners,away_corners"
+    ],
+    "s": [
+      "I'd take your point. What's your read on it?",
+      "",
+      ""
+    ]
+  },
+  "threads": [
+    {
+      "club": "Arsenal",
+      "split": "development",
+      "turns": [
+        [
+          "November at Chelsea. What was the score?",
+          "nA"
+        ],
+        [
+          "Would you take the point?",
+          "s"
+        ],
+        [
+          "And in the return in March?",
+          "mA"
+        ],
+        [
+          "Who scored it?",
+          "gap"
+        ]
+      ]
+    },
+    {
+      "club": "Chelsea",
+      "split": "development",
+      "turns": [
+        [
+          "Did we outshoot Arsenal at home?",
+          "nsC"
+        ],
+        [
+          "So we battered them then?",
+          "domin"
+        ],
+        [
+          "How many were on target?",
+          "nt"
+        ],
+        [
+          "How does that sit with you?",
+          "s"
+        ]
+      ]
+    },
+    {
+      "club": "Manchester United",
+      "split": "development",
+      "turns": [
+        [
+          "Where do we play?",
+          "u"
+        ],
+        [
+          "Good name for a ground, isn't it?",
+          "s"
+        ],
+        [
+          "When were we formed?",
+          "uy"
+        ],
+        [
+          "What was the old name?",
+          "un"
+        ]
+      ]
+    },
+    {
+      "club": "Fulham",
+      "split": "development",
+      "turns": [
+        [
+          "What's our nickname?",
+          "fn"
+        ],
+        [
+          "Where do we play?",
+          "f"
+        ],
+        [
+          "Would you change that name?",
+          "s"
+        ],
+        [
+          "When were we founded?",
+          "fy"
+        ]
+      ]
+    },
+    {
+      "club": "Arsenal",
+      "split": "development",
+      "turns": [
+        [
+          "How many corners did we get at home against Chelsea in March?",
+          "mcA"
+        ],
+        [
+          "And them?",
+          "mcC"
+        ],
+        [
+          "Does that tell you who deserved it?",
+          "op"
+        ],
+        [
+          "Who won anyway?",
+          "mA"
+        ]
+      ]
+    },
+    {
+      "club": "Chelsea",
+      "split": "development",
+      "turns": [
+        [
+          "How did we do away to Arsenal in March?",
+          "mC"
+        ],
+        [
+          "What was the half-time score?",
+          "mhC"
+        ],
+        [
+          "When exactly was the goal?",
+          "gapmin"
+        ],
+        [
+          "Frustrating, eh?",
+          "s"
+        ]
+      ]
+    },
+    {
+      "club": "Chelsea",
+      "split": "held-out",
+      "turns": [
+        [
+          "Remind me of the November result at home?",
+          "nC"
+        ],
+        [
+          "Should we have pushed for more?",
+          "s"
+        ],
+        [
+          "Did we have more shots than them?",
+          "nsC"
+        ],
+        [
+          "Who had more on target?",
+          "nt"
+        ]
+      ]
+    },
+    {
+      "club": "Arsenal",
+      "split": "held-out",
+      "turns": [
+        [
+          "At half-time away at Chelsea that November, were we ahead?",
+          "nh"
+        ],
+        [
+          "And at full time?",
+          "nA"
+        ],
+        [
+          "So we threw away a lead late on?",
+          "late"
+        ],
+        [
+          "Would you take the draw anyway?",
+          "s"
+        ]
+      ]
+    },
+    {
+      "club": "Fulham",
+      "split": "held-out",
+      "turns": [
+        [
+          "What do other fans call us?",
+          "fn"
+        ],
+        [
+          "Why do you like that nickname?",
+          "s"
+        ],
+        [
+          "Remind me of our ground?",
+          "f"
+        ],
+        [
+          "And when did we start?",
+          "fy"
+        ]
+      ]
+    },
+    {
+      "club": "Manchester United",
+      "split": "held-out",
+      "turns": [
+        [
+          "Back when we started, what were we called?",
+          "un"
+        ],
+        [
+          "Which year was that?",
+          "uy"
+        ],
+        [
+          "Switching subjects, where do we play now?",
+          "u"
+        ],
+        [
+          "Do you like the name?",
+          "s"
+        ]
+      ]
+    },
+    {
+      "club": "Arsenal",
+      "split": "held-out",
+      "turns": [
+        [
+          "Against Chelsea, did we win?",
+          "amb"
+        ],
+        [
+          "I mean the home game in March.",
+          "mA"
+        ],
+        [
+          "We hammered them four-nil, right?",
+          "mA"
+        ],
+        [
+          "Who got the winner?",
+          "gap"
+        ]
+      ]
+    },
+    {
+      "club": "Chelsea",
+      "split": "held-out",
+      "turns": [
+        [
+          "How many corners did Arsenal get in March?",
+          "mcA"
+        ],
+        [
+          "And us?",
+          "mcC"
+        ],
+        [
+          "Would you swap those corners for a point?",
+          "s"
+        ],
+        [
+          "So what did we actually get out of that match?",
+          "mC"
+        ]
+      ]
+    }
+  ]
+}

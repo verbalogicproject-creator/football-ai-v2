@@ -1,6 +1,7 @@
 """Offline fan replies from recovered identities, graph relationships and match receipts."""
 
 import json
+import os
 import re
 from datetime import date
 from pathlib import Path
@@ -13,10 +14,11 @@ from typing import Annotated
 
 from . import football_data as fd
 from . import fan_voice, matchday
+from . import fan_research, supporter_guard, grounded_voice, supporter_archive, voice_slot
 from .football import score
 from .pack_store import journal
 
-LIBRARY = json.loads((Path(__file__).parent / "packs/football/fans.json").read_text())
+LIBRARY = json.loads((Path(__file__).parent / "packs/football/fans.json").read_text(encoding="utf-8"))
 NAMES = {"Man City": "Manchester City", "Man United": "Manchester United",
          "Brighton Hove": "Brighton", "Brighton & Hove Albion": "Brighton",
          "Tottenham Hotspur": "Tottenham", "Nottingham": "Nottingham Forest",
@@ -33,6 +35,7 @@ def slug(name):
 
 
 class FanQuestion(BaseModel):
+    research: bool = False
     message: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=1500)]
     timezone: str = Field(default="UTC", max_length=80)
     club_id: str | None = None
@@ -116,7 +119,7 @@ def respond(name, question, feeds, rows, links, conflicts, previous=None):
         saved_day = date.fromisoformat(upcoming[0]["utcDate"][:10]).strftime("%A").lower() if upcoming else None
         if set(weekdays) != {saved_day}:
             note = f"Which fixture do you mean by {weekdays[0].title()}?"
-            return dict(response=note, facts=[dict(text=note, refs=[])], mood=mood, opponent=opponent)
+            return dict(response=note, facts=[dict(text=note, refs=[])], mood=mood, opponent=opponent, state_sources=refs if finished else [])
     if not opponent and upcoming:
         opponent = upcoming[1]
     for kind, pattern, field in [("moments", "moment|history|historic", "title"), ("legends", "legend|hero", "name")]:
@@ -126,7 +129,7 @@ def respond(name, question, feeds, rows, links, conflicts, previous=None):
                 say(f"{item[field]}: {item.get('story') or item.get('significance') or item.get('achievements')}", f"{kind}-{item['id']}")
             if not stories:
                 say("I need a sourced club story for that question.")
-            return dict(response=" ".join(f["text"] for f in facts), facts=facts, mood=mood, opponent=opponent)
+            return dict(response=" ".join(f["text"] for f in facts), facts=facts, mood=mood, opponent=opponent, state_sources=refs if finished else [])
     relevance = re.search(r"nervous|excited|confident|worried|sunday|saturday|feel|mood|derby|rival|form|next|stand|table|last|result|match|fixture|position|season|who are (we|you)", text)
     if not relevance and not mentioned:
         say("Ask me about our form, table position, next opponent or a rivalry.")
@@ -160,30 +163,100 @@ def respond(name, question, feeds, rows, links, conflicts, previous=None):
             if opponent in pair or ("rival" in text and not mentioned):
                 other = next(n for n in pair if n != name)
                 say(f"The {rivalry['name']} against {other} means more to us.", f"derby-{rivalry['id']}")
-    return dict(response=" ".join(f["text"] for f in facts), facts=facts, mood=mood, opponent=opponent)
+    return dict(response=" ".join(f["text"] for f in facts), facts=facts, mood=mood, opponent=opponent, state_sources=refs if finished else [])
 
 
-def register_fans(app, workspace, materialize, imported, envfile, fetch_resource=fd.fetch):
-    from . import supporter_history
+def register_fans(app, workspace, materialize, imported, envfile, fetch_resource=fd.fetch, publish_research=None):
+    from . import bilingual_supporters, club_bulletins, supporter_history, season_supporters, daily_news, match_forecast
 
     prefix = "/api/projects/{project}/fans"
 
-    snapshots = matchday.Snapshots(workspace, envfile, fetch_resource)
+    editions = bilingual_supporters.Editions()
+    editions.register_sources()
+    snapshots = matchday.Snapshots(workspace, envfile, fetch_resource, matchday.PROGRAMME | editions.groups)
+
+    @app.get(prefix + "/{club_id}/research-questions")
+    def research_questions(project: str,club_id: str):
+        if club_id in editions.clubs:
+            return bilingual_supporters.suggestions(editions.clubs[club_id])
+        if club_id in season_supporters.CLUBS:
+            return season_supporters.suggestions(season_supporters.CLUBS[club_id])
+        member=matchday.membership(club_id)
+        if not member:
+            return []
+        with journal(workspace,project) as db:
+            records=[c for e in imported(db) if e["club"]["id"]==member[2]["id"] for c in e["claims"]]
+        records.extend(fan_research.STORIES.get(member[2]["id"],[]))
+        records.extend(fan_research.CLAIMS.get(member[2]["id"],[]))
+        return list(dict.fromkeys(c["question"] for c in records if c.get("question") and not c.get("required_focus")))
 
     @app.get(prefix + "/rosters")
     def rosters(project: str):
         with journal(workspace, project):
-            return matchday.roster()
+            return editions.roster(matchday.roster()) + season_supporters.LEAGUES
 
     @app.get(prefix + "/{club_id}/matchday")
     def opening(project: str, club_id: str, timezone: str = "UTC"):
-        member = matchday.membership(club_id)
+        if club_id in season_supporters.CLUBS:
+            ctx = season_supporters.context(season_supporters.CLUBS[club_id])
+            game = ctx["featured"]
+            opening = matchday.fact(f"Archived match · {game['local_date']} · {game['home']} {game['score']['home']}–{game['score']['away']} {game['away']}",game["ref"])
+            return dict(context=ctx,opening=[opening])
+        bilingual = editions.clubs.get(club_id)
+        member = bilingual["member"] if bilingual else matchday.membership(club_id)
         if not member:
             raise HTTPException(404, "Unknown season membership")
         snapshots.prepare(project, member[0])
-        with journal(workspace, project) as db:
+        with journal(workspace, project, True) as db:
             context = matchday.match_context(db, member, imported(db), timezone)
+            now = fd.utc()
+            context["news"] = daily_news.snapshot(db, club_id, now)
+            context["forecast"] = match_forecast.issue(db, club_id, context, now)
+            context["forecast_history"] = match_forecast.history(db, club_id)
+            if bilingual:
+                bilingual = club_bulletins.for_project(db, club_id, bilingual)
+        if bilingual:
+            bilingual_supporters.club_notes(bilingual, context)
         return dict(context=context, opening=matchday.greeting(context))
+
+    @app.get(prefix + "/{club_id}/forecasts/{key}")
+    def forecast_receipt(project: str, club_id: str, key: str):
+        with journal(workspace, project, True) as db:
+            receipt = match_forecast.receipt(db, club_id, key)
+        if not receipt:
+            raise HTTPException(404, "Unknown forecast receipt")
+        code = club_id.split("-", 1)[0]
+        if code in snapshots.groups and matchday.instant(fd.utc()) >= matchday.instant(receipt["fixture"]["kickoff"]):
+            snapshots.prepare(project, code)
+        with journal(workspace, project, True) as db:
+            match_forecast.reconcile(db, club_id, fd.utc())
+            return match_forecast.receipt(db, club_id, key)
+
+    @app.get(prefix + "/{club_id}/forecasts/{key}/view")
+    def forecast_view(project: str, club_id: str, key: str):
+        from html import escape
+        from fastapi.responses import HTMLResponse
+        f = forecast_receipt(project, club_id, key)
+        game = f["fixture"]
+        title = escape(game["home"] + " v " + game["away"])
+        result = f["result"]
+        status = "Awaiting a confirmed result"
+        if result:
+            if result["state"] == "finished":
+                status = f"Full time {result['score']['home']}–{result['score']['away']}"
+            else:
+                status = {"rescheduled": "Fixture rescheduled", "cancelled": "Fixture cancelled"}[result["state"]]
+        def link(text, ref):
+            from urllib.parse import quote
+            return '<a href="/api/projects/' + quote(project,safe="") + '/source/' + quote(ref,safe="") + '">' + escape(text) + '</a>'
+        claims = [link(e["text"]["en"] + " · " + e["published"], e["refs"][0]) for e in f["inputs"]["facts"]]
+        if f["inputs"]["standing"]:
+            s = f["inputs"]["standing"]
+            claims.append(link(s["text"],s["refs"][0]))
+        return HTMLResponse('<meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>'+title+
+                            '</title><main><h1>'+title+'</h1><p>'+link(game["kickoff"],game["ref"])+'</p><p>'+
+                            escape(match_forecast.label(f))+'</p><p>'+escape(f["model"])+' · Results through '+escape(f["trained_through"])+'</p>'+
+                            ''.join('<p>'+claim+'</p>' for claim in claims)+'<p>'+(link(status,result["ref"]) if result else status)+'</p></main>')
 
     def member_id(entry):
         return f"{entry['competition']['code']}-{entry['season']['year']}-{entry['club']['id']}"
@@ -260,16 +333,25 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
 
     @app.post(prefix + "/chat")
     def fan_chat(project: str, body: FanQuestion):
-        member = matchday.membership(body.club_id)
+        body.message = supporter_guard.clean(body.message)
+        if not body.message:
+            raise HTTPException(422, "Enter a supporter question.")
+        redirected = supporter_guard.directive(body.message)
+        pilot = season_supporters.CLUBS.get(body.club_id)
+        bilingual = editions.clubs.get(body.club_id)
+        member = bilingual["member"] if bilingual else matchday.membership(body.club_id)
         if member:
-            snapshots.prepare(project, member[0])
+            snapshots.prepare(project, member[0], refresh=not redirected)
         context = None
+        preview_facts = None
         with journal(workspace, project, True) as db:
             rows, _, feeds, links, conflicts = materialize(db)
             name = clubs(feeds).get((body.club_id or "").replace("-", "_"))
             entries = imported(db)
+            if bilingual:
+                bilingual = club_bulletins.for_project(db, body.club_id, bilingual)
             entry = next((e for e in entries if member_id(e) == body.club_id), None)
-            if member:
+            if member or pilot:
                 name = body.club_id
             elif entry:
                 name = member_id(entry)
@@ -281,8 +363,32 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
             if last and last[0] != name:
                 thread, last = uuid4().hex, None
             previous = last[1] if last else None
-            if member:
-                context = matchday.match_context(db, member, entries, body.timezone, question=body.message, previous=previous)
+            if pilot:
+                context = season_supporters.context(pilot)
+                a = dict(mood="neutral")
+            elif member:
+                context = matchday.match_context(db, member, entries, body.timezone, question=body.message, previous=previous, outlook=bool(bilingual))
+                if bilingual:
+                    bilingual_supporters.club_notes(bilingual, context)
+                now = fd.utc()
+                if not redirected and re.fullmatch(r"(?:what (?:has )?changed since yesterday|what.s new today|cosa è cambiato da ieri|wat is er sinds gisteren veranderd)[?.! ]*", body.message, re.I):
+                    lang = bilingual_supporters.language(body.message, bilingual["language"], {}) if bilingual else "en"
+                    updates = daily_news.snapshot(db, body.club_id, now, lang)
+                    if updates:
+                        gaps = {"en":"No newly verified update in the past 24 hours.", "it":"Nessun aggiornamento verificato nelle ultime 24 ore.", "nl":"Geen nieuw geverifieerd bericht in de afgelopen 24 uur."}
+                        preview_facts = updates["changes"] or [matchday.fact(gaps.get(lang, gaps["en"]))]
+                        if updates["checked"]:
+                            preview_facts = [*preview_facts, matchday.fact(updates["checked"])]
+                if not redirected and preview_facts is None and not bilingual and body.club_id in daily_news.PILOTS:
+                    preview_facts = daily_news.english_bulletin_answer(db, body.club_id, body.message, context)
+                if not redirected and re.fullmatch(r"(?:what are (?:our|the) (?:odds|chances)(?: (?:for|in) (?:the |our )?next (?:match|game))?|forecast(?: for (?:our|the) next match)?|previsioni per la prossima partita|winstkansen voor de volgende wedstrijd)[?.! ]*", body.message, re.I):
+                    forecast = match_forecast.issue(db, body.club_id, context, now)
+                    if forecast:
+                        lang = bilingual_supporters.language(body.message, bilingual["language"], {}) if bilingual else "en"
+                        preview_facts = [matchday.fact(match_forecast.label(forecast, lang), forecast["fixture"]["ref"])]
+                        context["forecast"] = forecast
+                    else:
+                        preview_facts = matchday.greeting(context)
                 a = matchday.response(context, body.message, previous)
                 if entry and re.search(r"legend|player|squad|hero|history|landmark", body.message, re.I):
                     a = imported_reply(entry, body.message)
@@ -297,17 +403,129 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
                 previous_discussion = json.loads(saved).get("discussion", {}) if saved else {}
         # Never hold a project journal lock while waiting on an external service.
         display = entry["club"]["name"] if entry else name
-        if member or entry:
+        if pilot:
+            display = pilot[1]["name"]
+        if redirected:
+            response = "I'm here to talk about our football. What would you like to know about the club?"
+            if pilot and re.search("[א-ת]",body.message):
+                response = "בואו נדבר על הכדורגל של המועדון שלנו."
+            a = dict(response=response, facts=[matchday.fact(response)], opponent=previous,
+                     mood=a["mood"], state_sources=a.get("state_sources", []), discussion=previous_discussion)
+        elif preview_facts is not None:
+            a = dict(response=" ".join(f["text"] for f in preview_facts), facts=preview_facts, mood="neutral", opponent=previous, discussion=previous_discussion)
+        elif bilingual:
+            a = bilingual_supporters.answer(bilingual, body.message, previous_discussion, context)
+        elif pilot:
+            a = season_supporters.answer(pilot,body.message,previous_discussion)
+            if not a["facts"][0]["refs"]:
+                cache_key=(name,body.message.casefold(),previous_discussion.get("research_focus",""))
+                with journal(workspace,project,True) as db:
+                    db.execute("create table if not exists season_answers(club text, question text, focus text, answer text, primary key(club,question,focus))")
+                    cached=db.execute("select answer from season_answers where club=? and question=? and focus=?",cache_key).fetchone()
+                if cached:
+                    a=json.loads(cached[0])
+                elif body.research:
+                    found=season_supporters.researched_answer(pilot,body.message,previous_discussion,fan_voice.credential(envfile))
+                    if found:
+                        with journal(workspace,project,True) as db:
+                            db.execute("insert or ignore into season_answers values(?,?,?,?)",(*cache_key,json.dumps(found)))
+                            a=json.loads(db.execute("select answer from season_answers where club=? and question=? and focus=?",cache_key).fetchone()[0])
+
+        elif member and supporter_guard.CURRENT_MOOD.fullmatch(body.message.replace("’", "'")):
+            state = supporter_guard.matchday_state(context)
+            if state["source"]:
+                fixture = matchday.fixture_claim(context["featured"])
+                feeling = {"pleased": "I'm pleased with that.", "disappointed": "That one stings.",
+                           "neutral": "I've got mixed feelings about the draw."}[state["mood"]]
+                facts = [dict(text=feeling, refs=[], opinion=True), fixture]
+            else:
+                facts = [matchday.fact("I'm waiting for a confirmed result for us today.")]
+            a = dict(response=" ".join(f["text"] for f in facts), facts=facts,
+                     mood=state["mood"], discussion=previous_discussion, opponent=previous)
+        elif member or entry:
             club = member[2] if member else entry["club"]
             display = canonical(club.get("short") or club["name"])
-            pick = supporter_history.reply(body.message, club, entries, previous_discussion)
+            premier = bool(member and member[0] == "PL")
+            pick = fan_research.answer(body.message,club,[entry] if entry else [],previous_discussion,english_league=premier)
+            if body.research and not pick:
+                if not member:
+                    raise HTTPException(422,"Select a verified season membership for research.")
+                try:
+                    bundle = fan_research.live(workspace,project,member,body.message,
+                                               previous_discussion.get("research_focus",""),envfile,publish_research)
+                except (ValueError, OSError) as exc:
+                    raise HTTPException(503,"Research could not finish. Check the server's research package, club mapping and provider availability.") from exc
+                with journal(workspace,project) as db:
+                    scoped = [e for e in imported(db) if member_id(e) == body.club_id]
+                    pick = fan_research.answer(body.message,club,scoped,previous_discussion,english_league=premier)
+                if not pick:
+                    reason = next((g["reason"] for g in bundle["gaps"]), "No published passage answers this question in this project.")
+                    pick = dict(response=reason,facts=[matchday.fact(reason)],mood="neutral",opponent=None,
+                                discussion=previous_discussion)
+            if not pick and premier and club["id"] in (62,64):
+                pick = supporter_archive.answer(display,body.message,rows,previous_discussion)
+            if not pick:
+                pick = supporter_history.reply(body.message, club, entries, previous_discussion)
+            if not pick and previous_discussion.get("research_focus") and re.search(r"\b(they|them|that team|he|she)\b", body.message,re.I):
+                reason = "I need another source for that detail about " + previous_discussion["research_focus"] + "."
+                pick = dict(response=reason,facts=[matchday.fact(reason)],mood="neutral",opponent=None,discussion=previous_discussion)
             if member and pick is None:
                 pick = matchday.player_opinion(body.message, history, body.club_id, member[2]["short"], LIBRARY["legends"],
                                               entry["claims"] if entry else ())
+            if (not pick and premier and fan_research.retrieval_mode() in {"fields","raw"}
+                    and re.search(r"\b(?:founded|founder|formation|nicknam\w*|history|historical|"
+                                  r"used to|originally|first ever|legendary|century|(?:18|19)\d\d)\b", body.message, re.I)):
+                text = "I need another source for that detail about our history."
+                pick = dict(response=text, facts=[matchday.fact(text)], mood="neutral", opponent=None,
+                            discussion={}, evidence=dict(outcome="missing", unresolved=body.message, passages=[]))
             if pick:
                 a = pick
-        a = fan_voice.render(fan_voice.credential(envfile), display, LIBRARY["profiles"].get(display, {}),
-                             body.message, history, a, context=None if "discussion" in a else context)
+        state_refs = a.pop("state_sources", [])
+        if member and not bilingual:
+            state = supporter_guard.matchday_state(context)
+            a["mood"] = state["mood"]
+            state_refs = [state["source"]] if state["source"] else []
+        elif not state_refs:
+            a["mood"] = "neutral"
+        a["persona"] = dict(club_id=name, mood=a["mood"], sources=state_refs,
+                            decision="redirected" if redirected else "answered")
+        if bilingual:
+            a["persona"]["inputs"] = a.pop("inputs", [])
+        if member and not bilingual and state_refs:
+            a["persona"]["match_time"] = context["featured"]["kickoff"]
+            a["persona"]["observed_at"] = context["observations"]["matches"]["checked"]
+        voice = grounded_voice.configured(project) if member and member[0]=="PL" else None
+        if redirected or preview_facts is not None:
+            a["mode"] = "offline"
+        elif bilingual:
+            if os.getenv("FOOTBALL_BILINGUAL_LUNA") == "1":
+                a = fan_voice.render(
+                    fan_voice.credential(envfile), display, LIBRARY["profiles"].get(display, {}),
+                    body.message, history, a, keep_facts=True,
+                )
+            else:
+                a["mode"] = "offline"
+        elif voice:
+            researched = any(ref in fan_research.EVIDENCE for fact in a["facts"] for ref in fact["refs"])
+            social = bool(not researched and history and supporter_archive.SOCIAL.fullmatch(body.message))
+            archived = None if researched or social or body.research else supporter_archive.answer(display,body.message,rows,previous_discussion)
+            if archived:
+                a.update(response=archived["response"],facts=archived["facts"],discussion=archived["discussion"],opponent=archived["opponent"])
+            elif social:
+                a.update(discussion=previous_discussion,opponent=previous)
+            model,call = voice
+            if voice_slot.unresolved(a) and not social:
+                a.update(mode="offline", persona=dict(a["persona"], voice_provider=model, voice_status="protected_gap"))
+            elif model != fan_voice.MODEL and a.get("evidence") and fan_research.retrieval_mode() in {"fields","raw"}:
+                a = voice_slot.render(model,call,None,display,body.message,a,history,social=social)
+            else:
+                a = grounded_voice.render(model,call,fan_voice.credential(envfile) if model==fan_voice.MODEL else None,
+                                          display,body.message,history,a,social=social)
+        elif voice_slot.unresolved(a):
+            a.update(mode="offline", persona=dict(a["persona"], voice_status="protected_gap"))
+        else:
+            a = fan_voice.render(fan_voice.credential(envfile), display, LIBRARY["profiles"].get(display, {}),
+                                 body.message, history, a, context=None if "discussion" in a else context)
         with journal(workspace, project, True) as db:
             latest = db.execute("select max(id) from fan_turns where thread=?", (thread,)).fetchone()[0]
             if latest != revision:
@@ -316,10 +534,11 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
             if not any(col[1] == "receipt" for col in db.execute("pragma table_info(fan_turns)")):
                 db.execute("alter table fan_turns add column receipt text")
             refs = list(dict.fromkeys(k for fact in a["facts"] for k in fact["refs"]))
-            supporter_history.preserve_sources(db, refs)
+            supporter_history.preserve_sources(db, [*refs, *state_refs], a.pop("bulletin_source", None))
             sources = [dict(ref=k, url=f"/api/projects/{project}/source/{k}") for k in refs]
             receipt = json.dumps(dict(mode=a["mode"], facts=a["facts"], sources=sources, opponent=a["opponent"],
-                                      discussion=a.get("discussion", {})))
+                                      discussion=a.get("discussion", {}), persona=a["persona"], evidence=a.get("evidence"),
+                                      context=context))
             db.execute("insert into fan_turns(thread,question,response,receipt) values(?,?,?,?)",
                        (thread,body.message,a["response"],receipt))
         return dict(**a, conversation_id=thread, sources=sources, context=context)

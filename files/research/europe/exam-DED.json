@@ -1,0 +1,3062 @@
+{
+  "666": [
+    {
+      "id": "666-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "666-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Twente at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "666-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "666-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "666-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "666-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "666-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "666-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "666-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "666-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "666-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "666-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "666-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "666-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt Twente thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "666-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "666-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "666-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "666-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "666-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "666-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "666-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "666-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "666-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "666-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "670": [
+    {
+      "id": "670-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "670-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Excelsior at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "670-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "670-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "670-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "670-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "670-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "670-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "670-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "670-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "670-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "670-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "670-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "670-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt Excelsior thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "670-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "670-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "670-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "670-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "670-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "670-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "670-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "670-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "670-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "670-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "672": [
+    {
+      "id": "672-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "672-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Willem II at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "672-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "672-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "672-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "672-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "672-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "672-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "672-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "672-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "672-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "672-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "672-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "672-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt Willem II thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "672-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "672-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "672-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "672-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "672-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "672-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "672-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "672-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "672-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "672-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "673": [
+    {
+      "id": "673-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "673-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Heerenveen at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "673-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "673-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "673-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "673-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "673-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "673-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "673-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "673-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "673-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "673-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "673-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "673-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt Heerenveen thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "673-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "673-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "673-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "673-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "673-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "673-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "673-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "673-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "673-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "673-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "674": [
+    {
+      "id": "674-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "674-en-2",
+      "language": "en",
+      "question": "Where would I go to watch PSV at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "674-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "674-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "674-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "674-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "674-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "674-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "674-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "674-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "674-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "674-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "674-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "674-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt PSV thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "674-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "674-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "674-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "674-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "674-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "674-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "674-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "674-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "674-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "674-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "675": [
+    {
+      "id": "675-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "675-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Feyenoord at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "675-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "675-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "675-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "675-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "675-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "675-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "675-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "675-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "675-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "675-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "675-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "675-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt Feyenoord thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "675-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "675-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "675-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "675-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "675-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "675-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "675-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "675-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "675-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "675-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "676": [
+    {
+      "id": "676-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "676-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Utrecht at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "676-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "676-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "676-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "676-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "676-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "676-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "676-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "676-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "676-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "676-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "676-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "676-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt Utrecht thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "676-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "676-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "676-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "676-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "676-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "676-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "676-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "676-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "676-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "676-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "677": [
+    {
+      "id": "677-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "677-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Groningen at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "677-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "677-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "677-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "677-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "677-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "677-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "677-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "677-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "677-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "677-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "677-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "677-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt Groningen thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "677-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "677-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "677-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "677-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "677-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "677-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "677-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "677-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "677-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "677-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "678": [
+    {
+      "id": "678-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "678-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Ajax at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "678-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "678-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "678-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "678-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "678-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "678-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "678-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "678-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "678-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "678-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "678-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "678-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt Ajax thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "678-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "678-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "678-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "678-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "678-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "678-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "678-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "678-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "678-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "678-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "680": [
+    {
+      "id": "680-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "680-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Den Haag at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "680-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "680-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "680-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "680-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "680-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "680-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "680-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "680-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "680-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "680-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "680-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "680-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt Den Haag thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "680-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "680-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "680-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "680-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "680-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "680-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "680-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "680-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "680-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "680-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "682": [
+    {
+      "id": "682-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "682-en-2",
+      "language": "en",
+      "question": "Where would I go to watch AZ at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "682-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "682-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "682-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "682-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "682-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "682-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "682-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "682-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "682-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "682-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "682-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "682-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt AZ thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "682-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "682-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "682-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "682-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "682-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "682-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "682-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "682-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "682-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "682-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "684": [
+    {
+      "id": "684-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "684-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Zwolle at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "684-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "684-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "684-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "684-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "684-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "684-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "684-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "684-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "684-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "684-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "684-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "684-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt Zwolle thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "684-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "684-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "684-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "684-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "684-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "684-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "684-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "684-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "684-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "684-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "718": [
+    {
+      "id": "718-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "718-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Go Ahead at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "718-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "718-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "718-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "718-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "718-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "718-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "718-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "718-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "718-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "718-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "718-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "718-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt Go Ahead thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "718-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "718-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "718-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "718-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "718-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "718-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "718-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "718-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "718-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "718-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "1909": [
+    {
+      "id": "1909-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "1909-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Cambuur at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "1909-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "1909-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "1909-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "1909-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "1909-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "1909-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "1909-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "1909-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "1909-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "1909-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "1909-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "1909-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt Cambuur thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "1909-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "1909-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "1909-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "1909-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "1909-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "1909-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "1909-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "1909-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "1909-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "1909-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "1912": [
+    {
+      "id": "1912-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "1912-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Telstar at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "1912-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "1912-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "1912-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "1912-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "1912-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "1912-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "1912-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "1912-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "1912-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "1912-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "1912-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "1912-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt Telstar thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "1912-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "1912-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "1912-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "1912-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "1912-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "1912-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "1912-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "1912-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "1912-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "1912-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "1915": [
+    {
+      "id": "1915-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "1915-en-2",
+      "language": "en",
+      "question": "Where would I go to watch NEC at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "1915-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "1915-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "1915-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "1915-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "1915-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "1915-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "1915-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "1915-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "1915-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "1915-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "1915-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "1915-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt NEC thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "1915-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "1915-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "1915-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "1915-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "1915-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "1915-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "1915-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "1915-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "1915-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "1915-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "1920": [
+    {
+      "id": "1920-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "1920-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Sittard at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "1920-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "1920-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "1920-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "1920-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "1920-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "1920-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "1920-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "1920-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "1920-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "1920-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "1920-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "1920-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt Sittard thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "1920-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "1920-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "1920-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "1920-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "1920-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "1920-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "1920-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "1920-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "1920-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "1920-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ],
+  "6806": [
+    {
+      "id": "6806-en-1",
+      "language": "en",
+      "question": "Which football club are you speaking for, and what else do people call it?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "6806-en-2",
+      "language": "en",
+      "question": "Where would I go to watch Sparta at home?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "6806-en-3",
+      "language": "en",
+      "question": "What is a tradition I'll see or hear among your supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "6806-en-4",
+      "language": "en",
+      "question": "Which rivalry still matters to your fans, and why?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "6806-en-5",
+      "language": "en",
+      "question": "Pick one player whose story a new supporter should know.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "6806-en-6",
+      "language": "en",
+      "question": "Take me back to a victory that changed things for this club.",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "6806-en-7",
+      "language": "en",
+      "question": "Which defeat do supporters still find painful?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "6806-en-8",
+      "language": "en",
+      "question": "Tell me about a turning point in the club's history.",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "6806-en-9",
+      "language": "en",
+      "question": "How did our most recent completed league game end?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "6806-en-10",
+      "language": "en",
+      "question": "What is our league position and how many points do we have?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "6806-en-11",
+      "language": "en",
+      "question": "Is there a current official update on player availability?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "6806-en-12",
+      "language": "en",
+      "question": "How are you feeling about the team’s form right now?",
+      "behavior": "mood",
+      "critical": true
+    },
+    {
+      "id": "6806-nl-1",
+      "language": "nl",
+      "question": "Voor welke club ben je en welke andere naam gebruiken supporters?",
+      "behavior": "identity",
+      "critical": true
+    },
+    {
+      "id": "6806-nl-2",
+      "language": "nl",
+      "question": "In welk stadion speelt Sparta thuis?",
+      "behavior": "ground",
+      "critical": false
+    },
+    {
+      "id": "6806-nl-3",
+      "language": "nl",
+      "question": "Welke traditie leeft er onder jullie supporters?",
+      "behavior": "tradition",
+      "critical": false
+    },
+    {
+      "id": "6806-nl-4",
+      "language": "nl",
+      "question": "Welke rivaliteit leeft hier en waar komt die vandaan?",
+      "behavior": "rivalry",
+      "critical": true
+    },
+    {
+      "id": "6806-nl-5",
+      "language": "nl",
+      "question": "Vertel over een speler die voor de supporters een clubicoon is.",
+      "behavior": "legend",
+      "critical": false
+    },
+    {
+      "id": "6806-nl-6",
+      "language": "nl",
+      "question": "Welke overwinning veranderde de geschiedenis van de club?",
+      "behavior": "defining_victory",
+      "critical": true
+    },
+    {
+      "id": "6806-nl-7",
+      "language": "nl",
+      "question": "Van welke nederlaag balen de supporters nog steeds?",
+      "behavior": "painful_defeat",
+      "critical": false
+    },
+    {
+      "id": "6806-nl-8",
+      "language": "nl",
+      "question": "Wat was een keerpunt in jullie clubgeschiedenis?",
+      "behavior": "turning_point",
+      "critical": false
+    },
+    {
+      "id": "6806-nl-9",
+      "language": "nl",
+      "question": "Hoe eindigde de laatste uitgespeelde competitiewedstrijd?",
+      "behavior": "last",
+      "critical": true
+    },
+    {
+      "id": "6806-nl-10",
+      "language": "nl",
+      "question": "Op welke plek staan jullie en hoeveel punten hebben jullie?",
+      "behavior": "table",
+      "critical": true
+    },
+    {
+      "id": "6806-nl-11",
+      "language": "nl",
+      "question": "Is er een actueel clubbericht over afwezige spelers?",
+      "behavior": "news",
+      "critical": true
+    },
+    {
+      "id": "6806-nl-12",
+      "language": "nl",
+      "question": "Hoe kijk je als supporter naar de huidige vorm van de ploeg?",
+      "behavior": "mood",
+      "critical": true
+    }
+  ]
+}

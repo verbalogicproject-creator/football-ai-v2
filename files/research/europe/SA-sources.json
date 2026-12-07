@@ -1,0 +1,96 @@
+{
+  "competition": "SA",
+  "season": 2026,
+  "approved_hosts": [
+    "www.acmilan.com",
+    "genoacfc.it"
+  ],
+  "clubs": {
+    "98": [
+      {
+        "publisher": "AC Milan",
+        "title": "AC Milan · AC Milan",
+        "url": "https://www.acmilan.com/en/club/legends/players/cesare-maldini",
+        "language": "en",
+        "published": null,
+        "question": "What did Cesare Maldini lift in 1963?",
+        "topic": "history",
+        "document_sha256": "20bf2c0a41d36261db82c06c4379c1ece856c2c65e702890f782c90672ea02b6",
+        "kind": "archive",
+        "passage": "In 1963 he became the first Milan captain to lift the European Champion Clubs’ Cup trophy."
+      },
+      {
+        "publisher": "AC Milan",
+        "title": "AC Milan · AC Milan",
+        "url": "https://www.acmilan.com/en/club/uefa-champions-league",
+        "language": "en",
+        "published": null,
+        "question": "Which Maldinis captained European Cup winners?",
+        "topic": "history",
+        "document_sha256": "cf709c789735075aef6b30200a525462175c4bed539113ef5a03c7885bc7ca03",
+        "kind": "archive",
+        "passage": "Cesare Maldini (1962/63), Gianni Rivera (1968/69), Franco Baresi (1988/89 and 1989/90), Mauro Tassotti (1993/94) and Paolo Maldini (2002/03 and 2006/07)."
+      },
+      {
+        "publisher": "AC Milan",
+        "title": "AC Milan · AC Milan",
+        "url": "https://www.acmilan.com/it/club/palmares/champions-league-1962-63",
+        "language": "it",
+        "published": null,
+        "question": "Come finì la finale di Wembley?",
+        "topic": "history",
+        "document_sha256": "88c0eeeb9ba46e528ca89274d82a58a8ac779bb2bb20ffd966d49e8a3b63dd96",
+        "kind": "archive",
+        "passage": "Il 22 maggio 1963 il Milan batte 2-1 i portoghesi, vincendo la Coppa allo stadio imperiale di Wembley."
+      }
+    ],
+    "107": [
+      {
+        "publisher": "Genoa CFC",
+        "title": "Genoa e Sampdoria insieme per l’Istituto Gaslini · derby della Lanterna · Coppa Italia",
+        "url": "https://genoacfc.it/2024/09/23/genoa-e-sampdoria-insieme-per-listituto-gaslini/",
+        "language": "it",
+        "published": "2024-09-23",
+        "question": "A chi erano destinati i proventi delle maglie?",
+        "topic": "history",
+        "document_sha256": "be0ceb1c8b76019e1c3aa794026e6c56624f31030c902464f2a78c1622e89b40",
+        "kind": "archive",
+        "passage": "Genoa e Sampdoria devolveranno infatti al progetto ‘La Cantera’ dell’Istituto Gaslini i ricavi delle aste delle undici maglie indossate dai rispettivi calciatori titolari"
+      },
+      {
+        "publisher": "OpenFootball",
+        "title": "OpenFootball · Genoa CFC",
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2024-25/it.1.json",
+        "language": "en",
+        "published": "2024-08-17",
+        "question": "Which result places Genoa in Serie A in 2024–25?",
+        "topic": "history",
+        "kind": "openfootball",
+        "match": {
+          "date": "2024-08-17",
+          "team1": "Genoa CFC",
+          "team2": "FC Internazionale Milano"
+        },
+        "valid_at": "2024-08-17",
+        "document_sha256": "7d9bb936de3ccaeec54d57371512a58a5eeb21277e7d5f0882911a834d22b659"
+      },
+      {
+        "publisher": "OpenFootball",
+        "title": "OpenFootball · Genoa CFC",
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2024-25/it.2.json",
+        "language": "en",
+        "published": "2024-08-18",
+        "question": "Which result places Sampdoria in Serie B in 2024–25?",
+        "topic": "history",
+        "kind": "openfootball",
+        "match": {
+          "date": "2024-08-18",
+          "team1": "Frosinone Calcio",
+          "team2": "Sampdoria"
+        },
+        "valid_at": "2024-08-18",
+        "document_sha256": "7592d38014c83fa37477901fd288c9f7268e11cfb254f1dd9458e304970373b0"
+      }
+    ]
+  }
+}

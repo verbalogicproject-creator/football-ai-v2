@@ -151,6 +151,7 @@ class ASGIClient:
 
     def request(self, method, path, body=None):
         messages = []
+        path, _, query = path.partition("?")
 
         async def receive():
             return {
@@ -166,7 +167,7 @@ class ASGIClient:
             "asgi": {"version": "3.0", "spec_version": "2.4"},
             "method": method,
             "path": path,
-            "query_string": b"",
+            "query_string": query.encode(),
             "headers": [(b"content-type", b"application/json")],
         }
         asyncio.run(self.app(scope, receive, send))

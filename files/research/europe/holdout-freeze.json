@@ -1,0 +1,11 @@
+{
+  "editions": {
+    "SA": "2dfc4c9d46b95a536cb63f368282e54e39c8250b86902b5bf8b41c880e253871",
+    "PD": "a786326fbb9f7d5407b41fab2d8294141e2b5e8abfc652558f213cef52401f3f",
+    "DED": "d6dc5933c8f7ca89c58838fbb886385c60e5f906758a9bb93da5dadde9dfc2ce"
+  },
+  "frozen_utc": "2026-12-05T23:05:08.498570+00:00",
+  "author_contract_sha256": "e628aa972e7d97cb34af8031f16cdd6614c95c71da7c3c0427e3155926c68e49",
+  "distinct_questions": 1392,
+  "evidence_keys_version": 2
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "club": "SA-2026-98",
+    "event": {
+      "effect": 0,
+      "id": "krosche-appointment-2026-12-01",
+      "kind": "leadership",
+      "published": "2026-12-01T08:00:00Z",
+      "refs": [
+        "history-eu-fa7278bf9b6e119ac2c2c8b972dd6dfc79d02f9e5cb97141cec70100875215d8"
+      ],
+      "subject": "CEO of Football",
+      "text": {
+        "en": "Milan announced that Markus Krösche will start as CEO of Football on 15 December.",
+        "it": "Il Milan ha annunciato che Markus Krösche inizierà il suo incarico di CEO of Football il 15 dicembre."
+      }
+    },
+    "source": {
+      "checked": "2026-12-05T22:26:59.036246+00:00",
+      "document_sha256": "fe6d40d281060963b0d2ec1c144b061286c859de8a61eaba106e6eb1611a81df",
+      "language": "en",
+      "origin_group": "https://www.acmilan.com/en/news/articles/media/2026-12-01/ac-milan-announces-senior-leadership-appointment-markus-krosche-as-ceo-of-football",
+      "passage": "Markus Krösche will officially start his role as CEO of Football on December 15, 2026.",
+      "published": "2026-12-01",
+      "publisher": "AC Milan",
+      "revision": "fe6d40d281060963b0d2ec1c144b061286c859de8a61eaba106e6eb1611a81df",
+      "sha256": "decf1121de7daae06cfadd9b775b9d7464a3255b872f53f4f1321b7b132d92d3",
+      "title": "Markus Krösche appointed CEO of Football",
+      "type": "primary",
+      "url": "https://www.acmilan.com/en/news/articles/media/2026-12-01/ac-milan-announces-senior-leadership-appointment-markus-krosche-as-ceo-of-football"
+    }
+  },
+  {
+    "club": "PD-2026-5335",
+    "event": {
+      "effect": -1,
+      "id": "pablo-garcia-2026-12-03",
+      "kind": "availability",
+      "published": "2026-12-03",
+      "published_tz": "Europe/Madrid",
+      "refs": [
+        "history-eu-4860ad49874a37798be398d7ac9ed6de983170f9407fd9a266274b3fc7ec2519"
+      ],
+      "subject": "Pablo García",
+      "text": {
+        "en": "On 3 December Racing reported that Pablo García had torn his left hamstring.",
+        "es": "El 3 de diciembre el Racing comunicó que Pablo García sufría una rotura de fibras en los isquiotibiales izquierdos."
+      }
+    },
+    "source": {
+      "checked": "2026-12-05T22:26:58.323133+00:00",
+      "document_sha256": "f114c70de7b82dc8b6483cb9c3d201c5eb209e842ae4f6185788069dcb909f2c",
+      "language": "es",
+      "origin_group": "https://www.realracingclub.es/noticias/pablo-garcia-sufre-una-lesion-muscular-en-los-isquiotibiales-del-muslo-izquierdo",
+      "passage": "Pablo García sufre una lesión muscular -rotura de fibras- en los isquiotibiales del muslo izquierdo.",
+      "published": "2026-12-03",
+      "publisher": "Real Racing Club",
+      "revision": "f114c70de7b82dc8b6483cb9c3d201c5eb209e842ae4f6185788069dcb909f2c",
+      "sha256": "06a6ebcbb3677b35e416bc34f34757c0b2d8dd4bf99b04754fd638cafc690ab5",
+      "title": "Parte médico de Pablo García",
+      "type": "primary",
+      "url": "https://www.realracingclub.es/noticias/pablo-garcia-sufre-una-lesion-muscular-en-los-isquiotibiales-del-muslo-izquierdo"
+    }
+  }
+]

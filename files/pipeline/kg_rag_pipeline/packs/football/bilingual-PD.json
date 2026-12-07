@@ -1,0 +1,1747 @@
+{
+  "code": "PD",
+  "name": "Primera Division",
+  "season": 2026,
+  "language": "es",
+  "clubs": [
+    {
+      "id": 559,
+      "name": "Sevilla FC",
+      "entity": "Q10329",
+      "aliases": [
+        "Sevilla Futbol Club",
+        "Sevilla FC",
+        "Sevilla F.C.",
+        "SevillaFC",
+        "SFC",
+        "S.F.C."
+      ],
+      "stories": [
+        {
+          "id": "rivalry",
+          "topic": "rivalry",
+          "refs": [
+            "sevilla",
+            "betis"
+          ],
+          "questions": {
+            "en": [
+              "How did the two clubs remember the restart derby?"
+            ],
+            "es": [
+              "¿Cómo contaron los dos clubes el derbi de la reanudación?"
+            ]
+          },
+          "answer": {
+            "en": "Sevilla’s report celebrated a convincing win on the league’s return. Betis remembered the Ocampos penalty and Fernando’s goal that sealed their 2–0 defeat.",
+            "es": "El Sevilla celebró una victoria convincente en la vuelta de la competición. El Betis recordó el penalti de Ocampos y el gol de Fernando que sellaron su derrota por 2–0."
+          },
+          "followup": {
+            "en": "For me, beating Betis made the restart special. Their account puts the emphasis on how the two goals decided the game.",
+            "es": "Para mí, ganar al Betis hizo especial aquella vuelta. Su crónica pone el acento en los dos goles que decidieron el partido."
+          },
+          "rivalIds": [
+            90
+          ],
+          "claims": [
+            {
+              "id": "home-account",
+              "text": {
+                "en": "Sevilla described its win as assured when the competition restarted.",
+                "es": "El Sevilla describió su triunfo en la reanudación como una victoria convincente."
+              },
+              "refs": [
+                "sevilla"
+              ]
+            },
+            {
+              "id": "away-account",
+              "text": {
+                "en": "Betis reported a 2–0 defeat.",
+                "es": "El Betis registró una derrota por 2–0."
+              },
+              "refs": [
+                "betis"
+              ]
+            },
+            {
+              "id": "derby-scorers",
+              "text": {
+                "en": "Ocampos scored a penalty and Fernando scored the other goal.",
+                "es": "Ocampos marcó de penalti y Fernando hizo el otro gol."
+              },
+              "refs": [
+                "betis"
+              ]
+            }
+          ]
+        },
+        {
+          "answer": {
+            "en": "Founded in 1890 as Sevilla Foot-ball Club, the club is also known as Los Nervionenses, Palanganas and Rojiblancos.",
+            "es": "Fundado en 1890 como Sevilla Foot-ball Club, el club también es conocido como Los Nervionenses, Palanganas y Rojiblancos."
+          },
+          "era": 1890,
+          "followup": {
+            "en": "Its supporters are known as Sevillistas.",
+            "es": "Sus aficionados son conocidos como sevillistas."
+          },
+          "id": "archive-0-club-names",
+          "questions": {
+            "en": [
+              "What was Sevilla originally called?",
+              "Which names do people use for Sevilla?"
+            ],
+            "es": [
+              "¿Cómo se llamaba originalmente el Sevilla?",
+              "¿Qué nombres recibe el Sevilla?"
+            ]
+          },
+          "refs": [
+            "559-wp-en-1387956725-dcd4ee4f5dc87d76",
+            "559-wp-en-1387956725-fac04ee28472a279"
+          ],
+          "subject": "Sevilla Foot-ball Club and its nicknames",
+          "topic": "identity"
+        },
+        {
+          "answer": {
+            "en": "The stadium opened against Real Jaén in 1958 and honours the president under whom Sevilla won three Spanish Cups.",
+            "es": "El estadio se inauguró ante el Real Jaén en 1958 y honra al presidente bajo cuyo mandato el Sevilla ganó tres Copas de España."
+          },
+          "era": 1950,
+          "followup": {
+            "en": "After his death in 1956, a member requested that the ground bear his name.",
+            "es": "Tras su muerte en 1956, un socio pidió que el estadio llevara su nombre."
+          },
+          "id": "archive-0-sanchez-pizjuan",
+          "questions": {
+            "en": [
+              "How did Sevilla's stadium get its name?",
+              "When did the Ramón Sánchez-Pizjuán open?"
+            ],
+            "es": [
+              "¿Cómo recibió su nombre el estadio del Sevilla?",
+              "¿Cuándo se inauguró el Ramón Sánchez-Pizjuán?"
+            ]
+          },
+          "refs": [
+            "559-wp-es-176380018-a5e6f68c8e6f40e2",
+            "559-wp-en-1387956725-75647d23f9c3fdba"
+          ],
+          "subject": "Ramón Sánchez-Pizjuán Stadium opening",
+          "topic": "ground"
+        },
+        {
+          "answer": {
+            "en": "Supporters made the centenary anthem their own and sing it regularly at matches and celebrations.",
+            "es": "La afición hizo suyo el himno del Centenario y lo canta habitualmente en partidos y celebraciones."
+          },
+          "era": 2000,
+          "followup": {
+            "en": "Javier Labandón, known as El Arrebato, created and performed it for the 2005 centenary.",
+            "es": "Javier Labandón, conocido como El Arrebato, lo creó e interpretó para el Centenario de 2005."
+          },
+          "id": "archive-0-centenary-anthem",
+          "questions": {
+            "en": [
+              "Why do Sevilla fans sing the centenary anthem?",
+              "What song did supporters make their own after the centenary?"
+            ],
+            "es": [
+              "¿Por qué canta la afición el himno del Centenario?",
+              "¿Qué canción hizo suya el sevillismo tras el Centenario?"
+            ]
+          },
+          "refs": [
+            "559-wp-es-176380018-fd47a03d9a5c18c5",
+            "559-wp-es-176380018-b6456b458fd4d8fd"
+          ],
+          "subject": "Centenary anthem",
+          "topic": "tradition"
+        },
+        {
+          "answer": {
+            "en": "Sevilla's city rivalry with Real Betis began on the pitch with a 4–3 Sevilla win in 1915.",
+            "es": "La rivalidad entre los clubes sevillanos tuvo su primer partido en 1915, con victoria del Sevilla por 4-3 ante el Real Betis."
+          },
+          "era": 1910,
+          "followup": {
+            "en": "The first meeting took place on 8 October.",
+            "es": "El primer encuentro se disputó el 8 de octubre."
+          },
+          "id": "archive-0-betis-derby",
+          "questions": {
+            "en": [
+              "Who are Sevilla's cross-city rivals?",
+              "How did the first Seville derby finish?"
+            ],
+            "es": [
+              "¿Quién es el rival del Sevilla en la ciudad?",
+              "¿Cómo terminó el primer derbi sevillano?"
+            ]
+          },
+          "refs": [
+            "559-wp-en-1387956725-bdd0b4364591ee27"
+          ],
+          "subject": "Real Betis and the Seville derby",
+          "topic": "rivalry"
+        },
+        {
+          "answer": {
+            "en": "Gambian winger Alhaji Momodo Njie became a cult figure after joining Sevilla in 1973.",
+            "es": "El extremo gambiano Alhaji Momodo Njie se convirtió en un ídolo de culto tras llegar al Sevilla en 1973."
+          },
+          "era": 1970,
+          "followup": {
+            "en": "The Biris Norte supporter group took its name from his nickname.",
+            "es": "El grupo de aficionados Biris Norte tomó su nombre del apodo del jugador."
+          },
+          "id": "archive-0-biri-biri",
+          "questions": {
+            "en": [
+              "Who was Biri Biri?",
+              "Why do Sevilla supporters remember Biri Biri?"
+            ],
+            "es": [
+              "¿Quién fue Biri Biri?",
+              "¿Por qué recuerda el sevillismo a Biri Biri?"
+            ]
+          },
+          "refs": [
+            "559-wp-en-1387956725-0a2431839a07b2d6",
+            "559-wp-en-1387956725-1ae471f93a164dbc"
+          ],
+          "subject": "Alhaji Momodo Njie (Biri Biri)",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Juan Arza won the Pichichi as La Liga's top scorer in 1954–55 with 28 goals.",
+            "es": "Juan Arza ganó el Pichichi como máximo goleador de Liga en 1954-55 con 28 tantos."
+          },
+          "era": 1950,
+          "followup": {
+            "en": "He later coached Sevilla back to the first division in 1969.",
+            "es": "Más tarde entrenó al Sevilla que regresó a Primera en 1969."
+          },
+          "id": "archive-0-juan-arza",
+          "questions": {
+            "en": [
+              "What did Juan Arza achieve at Sevilla?",
+              "Why is Juan Arza remembered at Sevilla?"
+            ],
+            "es": [
+              "¿Qué logró Juan Arza en el Sevilla?",
+              "¿Por qué se recuerda a Juan Arza en el Sevilla?"
+            ]
+          },
+          "refs": [
+            "559-wp-en-1387956725-2040a82f7db4f186",
+            "559-wp-es-176380018-2aa984872f04db76"
+          ],
+          "subject": "Juan Arza",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Goalkeeper Andrés Palop saved three Espanyol penalties as Sevilla won their second consecutive UEFA Cup in 2007.",
+            "es": "El portero Andrés Palop detuvo tres penaltis del Espanyol cuando el Sevilla ganó su segunda Copa de la UEFA consecutiva en 2007."
+          },
+          "era": 2000,
+          "followup": {
+            "en": "The final had ended 2–2 after extra time.",
+            "es": "La final había terminado 2-2 después de la prórroga."
+          },
+          "id": "archive-0-andres-palop",
+          "questions": {
+            "en": [
+              "How did Andrés Palop help Sevilla win in Glasgow?",
+              "Why is Palop remembered in the 2007 UEFA Cup final?"
+            ],
+            "es": [
+              "¿Cómo ayudó Andrés Palop al Sevilla a ganar en Glasgow?",
+              "¿Por qué se recuerda a Palop en la final de la UEFA de 2007?"
+            ]
+          },
+          "refs": [
+            "559-wp-en-1387956725-e262bbcd59d5ae19",
+            "559-wp-es-176380018-f45c9852f4851b59"
+          ],
+          "subject": "Andrés Palop",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Jesús Navas scored in Sevilla's 2–0 win over Atlético Madrid in the 2010 Copa del Rey final.",
+            "es": "Jesús Navas marcó en la victoria del Sevilla por 2-0 ante el Atlético de Madrid en la final de Copa de 2010."
+          },
+          "era": 2010,
+          "followup": {
+            "en": "He had progressed to the first team from Sevilla Atlético.",
+            "es": "Había llegado al primer equipo desde el Sevilla Atlético."
+          },
+          "id": "archive-0-jesus-navas",
+          "questions": {
+            "en": [
+              "What did Jesús Navas contribute to the 2010 cup final?",
+              "How did academy graduate Jesús Navas help Sevilla win a cup?"
+            ],
+            "es": [
+              "¿Qué aportó Jesús Navas en la final de Copa de 2010?",
+              "¿Cómo ayudó el canterano Jesús Navas al Sevilla a ganar una Copa?"
+            ]
+          },
+          "refs": [
+            "559-wp-es-176380018-1b1b4b2f7808d0e3",
+            "559-wp-es-176380018-c4e1cec5b3f4e9ca"
+          ],
+          "subject": "Jesús Navas",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Coach Ramón Encinas led Sevilla to their first Spanish Cup in 1935 and their league title in 1945–46.",
+            "es": "El entrenador Ramón Encinas llevó al Sevilla a su primera Copa de España en 1935 y al título de Liga de 1945-46."
+          },
+          "era": 1940,
+          "followup": {
+            "en": "Sevilla finished one point ahead of Barcelona in that league campaign.",
+            "es": "El Sevilla terminó aquella Liga un punto por delante del Barcelona."
+          },
+          "id": "archive-0-ramon-encinas",
+          "questions": {
+            "en": [
+              "Which coach led Sevilla to their first league title?",
+              "What major titles did Ramón Encinas win with Sevilla?"
+            ],
+            "es": [
+              "¿Qué entrenador llevó al Sevilla a su primer título de Liga?",
+              "¿Qué grandes títulos ganó Ramón Encinas con el Sevilla?"
+            ]
+          },
+          "refs": [
+            "559-wp-es-176380018-f55b72e222406d87",
+            "559-wp-en-1387956725-aca46978991ff42a"
+          ],
+          "subject": "Ramón Encinas",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Sevilla beat Huelva Recreation Club 2–0 in 1890 in a match the passages describe as Spain's first official football match.",
+            "es": "El Sevilla venció por 2-0 al Huelva Recreation Club en 1890 en un encuentro que los pasajes presentan como el primer partido oficial de fútbol en España."
+          },
+          "era": 1890,
+          "followup": {
+            "en": "Ritson scored the opening goal.",
+            "es": "Ritson marcó el primer gol."
+          },
+          "id": "archive-0-huelva-1890",
+          "questions": {
+            "en": [
+              "What happened in Sevilla's 1890 match against Huelva?",
+              "Why is the 2–0 win over Huelva remembered?"
+            ],
+            "es": [
+              "¿Qué ocurrió en el partido del Sevilla contra Huelva en 1890?",
+              "¿Por qué se recuerda el 2-0 ante Huelva?"
+            ]
+          },
+          "refs": [
+            "559-wp-en-1387956725-8fb490fc896e5e1e",
+            "559-wp-es-176380018-9508d2ff80a49df1"
+          ],
+          "subject": "Huelva Recreation Club, 1890",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Sevilla beat Racing de Ferrol 6–2 to win the 1939 cup during their first period of national success.",
+            "es": "El Sevilla venció al Racing de Ferrol por 6-2 para ganar la Copa de 1939 durante su primera etapa de éxitos nacionales."
+          },
+          "era": 1930,
+          "followup": {
+            "en": "The final was played in Barcelona on 25 June.",
+            "es": "La final se disputó en Barcelona el 25 de junio."
+          },
+          "id": "archive-0-ferrol-cup-1939",
+          "questions": {
+            "en": [
+              "How did Sevilla win the 1939 cup?",
+              "What happened against Racing de Ferrol in the cup final?"
+            ],
+            "es": [
+              "¿Cómo ganó el Sevilla la Copa de 1939?",
+              "¿Qué ocurrió ante el Racing de Ferrol en la final de Copa?"
+            ]
+          },
+          "refs": [
+            "559-wp-en-1387956725-54b9e347b5dabd7d",
+            "559-wp-en-1387956725-26bd1d2a08e1e637"
+          ],
+          "subject": "Racing de Ferrol, 1939",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Sevilla beat Middlesbrough 4–0 in 2006 to claim their first European trophy.",
+            "es": "El Sevilla venció al Middlesbrough por 4-0 en 2006 para conquistar su primer título europeo."
+          },
+          "era": 2000,
+          "followup": {
+            "en": "Enzo Maresca scored twice and was named man of the match.",
+            "es": "Enzo Maresca marcó dos goles y fue elegido mejor jugador del partido."
+          },
+          "id": "archive-0-middlesbrough-2006",
+          "questions": {
+            "en": [
+              "How did Sevilla win their first European trophy?",
+              "What happened against Middlesbrough in Eindhoven?"
+            ],
+            "es": [
+              "¿Cómo ganó el Sevilla su primer título europeo?",
+              "¿Qué ocurrió ante el Middlesbrough en Eindhoven?"
+            ]
+          },
+          "refs": [
+            "559-wp-en-1387956725-1d7ccdcb4d5d9ab5"
+          ],
+          "subject": "Middlesbrough, 2006",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Sevilla came from 1–0 down to beat Liverpool 3–1 and win a third consecutive Europa League in 2016.",
+            "es": "El Sevilla remontó un 1-0 para vencer al Liverpool por 3-1 y ganar su tercera Europa League consecutiva en 2016."
+          },
+          "era": 2010,
+          "followup": {
+            "en": "Captain Coke scored twice in the second half.",
+            "es": "El capitán Coke marcó dos veces en la segunda parte."
+          },
+          "id": "archive-0-liverpool-2016",
+          "questions": {
+            "en": [
+              "How did Sevilla win their third consecutive Europa League?",
+              "How did Sevilla come back against Liverpool in 2016?"
+            ],
+            "es": [
+              "¿Cómo ganó el Sevilla su tercera Europa League consecutiva?",
+              "¿Cómo remontó el Sevilla al Liverpool en 2016?"
+            ]
+          },
+          "refs": [
+            "559-wp-en-1387956725-c381843bf91e5dfa",
+            "559-wp-es-176380018-57ee0ae59ec1fa86"
+          ],
+          "subject": "Liverpool, 2016",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Sevilla beat Roma 4–1 on penalties after a 1–1 draw to claim a record-extending seventh Europa League title in 2023.",
+            "es": "El Sevilla venció a la Roma por 4-1 en los penaltis tras empatar 1-1 y amplió su récord con una séptima Europa League en 2023."
+          },
+          "era": 2020,
+          "followup": {
+            "en": "The match was still level after extra time.",
+            "es": "El partido seguía empatado después de la prórroga."
+          },
+          "id": "archive-0-roma-2023",
+          "questions": {
+            "en": [
+              "How did Sevilla win their seventh Europa League?",
+              "What happened against Roma in the 2023 final?"
+            ],
+            "es": [
+              "¿Cómo ganó el Sevilla su séptima Europa League?",
+              "¿Qué ocurrió ante la Roma en la final de 2023?"
+            ]
+          },
+          "refs": [
+            "559-wp-en-1387956725-efe3c696b1d551b8"
+          ],
+          "subject": "Roma, 2023",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Sevilla lost a two-legged qualifier to Racing de Santander and missed a place in the new First Division.",
+            "es": "El Sevilla perdió una eliminatoria a doble partido contra el Racing de Santander y se quedó sin plaza en la nueva Primera División."
+          },
+          "era": 1920,
+          "followup": {
+            "en": "Sevilla began league football in the Second Division instead.",
+            "es": "El Sevilla comenzó la competición liguera en Segunda División."
+          },
+          "id": "archive-0-racing-playoff-1928",
+          "questions": {
+            "en": [
+              "Why did Sevilla miss the first top-flight league season?",
+              "What did the defeat to Racing de Santander cost Sevilla in 1928?"
+            ],
+            "es": [
+              "¿Por qué se perdió el Sevilla la primera temporada de Primera División?",
+              "¿Qué le costó al Sevilla la derrota ante el Racing de Santander en 1928?"
+            ]
+          },
+          "refs": [
+            "559-wp-en-1387956725-c9f909efe6496eb5",
+            "559-wp-es-176380018-79bf9b62ca962300"
+          ],
+          "subject": "Racing de Santander league qualifier, 1928",
+          "topic": "painful_defeat"
+        },
+        {
+          "answer": {
+            "en": "Sevilla secured their first promotion to the First Division by beating Atlético in Madrid in 1934.",
+            "es": "El Sevilla logró su primer ascenso a Primera División al vencer al Atlético en Madrid en 1934."
+          },
+          "era": 1930,
+          "followup": {
+            "en": "A train accident on the supporters' return killed eleven people, and the planned celebrations were cancelled.",
+            "es": "Un accidente ferroviario en el regreso de los aficionados causó once muertes y se suspendieron los festejos previstos."
+          },
+          "id": "archive-0-promotion-1934",
+          "questions": {
+            "en": [
+              "How did Sevilla first reach the First Division?",
+              "Why was the 1934 promotion both joyful and tragic?"
+            ],
+            "es": [
+              "¿Cómo llegó el Sevilla por primera vez a Primera División?",
+              "¿Por qué el ascenso de 1934 fue alegre y trágico a la vez?"
+            ]
+          },
+          "refs": [
+            "559-wp-es-176380018-b545a62e084af637"
+          ],
+          "subject": "First promotion to the First Division, 1934",
+          "topic": "turning_point"
+        },
+        {
+          "answer": {
+            "en": "After relegation in 1968, Sevilla won the Second Division and returned to the top flight the following year.",
+            "es": "Tras descender en 1968, el Sevilla ganó la Segunda División y regresó a Primera al año siguiente."
+          },
+          "era": 1960,
+          "followup": {
+            "en": "Juan Arza was the coach of the promoted side.",
+            "es": "Juan Arza era el entrenador del equipo que ascendió."
+          },
+          "id": "archive-0-return-1969",
+          "questions": {
+            "en": [
+              "How did Sevilla recover from relegation in 1968?",
+              "Who guided Sevilla back to the top flight in 1969?"
+            ],
+            "es": [
+              "¿Cómo se recuperó el Sevilla del descenso de 1968?",
+              "¿Quién dirigió el regreso del Sevilla a Primera en 1969?"
+            ]
+          },
+          "refs": [
+            "559-wp-es-176380018-2aa984872f04db76"
+          ],
+          "subject": "Second Division title and promotion, 1969",
+          "topic": "turning_point"
+        },
+        {
+          "answer": {
+            "en": "After Sevilla and Celta were administratively relegated in 1995, supporter protests helped secure their reinstatement to La Liga.",
+            "es": "Tras el descenso administrativo del Sevilla y el Celta en 1995, las protestas de sus aficiones ayudaron a lograr su readmisión en Primera."
+          },
+          "era": 1990,
+          "followup": {
+            "en": "The resulting First Division had 22 teams for two seasons.",
+            "es": "La Primera División resultante tuvo 22 equipos durante dos temporadas."
+          },
+          "id": "archive-0-fans-reinstatement-1995",
+          "questions": {
+            "en": [
+              "How did supporters respond to Sevilla's administrative relegation in 1995?",
+              "What kept Sevilla in La Liga after the 1995 administrative relegation?"
+            ],
+            "es": [
+              "¿Cómo respondió la afición al descenso administrativo del Sevilla en 1995?",
+              "¿Qué mantuvo al Sevilla en Primera tras el descenso administrativo de 1995?"
+            ]
+          },
+          "refs": [
+            "559-wp-en-1387956725-19cb655f4f0f2d50",
+            "559-wp-es-176380018-c66380310f5df996"
+          ],
+          "subject": "Administrative relegation and reinstatement, 1995",
+          "topic": "turning_point"
+        }
+      ]
+    },
+    {
+      "id": 5335,
+      "name": "Real Racing Club de Santander",
+      "entity": "Q12236",
+      "aliases": [
+        "Real Racing Club",
+        "Real Racing Club de Santander",
+        "Racing Santander",
+        "Racing Club de Santander",
+        "Real Santander SD"
+      ],
+      "stories": [
+        {
+          "id": "turning_point",
+          "topic": "turning_point",
+          "refs": [
+            "racing",
+            "rival"
+          ],
+          "questions": {
+            "en": [
+              "How did Racing get back to Primera?"
+            ],
+            "es": [
+              "¿Cómo volvió el Racing a Primera?"
+            ]
+          },
+          "answer": {
+            "en": "We beat Real Valladolid 4–1 at the Campos de Sport. For Racing de Santander it meant a return to Primera after 14 years.",
+            "es": "Ganamos 4–1 al Real Valladolid en los Campos de Sport. Para el Racing de Santander supuso volver a Primera después de 14 años."
+          },
+          "followup": {
+            "en": "The club counted 600 games between spells in the top flight. That gives you a sense of the wait.",
+            "es": "El club contó 600 partidos entre una etapa en Primera y la siguiente. Así se entiende lo larga que fue la espera."
+          },
+          "claims": [
+            {
+              "id": "promotion-score",
+              "text": {
+                "en": "Racing beat Valladolid 4–1 at the Campos de Sport.",
+                "es": "El Racing ganó 4–1 al Valladolid en los Campos de Sport."
+              },
+              "refs": [
+                "rival"
+              ]
+            },
+            {
+              "id": "wait",
+              "text": {
+                "en": "Racing Santander returned to Primera after 14 years and 600 games.",
+                "es": "El Racing de Santander volvió a Primera después de 14 años y 600 partidos."
+              },
+              "refs": [
+                "racing",
+                "roster-5335"
+              ]
+            }
+          ]
+        },
+        {
+          "answer": {
+            "en": "Founded as Santander Racing Club in 1913, the club is known as Racing and as the Verdiblancos for its white and green colours.",
+            "es": "Fundado como Santander Racing Club en 1913, el club se conoce como Racing y como los verdiblancos por sus colores blanco y verde."
+          },
+          "era": 1910,
+          "followup": {
+            "en": "The club received the title Real in 1922.",
+            "es": "El club recibió el título de Real en 1922."
+          },
+          "id": "archive-0-club-names",
+          "questions": {
+            "en": [
+              "What names is the club known by?",
+              "Why are Racing called the Verdiblancos?"
+            ],
+            "es": [
+              "¿Por qué nombres se conoce al club?",
+              "¿Por qué llaman verdiblancos al Racing?"
+            ]
+          },
+          "refs": [
+            "5335-wp-es-176556313-8292a8f1fa311230",
+            "5335-wp-es-176556313-9cc746d0f94295f5",
+            "5335-wp-es-176556313-b4c2111f9697ecff"
+          ],
+          "subject": "Real Racing Club de Santander",
+          "topic": "identity"
+        },
+        {
+          "answer": {
+            "en": "Racing's home, El Sardinero, opened in 1988 with a match against Real Oviedo.",
+            "es": "El Sardinero, la casa del Racing, se inauguró en 1988 con un partido contra el Real Oviedo."
+          },
+          "era": 1980,
+          "followup": {
+            "en": "The stadium stands close to the coast in Santander.",
+            "es": "El estadio está cerca de la costa de Santander."
+          },
+          "id": "archive-0-el-sardinero",
+          "questions": {
+            "en": [
+              "Where does Racing play its home matches?",
+              "How did the current El Sardinero open?"
+            ],
+            "es": [
+              "¿Dónde juega el Racing sus partidos de casa?",
+              "¿Cómo se inauguró el actual Sardinero?"
+            ]
+          },
+          "refs": [
+            "5335-wp-es-176556313-88037e2232d3de80",
+            "5335-wp-es-176556313-8921ec58ee9123ee",
+            "5335-wp-es-176556313-7b8972f4b4e47719"
+          ],
+          "subject": "Campos de Sport de El Sardinero",
+          "topic": "ground"
+        },
+        {
+          "answer": {
+            "en": "Supporters use the regional song La fuente de Cacho as an unofficial anthem, and it became famous in the 2007–08 season.",
+            "es": "La afición usa la canción regional La fuente de Cacho como himno no oficial, y se hizo célebre en la temporada 2007-08."
+          },
+          "era": 2000,
+          "followup": {
+            "en": "According to supporters' association president Fernando Ortiz, it was sung to celebrate promotion early in the millennium.",
+            "es": "Según Fernando Ortiz, presidente de la asociación de peñas, se cantó para celebrar un ascenso a comienzos del milenio."
+          },
+          "id": "archive-0-fuente-cacho",
+          "questions": {
+            "en": [
+              "What song do Racing supporters use as an unofficial anthem?",
+              "How did La fuente de Cacho become associated with Racing fans?"
+            ],
+            "es": [
+              "¿Qué canción usan los racinguistas como himno no oficial?",
+              "¿Cómo se vinculó La fuente de Cacho con la afición del Racing?"
+            ]
+          },
+          "refs": [
+            "5335-wp-es-176556313-16e418f9f0b0fa8e"
+          ],
+          "subject": "La fuente de Cacho",
+          "topic": "tradition"
+        },
+        {
+          "answer": {
+            "en": "Racing fans generally see Athletic Bilbao as their biggest rival because of the clubs' proximity and long shared history.",
+            "es": "La afición del Racing suele considerar al Athletic de Bilbao su mayor rival por la cercanía y la larga historia entre ambos clubes."
+          },
+          "followup": {
+            "en": "The clubs played the Spanish league's first goalless match.",
+            "es": "Ambos clubes disputaron el primer partido sin goles de la Liga española."
+          },
+          "id": "archive-0-athletic-rivalry",
+          "questions": {
+            "en": [
+              "Why do Racing fans consider Athletic Bilbao their main rival?",
+              "What is behind the duel of the North?"
+            ],
+            "es": [
+              "¿Por qué considera la afición del Racing al Athletic de Bilbao su principal rival?",
+              "¿Qué hay detrás del duelo del Norte?"
+            ]
+          },
+          "refs": [
+            "5335-wp-en-1389551703-ed79d2716d05e859",
+            "5335-wp-en-1389551703-a97c9bbacf0a108f"
+          ],
+          "subject": "Athletic Bilbao",
+          "topic": "rivalry"
+        },
+        {
+          "answer": {
+            "en": "Milucho was the only player to score in all four league wins over Barcelona and Madrid in 1935–36.",
+            "es": "Milucho fue el único jugador que marcó en las cuatro victorias ligueras ante el Barcelona y el Madrid en 1935-36."
+          },
+          "era": 1930,
+          "followup": {
+            "en": "The passage records that he died during the Spanish Civil War.",
+            "es": "El pasaje señala que falleció durante la Guerra Civil española."
+          },
+          "id": "archive-0-milucho",
+          "questions": {
+            "en": [
+              "Who scored in all four league wins over Barcelona and Madrid in 1935–36?",
+              "What did Milucho contribute to Racing's 1935–36 feat?"
+            ],
+            "es": [
+              "¿Quién marcó en las cuatro victorias ligueras ante el Barcelona y el Madrid en 1935-36?",
+              "¿Qué aportó Milucho a la hazaña del Racing de 1935-36?"
+            ]
+          },
+          "refs": [
+            "5335-wp-es-176556313-cca38d11a65897e9",
+            "5335-wp-es-176556313-82a48c418495e01a"
+          ],
+          "subject": "Milucho",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Quique Setién returned as a veteran to help Racing reach the top flight and later managed the 2002 promotion.",
+            "es": "Quique Setién regresó como veterano para ayudar al Racing a subir a Primera y después entrenó al equipo que ascendió en 2002."
+          },
+          "era": 1990,
+          "followup": {
+            "en": "He also scored in the 5–0 home win over Barcelona in 1994–95.",
+            "es": "También marcó en la victoria por 5-0 en casa ante el Barcelona en 1994-95."
+          },
+          "id": "archive-0-quique-setien",
+          "questions": {
+            "en": [
+              "What did Quique Setién do for Racing as a player and manager?",
+              "Why is Quique Setién important to Racing's promotion stories?"
+            ],
+            "es": [
+              "¿Qué hizo Quique Setién por el Racing como jugador y entrenador?",
+              "¿Por qué es importante Quique Setién en los ascensos del Racing?"
+            ]
+          },
+          "refs": [
+            "5335-wp-en-1389551703-046c48297bdb929f",
+            "5335-wp-es-176556313-d8f46bbb8ea1270f"
+          ],
+          "subject": "Quique Setién",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Nando Yosu helped Racing secure top-flight survival in 2005–06, which the passage describes as his fifth rescue of the club.",
+            "es": "Nando Yosu ayudó al Racing a lograr la permanencia en Primera en 2005-06, la quinta salvación del club que le atribuye el pasaje."
+          },
+          "era": 2000,
+          "followup": {
+            "en": "Racing's training facilities bear his name.",
+            "es": "Las instalaciones de entrenamiento del Racing llevan su nombre."
+          },
+          "id": "archive-0-nando-yosu",
+          "questions": {
+            "en": [
+              "How did Nando Yosu help Racing stay up in 2006?",
+              "Why is Nando Yosu remembered at Racing?"
+            ],
+            "es": [
+              "¿Cómo ayudó Nando Yosu al Racing a salvarse en 2006?",
+              "¿Por qué se recuerda a Nando Yosu en el Racing?"
+            ]
+          },
+          "refs": [
+            "5335-wp-es-176556313-244fa6ba387aff1e",
+            "5335-wp-es-176556313-b4ca9fd747fc36a4"
+          ],
+          "subject": "Nando Yosu",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Salva Ballesta became Racing's first Pichichi winner in 1999–2000 with 27 league goals.",
+            "es": "Salva Ballesta se convirtió en el primer ganador racinguista del Pichichi en 1999-2000, con 27 goles en Liga."
+          },
+          "era": 1990,
+          "followup": {
+            "en": "That season Racing finished in the lower half of the table.",
+            "es": "Aquella temporada el Racing terminó en la mitad baja de la clasificación."
+          },
+          "id": "archive-0-salva-ballesta",
+          "questions": {
+            "en": [
+              "Which Racing player won the Pichichi in 1999–2000?",
+              "Why does Salva Ballesta stand out in Racing's scoring history?"
+            ],
+            "es": [
+              "¿Qué jugador del Racing ganó el Pichichi en 1999-2000?",
+              "¿Por qué destaca Salva Ballesta en la historia goleadora del Racing?"
+            ]
+          },
+          "refs": [
+            "5335-wp-es-176556313-69064b250461a10a"
+          ],
+          "subject": "Salva Ballesta",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Nikola Žigić became a fan favourite with 12 league goals as Racing finished tenth in 2006–07.",
+            "es": "Nikola Žigić se convirtió en ídolo de la afición con 12 goles en Liga, mientras el Racing terminaba décimo en 2006-07."
+          },
+          "era": 2000,
+          "followup": {
+            "en": "He had joined from Red Star.",
+            "es": "Había llegado procedente del Estrella Roja."
+          },
+          "id": "archive-0-nikola-zigic",
+          "questions": {
+            "en": [
+              "How did Nikola Žigić become a Racing fan favourite?",
+              "What did Žigić contribute to Racing in 2006–07?"
+            ],
+            "es": [
+              "¿Cómo se convirtió Nikola Žigić en un ídolo de la afición del Racing?",
+              "¿Qué aportó Žigić al Racing en 2006-07?"
+            ]
+          },
+          "refs": [
+            "5335-wp-es-176556313-e19fb161d4de896f"
+          ],
+          "subject": "Nikola Žigić",
+          "topic": "legend"
+        },
+        {
+          "answer": {
+            "en": "Racing beat Osasuna 1–0 on the final day in 2008 to confirm its first UEFA Cup qualification.",
+            "es": "El Racing ganó 1-0 al Osasuna en la última jornada de 2008 y confirmó su primera clasificación para la Copa de la UEFA."
+          },
+          "era": 2000,
+          "followup": {
+            "en": "The team was subsequently honoured at Santander's city hall.",
+            "es": "Después, el equipo recibió un homenaje en el Ayuntamiento de Santander."
+          },
+          "id": "archive-0-osasuna-2008",
+          "questions": {
+            "en": [
+              "Which win confirmed Racing's first UEFA Cup qualification?",
+              "What did the final-day win over Osasuna achieve in 2008?"
+            ],
+            "es": [
+              "¿Qué victoria confirmó la primera clasificación del Racing para la Copa de la UEFA?",
+              "¿Qué consiguió el Racing al ganar al Osasuna en la última jornada de 2008?"
+            ]
+          },
+          "refs": [
+            "5335-wp-es-176556313-fd8a37156f87da87"
+          ],
+          "subject": "Racing 1–0 Osasuna, 2008",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Racing secured top-flight survival by beating Sporting de Gijón 2–0 at El Sardinero on 16 May 2010.",
+            "es": "El Racing aseguró la permanencia en Primera al ganar 2-0 al Sporting de Gijón en El Sardinero el 16 de mayo de 2010."
+          },
+          "era": 2010,
+          "followup": {
+            "en": "That season Racing also reached the Copa del Rey semifinals.",
+            "es": "Esa temporada el Racing también alcanzó las semifinales de la Copa del Rey."
+          },
+          "id": "archive-0-sporting-2010",
+          "questions": {
+            "en": [
+              "Which victory secured Racing's survival in 2010?",
+              "How did Racing stay in the top flight in May 2010?"
+            ],
+            "es": [
+              "¿Qué victoria aseguró la permanencia del Racing en 2010?",
+              "¿Cómo logró el Racing quedarse en Primera en mayo de 2010?"
+            ]
+          },
+          "refs": [
+            "5335-wp-es-176556313-46cd730c5daedb01"
+          ],
+          "subject": "Racing 2–0 Sporting de Gijón, 2010",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Racing beat Andorra 3–0 on 3 June 2022 to win the inaugural Primera División RFEF title.",
+            "es": "El Racing ganó 3-0 al Andorra el 3 de junio de 2022 y conquistó el primer título de Primera División RFEF."
+          },
+          "era": 2020,
+          "followup": {
+            "en": "Racing had already secured promotion to the second division with a draw against Celta B.",
+            "es": "El Racing ya había asegurado el ascenso a Segunda con un empate ante el Celta B."
+          },
+          "id": "archive-0-andorra-2022",
+          "questions": {
+            "en": [
+              "How did Racing win the inaugural Primera División RFEF title?",
+              "What did Racing's 3–0 win over Andorra achieve?"
+            ],
+            "es": [
+              "¿Cómo ganó el Racing el primer título de Primera División RFEF?",
+              "¿Qué logró el Racing con el 3-0 ante el Andorra?"
+            ]
+          },
+          "refs": [
+            "5335-wp-en-1389551703-1ac0681321a720d7",
+            "5335-wp-es-176556313-8ee6a4838c74beee"
+          ],
+          "subject": "Racing 3–0 Andorra, 2022",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Racing's 4–1 home win over Real Valladolid, combined with Almería's defeat, secured promotion in 2026 after 14 years away.",
+            "es": "La victoria del Racing por 4-1 en casa ante el Real Valladolid, junto con la derrota del Almería, aseguró el ascenso en 2026 tras 14 años de ausencia."
+          },
+          "era": 2020,
+          "followup": {
+            "en": "The match was played on the 40th league matchday.",
+            "es": "El partido se disputó en la jornada 40 de Liga."
+          },
+          "id": "archive-0-valladolid-2026",
+          "questions": {
+            "en": [
+              "Which result sent Racing back to the top flight in 2026?",
+              "How did Racing end its 14-year absence from the top division?"
+            ],
+            "es": [
+              "¿Qué resultado devolvió al Racing a Primera en 2026?",
+              "¿Cómo puso fin el Racing a sus 14 años fuera de Primera?"
+            ]
+          },
+          "refs": [
+            "5335-wp-es-176556313-4a8d826373ba19ac"
+          ],
+          "subject": "Racing 4–1 Real Valladolid, 2026",
+          "topic": "defining_victory"
+        },
+        {
+          "answer": {
+            "en": "Racing lost 2–1 to joint leaders Arenas on the final matchday, and Arenas took the championship.",
+            "es": "El Racing perdió 2-1 ante el colíder Arenas en la última jornada, y el Arenas se adjudicó el campeonato."
+          },
+          "era": 1920,
+          "followup": {
+            "en": "Racing had been unbeaten with two matchdays remaining.",
+            "es": "El Racing había llegado invicto a las dos últimas jornadas."
+          },
+          "id": "archive-0-arenas-1922",
+          "questions": {
+            "en": [
+              "How did Racing lose the 1921–22 Northern Championship?",
+              "What happened against Arenas on the final matchday in 1922?"
+            ],
+            "es": [
+              "¿Cómo perdió el Racing el Campeonato del Norte de 1921-22?",
+              "¿Qué ocurrió contra el Arenas en la última jornada de 1922?"
+            ]
+          },
+          "refs": [
+            "5335-wp-es-176556313-b0668633adb39409"
+          ],
+          "subject": "Arenas 2–1 Racing, 1922",
+          "topic": "painful_defeat"
+        },
+        {
+          "answer": {
+            "en": "Racing's players refused to play the 2014 cup match against Real Sociedad over unpaid wages, bringing the club's crisis into view.",
+            "es": "Los jugadores del Racing se negaron a jugar el partido de Copa de 2014 contra la Real Sociedad por los salarios impagados, haciendo visible la crisis del club."
+          },
+          "era": 2010,
+          "followup": {
+            "en": "Chairman Ángel Lavín was removed the next day and former player Juan Antonio Sañudo succeeded him.",
+            "es": "El presidente Ángel Lavín fue destituido al día siguiente y le sucedió el exjugador Juan Antonio Sañudo."
+          },
+          "id": "archive-0-players-protest-2014",
+          "questions": {
+            "en": [
+              "Why did Racing's players refuse to play Real Sociedad in 2014?",
+              "What happened during Racing's cup protest over unpaid wages?"
+            ],
+            "es": [
+              "¿Por qué se negaron los jugadores del Racing a jugar contra la Real Sociedad en 2014?",
+              "¿Qué ocurrió durante la protesta copera del Racing por los salarios impagados?"
+            ]
+          },
+          "refs": [
+            "5335-wp-en-1389551703-e7382dcbbdf5bddf",
+            "5335-wp-es-176556313-c3f33f49f3da025e"
+          ],
+          "subject": "Players' cup protest and board change, 2014",
+          "topic": "turning_point"
+        },
+        {
+          "answer": {
+            "en": "Racing beat Atlético de Madrid 1–0 on 19 May 2002 to secure promotion to the top flight.",
+            "es": "El Racing ganó 1-0 al Atlético de Madrid el 19 de mayo de 2002 y certificó su ascenso a Primera."
+          },
+          "era": 2000,
+          "followup": {
+            "en": "Quique Setién had taken over as manager when Racing was near relegation to Segunda B.",
+            "es": "Quique Setién había asumido el banquillo cuando el Racing estaba cerca de descender a Segunda B."
+          },
+          "id": "archive-1-atletico-promotion-2002",
+          "questions": {
+            "en": [
+              "Which victory secured Racing's promotion to the top flight in 2002?",
+              "How did Racing seal its return to Primera in 2002?"
+            ],
+            "es": [
+              "¿Qué victoria certificó el ascenso del Racing a Primera en 2002?",
+              "¿Cómo selló el Racing su regreso a Primera en 2002?"
+            ]
+          },
+          "refs": [
+            "5335-wp-es-176556313-d8f46bbb8ea1270f"
+          ],
+          "subject": "Racing's 1–0 win over Atlético de Madrid, 2002",
+          "topic": "defining_victory"
+        }
+      ]
+    }
+  ],
+  "passages": {
+    "sevilla": {
+      "publisher": "Sevilla FC",
+      "language": "en",
+      "url": "https://sevillafc.es/es/actualidad/noticias/match-report-sevilla-betis-h-1920",
+      "revision": "a7a54bb913f1f9215b494d6c977886344069c33b03f35853b286d034d16a08b0",
+      "checked": "2026-12-05T22:14:59.780263+00:00",
+      "published": "2020-06-12",
+      "title": "Sevilla FC · Sevilla FC",
+      "passage": "An assured victory for Sevilla in El Gran Derbi in the long-awaited return to action."
+    },
+    "betis": {
+      "publisher": "Real Betis",
+      "language": "es",
+      "url": "https://realbetisbalompie.es/noticias/actualidad/cronica-derrota-en-el-derbi-2-0-24308",
+      "revision": "5482afaf7d7ad3b986774180c8577ceccaedf41f4073fb72c48f7cab64f2cb12",
+      "checked": "2026-12-05T22:15:00.025750+00:00",
+      "title": "CRÓNICA | Derrota en el derbi (2-0)",
+      "passage": "Los goles de Ocampos, de penalti, y Fernando en el arranque de la segunda mitad certificaron la derrota bética"
+    },
+    "roster-559": {
+      "publisher": "football-data.org",
+      "language": "en",
+      "url": "https://api.football-data.org/v4/competitions/PD/teams?season=2026",
+      "revision": "25b321f716df6919c204d4c80483f64e25ee0503c676d06b2421619bea80f432",
+      "checked": "Sat, 05 Dec 2026 22:13:05 GMT",
+      "title": "football-data.org · Sevilla FC",
+      "passage": "PD 2026/27 | 559 | Sevilla FC | Estadio Ramón Sánchez Pizjuán"
+    },
+    "racing": {
+      "publisher": "Real Racing Club",
+      "language": "es",
+      "url": "https://www.realracingclub.es/noticias/el-racing-vuelve-a-primera-division-14-anos-y-600-partidos-despues-4-1",
+      "revision": "excerpt-sha256:f357190d42d36452f419d74a55895fe2ffa46be84db09de37f65b82c9f6fa06a",
+      "checked": "2026-12-05T22:15:00Z",
+      "published": "2026-05-16",
+      "title": "Real Racing Club · Real Racing Club de Santander",
+      "passage": "El Racing vuelve a Primera División 14 años y 600 partidos después (4-1)"
+    },
+    "rival": {
+      "publisher": "Real Racing Club",
+      "language": "es",
+      "url": "https://www.realracingclub.es/noticias/el-racing-vuelve-a-primera-division-14-anos-y-600-partidos-despues-4-1",
+      "revision": "excerpt-sha256:c5679374943673a1dea766ddd34722739c2975e02b6f14fb37c37d7277a855cc",
+      "checked": "2026-12-05T22:15:00Z",
+      "published": "2026-05-16",
+      "title": "Real Racing Club · Real Racing Club de Santander",
+      "passage": "Después de ganar al Real Valladolid en los Campos de Sport (4-1)"
+    },
+    "roster-5335": {
+      "publisher": "football-data.org",
+      "language": "en",
+      "url": "https://api.football-data.org/v4/competitions/PD/teams?season=2026",
+      "revision": "25b321f716df6919c204d4c80483f64e25ee0503c676d06b2421619bea80f432",
+      "checked": "Sat, 05 Dec 2026 22:13:05 GMT",
+      "title": "football-data.org · Real Racing Club de Santander",
+      "passage": "PD 2026/27 | 5335 | Real Racing Club de Santander | Campos de Sport de El Sardinero"
+    },
+    "5335-wp-en-1389551703-046c48297bdb929f": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:54.829586+00:00",
+      "language": "en",
+      "passage": "During the period of Francoist Spain, the club was renamed Real Santander in 1941, because of the prohibition on non-Spanish names. The name was restored in 1973 as the team returned to the first division one year after nearly relegating, under young manager José María Maguregui. Racing was immediately relegated, and spent the ensuing seasons bouncing between divisions one and two, also being crowned champions in Segunda División B (the new third level, created in 1977) in 1991. Veteran Quique Setién returned to his main club the following year, helping them return to the top flight and scoring in the 1994–95 campaign against Barcelona, in a historic 5–0 home win.",
+      "publisher": "Wikipedia",
+      "revision": 1389551703,
+      "section": "History",
+      "title": "Racing de Santander",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389551703"
+    },
+    "5335-wp-en-1389551703-1ac0681321a720d7": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:54.829586+00:00",
+      "language": "en",
+      "passage": "Racing was promoted back to the second division after four years in the third tier in 2018–19, by winning their regional group and defeating Atlético Baleares in the promotion playoff on the away goals rule, but they were immediately relegated in the 2019–20 season after only winning five games out of 42 and finished in last place. They were unable to bounce back to the second tier immediately, finishing fourth then second in the unique small two-phase group setup during 2020–21 Segunda División B to find themselves remaining at the third level, in the newly formed Primera División RFEF, for the 2021–22 season. Racing confirmed their finish the season in first place and promoted to Segunda División, after two years in third division and fighting with Deportivo La Coruña for the top spot. On 3 June 2022, Racing took the inaugural Primera División RFEF title with a 3–0 win over Andorra.",
+      "publisher": "Wikipedia",
+      "revision": 1389551703,
+      "section": "History",
+      "title": "Racing de Santander",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389551703"
+    },
+    "5335-wp-en-1389551703-a97c9bbacf0a108f": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:54.829586+00:00",
+      "language": "en",
+      "passage": "In the 1928–29 season, the Spanish League competition began. After a complicated elimination process to determine the tenth and final team for the new First Division, Racing successively beat Valencia, Betis and Sevilla. The club was part of the first goalless game in the league, against Athletic Bilbao.",
+      "publisher": "Wikipedia",
+      "revision": 1389551703,
+      "section": "History",
+      "title": "Racing de Santander",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389551703"
+    },
+    "5335-wp-en-1389551703-e7382dcbbdf5bddf": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:54.829586+00:00",
+      "language": "en",
+      "passage": "On 27 January 2014, Racing's players, citing several months of unpaid wages, announced they would not play their upcoming cup match unless the club's president and board resigned. Three days later, in the club's second-leg fixture against Real Sociedad, the players gathered at the centre circle following kick-off, refusing to play. Referee Jesús Gil Manzano suspended the game after one minute, with Racing being given a loss due to forfeit. As a result of the protest the club was fined and banned from competing in the following edition of the competition. On 31 January Lavín was sacked, with former player Juan Antonio Sañudo being appointed his successor by practically all the shareholders.",
+      "publisher": "Wikipedia",
+      "revision": 1389551703,
+      "section": "History",
+      "title": "Racing de Santander",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389551703"
+    },
+    "5335-wp-en-1389551703-ed79d2716d05e859": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:54.829586+00:00",
+      "language": "en",
+      "passage": "Racing Santander is one of few Spanish teams that have played over 40 seasons in La Liga, but do not have a major rival, mostly because Racing are the only fully professional team from Cantabria, so there isn't much competition between Racing and any other club from that area, with most others playing at the regionalised fourth level; only Gimnástica de Torrelavega have ever reached the second tier. However, Racing fans generally consider their biggest rival to be the major team from the Basque Country, Athletic Bilbao, due to geographic proximity and the long history between these clubs. Bilbao is the closest city to Santander (approximately 100 kilometres (62 mi)), and the relationship between Racing and Athletic has been described in the past as 'the duel of the North', although the rivalry is dormant as Racing have not played in the top division since 2012.",
+      "publisher": "Wikipedia",
+      "revision": 1389551703,
+      "section": "Rivalries",
+      "title": "Racing de Santander",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389551703"
+    },
+    "5335-wp-es-176556313-16e418f9f0b0fa8e": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "La afición racinguista emplea como himno no oficial una canción montañesa, denominada \"La fuente de Cacho\", una canción típica regional que ya era empleada por la afición y las peñas del club años atrás, pero que se hizo célebre en la temporada 2007-08. Según explicó Fernando Ortiz, presidente de la Asociación de Peñas del Racing, la canción se entonó al celebrar el último ascenso a primera del Racing, al comienzo del milenio:",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Símbolos / Himno / La Fuente de Cacho",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-244fa6ba387aff1e": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "La temporada 2005-06 se salvó en la penúltima jornada con 40 puntos, en la decimoséptima posición. El entrenador Manuel Preciado dimitió a cuatro jornadas del final de Liga.​ Nando Yosu salvó al Racing por quinta vez en su historia.​",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Historia / Un año en Segunda y retorno a Primera",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-46cd730c5daedb01": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "Para la temporada 2009-10, se confirmó la contratación de Juan Carlos Mandiá, que había logrado un 4.º puesto en la Liga Adelante con el Hércules.​ Pese a la gran expectación, fue destituido en las primeras jornadas de la Liga tras una serie de malos resultados. El entrenador elegido para sacar adelante al equipo fue Miguel Ángel Portugal.​ El 27 de enero de 2010 el equipo cántabro logró por segunda vez en su historia pasar a las semifinales de la Copa del Rey. El 16 de mayo consiguió la permanencia tras ganar al Sporting de Gijón 2-0 en el Sardinero.",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Historia / Copa de la UEFA y vuelta a Segunda",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-4a8d826373ba19ac": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "El 16 de mayo de 2026, el Racing de Santander consigue, de forma matemática volver a la Primera División del fútbol español tras 14 años fuera de ella. El ascenso se consigue después de la victoria en los Campos de Sport de El Sardinero al Real Valladolid por 4-1​ en la jornada 40.ª de la Liga Hypermotion y que la UD Almería perdiese por 1-2 en el UD Almería Stadium contra la UD Las Palmas.",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Historia / Vuelta a la élite del fútbol español (2025 - 2026)",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-69064b250461a10a": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "En la temporada 1999-00, Salva Ballesta se hizo con el Trofeo Pichichi al máximo goleador de la Liga —con 27 goles—.​ Este fue el primer jugador racinguista en la historia que conseguía dicho trofeo.​ El propio Salva y el jugador cántabro Pedro Munitis vistieron la camiseta de la selección de fútbol de España, y Munitis incluso consiguió entrar en la lista de la Eurocopa 2000.​ El equipo fue el tercer mejor club de la Liga como visitante pero no así como local y acabó en la mitad baja de la tabla de clasificación.",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Historia / Consolidación en la máxima categoría",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-7b8972f4b4e47719": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "Disputa sus partidos como local desde 1988 en el estadio conocido como los Campos de Sport de El Sardinero que se inauguró con un encuentro ante el Real Oviedo que vencieron los carballones por 0-2 siendo Carlos Muñoz el primer goleador del nuevo recinto, colindante al antiguo recinto homónimo inaugurado el mismo año de la fundación del club.​",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Lead",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-8292a8f1fa311230": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "El Real Racing Club de Santander, S. A. D., más conocido como Racing de Santander, Real Racing Club o simplemente Racing, es un club de fútbol español con sede en la ciudad de Santander, comunidad autónoma de Cantabria. Fue fundado el 23 de febrero de 1913 como «Santander Racing Club».​ Desde la temporada 2026-27 juega en la Primera División de España, tras 14 temporadas de ausencia.",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Lead",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-82a48c418495e01a": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "La guerra civil española desmanteló al Racing. Jugadores de valía como los internacionales mexicanos Luis de la Fuente \"el Pirata\" y Manuel Alonso regresaron a su patria, García y Larrinaga estaban exiliados. Fallecieron en la contienda Cisco y Milucho. Germán Gómez Gómez marchó al Atlético Aviación, y hubo que improvisar un elenco con muchos veteranos ya retirados, como Hernández, Óscar y Telete, así como bastantes noveles procedentes principalmente del Rayo Cantabria y del Tolosa.",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Historia / Descensos y etapa gris del club",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-88037e2232d3de80": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "Los Campos de Sport de El Sardinero, o simplemente El Sardinero, es un estadio municipal de fútbol, situado en la ciudad de Santander y es donde juega el Racing de Santander. El estadio ubicado a pocos metros de la costa, está justo al lado del Palacio de Deportes de Santander y del parque de la vaguada de Las Llamas. Cerca del estadio también está la segunda playa del Sardinero. El antiguo recinto se encontraba en el actual Parque de Mesones.",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Infraestructura / Estadio",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-8921ec58ee9123ee": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "El campo es propiedad del Ayuntamiento de Santander. El estadio fue inaugurado el 20 de agosto de 1988 con un partido entre el Racing y el Oviedo, y desde entonces se han realizado algunas mejoras, como el aparcamiento gratuito anexo al estadio, o la instalación de nuevos videomarcadores. Dispone de 22 124 localidades, todas ellas de asiento. Aparte del Racing este estadio ha acogido los partidos de la selección de fútbol de Cantabria. También la selección de fútbol de España ha disputado 3 encuentros, uno de ellos de la fase previa de la Copa Mundial de Fútbol de 2006, en la que la selección española ganó 2-0. El estadio tiene 5 tribunas y 4 preferencias y una zona detrás de los córneres de preferencia sur para los socios de equipos rivales.​",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Infraestructura / Estadio",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-8ee6a4838c74beee": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "En la temporada 2021-22, jugando en la nueva Primera División RFEF, consigue el ascenso matemático a Segunda División a falta de 4 jornadas, al empatar ante el Celta \"B\", consiguiendo volver a la categoría de plata del fútbol español dos años después de la mano de Guillermo Fernández Romo.​",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Historia / Travesía por Segunda B",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-9cc746d0f94295f5": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "A nivel institucional, el Racing se encuentra legalmente constituido en sociedad anónima deportiva desde 1992, tras entrar en vigor la normativa de transformación, que ese año afectó a la práctica totalidad de clubes deportivos en España. Se identifica por sus colores blanco y verde, de los que recibe el apelativo de «verdiblancos», a los que se une el negro empleado en el pantalón. También se les llama «montañeses» por su procedencia.",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Lead",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-b0668633adb39409": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "La temporada 1921-22 el entrenador era el inglés Fred Pentland, ex internacional y seleccionador de Francia durante los Juegos Olímpicos. El Racing era líder imbatido del Campeonato del Norte A a falta de dos jornadas, pero cayó derrotado ante el Athletic en San Mamés (Ciérvana) por 5:1 y en la última jornada ante el colíder, el Arenas que le ganó al Racing por 2:1 y se adjudicó la liga. El 16 de julio de 1922, se hizo efectivo el cambio de nombre de la Federación Regional del Norte por el de Federación Vizcaína, ya que sólo seis de los 48 equipos eran cántabros. Ya en la Federación Cántabra, el Racing perdió a su entrenador, Mr. Pentland, que se fue al Athletic Club.",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Historia / Origen y primeros años",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-b4c2111f9697ecff": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "Se constituyó legalmente el 14 de junio de ese mismo año. En 1922, el rey Alfonso XIII le concedió el título de «Real», lo que le permite portar la corona en su escudo. Es el único equipo cántabro que ha disputado la Primera División de España, en la que ha permanecido un total de 45 temporadas.",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Lead",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-b4ca9fd747fc36a4": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "Las Instalaciones Nando Yosu, donde entrena el equipo, se ubican en el barrio de La Albericia y también son propiedad del Ayuntamiento de Santander. No obstante, el equipo mantiene las pretensiones de trasladarse a un complejo mayor en el parque de la vaguada de Las Llamas que incluiría, entre otras, una residencia para futbolistas o un centro comercial.​ En agosto de 2011 se terminó la construcción de las nuevas instalaciones, que llevan el nombre de Nando Yosu, y comenzaron a ser utilizadas por el Racing y resto de equipos de categorías inferiores al comienzo de la temporada 2011-2012.",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Infraestructura / Instalaciones deportivas",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-c3f33f49f3da025e": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "La temporada 2013-14 supuso la vuelta del equipo a la categoría de bronce del fútbol español. Para el intento de ascender se contrató al técnico asturiano Paco Fernández, procedente del Caudal de Mieres, con el que consiguió jugar la promoción de ascenso la temporada anterior. El equipo consiguió clasificarse para los cuartos de final de la Copa del Rey tras eliminar al Sevilla y al Almería.​ En esta eliminatoria se enfrentaron contra la Real Sociedad. Perdieron 3-1 en el partido de ida. En la vuelta, en El Sardinero, los jugadores decidieron no disputar el encuentro, pues llevaban seis meses sin cobrar, lo que hacía temer la desaparición del equipo por impago a los jugadores. El 31 de enero se produjo un cambio en la directiva y fue nombrado nuevo presidente el exjugador Tuto Sañudo. Formaban parte de su Junta el exportero Paco Liaño y el humorista Félix Álvarez, pero este último dimitió junto a otros cuatro consejeros por desavenencias con exjugadores. Jacobo Montalvo recuperó de nuevo la mayoría de las acciones de la entidad. El equipo quedó primero de grupo y ascendió a Segunda División. Mientras, la situación financiera era muy complicada ya que la Directiva reconoció que la deuda total era de casi cinco millones de euros.​​ Finalmente, el Racing quedó subcampeón de Segunda División B tras caer ante el Albacete, que fue campeón, en la eliminatoria por el campeonato de",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Historia / Centenario y paso por Segunda B",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-cca38d11a65897e9": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "En la década de 1930, y bajo la presidencia del académico José María de Cossío, tuvo puestos variados, desde una tercera plaza (1933-34) hasta clasificaciones bajas de la tabla.​ En las temporadas 1934-35 y 1935-36 el Racing jugó el Campeonato Mancomunado Castilla-Aragón, en el cual fue segundo en la primera de las temporadas.​ Mientras, en Cantabria se disputó un Campeonato de categoría inferior que no era clasificatorio para la Copa y ganó el Santoña. La temporada 1935-36 el Racing fue el primer club de la liga española en derrotar al Barcelona y al Madrid en los cuatro partidos disputados en liga (los dos de casa y los dos como visitante) en una misma temporada: el 8 de diciembre de 1935 venció 4-0 al Barcelona en los Campos de Sport, el 15 de diciembre venció en Madrid 2-4, el 8 de marzo de 1936 venció en Barcelona 2-3 y el 15 de marzo derrotó 4-3 al Madrid en El Sardinero. El único jugador que marcó en todos los partidos (un gol en cada partido, y dos en Madrid) fue Milucho.​",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Historia / Comienzo de la Liga y época dorada",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-d8f46bbb8ea1270f": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "En la temporada 2001-02 ascendió con Quique Setién en el banquillo, que previamente había sustituido a Gustavo Benítez cuando el equipo estaba al borde del descenso a la Segunda División B.​ Destacaron jugadores como Bodipo, Javi Guerrero, Moratón, Mateo, Txiki o Sietes. Una victoria por 1-0 contra el Atlético de Madrid certificó el ascenso a Primera el 19 de mayo de 2002.​",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Historia / Un año en Segunda y retorno a Primera",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-e19fb161d4de896f": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "La temporada 2006-07 el Racing acabó décimo, una de sus mejores clasificaciones en la última década. Nikola Žigić de 2,02 metros de altura, procedente del Estrella Roja, se convirtió en el ídolo de la afición con sus doce goles en la competición.​ Ezequiel Garay, defensa argentino de 20 años, se convirtió en el defensa más goleador de Europa con 10 goles.​",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Historia / Un año en Segunda y retorno a Primera",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "5335-wp-es-176556313-fd8a37156f87da87": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:17:01.029402+00:00",
+      "language": "es",
+      "passage": "Finalmente la temporada del Racing quedó refrendada en la última jornada, tras ganar al Osasuna por 1:0 en el llamado pacto de Santander.​ Confirmaron de esta manera su clasificación para la Copa de la UEFA, competición en la que participó en la siguiente temporada por primera vez en toda su historia. Durante los días siguientes a la clasificación para la Copa de la UEFA el equipo fue homenajeado en el Ayuntamiento de Santander y en la Sala Pereda del Palacio de Festivales de Cantabria.​ También se hizo oficial la venta de uno de los mejores jugadores del Racing esta temporada, Ezequiel Garay, por 10 millones de euros al Real Madrid, aunque fue cedido por una temporada.​​ El 21 de mayo de 2008 el entrenador Marcelino García Toral confirmó en una rueda de prensa que no seguiría al frente del equipo la siguiente temporada.​​",
+      "publisher": "Wikipedia",
+      "revision": 176556313,
+      "section": "Historia / Un año en Segunda y retorno a Primera",
+      "title": "Real Racing Club de Santander",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176556313"
+    },
+    "559-wp-en-1387956725-0a2431839a07b2d6": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "That season, the club finished third in the league. However, the club was relegated again at the end of the 1972–73 season. In 1973, Sevilla signed their first-ever black player, Gambian winger Biri Biri, from the Danish club Boldklubben 1901. He remained at the club until 1978 and became a cult figure, with an ultra group named after him surviving to this day. In the 1974–75 season, with the Argentine Roque Olsen in charge, the club returned to the First Division. In the late 1970s, Sevilla signed Argentinians such as Héctor Scotta and Daniel Bertoni.",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "History / Crisis and stability",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-19cb655f4f0f2d50": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "At the end of the 1994–95 season, despite the pleas of the club's directors, Sevilla, along with Celta de Vigo, were one of two clubs relegated from the top flight on reasons of administration, provoking action from fans. The action resulted in both Sevilla and Celta being reinstated to La Liga.",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "History / Crisis and stability",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-1ae471f93a164dbc": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "The Biris Norte is an organized group of ultra supporters located in the North grandstand of the Ramón Sánchez Pizjuán. The group's name comes from the Gambian player Alhaji Momodo Njie, nicknamed Biri Biri, who became very popular among the Sevilla fans in the 1970s. The \"Biris Norte\" was created in the 1974–75 season and is one of the oldest groups of Ultra fans in Spain.",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "Support / Ultras",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-1d7ccdcb4d5d9ab5": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "This set up Sevilla's first-ever European triumph in the 2006 UEFA Cup Final at the Philips Stadion in Eindhoven on 10 May 2006. The club defeated English club Middlesbrough 4–0 under new manager Juande Ramos, with the scoring opened by Brazilian striker Luís Fabiano. In the second-half, Italian substitute Enzo Maresca scored twice to be named Man of the Match, and Malian striker Frédéric Kanouté finished the scoring, to give the club its first major title in 58 years on the season of its centenary, which was celebrated in October 2005.",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "History / Successes in the 21st century",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-2040a82f7db4f186": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "In 1954, the club put the construction of the new stadium out to tender because Nervión Stadium was becoming too small for the club's fanbase. In the 1954–55 season, Arza won the Pichichi Trophy as La Liga's top scorer, with 28 goals, and the team was runner-up in the Copa del Rey. In 1955, for the club's 50th anniversary, a triangular tournament was organized against the French club Stade de Reims and the Swedish club IFK Norrköping; Sevilla won.",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "History / First successes",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-26bd1d2a08e1e637": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "At the end of the 1933–34 season, Sevilla FC was promoted to the First Division of the \"Campeonato Nacional de Liga.\" In 1935, they were proclaimed \"Campeón de Copa\" (Cup Champions) for the first time by defeating Sabadell, repeated in 1939 against Racing de Ferrol and again in 1948 against Celta de Vigo. The club participated in two other finals, but conceded defeat to Athletic Bilbao in 1955 and to Real Madrid in 1962. Sevilla FC remained in the First Division from the 1933–34 season until 1968, when they were relegated to the Second Division, a tier from which they have never further been relegated from.",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "History / Foundation to Civil War",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-54b9e347b5dabd7d": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "Sevilla had their first spell of national success in the decade following the end of the Civil War, winning the 1945–46 La Liga title and two Copa del Rey titles. In the first season of this (1939–40), Sevilla won the cup on 25 June, beating Racing de Ferrol 6–2 in Barcelona. That same season, the side lost the Liga title on the last day to Atlético Madrid after drawing 3–3 against Hércules. The Sevilla forward line was known as los stukas after the German bomber aircraft, and scored 216 goals over four seasons. It comprised López, Torrontegui, Campanal, Raimundo, Berrocal and Pepillo.",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "History / First successes",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-75647d23f9c3fdba": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "On 28 October 1956, President Sánchez Pizjuán suddenly died. As an appreciation to the deceased leader under whose chairmanship Sevilla had won three Copas del Rey, the fans decided that the club's planned new stadium was to be named in his honour. In the 1956–57 season, the team were Liga runners-up behind Real Madrid, ensuring qualification for the first time to the European Cup. Herrera left the club at the end of the season. The club needed a victory on the final day of the next season to avoid relegation but reached the round of 8 of the European Cup before being knocked out by holders and eventual champions Real Madrid.",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "History / First successes",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-8fb490fc896e5e1e": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "To celebrate the foundation of the club, Isaias White sent a letter to Huelva Recreation Club, to invite them to play a football match in Seville. That letter was published by the Spanish newspaper La Provincia. The Huelva club accepted the invitation and the match took place on 8 March 1890, being thus the first official match ever played in Spain. Sevilla FC won that historical match 2–0, with the first goal in an official match in Spanish football history scored by the Seville team player Ritson. Isaias lived at Calle Bailen 41 in Seville (the house still exists but has since been renumbered) making this the first home of Sevilla FC.",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "History / Foundation to Civil War",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-aca46978991ff42a": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "In 1941, President Ramón Sánchez Pizjuán left the club to manage the Spanish Football Federation. After his departure, Antonio Sánchez Ramos occupied temporarily occupied the position until the permanent appointment of Jerónimo Domínguez y Pérez de Vargas, Marquess of Contadero, who was president of the club for six years until the return of Sánchez Pizjuán. Sevilla was runner-up to Athletic Bilbao in the 1942–43 season and came third a season later. Sevilla won its only Liga title in 1945–46, edging FC Barcelona by one point. Two years later, Sevilla won the 1948 Copa del Rey after beating Celta de Vigo 4–1 in Madrid on 4 July.",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "History / First successes",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-bdd0b4364591ee27": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "Sevilla compete in the Seville derby against their cross-city rivals Real Betis. The two played each other for the first time on 8 October 1915 in a match which was won 4–3 by Sevilla. The game is considered one of the most important derbies in Spanish football. Sevilla also has a significant rivalry with Atlético Madrid and Valencia CF.",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "Support / Rivalries",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-c381843bf91e5dfa": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "The club returned to the Europa League final for a third consecutive time, facing Liverpool in the 2016 Final. After being down 0–1 at half-time, Sevilla bounced back in the second half to eventually win 3–1, with one goal scored from Kevin Gameiro and two from club captain Coke. With its third consecutive Europa League title, Sevilla improved its record of most Europa League titles won, having lifted the trophy five times in the span of ten years.",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "History / Unai Emery era",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-c9f909efe6496eb5": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "In 1917, Sevilla FC participated in the \"Copa de España\" for the first time and became the first Andalusian team to reach the final round of the competition. In 1928, when the \"Campeonato Nacional de Liga\" (National League Championships) was organized, Sevilla FC was not part of the First Division due to their defeat to Racing de Santander in an elimination game that was set up to decide which of the two teams would compete in the newly formed league.",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "History / Foundation to Civil War",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-dcd4ee4f5dc87d76": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "The practice of football was introduced in Seville at the end of the 19th century by the large British expatriate population in the city, composed by owners or managers of manufacturing companies based in the capital of Andalusia. Sevilla Fútbol Club was founded on Burns Night 25 January 1890 as Sevilla Foot-ball Club (in English).",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "History / Foundation to Civil War",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-e262bbcd59d5ae19": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "Sevilla opened their 2006–07 season by winning the 2006 UEFA Super Cup on 25 August 2006 with a 3–0 victory over Champions League winners and compatriots Barcelona at the Stade Louis II in Monaco. The goals were scored by Renato, Kanouté and a late penalty by Maresca. The season ended with a second consecutive UEFA Cup win, this time against fellow Spanish club Espanyol at Hampden Park, Glasgow. The match went to penalties after finishing 2–2 after extra-time, with Sevilla goalkeeper Andrés Palop saving three of Espanyol's penalties.",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "History / Successes in the 21st century",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-efe3c696b1d551b8": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "On 31 May 2023, Sevilla clinched their record-extending 7th Europa League title with a win over Roma, drawing 1–1 after extra time and beating them 4–1 on penalties.",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "History / Post-Emery era",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-en-1387956725-fac04ee28472a279": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:35.448073+00:00",
+      "language": "en",
+      "passage": "Nicknames | Los Nervionenses Los Hispalenses (The Sevillians) Palanganas Blanquirrojos (White-and-Reds) Rojiblancos (Red-and-Whites) Sevillistas (supporters)",
+      "publisher": "Wikipedia",
+      "revision": 1387956725,
+      "section": "Infobox / Nicknames",
+      "title": "Sevilla FC",
+      "url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387956725"
+    },
+    "559-wp-es-176380018-1b1b4b2f7808d0e3": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:44.352945+00:00",
+      "language": "es",
+      "passage": "En la temporada 2009/10 los éxitos deportivos siguieron acompañando al club, al ganar la Copa del Rey y lograr de nuevo la clasificación para la Liga de Campeones. El 19 de mayo el Sevilla se proclamó de nuevo campeón de la Copa del Rey, disputada en el Camp Nou de Barcelona contra el Atlético de Madrid.​ El resultado final fue de 0-2 con goles de Diego Capel y Jesús Navas. El equipo que logró este triunfo estuvo formado por los siguientes jugadores: Palop, Konko, Squillaci, Escudé, Luna, Zokora, Renato, Jesús Navas, Negredo/Romaric, Kanouté y Diego Capel/Perotti.​ El entrenador fue Antonio Álvarez, quien había sustituido a Jiménez a finales del mes de marzo. Por otra parte el jugador sevillista Jesús Navas formó parte del equipo de la selección española que ganó el Mundial celebrado en Sudáfrica, participando en la jugada decisiva del gol de Iniesta en la final.​​",
+      "publisher": "Wikipedia",
+      "revision": 176380018,
+      "section": "Historia / Los primeros títulos internacionales (2001-2013)",
+      "title": "Sevilla Fútbol Club",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176380018"
+    },
+    "559-wp-es-176380018-2aa984872f04db76": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:44.352945+00:00",
+      "language": "es",
+      "passage": "En la temporada 1967/68 se produjo el descenso a Segunda División después de haber permanecido 31 temporadas consecutivas en Primera. Pero al año siguiente terminó líder de Segunda, ascendiendo de nuevo. El once titular que consiguió este ascenso estaba formado por Rodri, Santos Bedoya, Costas, Toni, Pazos, Hita, Berruezo, Bergara, Lebrón, Eloy II, Lora, siendo el entrenador Juan Arza y el presidente del club Cisneros Palacios.",
+      "publisher": "Wikipedia",
+      "revision": 176380018,
+      "section": "Historia / Crisis económica y deportiva (1960-1975)",
+      "title": "Sevilla Fútbol Club",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176380018"
+    },
+    "559-wp-es-176380018-57ee0ae59ec1fa86": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:44.352945+00:00",
+      "language": "es",
+      "passage": "La temporada siguiente, 2015/16, el Sevilla volvió a ganar la Europa League, convirtiéndose en el primer equipo que se lleva el trofeo tres años seguidos. En la final derrotó al Liverpool por 3-1 con goles conseguidos por Kevin Gameiro y Coke Andujar por partida doble.",
+      "publisher": "Wikipedia",
+      "revision": 176380018,
+      "section": "Historia / Consolidación en la élite del fútbol internacional (2013-Actualidad)",
+      "title": "Sevilla Fútbol Club",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176380018"
+    },
+    "559-wp-es-176380018-79bf9b62ca962300": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:44.352945+00:00",
+      "language": "es",
+      "passage": "Al crearse la competición liguera en la temporada 1928/29, la Federación Española acordó que compondrían la Primera División diez equipos: los seis que habían ganado hasta el momento la Copa de España, los tres que habían sido subcampeones sin llegar a ganar el campeonato y otro que saldría de una eliminatoria entre el resto de equipos. Llegaron a la final de la eliminatoria el Sevilla y el Racing de Santander, disputándose a doble encuentro. El Racing se alzó con la victoria, obteniendo plaza en Primera, mientras que el Sevilla quedó encuadrado en la Segunda División. Ningún equipo sevillano jugó en Primera en el arranque de la liga española.",
+      "publisher": "Wikipedia",
+      "revision": 176380018,
+      "section": "Historia / Comienzo de la competición liguera (1928-1934)",
+      "title": "Sevilla Fútbol Club",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176380018"
+    },
+    "559-wp-es-176380018-9508d2ff80a49df1": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:44.352945+00:00",
+      "language": "es",
+      "passage": "Pasado un mes de la fundación del club, el secretario Isaías White invitó mediante carta escrita al secretario del Huelva Recreation Club, Edward William Palin, a disputar un encuentro de football en Sevilla. El partido se jugó el día 8 de marzo de 1890 en el hipódromo de la Sociedad de Carreras de Caballos (Dehesa de Tablada) a las 16:45 horas, siendo este el primer partido oficial disputado en España, al ser el primero disputado por dos equipos debidamente constituidos.​ El partido lo arbitró el Sr. Johnston y concluyó con una victoria sevillista por 2 goles a 0, con goles de Ritson y el \"payaso\" Yugles. Presenciaron el partido unas 150 personas y se jugó con un tiempo lluvioso.​​",
+      "publisher": "Wikipedia",
+      "revision": 176380018,
+      "section": "Historia / Los inicios del football sevillano",
+      "title": "Sevilla Fútbol Club",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176380018"
+    },
+    "559-wp-es-176380018-a5e6f68c8e6f40e2": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:44.352945+00:00",
+      "language": "es",
+      "passage": "El estadio en un principio se iba a llamar \"Grand Stadium\", pero al morir de forma súbita Ramón Sánchez-Pizjuán en 1956, que era presidente del club en el momento de su muerte, un socio solicitó mediante carta escrita que el nuevo estadio llevase su nombre, petición que fue aceptada. La construcción del estadio finalizó en el verano de 1958 y se inauguró el 7 de septiembre del mismo año, con un encuentro amistoso que el Sevilla jugó contra el Real Jaén. No obstante, el campo aún no tenía las tribunas altas de Fondo y Preferencia. En 1974, bajo la presidencia de Eugenio Montes Cabeza, se cerró por fin, alcanzando por aquella época su mayor capacidad, con más de 70.000 espectadores.",
+      "publisher": "Wikipedia",
+      "revision": 176380018,
+      "section": "Infraestructura / Estadio",
+      "title": "Sevilla Fútbol Club",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176380018"
+    },
+    "559-wp-es-176380018-b545a62e084af637": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:44.352945+00:00",
+      "language": "es",
+      "passage": "El 18 de febrero de 1934, el equipo sevillista consiguió el ascenso a la Primera División, tras derrotar en Madrid al Atlético en la antepenúltima jornada del campeonato y quedar primero (en todo caso, en la temporada siguiente se había decidido que Primera se ampliase a doce equipos, por lo que el Sevilla podría haber sido incluso segundo). Por esta razón, numerosos seguidores sevillistas se desplazaron a Madrid, pero en el viaje de regreso un accidente ferroviario ocasionó once muertos y más de 50 heridos.​ Como consecuencia de ello, se suspendieron los festejos previstos por el ascenso conseguido. Ese año Guillermo Campanal y Fede debutaron como internacionales con España en el Mundial de Italia. El once ideal que consiguió el ascenso estaba compuesto por: Eizaguirre, Deva, Euskalduna, Fede, Segura, Alcázar, Caro, Tache, Campanal, Torrontegui y Tejada.​ En la temporada siguiente, el Sevilla F.C. ganó la Copa del Presidente de la República, segundo trofeo de ámbito nacional que figura en su palmarés (previamente se había proclamado campeón de la primera edición del campeonato de Segunda División en la temporada 1928/29). A pesar de ello, durante la temporada 1935/36, el Sevilla F.C. estuvo a punto de descender de nuevo a Segunda, al quedar antepenúltimo (descendían dos), y logrando la salvación en el último partido de la temporada, ante el Atlético de Madrid.",
+      "publisher": "Wikipedia",
+      "revision": 176380018,
+      "section": "Historia / Ascenso a Primera División (1934)",
+      "title": "Sevilla Fútbol Club",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176380018"
+    },
+    "559-wp-es-176380018-b6456b458fd4d8fd": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:44.352945+00:00",
+      "language": "es",
+      "passage": "El himno del Centenario o de El Arrebato es especialmente querido por la afición sevillista, que lo ha hecho suyo y lo canta asiduamente en las celebraciones y en los partidos. Se considera un himno talismán, pues en los 18 años transcurridos desde su presentación en 2005 hasta 2023 el club ha obtenido 7 Ligas Europa, 2 Copas del Rey y sendas Supercopas de Europa y de España. Nótese que hasta la creación del primer himno oficioso en 1971, el club consiguió 17 campeonatos regionales, 1 liga y 3 copas, mientras que en los 34 años transcurridos desde 1971 hasta la composición del himno del Centenario en 2005 no celebró ningún título.",
+      "publisher": "Wikipedia",
+      "revision": 176380018,
+      "section": "Símbolos del club / Himnos",
+      "title": "Sevilla Fútbol Club",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176380018"
+    },
+    "559-wp-es-176380018-c4e1cec5b3f4e9ca": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:44.352945+00:00",
+      "language": "es",
+      "passage": "El Sevilla Atlético Club es el equipo filial de mayor categoría del Sevilla Fútbol Club. Fue fundado con la denominación de CD Puerto en 1950 y actualmente juega en Segunda División B. Este equipo tiene como objetivo la formación de jugadores que puedan formar parte del primer equipo cuando el entrenador del mismo lo considere oportuno. De su plantilla han ascendido jugadores al primer equipo como Manolo Jiménez, José Antonio Reyes, Sergio Ramos, Carlos Marchena, Antonio Puerta, Diego Capel o Jesús Navas.​",
+      "publisher": "Wikipedia",
+      "revision": 176380018,
+      "section": "Categorías inferiores / Sevilla Atlético Club",
+      "title": "Sevilla Fútbol Club",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176380018"
+    },
+    "559-wp-es-176380018-c66380310f5df996": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:44.352945+00:00",
+      "language": "es",
+      "passage": "A mediados de 1995 entró en vigor la Ley del Deporte, que obligaba a los equipos que se habían convertido en sociedad anónima deportiva a presentar unos avales como previsión de deudas antes del 1 de agosto de 1995. El Sevilla y el Celta de Vigo no pudieron cumplir tales plazos, por lo que fueron descendidos administrativamente a la Segunda División B. En su lugar fueron ascendidos a Primera División el Valladolid y el Albacete, y a Segunda División el Club Deportivo Leganés y el Getafe Club de Fútbol, equipos que habían descendido por causas deportivas la temporada anterior. Decenas de miles de aficionados de ambos clubes se echaron a la calle repetidas veces para defender los intereses de sus equipos. Los directivos del Sevilla afirmaron que se había entregado el aval a tiempo. Al final, la presión de las aficiones consiguió hacer retractarse a la Federación Española de Fútbol, aunque esta no devolvió al Valladolid y al Albacete a Segunda, por lo que finalmente se formó una Primera División de 22 equipos que tuvo dos años de vida.​",
+      "publisher": "Wikipedia",
+      "revision": 176380018,
+      "section": "Historia / Nueva crisis (1995-2001)",
+      "title": "Sevilla Fútbol Club",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176380018"
+    },
+    "559-wp-es-176380018-f45c9852f4851b59": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:44.352945+00:00",
+      "language": "es",
+      "passage": "La 2006/07 fue posiblemente la temporada más exitosa de su historia, comenzada logrando la Supercopa de Europa al vencer por 3-0 al Fútbol Club Barcelona en el Estadio Luis II de Mónaco.​ Después conquistó su segunda Copa de la UEFA consecutiva en una final jugada en Glasgow ante el Real Club Deportivo Español.​ El partido tuvo prórroga y el título se decidió en la tanda de penaltis, siendo el portero Andrés Palop el héroe al detener tres lanzamientos (quien además en una de las eliminatorias previas había sido decisivo al marcar un gol de cabeza a la salida de un córner, facilitando así la prórroga del partido y el triunfo posterior de su equipo). El Sevilla consiguió ganar también la Copa del Rey y terminó tercero en Liga, con puntuación de récord para la fecha y derecho a participar en la Liga de Campeones del año siguiente. Fruto de estos éxitos, el club recibió el trofeo de Mejor Equipo del Mundo otorgado por la IFFHS.​ El once ideal de esta temporada lo componían Palop, Dani Alves, Javi Navarro, Escudé/Dragutinovic, Puerta, Jesús Navas, Poulsen, Renato, Adriano, Kanouté y Luis Fabiano, siendo entrenador Juande Ramos.​",
+      "publisher": "Wikipedia",
+      "revision": 176380018,
+      "section": "Historia / Los primeros títulos internacionales (2001-2013)",
+      "title": "Sevilla Fútbol Club",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176380018"
+    },
+    "559-wp-es-176380018-f55b72e222406d87": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:44.352945+00:00",
+      "language": "es",
+      "passage": "- Ramón Encinas, quien le brindó al Sevilla la primera Copa de España del club en 1935, entonces denominada Copa del Presidente de la República, y su título de Campeón de la Primera División de España en la temporada 1945/46.",
+      "publisher": "Wikipedia",
+      "revision": 176380018,
+      "section": "Organigrama / Entrenadores",
+      "title": "Sevilla Fútbol Club",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176380018"
+    },
+    "559-wp-es-176380018-fd47a03d9a5c18c5": {
+      "attribution": "Wikipedia contributors · CC BY-SA 4.0",
+      "checked": "2026-12-05T22:16:44.352945+00:00",
+      "language": "es",
+      "passage": "El Centenario del Sevilla Fútbol Club se celebró desde el mes de julio de 2005 al 7 de enero de 2006 (Como se ha mencionado anteriormente, en 2005 no se conocían los hechos de 1890 y se consideraba la fecha de fundación del club en 1905). Los actos festivos se mezclaron con otros de responsabilidad social. El primer acto que se realizó tuvo lugar el 1 de julio de 2005, se trató de la llegada al Estadio de la Bandera del Centenario, la cual previamente había recorrido todas las peñas sevillistas repartidas por la geografía española. Los legados más populares de esta celebración han sido la bandera que se diseñó ex profeso, el Himno del Centenario creado e interpretado por Javier Labandón \"El Arrebato\" y la portada de la Feria de Abril 2005.",
+      "publisher": "Wikipedia",
+      "revision": 176380018,
+      "section": "Celebraciones / Centenario (2005)",
+      "title": "Sevilla Fútbol Club",
+      "url": "https://es.wikipedia.org/wiki/Special:PermanentLink/176380018"
+    }
+  }
+}

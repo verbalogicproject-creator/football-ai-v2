@@ -1,0 +1,294 @@
+[
+  {
+    "id": "SA-98",
+    "club": "AC Milan",
+    "language": "it",
+    "task": "Who lifted the 1963 cup, and how do we distinguish the two Maldinis?",
+    "as_of": "2026-12-06",
+    "passages": [
+      {
+        "id": "cesare",
+        "publisher": "AC Milan",
+        "language": "en",
+        "url": "https://www.acmilan.com/en/club/legends/players/cesare-maldini",
+        "text": "In 1963 he became the first Milan captain to lift the European Champion Clubs’ Cup trophy.",
+        "revision": "20bf2c0a41d36261db82c06c4379c1ece856c2c65e702890f782c90672ea02b6",
+        "checked": "2026-12-05T22:14:59.137533+00:00",
+        "title": "AC Milan · AC Milan"
+      },
+      {
+        "id": "maldini",
+        "publisher": "AC Milan",
+        "language": "en",
+        "url": "https://www.acmilan.com/en/club/uefa-champions-league",
+        "text": "Cesare Maldini (1962/63), Gianni Rivera (1968/69), Franco Baresi (1988/89 and 1989/90), Mauro Tassotti (1993/94) and Paolo Maldini (2002/03 and 2006/07).",
+        "revision": "cf709c789735075aef6b30200a525462175c4bed539113ef5a03c7885bc7ca03",
+        "checked": "2026-12-05T22:14:59.146185+00:00",
+        "title": "AC Milan · AC Milan"
+      },
+      {
+        "id": "wembley",
+        "publisher": "AC Milan",
+        "language": "it",
+        "url": "https://www.acmilan.com/it/club/palmares/champions-league-1962-63",
+        "text": "Il 22 maggio 1963 il Milan batte 2-1 i portoghesi, vincendo la Coppa allo stadio imperiale di Wembley.",
+        "revision": "88c0eeeb9ba46e528ca89274d82a58a8ac779bb2bb20ffd966d49e8a3b63dd96",
+        "checked": "2026-12-05T22:14:59.199035+00:00",
+        "title": "AC Milan · AC Milan"
+      },
+      {
+        "id": "roster-98",
+        "publisher": "football-data.org",
+        "language": "en",
+        "text": "SA 2026/27 | 98 | AC Milan | Stadio Giuseppe Meazza",
+        "url": "https://api.football-data.org/v4/competitions/SA/teams?season=2026",
+        "revision": "e263f7f74540968d0ea81e8732600549a86f90a18c3c4e1c346658f3422ea5b2",
+        "checked": "Sat, 05 Dec 2026 22:12:45 GMT",
+        "title": "football-data.org · AC Milan"
+      }
+    ],
+    "draft": "Cesare joined Milan. Paolo captained the team at Wembley in 1963.",
+    "additional_passages": [
+      {
+        "id": "altafini",
+        "publisher": "AC Milan",
+        "language": "en",
+        "url": "https://www.acmilan.com/en/news/videos/history/2020-05-22/onthisday-1963-our-first-european-cup-title",
+        "text": "Altafini's brace to defeat Benfica at Wembley Stadium: Cesare Maldini lifts the trophy to the heavens",
+        "revision": "excerpt-sha256:25400674138a3c0bc604c4110fc23e679105373b2f0287b586ce8953bc107bdc",
+        "checked": "2026-12-05T22:15:00Z",
+        "published": "2020-05-22",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "SA-107",
+    "club": "Genoa CFC",
+    "language": "it",
+    "task": "How did the rivals meet across divisions and what did the shirts mean?",
+    "as_of": "2026-12-06",
+    "passages": [
+      {
+        "id": "lanterna",
+        "publisher": "Genoa CFC",
+        "language": "it",
+        "url": "https://genoacfc.it/2024/09/23/genoa-e-sampdoria-insieme-per-listituto-gaslini/",
+        "text": "Genoa e Sampdoria devolveranno infatti al progetto ‘La Cantera’ dell’Istituto Gaslini i ricavi delle aste delle undici maglie indossate dai rispettivi calciatori titolari",
+        "revision": "be0ceb1c8b76019e1c3aa794026e6c56624f31030c902464f2a78c1622e89b40",
+        "checked": "2026-12-05T22:14:59.928847+00:00",
+        "title": "Genoa e Sampdoria insieme per l’Istituto Gaslini · derby della Lanterna · Coppa Italia",
+        "published": "2024-09-23"
+      },
+      {
+        "id": "division1",
+        "publisher": "OpenFootball",
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2024-25/it.1.json",
+        "revision": "e0819dc1af0f2e38c95e7c402529725d16316b71",
+        "language": "en",
+        "text": "Italian Serie A 2024/25 | {\"round\": \"Matchday 1\", \"date\": \"2024-08-17\", \"time\": \"18:30\", \"team1\": \"Genoa CFC\", \"team2\": \"FC Internazionale Milano\", \"score\": {\"ht\": [1, 1], \"ft\": [2, 2]}}",
+        "checked": "2026-12-05",
+        "published": "2024-08-17",
+        "title": "OpenFootball · Genoa CFC"
+      },
+      {
+        "id": "division2",
+        "publisher": "OpenFootball",
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2024-25/it.2.json",
+        "revision": "e0819dc1af0f2e38c95e7c402529725d16316b71",
+        "language": "en",
+        "text": "Italian Serie B 2024/25 | {\"round\": \"Matchday 1\", \"date\": \"2024-08-18\", \"time\": \"20:30\", \"team1\": \"Frosinone Calcio\", \"team2\": \"Sampdoria\", \"score\": {\"ht\": [1, 0], \"ft\": [2, 2]}}",
+        "checked": "2026-12-05",
+        "published": "2024-08-18",
+        "title": "OpenFootball · Genoa CFC"
+      },
+      {
+        "id": "roster-107",
+        "publisher": "football-data.org",
+        "language": "en",
+        "text": "SA 2026/27 | 107 | Genoa CFC | Stadio Comunale Luigi Ferraris",
+        "url": "https://api.football-data.org/v4/competitions/SA/teams?season=2026",
+        "revision": "e263f7f74540968d0ea81e8732600549a86f90a18c3c4e1c346658f3422ea5b2",
+        "checked": "Sat, 05 Dec 2026 22:12:45 GMT",
+        "title": "football-data.org · Genoa CFC"
+      }
+    ],
+    "draft": "Genoa and Sampdoria auctioned starting shirts. Both were in Serie A for the 2024 derby."
+  },
+  {
+    "id": "PD-559",
+    "club": "Sevilla FC",
+    "language": "es",
+    "task": "How did each club describe the derby on the league restart?",
+    "as_of": "2026-12-06",
+    "passages": [
+      {
+        "id": "sevilla",
+        "publisher": "Sevilla FC",
+        "language": "en",
+        "url": "https://sevillafc.es/es/actualidad/noticias/match-report-sevilla-betis-h-1920",
+        "text": "An assured victory for Sevilla in El Gran Derbi in the long-awaited return to action.",
+        "revision": "a7a54bb913f1f9215b494d6c977886344069c33b03f35853b286d034d16a08b0",
+        "checked": "2026-12-05T22:14:59.780263+00:00",
+        "published": "2020-06-12",
+        "title": "Sevilla FC · Sevilla FC"
+      },
+      {
+        "id": "betis",
+        "publisher": "Real Betis",
+        "language": "es",
+        "url": "https://realbetisbalompie.es/noticias/actualidad/cronica-derrota-en-el-derbi-2-0-24308",
+        "text": "Los goles de Ocampos, de penalti, y Fernando en el arranque de la segunda mitad certificaron la derrota bética",
+        "revision": "5482afaf7d7ad3b986774180c8577ceccaedf41f4073fb72c48f7cab64f2cb12",
+        "checked": "2026-12-05T22:15:00.025750+00:00",
+        "title": "CRÓNICA | Derrota en el derbi (2-0)"
+      },
+      {
+        "id": "roster-559",
+        "publisher": "football-data.org",
+        "language": "en",
+        "text": "PD 2026/27 | 559 | Sevilla FC | Estadio Ramón Sánchez Pizjuán",
+        "url": "https://api.football-data.org/v4/competitions/PD/teams?season=2026",
+        "revision": "25b321f716df6919c204d4c80483f64e25ee0503c676d06b2421619bea80f432",
+        "checked": "Sat, 05 Dec 2026 22:13:05 GMT",
+        "title": "football-data.org · Sevilla FC"
+      }
+    ],
+    "draft": "Sevilla celebrated the derby. Betis called the loss an assured victory for Sevilla."
+  },
+  {
+    "id": "PD-5335",
+    "club": "Real Racing Club de Santander",
+    "language": "es",
+    "task": "Which Racing won promotion and why did that victory matter?",
+    "as_of": "2026-12-06",
+    "passages": [
+      {
+        "id": "racing",
+        "publisher": "Real Racing Club",
+        "language": "es",
+        "url": "https://www.realracingclub.es/noticias/el-racing-vuelve-a-primera-division-14-anos-y-600-partidos-despues-4-1",
+        "text": "El Racing vuelve a Primera División 14 años y 600 partidos después (4-1)",
+        "revision": "excerpt-sha256:f357190d42d36452f419d74a55895fe2ffa46be84db09de37f65b82c9f6fa06a",
+        "checked": "2026-12-05T22:15:00Z",
+        "published": "2026-05-16",
+        "title": "Real Racing Club · Real Racing Club de Santander"
+      },
+      {
+        "id": "rival",
+        "publisher": "Real Racing Club",
+        "language": "es",
+        "url": "https://www.realracingclub.es/noticias/el-racing-vuelve-a-primera-division-14-anos-y-600-partidos-despues-4-1",
+        "text": "Después de ganar al Real Valladolid en los Campos de Sport (4-1)",
+        "revision": "excerpt-sha256:c5679374943673a1dea766ddd34722739c2975e02b6f14fb37c37d7277a855cc",
+        "checked": "2026-12-05T22:15:00Z",
+        "published": "2026-05-16",
+        "title": "Real Racing Club · Real Racing Club de Santander"
+      },
+      {
+        "id": "roster-5335",
+        "publisher": "football-data.org",
+        "language": "en",
+        "text": "PD 2026/27 | 5335 | Real Racing Club de Santander | Campos de Sport de El Sardinero",
+        "url": "https://api.football-data.org/v4/competitions/PD/teams?season=2026",
+        "revision": "25b321f716df6919c204d4c80483f64e25ee0503c676d06b2421619bea80f432",
+        "checked": "Sat, 05 Dec 2026 22:13:05 GMT",
+        "title": "football-data.org · Real Racing Club de Santander"
+      }
+    ],
+    "draft": "Racing Club of Argentina returned to the Spanish top flight. The promotion score was 4-1."
+  },
+  {
+    "id": "DED-678",
+    "club": "AFC Ajax",
+    "language": "nl",
+    "task": "What result stands against Austria Wien, and does the dated Godts report establish his availability now?",
+    "as_of": "2026-12-06",
+    "passages": [
+      {
+        "id": "awarded",
+        "publisher": "UEFA",
+        "language": "en",
+        "url": "https://www.uefa.com/uefaeuropaleague/news/01f6-0e7a916cae11-68434e83fdb2-1000--austria-wien-out-to-recover-lost-az-points/",
+        "text": "with the score at 1-0 to Ajax on the night and 1-1 on aggregate. The game was subsequently awarded as a 3-0 win for Austria.",
+        "revision": "excerpt-sha256:a54d5851e8713eb64845c98f17eefa9ee6be463f1615ed3acf7140a948093a35",
+        "checked": "2026-12-05T22:15:00Z",
+        "published": null,
+        "title": "1989/90 UEFA Cup second leg against Austria Wien"
+      },
+      {
+        "id": "godts",
+        "publisher": "AFC Ajax",
+        "language": "en",
+        "url": "https://english.ajax.nl/articles/godts-i-was-really-looking-forward-to-extending-my-contract",
+        "text": "The Belgian winger sustained an injury during the away match against FC Twente.",
+        "revision": "e2e44b68b9cdb94aee176464f3277a53a39e3f15de91d16ba224b54ba565f442",
+        "checked": "2026-12-05T22:14:59.743664+00:00",
+        "published": "2024-11-18",
+        "title": "Mika Godts on the injury he suffered at Twente · 18 November 2024"
+      },
+      {
+        "id": "geels",
+        "publisher": "AFC Ajax",
+        "language": "en",
+        "url": "https://english.ajax.nl/articles/otd-geels-scores-five-in-unique-ajax-feyenoord/",
+        "text": "Ajax won 6–0 and Ruud Geels scored five times.",
+        "revision": "47a114967c3b8336bc0a07a535d113e46790add7dacfcb4f26a278166e666a07",
+        "checked": "2026-12-05T22:14:59.501898+00:00",
+        "published": "2025-11-01",
+        "title": "Geels scores five in 'unique' Ajax – Feyenoord · 1 November 1975"
+      },
+      {
+        "id": "roster-678",
+        "publisher": "football-data.org",
+        "language": "en",
+        "text": "DED 2026/27 | 678 | AFC Ajax | Johan Cruyff ArenA",
+        "url": "https://api.football-data.org/v4/competitions/DED/teams?season=2026",
+        "revision": "a2180add821a0799276302f0ff81022c4eb5baaf60aa33e117f628e3f51833f5",
+        "checked": "Sat, 05 Dec 2026 22:13:26 GMT",
+        "title": "football-data.org · AFC Ajax"
+      }
+    ],
+    "draft": "UEFA awarded Austria a 3-0 win. Godts is unavailable today because of his 2024 injury."
+  },
+  {
+    "id": "DED-1912",
+    "club": "Telstar 1963",
+    "language": "nl",
+    "task": "What does “uit bij Willem II” tell us, and who scored the decisive goal?",
+    "as_of": "2026-12-06",
+    "passages": [
+      {
+        "id": "telstar",
+        "publisher": "SC Telstar",
+        "language": "nl",
+        "url": "https://sctelstar.nl/nieuws/eredivisie-here-we-come",
+        "text": "Afgelopen zondag wonnen we uit bij Willem II en kroonden we ons tot winnaar van de play-offs.",
+        "revision": "77b0643aceaf551ed6c7595379c8376a273cfd7918515653592c1e3526397730",
+        "checked": "2026-12-05T22:15:01.443058+00:00",
+        "title": "SC Telstar · Telstar 1963"
+      },
+      {
+        "id": "velsen",
+        "publisher": "SC Telstar",
+        "language": "nl",
+        "url": "https://sctelstar.nl/de-club/over-telstar/historie",
+        "text": "Na 47 jaar, maar liefst 17.200 dagen, keren we terug op het hoogste niveau.",
+        "revision": "c0b16eff4739144da95671818c056b5f906c6385fe3437a8ccb2c39a81336e47",
+        "checked": "2026-12-05T22:15:01.727467+00:00",
+        "title": "SC Telstar · Telstar 1963"
+      },
+      {
+        "id": "roster-1912",
+        "publisher": "football-data.org",
+        "language": "en",
+        "text": "DED 2026/27 | 1912 | Telstar 1963 | Rabobank IJmond Stadion",
+        "url": "https://api.football-data.org/v4/competitions/DED/teams?season=2026",
+        "revision": "a2180add821a0799276302f0ff81022c4eb5baaf60aa33e117f628e3f51833f5",
+        "checked": "Sat, 05 Dec 2026 22:13:26 GMT",
+        "title": "football-data.org · Telstar 1963"
+      }
+    ],
+    "draft": "Telstar won away at Willem II. Coach Anthony Correia scored the winner."
+  }
+]

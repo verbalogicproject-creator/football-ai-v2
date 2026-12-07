@@ -58,3 +58,23 @@ Run `npm run build:release`, then follow the backend and Playwright commands in 
 The built Python wheel was installed in another fresh environment. Both entry points, referenced assets, font licenses and the two rosters were present. Both installed skill directories passed skill validation. wiki-source passed seven workflow tests. Its standalone Sagrada Família example exported three claims and zero gaps at revision 1389246710. Its bundled MediaWiki MCP listed read tools and returned AC Milan’s revision history anonymously. pack-verify’s bundled MCP compared the actual latest supporter response, mode and sources with the original receipt. A separate streamed Milan turn returned `gpt-6-luna`. Its validated claim chunks reconstructed the saved wording and the verification MCP reopened fixture 558408. Source, replay and negative-control checks used the installed skill paths.
 
 The [manual walk-through](../MANUAL-TESTING.md) records the remaining human checks.
+
+## Windows pilot and frozen archive exam
+
+The new four-question test installs the archive, checks its published SHA-256, calls the Ask endpoint, selects each ambiguous result and opens the original match_history rows. The same [version-one reference bundle](football-fixtures-v1.json) installs directly in NLKE. The Football-AI checkout used for this pilot had no Git metadata. The bundle records the documented release tag `matchday-r1` and pins the evidence by archive digest.
+
+A fresh Windows Python 3.13 runtime installed the server extra from locally available packages, including `tzdata==2026.6`. The 00:30 UTC case read 02:30 on December 5 in Jerusalem and 19:30 on December 4 in New York with an empty system zone search path. Startup also exposed a Windows default-encoding failure in the bundled squad snapshot. The server now reads the bundled JSON as UTF-8.
+
+The backend suite passed 135 tests. Two optional checks skipped, the external corpus guard and the live Eredivisie trial. The offline cache lacked some existing Python and Node lockfile versions, so an exact locked reinstall and the Football-AI Chromium suite remain open for this run. The [phone pilot log](../MANUAL-TESTING.md#december-4-phone-pilot) records participant and server observations separately.
+
+## Club research and supporter state
+
+The 2026–27 Premier League edition contains 344 accepted claims across 20 provider club IDs. Twelve declared infobox questions had no verified answer in the selected sources. Each club used its main article. Manchester United and Fulham also followed linked pages. Derived questions and follow-ups retain the exact source passage, revision and structured field where applicable.
+
+The browser test asks three connected questions about the Busby Babes, reopens each passage and exercises the **Research this** control. An independent live server trial also researched the Munich air disaster, returned “claimed 23 lives”, reopened the permanent revision and answered the same question again from saved evidence. A separate server request for Manchester United's ground used the live Luna voice. [Munich evidence](https://en.wikipedia.org/wiki/Special:PermanentLink/1389249419)
+
+The same wiki-source engine ran for Bobby Charlton, the FA Cup and both the 1996 and 2004 films named *Crash*. The two films resolved to distinct entities and directors. Offline cases independently check the answer field, swapped source rows with identical numbers, follow-up focus, same-title film roles and an added screening. Google discovery requires separate credentials and was not exercised live.
+
+The supporter guard derives matchday mood from a confirmed fixture and records its source in the saved turn. The browser checks that an older full-time result has no current mood citation and opens the correct fixture when a result falls on the visitor's matchday. Backend tests cover attempts to change instructions during research, cold-start redirects, poisoned excerpts, role leakage in generated text, club-scoped replay and preserved topic focus. Existing conversations can be reopened. Human observations from a physical phone and an unaided CSV import still belong in the pilot log.
+
+On Windows the locked server environment and both release frontends built successfully. The Football-AI backend passed 141 tests, Chromium passed nine and wiki-source passed thirteen. The proprietary corpus check and opt-in live Eredivisie import were skipped.
