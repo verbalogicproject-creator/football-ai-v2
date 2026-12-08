@@ -1,0 +1,79 @@
+records:
+  - id: 1005-first-cup
+    kind: glory
+    beats:
+      - en: Our first major trophy came in 1962, a 5–2 State Cup final win over Maccabi Tel Aviv.
+        he: התואר הגדול הראשון שלנו הגיע ב־1962, עם ניצחון 5–2 על מכבי תל אביב בגמר גביע המדינה.
+        evidence:
+          - language: en
+            revision: 1389381589
+            entity: Q2129100
+            anchor: team defeated Maccabi Tel Aviv 5–2
+    terms: []
+    years:
+      - 1962
+    opponents: []
+  - id: 1005-three
+    kind: glory
+    beats:
+      - en: The 1980s brought three league titles. It was the decade Haifa first became league champions.
+        he: בשנות השמונים מכבי חיפה זכתה בשלוש אליפויות ליגה, הראשונות בתולדותיה.
+        evidence:
+          - language: en
+            revision: 1389381589
+            entity: Q2129100
+            anchor: In the 1980s Maccabi Haifa finally entered
+    terms: []
+    years: []
+    opponents: []
+  - id: 1005-cup-1942
+    kind: hardship
+    beats:
+      - en: A State Cup final we’d rather forget came in 1942. Beitar Tel Aviv beat us 12–1.
+        he: גמר גביע שנעדיף לשכוח היה ב־1942. בית״ר תל אביב ניצחה אותנו 12–1.
+        evidence:
+          - language: en
+            revision: 1389381589
+            entity: Q2129100
+            anchor: defeated 12–1 by Beitar Tel Aviv
+    terms: []
+    years:
+      - 1942
+    opponents: []
+  - id: 1005-earlier
+    kind: hardship
+    beats:
+      - en: Before the title years, Haifa spent much of its time moving between the top and lower leagues.
+        he: לפני שנות האליפות מכבי חיפה עברה לא מעט בין הליגה הבכירה לליגות הנמוכות.
+        evidence:
+          - language: en
+            revision: 1389381589
+            entity: Q2129100
+            anchor: spent most of its time shifting between Liga Leumit
+    terms: []
+    years: []
+    opponents: []
+  - id: 1005-older-derby
+    kind: derby
+    beats:
+      - en: >-
+          The 1963 State Cup final was a Haifa derby. Hapoel Haifa won it 1–0, one year after our own first
+          cup win.
+        he: גמר גביע המדינה ב־1963 היה דרבי חיפאי. הפועל חיפה ניצחה 1–0, שנה אחרי הזכייה הראשונה שלנו בגביע.
+        evidence:
+          - language: en
+            revision: 1389381589
+            entity: Q2129100
+            anchor: first Haifa derby in State Cup final
+    terms: []
+    years:
+      - 1963
+    opponents: []
+  - id: 1005-city
+    kind: city
+    beats:
+      - en: For me, a football conversation about our city starts at Sammy Ofer Stadium, Haifa, Israel.
+        he: 'בשבילי, שיחה על כדורגל בעיר שלנו מתחילה באצטדיון סמי עופר, חיפה (תכולה: 30,950).'
+        evidence:
+          - history-3ed6c720231ee50ac6eff0dbf1b845e6
+          - history-b88fdbd8633d401657b738789d214282

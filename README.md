@@ -79,6 +79,12 @@ python scripts/build-season-pilot.py files/research/ifa/season.json --cache .run
 
 Published passages use content-addressed references. Rebuilding from the same pins is repeatable. An explicit **Research this** request can use the configured model to find and verify a further answer in the club's pinned historical passages. Answers found this way are saved per project, supporter, question and focus. [Season manifest](files/research/ifa/season.json) · [Official fixture](https://www.football.org.il/en/leagues/games/game/?game_id=1120642&season_id=-1)
 
+The 2026–27 qualification uses the IFA league 40, season 28 roster. Its source captures, private exams, grading and candidate packs live under `.runtime/ifa-qualification/2026-27/`. The qualification runner sends each turn through the supporter API, reopens the resulting citations and preserves conversations for language-switch checks. [IFA replay and preview commands](release/ifa-qualification.md)
+
+With a server-side `OPENAI_API_KEY`, the Israeli supporters use Luna for casual conversation in Hebrew and English. For football questions, the reviewed answer and its citations stay together with any Luna reaction. Greetings and common small talk also work offline.
+
+The preview can load a supporter library with club voices, dated squads and coaches, stories about the club and city, and sourced match records. A fan can return to a story after other topics in the same conversation. [Supporter library build and replay](release/ifa-supporter-library.md)
+
 ### Build and test
 
 With Node 22 and npm installed, run `npm ci` and `npm run build:release` to rebuild and package both entry points. Run `npm run dev` for Vite, with the API server on port 8000 for its development proxy. Install the Python project editable (`uv pip install --python .venv/bin/python -e ./files/pipeline`) when modifying backend code.

@@ -1,0 +1,385 @@
+records:
+  - id: 1068-match-2026-12-03
+    kind: match
+    beats:
+      - en: >-
+          On 2026-12-03 the league schedule records Hapoel Tel Aviv 5–1 Maccabi Netanya. The match header
+          gives 1–5; the schedule and named scorers support 5–1.
+        he: >-
+          בלוח הליגה נרשם למשחק ב־2026-12-03: הפועל תל אביב 5–1 מכבי נתניה. בכותרת המשחק מופיע 1–5. לוח
+          המשחקים ורשימת הכובשים תומכים בתוצאה 5–1.
+        evidence:
+          - history-5351aff4d748b21b827ce897f58b4b05
+          - history-31f1d6e1a2d8571d0f0508e8ed66d2db
+          - history-02f5f6f5af362faaea4ec464f7e225a4
+          - history-d1e289c1fb3e6823361347ff0f81bc10
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-2176
+    fixture:
+      date: '2026-12-03'
+      competition: Israeli Premier League
+      season: 2026-27
+      home: Hapoel Tel Aviv
+      away: Maccabi Netanya
+      score:
+        - 5
+        - 1
+      venue: Bloomfield Stadium
+  - id: 1068-ifa-schedule-2026-08-24
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-4823
+    fixture:
+      date: '2026-08-24'
+      home: Maccabi Netanya
+      away: Bnei Sakhnin
+      home_id: ifa-28-1068
+      away_id: ifa-28-4823
+      score:
+        - 0
+        - 0
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: נתניה אצטדיון מרים
+    beats:
+      - en: The IFA league schedule records Maccabi Netanya 0–0 Bnei Sakhnin on 2026-08-24.
+        he: 'לפי לוח ההתאחדות, ב־2026-08-24 נרשם: מכבי נתניה 0–0 בני סכנין.'
+        evidence:
+          - capture: library-results-1068.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1068
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 24/08/2026 משחק מכבי נתניה - בני סכנין אצטדיון נתניה אצטדיון מרים שעה 20:00 תוצאה 0-0
+  - id: 1068-ifa-schedule-2026-08-29
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-3595
+    fixture:
+      date: '2026-08-29'
+      home: Beitar Jerusalem
+      away: Maccabi Netanya
+      home_id: ifa-28-3595
+      away_id: ifa-28-1068
+      score:
+        - 1
+        - 4
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: בלומפילד
+    beats:
+      - en: The IFA league schedule records Beitar Jerusalem 1–4 Maccabi Netanya on 2026-08-29.
+        he: 'לפי לוח ההתאחדות, ב־2026-08-29 נרשם: בית״ר ירושלים 1–4 מכבי נתניה.'
+        evidence:
+          - capture: library-results-1068.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1068
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 29/08/2026 משחק בית"ר י-ם - מכבי נתניה אצטדיון בלומפילד שעה 20:30 תוצאה 4-1
+  - id: 1068-ifa-schedule-2026-09-07
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-2170
+    fixture:
+      date: '2026-09-07'
+      home: Maccabi Netanya
+      away: Hapoel Haifa
+      home_id: ifa-28-1068
+      away_id: ifa-28-2170
+      score:
+        - 1
+        - 1
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: נתניה אצטדיון מרים
+    beats:
+      - en: The IFA league schedule records Maccabi Netanya 1–1 Hapoel Haifa on 2026-09-07.
+        he: 'לפי לוח ההתאחדות, ב־2026-09-07 נרשם: מכבי נתניה 1–1 הפועל חיפה.'
+        evidence:
+          - capture: library-results-1068.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1068
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 07/09/2026 משחק מכבי נתניה - הפועל חיפה אצטדיון נתניה אצטדיון מרים שעה 19:45 תוצאה 1-1
+  - id: 1068-ifa-schedule-2026-09-14
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-2175
+    fixture:
+      date: '2026-09-14'
+      home: Hapoel Ramat Gan
+      away: Maccabi Netanya
+      home_id: ifa-28-2175
+      away_id: ifa-28-1068
+      score:
+        - 2
+        - 0
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: רחובות אצטדיון עירוני
+    beats:
+      - en: The IFA league schedule records Hapoel Ramat Gan 2–0 Maccabi Netanya on 2026-09-14.
+        he: 'לפי לוח ההתאחדות, ב־2026-09-14 נרשם: הפועל רמת גן 2–0 מכבי נתניה.'
+        evidence:
+          - capture: library-results-1068.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1068
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 14/09/2026 משחק הפועל ר"ג - מכבי נתניה אצטדיון רחובות אצטדיון עירוני שעה 19:30 תוצאה 0-2
+  - id: 1068-ifa-schedule-2026-09-19
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-1061
+    fixture:
+      date: '2026-09-19'
+      home: Maccabi Netanya
+      away: Maccabi Tel Aviv
+      home_id: ifa-28-1068
+      away_id: ifa-28-1061
+      score:
+        - 1
+        - 2
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: נתניה אצטדיון מרים
+    beats:
+      - en: The IFA league schedule records Maccabi Netanya 1–2 Maccabi Tel Aviv on 2026-09-19.
+        he: 'לפי לוח ההתאחדות, ב־2026-09-19 נרשם: מכבי נתניה 1–2 מכבי תל אביב.'
+        evidence:
+          - capture: library-results-1061.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1061
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:18.710Z'
+            passage: תאריך 19/09/2026 משחק מכבי נתניה - מכבי ת"א אצטדיון נתניה אצטדיון מרים שעה 20:02 תוצאה 2-1
+          - capture: library-results-1068.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1068
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 19/09/2026 משחק מכבי נתניה - מכבי ת"א אצטדיון נתניה אצטדיון מרים שעה 20:02 תוצאה 2-1
+  - id: 1068-ifa-schedule-2026-10-10
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-2173
+    fixture:
+      date: '2026-10-10'
+      home: Hapoel Petah Tikva
+      away: Maccabi Netanya
+      home_id: ifa-28-2173
+      away_id: ifa-28-1068
+      score:
+        - 0
+        - 3
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: פתח תקוה אצטדיון שלמה ביטוח
+    beats:
+      - en: The IFA league schedule records Hapoel Petah Tikva 0–3 Maccabi Netanya on 2026-10-10.
+        he: 'לפי לוח ההתאחדות, ב־2026-10-10 נרשם: הפועל פתח תקווה 0–3 מכבי נתניה.'
+        evidence:
+          - capture: library-results-1068.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1068
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: >-
+              תאריך 10/10/2026 משחק הפועל פ"ת - מכבי נתניה אצטדיון פתח תקוה אצטדיון שלמה ביטוח שעה 19:15 תוצאה
+              3-0
+  - id: 1068-ifa-schedule-2026-10-17
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-2182
+    fixture:
+      date: '2026-10-17'
+      home: Maccabi Netanya
+      away: Hapoel Kiryat Shmona
+      home_id: ifa-28-1068
+      away_id: ifa-28-2182
+      score:
+        - 1
+        - 0
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: נתניה אצטדיון מרים
+    beats:
+      - en: The IFA league schedule records Maccabi Netanya 1–0 Hapoel Kiryat Shmona on 2026-10-17.
+        he: 'לפי לוח ההתאחדות, ב־2026-10-17 נרשם: מכבי נתניה 1–0 הפועל קריית שמונה.'
+        evidence:
+          - capture: library-results-1068.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1068
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 17/10/2026 משחק מכבי נתניה - הפועל ק"ש אצטדיון נתניה אצטדיון מרים שעה 19:15 תוצאה 0-1
+  - id: 1068-ifa-schedule-2026-10-24
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-5455
+    fixture:
+      date: '2026-10-24'
+      home: Irony Dorot Tiberias
+      away: Maccabi Netanya
+      home_id: ifa-28-5455
+      away_id: ifa-28-1068
+      score:
+        - 1
+        - 1
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: נוף הגליל אצטדיון בראל
+    beats:
+      - en: The IFA league schedule records Irony Dorot Tiberias 1–1 Maccabi Netanya on 2026-10-24.
+        he: 'לפי לוח ההתאחדות, ב־2026-10-24 נרשם: עירוני טבריה 1–1 מכבי נתניה.'
+        evidence:
+          - capture: library-results-1068.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1068
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: >-
+              תאריך 24/10/2026 משחק עירוני דורות טבריה - מכבי נתניה אצטדיון נוף הגליל אצטדיון בראל שעה 19:00
+              תוצאה 1-1
+  - id: 1068-ifa-schedule-2026-10-31
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-5981
+    fixture:
+      date: '2026-10-31'
+      home: Maccabi Netanya
+      away: Hapoel Jerusalem
+      home_id: ifa-28-1068
+      away_id: ifa-28-5981
+      score:
+        - 1
+        - 1
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: נתניה אצטדיון מרים
+    beats:
+      - en: The IFA league schedule records Maccabi Netanya 1–1 Hapoel Jerusalem on 2026-10-31.
+        he: 'לפי לוח ההתאחדות, ב־2026-10-31 נרשם: מכבי נתניה 1–1 הפועל ירושלים.'
+        evidence:
+          - capture: library-results-1068.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1068
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 31/10/2026 משחק מכבי נתניה - הפועל י-ם אצטדיון נתניה אצטדיון מרים שעה 19:30 תוצאה 1-1
+          - capture: library-results-5981.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=5981
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 31/10/2026 משחק מכבי נתניה - הפועל י-ם אצטדיון נתניה אצטדיון מרים שעה 19:30 תוצאה 1-1
+  - id: 1068-ifa-schedule-2026-11-07
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-1005
+    fixture:
+      date: '2026-11-07'
+      home: Maccabi Haifa
+      away: Maccabi Netanya
+      home_id: ifa-28-1005
+      away_id: ifa-28-1068
+      score:
+        - 0
+        - 4
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: חיפה אצטדיון סמי עופר
+    beats:
+      - en: The IFA league schedule records Maccabi Haifa 0–4 Maccabi Netanya on 2026-11-07.
+        he: 'לפי לוח ההתאחדות, ב־2026-11-07 נרשם: מכבי חיפה 0–4 מכבי נתניה.'
+        evidence:
+          - capture: library-results-1005.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1005
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 07/11/2026 משחק מכבי חיפה - מכבי נתניה אצטדיון חיפה אצטדיון סמי עופר שעה 17:30 תוצאה 4-0
+          - capture: library-results-1068.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1068
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 07/11/2026 משחק מכבי חיפה - מכבי נתניה אצטדיון חיפה אצטדיון סמי עופר שעה 17:30 תוצאה 4-0
+  - id: 1068-ifa-schedule-2026-11-30
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-2171
+    fixture:
+      date: '2026-11-30'
+      home: Maccabi Netanya
+      away: Hapoel Beer Sheva
+      home_id: ifa-28-1068
+      away_id: ifa-28-2171
+      score:
+        - 4
+        - 0
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: נתניה אצטדיון מרים
+    beats:
+      - en: The IFA league schedule records Maccabi Netanya 4–0 Hapoel Beer Sheva on 2026-11-30.
+        he: 'לפי לוח ההתאחדות, ב־2026-11-30 נרשם: מכבי נתניה 4–0 הפועל באר שבע.'
+        evidence:
+          - capture: library-results-1068.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1068
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 30/11/2026 משחק מכבי נתניה - הפועל ב"ש אצטדיון נתניה אצטדיון מרים שעה 20:00 תוצאה 0-4

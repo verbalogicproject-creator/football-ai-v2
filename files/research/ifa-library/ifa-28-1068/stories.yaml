@@ -1,0 +1,84 @@
+records:
+  - id: 1068-first-title
+    kind: glory
+    beats:
+      - en: Netanya won its first league title in 1970–71, finishing eleven points clear.
+        he: נתניה זכתה באליפות הראשונה ב־1970/71, בפער של 11 נקודות.
+        evidence:
+          - language: en
+            revision: 1388585130
+            entity: Q426513
+            anchor: the 1970–71 season saw Netanya win their first title
+    terms: []
+    years:
+      - 1970
+    opponents: []
+  - id: 1068-double
+    kind: glory
+    beats:
+      - en: In 1977–78 we won the double. The cup final ended 2–1 against Bnei Yehuda.
+        he: ב־1977/78 זכינו בדאבל. גמר הגביע הסתיים בניצחון 2–1 על בני יהודה.
+        evidence:
+          - language: en
+            revision: 1388585130
+            entity: Q426513
+            anchor: completed the double by beating Bnei Yehuda
+    terms: []
+    years:
+      - 1977
+    opponents: []
+  - id: 1068-drop-95
+    kind: hardship
+    beats:
+      - en: In 1994–95 Netanya finished bottom of Liga Leumit and went down.
+        he: ב־1994/95 נתניה סיימה אחרונה בליגה הלאומית וירדה ליגה.
+        evidence:
+          - language: en
+            revision: 1388585130
+            entity: Q426513
+            anchor: In 1994–95 Netanya finished bottom
+    terms: []
+    years:
+      - 1994
+    opponents: []
+  - id: 1068-drop-16
+    kind: hardship
+    beats:
+      - en: The 2015–16 season ended in relegation again. That’s a hard season to revisit as a supporter.
+        he: גם עונת 2015/16 הסתיימה בירידה. כאוהד, קשה לחזור לעונה הזאת.
+        evidence:
+          - language: en
+            revision: 1388585130
+            entity: Q426513
+            anchor: got relegated again at the end of the 2015–16
+    terms: []
+    years:
+      - 2015
+    opponents: []
+  - id: 1068-sharon
+    kind: derby
+    beats:
+      - en: The rivalry with Hapoel Kfar Saba gives us the match often called the Sharon derby.
+        he: היריבות עם הפועל כפר סבא הולידה את המפגש המכונה לעיתים דרבי השרון.
+        evidence:
+          - language: en
+            revision: 1388585130
+            entity: Q426513
+            anchor: games between the two are often called
+    terms: []
+    years: []
+    opponents: []
+  - id: 1068-city
+    kind: city
+    beats:
+      - en: Before Netanya Stadium opened in October 2012, the club played at Sar-Tov, remembered as HaKufsa.
+        he: לפני פתיחת אצטדיון נתניה באוקטובר 2012, המועדון שיחק באצטדיון שר־טוב, שנודע בתור הקופסה.
+        evidence:
+          - language: en
+            revision: 1388585130
+            entity: Q426513
+            anchor: commonly known as HaKufsa
+    terms: []
+    years:
+      - 2012
+    opponents: []

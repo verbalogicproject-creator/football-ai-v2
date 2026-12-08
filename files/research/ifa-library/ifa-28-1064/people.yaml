@@ -1,0 +1,83 @@
+records:
+  - id: 1064-squad
+    kind: squad
+    beats:
+      - en: >-
+          The senior squad in the Wikipedia revision checked on 7 December 2026.
+
+          Goalkeepers: Dor Hevron, Maor Erlich
+
+          Defenders: Yao Eloge, Itay Baruch, Aviv Salem, Eitan Tibi, Bashar Abdach, Guy Dezent, Or Dadia,
+          Mohammed Hindy, Pavlos Korrea
+
+          Midfielders: Kyle Spence, Lee-Yam Dan, Omer Shirazi, Adar Ratner, Noam Shemesh, Ido Cohen, Ibrahima
+          Soumah, Yoav Koren, Liran Hazan, Eyal Inbrum
+
+          Forwards: Samuel Owusu, Ariel Lugassy, Yuval Kretzo, José Cortés, Marko Rakonjac
+        he: >-
+          סגל הבוגרים לפי גרסת ויקיפדיה שנבדקה ב־7 בדצמבר 2026. השמות באיות המקור.
+
+          שוערים: Dor Hevron, Maor Erlich
+
+          מגינים: Yao Eloge, Itay Baruch, Aviv Salem, Eitan Tibi, Bashar Abdach, Guy Dezent, Or Dadia,
+          Mohammed Hindy, Pavlos Korrea
+
+          קשרים: Kyle Spence, Lee-Yam Dan, Omer Shirazi, Adar Ratner, Noam Shemesh, Ido Cohen, Ibrahima
+          Soumah, Yoav Koren, Liran Hazan, Eyal Inbrum
+
+          חלוצים: Samuel Owusu, Ariel Lugassy, Yuval Kretzo, José Cortés, Marko Rakonjac
+        evidence:
+          - language: en
+            revision: 1388678466
+            entity: Q49711
+            anchor: >-
+              No. Pos. Nation Player 1 GK ISR Dor Hevron 6 DF CIV Yao Eloge 7 MF ENG Kyle Spence 8 MF ISR
+              Lee-Yam Dan 9 FW GHA Samuel Owusu 10 FW ISR Ariel Lugassy 11 FW ISR Yuval Kretzo 12 DF ISR Itay
+              Baruch 14 MF ISR Omer Shirazi 15 MF ISR Adar Ratner 16 MF ISR Noam Shemesh 17 DF ISR Aviv Salem
+              18 DF ISR Eitan Tibi | No. Pos. Nation Player 20 MF ISR Ido Cohen 21 MF GUI Ibrahima Soumah 22
+              DF ISR Bashar Abdach 26 DF ISR Guy Dezent 27 MF ISR Yoav Koren 30 DF ISR Or Dadia 32 DF ISR
+              Mohammed Hindy 39 GK ISR Maor Erlich 44 DF CYP Pavlos Korrea 53 MF ISR Liran Hazan 77 FW COL
+              José Cortés 97 FW MNE Marko Rakonjac 99 MF ISR Eyal Inbrum
+    years:
+      - 2026
+      - 2027
+  - id: 1064-coach
+    kind: coach
+    beats:
+      - en: The club profile checked on 7 December 2026 names Ziv Arie as coach.
+        he: בפרופיל המועדון שנבדק ב־7 בדצמבר 2026 מופיע זיו אריה כמאמן.
+        evidence:
+          - language: en
+            revision: 1388678466
+            entity: Q49711
+            anchor: Manager | Ziv Arie
+          - language: he
+            revision: 44315172
+            entity: Q49711
+            anchor: מאמן | ישראל זיו אריה
+    years:
+      - 2026
+      - 2027
+  - id: 1064-spiegel
+    kind: legend
+    beats:
+      - en: Eliezer Spiegel belongs in the story of Maccabi Petah Tikva's 1953–54 runners-up season.
+        he: אליעזר שפיגל הוא חלק מסיפור עונת הסגנות של מכבי פתח תקווה ב־1953/54.
+        evidence:
+          - language: en
+            revision: 1388678466
+            entity: Q49711
+            anchor: they also finished second with Eliezer Spiegel
+      - en: That’s the part of Maccabi Ironi Petah Tikva's story that makes this person stand out to me.
+        he: זה הפרק בסיפור של מכבי פתח תקווה שהופך את הדמות הזאת למיוחדת בעיניי.
+        evidence:
+          - language: en
+            revision: 1388678466
+            entity: Q49711
+            anchor: they also finished second with Eliezer Spiegel
+    terms:
+      - Eliezer Spiegel
+      - אליעזר שפיגל
+    years:
+      - 1953
+    opponents: []

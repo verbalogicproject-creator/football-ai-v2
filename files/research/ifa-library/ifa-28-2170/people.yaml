@@ -1,0 +1,95 @@
+records:
+  - id: 2170-squad
+    kind: squad
+    beats:
+      - en: >-
+          The senior squad in the Wikipedia revision checked on 7 December 2026. Listed as of 27 august 2026.
+
+          Goalkeepers: Yoav Gerafi, Matan Ambar
+
+          Defenders: Noam Cohen, Tamir Arbel, Dor Malul (Captain), Ivan Kričak, Dario Župarić, George Diba,
+          Arial Mendy
+
+          Midfielders: Liran Rotman, Cheikh Keita, Shai Elias, Sali Pahima, Anis Porat Ayash, Ya'ad Gonen,
+          Cheickna Diakité, Yahali Va'aknin, Tal Naim, Naor Sabag
+
+          Forwards: William Agada, Waheb Habiballah, Alon Turgeman, Itay Zafrani, Sa'ar Elkayam, Ahmed Hamam,
+          Idan Dadia, Liam Nahum, Hamed Mu'ataz
+        he: >-
+          סגל הבוגרים לפי גרסת ויקיפדיה שנבדקה ב־7 בדצמבר 2026. תאריך הסגל לפי המקור: 27 August 2026. השמות
+          באיות המקור.
+
+          שוערים: Yoav Gerafi, Matan Ambar
+
+          מגינים: Noam Cohen, Tamir Arbel, Dor Malul (Captain), Ivan Kričak, Dario Župarić, George Diba, Arial
+          Mendy
+
+          קשרים: Liran Rotman, Cheikh Keita, Shai Elias, Sali Pahima, Anis Porat Ayash, Ya'ad Gonen, Cheickna
+          Diakité, Yahali Va'aknin, Tal Naim, Naor Sabag
+
+          חלוצים: William Agada, Waheb Habiballah, Alon Turgeman, Itay Zafrani, Sa'ar Elkayam, Ahmed Hamam,
+          Idan Dadia, Liam Nahum, Hamed Mu'ataz
+        evidence:
+          - language: en
+            revision: 1387971518
+            entity: Q455991
+            anchor: >-
+              No. Pos. Nation Player 1 GK ISR Yoav Gerafi 2 DF ISR Noam Cohen 3 DF ISR Tamir Arbel 4 DF ISR
+              Dor Malul (Captain) 5 DF SRB Ivan Kričak 7 MF ISR Liran Rotman 8 MF MLI Cheikh Keita 9 FW NGA
+              William Agada 10 MF ISR Shai Elias 11 MF ISR Sali Pahima 12 MF ISR Anis Porat Ayash 13 DF CRO
+              Dario Župarić 14 FW ISR Waheb Habiballah 15 MF ISR Ya'ad Gonen | No. Pos. Nation Player 17 FW
+              ISR Alon Turgeman 18 FW ISR Itay Zafrani 19 FW ISR Sa'ar Elkayam 20 FW ISR Ahmed Hamam 21 MF MLI
+              Cheickna Diakité 23 GK ISR Matan Ambar 25 DF ISR George Diba 30 FW ISR Idan Dadia 31 FW ISR Liam
+              Nahum 39 MF ISR Yahali Va'aknin 42 MF ISR Tal Naim 55 MF ISR Naor Sabag 77 DF SEN Arial Mendy 92
+              FW ISR Hamed Mu'ataz
+          - language: en
+            revision: 1387971518
+            entity: Q455991
+            anchor: As of 27 August 2026
+    years:
+      - 2026
+      - 2027
+  - id: 2170-coach
+    kind: coach
+    beats:
+      - en: The club profile checked on 7 December 2026 names Haim Silvas as coach.
+        he: בפרופיל המועדון שנבדק ב־7 בדצמבר 2026 מופיע חיים סילבס כמאמן.
+        evidence:
+          - language: en
+            revision: 1387971518
+            entity: Q455991
+            anchor: Manager | Haim Silvas
+          - language: he
+            revision: 44333554
+            entity: Q455991
+            anchor: מאמן | חיים סילבס
+    years:
+      - 2026
+      - 2027
+  - id: 2170-zeituni
+    kind: legend
+    beats:
+      - en: >-
+          Oren Zeituni scored twice in Hapoel Haifa’s title-clinching 3–2 win over Maccabi Tel Aviv in 1999.
+          That earns him a place in any conversation about the title.
+        he: >-
+          אורן זיתוני כבש פעמיים בניצחון 3–2 על מכבי תל אביב שהבטיח להפועל חיפה את האליפות ב־1999. מבחינתי הוא
+          חלק מכל שיחה על אותה אליפות.
+        evidence:
+          - language: en
+            revision: 1387971518
+            entity: Q455991
+            anchor: two goals by Oren Zeituni
+      - en: That’s the part of Hapoel Haifa's story that makes this person stand out to me.
+        he: זה הפרק בסיפור של הפועל חיפה שהופך את הדמות הזאת למיוחדת בעיניי.
+        evidence:
+          - language: en
+            revision: 1387971518
+            entity: Q455991
+            anchor: two goals by Oren Zeituni
+    terms:
+      - Oren Zeituni
+      - אורן זיתוני
+    years:
+      - 1999
+    opponents: []

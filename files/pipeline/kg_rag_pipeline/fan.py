@@ -167,12 +167,13 @@ def respond(name, question, feeds, rows, links, conflicts, previous=None):
 
 
 def register_fans(app, workspace, materialize, imported, envfile, fetch_resource=fd.fetch, publish_research=None):
-    from . import bilingual_supporters, club_bulletins, supporter_history, season_supporters, daily_news, match_forecast, predictor
+    from . import bilingual_supporters, club_bulletins, supporter_history, season_supporters, daily_news, match_forecast, predictor, supporter_library
 
     prefix = "/api/projects/{project}/fans"
 
     editions = bilingual_supporters.Editions()
     editions.register_sources()
+    library = supporter_library.configured()
     snapshots = matchday.Snapshots(workspace, envfile, fetch_resource, matchday.PROGRAMME | editions.groups)
 
     @app.get(prefix + "/{club_id}/research-questions")
@@ -200,10 +201,9 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
     @app.get(prefix + "/{club_id}/matchday")
     def opening(project: str, club_id: str, timezone: str = "UTC"):
         if club_id in season_supporters.CLUBS:
-            ctx = season_supporters.context(season_supporters.CLUBS[club_id])
-            game = ctx["featured"]
-            opening = matchday.fact(f"Archived match · {game['local_date']} · {game['home']} {game['score']['home']}–{game['score']['away']} {game['away']}",game["ref"])
-            return dict(context=ctx,opening=[opening])
+            season_member = season_supporters.CLUBS[club_id]
+            context = season_supporters.context(season_member)
+            return dict(context=context, opening=season_supporters.opening(season_member, context))
         bilingual = editions.clubs.get(club_id)
         member = bilingual["member"] if bilingual else matchday.membership(club_id)
         if not member:
@@ -340,6 +340,7 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
             raise HTTPException(422, "Enter a supporter question.")
         redirected = supporter_guard.directive(body.message)
         pilot = season_supporters.CLUBS.get(body.club_id)
+        profile = library.profiles.get(body.club_id) if library and pilot else None
         bilingual = editions.clubs.get(body.club_id)
         member = bilingual["member"] if bilingual else matchday.membership(body.club_id)
         if member:
@@ -397,7 +398,7 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
             else:
                 a = imported_reply(entry, body.message) if entry else respond(name, body.message, feeds, rows, links, conflicts, previous)
             db.execute("create table if not exists fan_turns(id integer primary key,thread text,question text,response text)")
-            history = list(reversed(db.execute("select question,response from fan_turns where thread=? order by id desc limit 6", (thread,)).fetchall()))
+            history = list(reversed(db.execute("select question,response from fan_turns where thread=? order by id desc limit ?", (thread, 30 if profile else 6)).fetchall()))
             revision = db.execute("select max(id) from fan_turns where thread=?", (thread,)).fetchone()[0]
             previous_discussion = {}
             if revision and any(c[1] == "receipt" for c in db.execute("pragma table_info(fan_turns)")):
@@ -405,6 +406,7 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
                 previous_discussion = json.loads(saved).get("discussion", {}) if saved else {}
         # Never hold a project journal lock while waiting on an external service.
         display = entry["club"]["name"] if entry else name
+        casual = None
         if pilot:
             display = pilot[1]["name"]
         if redirected:
@@ -418,8 +420,14 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
         elif bilingual:
             a = bilingual_supporters.answer(bilingual, body.message, previous_discussion, context)
         elif pilot:
-            a = season_supporters.answer(pilot,body.message,previous_discussion)
-            if not a["facts"][0]["refs"]:
+            if not body.research:
+                casual = season_supporters.casual_answer(body.message, previous_discussion)
+            a = casual or season_supporters.answer(pilot, body.message, previous_discussion)
+            if profile and casual is None and not body.research and not a["facts"][0]["refs"]:
+                story = library.answer(*pilot, body.message, previous_discussion)
+                if story:
+                    a = story
+            if casual is None and not a["facts"][0]["refs"]:
                 cache_key=(name,body.message.casefold(),previous_discussion.get("research_focus",""))
                 with journal(workspace,project,True) as db:
                     db.execute("create table if not exists season_answers(club text, question text, focus text, answer text, primary key(club,question,focus))")
@@ -427,7 +435,9 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
                 if cached:
                     a=json.loads(cached[0])
                 elif body.research:
-                    found=season_supporters.researched_answer(pilot,body.message,previous_discussion,fan_voice.credential(envfile))
+                    extra_refs = library.references(body.club_id) if profile else ()
+                    found=season_supporters.researched_answer(pilot,body.message,previous_discussion,
+                                                              fan_voice.credential(envfile), extra_refs)
                     if found:
                         with journal(workspace,project,True) as db:
                             db.execute("insert or ignore into season_answers values(?,?,?,?)",(*cache_key,json.dumps(found)))
@@ -482,6 +492,9 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
                             discussion={}, evidence=dict(outcome="missing", unresolved=body.message, passages=[]))
             if pick:
                 a = pick
+        if profile:
+            continuity = {k: v for k, v in previous_discussion.items() if k.startswith("library_")}
+            a["discussion"] = dict(continuity, **a.get("discussion", {}))
         state_refs = a.pop("state_sources", [])
         if member and not bilingual:
             state = supporter_guard.matchday_state(context)
@@ -499,6 +512,22 @@ def register_fans(app, workspace, materialize, imported, envfile, fetch_resource
         voice = grounded_voice.configured(project) if member and member[0]=="PL" else None
         if redirected or preview_facts is not None:
             a["mode"] = "offline"
+        elif pilot:
+            unmatched = a.pop("unmatched", False)
+            memory = supporter_library.memory(body.message, history) if profile else []
+            if casual is not None or (unmatched and not body.research):
+                a = fan_voice.converse(
+                    fan_voice.credential(envfile), display, body.message, history, a,
+                    social=casual is not None, profile=profile, memory=memory,
+                )
+            elif any(f["refs"] for f in a["facts"]):
+                a = fan_voice.render(
+                    fan_voice.credential(envfile), display, profile or LIBRARY["profiles"].get(display, {}),
+                    body.message, history[-6:], a, call=fan_voice.generate, keep_facts=True, memory=memory,
+                    answer_language="he" if re.search("[א-ת]", body.message + a["response"]) else "en",
+                )
+            else:
+                a.update(mode="offline", persona=dict(a["persona"], voice_status="protected_gap"))
         elif bilingual:
             if os.getenv("FOOTBALL_BILINGUAL_LUNA") == "1":
                 a = fan_voice.render(

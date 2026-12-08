@@ -1,0 +1,97 @@
+records:
+  - id: 5981-cup
+    kind: glory
+    beats:
+      - en: >-
+          The 1972–73 State Cup is a story worth telling. Hapoel Jerusalem beat Hakoah Ramat Gan in the final
+          at Bloomfield.
+        he: >-
+          הזכייה בגביע המדינה ב־1972/73 היא סיפור ששווה לספר. הפועל ירושלים ניצחה את הכח רמת גן בגמר
+          בבלומפילד.
+        evidence:
+          - language: he
+            revision: 44324164
+            entity: Q2259417
+            anchor: הזכייה בגביע המדינה בעונה זו, לאחר ניצחון
+    terms: []
+    years:
+      - 1972
+    opponents: []
+  - id: 5981-back
+    kind: glory
+    beats:
+      - en: >-
+          A win over Sektzia Nes Ziona on 30 April 2021 secured promotion to the top flight after 21 years
+          away.
+        he: ניצחון על סקציה נס ציונה ב־30 באפריל 2021 הבטיח חזרה לליגה הבכירה אחרי 21 שנה.
+        evidence:
+          - language: en
+            revision: 1388572893
+            entity: Q2259417
+            anchor: On 30 April 2021, Hapoel Jerusalem won
+    terms: []
+    years:
+      - 2021
+    opponents: []
+  - id: 5981-drop
+    kind: hardship
+    beats:
+      - en: Hapoel Jerusalem went down in 1979 and bounced back the following season.
+        he: הפועל ירושלים ירדה לליגה השנייה ב־1979 וחזרה בעונה שלאחר מכן.
+        evidence:
+          - language: en
+            revision: 1388572893
+            entity: Q2259417
+            anchor: The club was relegated to the second division in 1979
+    terms: []
+    years:
+      - 1979
+    opponents: []
+  - id: 5981-financial
+    kind: hardship
+    beats:
+      - en: >-
+          In 2019, the association refused to register the original club for the new season amid financial
+          problems.
+        he: ב־2019 ההתאחדות סירבה לרשום את המועדון המקורי לעונה החדשה בשל קשיים כלכליים.
+        evidence:
+          - language: en
+            revision: 1388572893
+            entity: Q2259417
+            anchor: On 26 August 2019 the Israeli Football Federation refused
+    terms: []
+    years:
+      - 2019
+    opponents: []
+  - id: 5981-jerusalem
+    kind: derby
+    beats:
+      - en: >-
+          The Jerusalem derby is with Beitar Jerusalem. The history describes the two sides growing out of
+          different supporter communities.
+        he: >-
+          הדרבי הירושלמי הוא מול בית״ר ירושלים. ההיסטוריה מתארת את שני המועדונים כמי שצמחו מקהילות אוהדים
+          שונות.
+        evidence:
+          - language: en
+            revision: 1388572893
+            entity: Q2259417
+            anchor: All this played out to create the Jerusalem derby
+    terms: []
+    years: []
+    opponents:
+      - ifa-28-3595
+  - id: 5981-city
+    kind: city
+    beats:
+      - en: After playing at YMCA Stadium, Hapoel moved to its own stadium in the Katamon neighbourhood in 1955.
+        he: אחרי ששיחקה באצטדיון ימק״א, הפועל עברה ב־1955 לאצטדיון משלה בשכונת קטמון.
+        evidence:
+          - language: en
+            revision: 1388572893
+            entity: Q2259417
+            anchor: in the neighborhood of Katamon
+    terms: []
+    years:
+      - 1955
+    opponents: []

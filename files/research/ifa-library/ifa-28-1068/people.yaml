@@ -1,0 +1,89 @@
+records:
+  - id: 1068-squad
+    kind: squad
+    beats:
+      - en: >-
+          The senior squad in the Wikipedia revision checked on 7 December 2026.
+
+          Goalkeepers: Niv Antman, Samu, Daniel Cohen
+
+          Defenders: Grigori Morozov, Itay Ben Shabat, Denis Kulikov, Bakary Konaté, Alon Azugi, Olivier
+          Verdon, Amit Cohen, Karem Jaber (captain), Saba Khvadagiani, Benny Feldman
+
+          Midfielders: Dolev Haziza, Oz Bilu, Nadav Niddam, Liam Cohen, Maor Levi, Bassam Zarora, Omri Shamir,
+          Wylan Cyprien, Aziz Ouattara, Gabriel Simion (on loan from Universitatea Cluj)
+
+          Forwards: Isaac (on loan from Athletico Paranaense), Eylon Almog, Dor Hugi, Yarin Abuhatzera,
+          Oleksiy Talpa, Matheus Davó
+        he: >-
+          סגל הבוגרים לפי גרסת ויקיפדיה שנבדקה ב־7 בדצמבר 2026. השמות באיות המקור.
+
+          שוערים: Niv Antman, Samu, Daniel Cohen
+
+          מגינים: Grigori Morozov, Itay Ben Shabat, Denis Kulikov, Bakary Konaté, Alon Azugi, Olivier Verdon,
+          Amit Cohen, Karem Jaber (captain), Saba Khvadagiani, Benny Feldman
+
+          קשרים: Dolev Haziza, Oz Bilu, Nadav Niddam, Liam Cohen, Maor Levi, Bassam Zarora, Omri Shamir, Wylan
+          Cyprien, Aziz Ouattara, Gabriel Simion (on loan from Universitatea Cluj)
+
+          חלוצים: Isaac (on loan from Athletico Paranaense), Eylon Almog, Dor Hugi, Yarin Abuhatzera, Oleksiy
+          Talpa, Matheus Davó
+        evidence:
+          - language: en
+            revision: 1388585130
+            entity: Q426513
+            anchor: >-
+              No. Pos. Nation Player 1 GK ISR Niv Antman 2 DF RUS Grigori Morozov 4 DF ISR Itay Ben Shabat 5
+              DF ISR Denis Kulikov 6 DF MLI Bakary Konaté 7 FW BRA Isaac (on loan from Athletico Paranaense) 8
+              MF ISR Dolev Haziza 9 FW ISR Eylon Almog 10 MF ISR Oz Bilu 11 FW ISR Dor Hugi 12 DF ISR Alon
+              Azugi 13 MF ISR Nadav Niddam 14 MF ISR Liam Cohen 15 MF ISR Maor Levi 16 MF ISR Bassam Zarora |
+              No. Pos. Nation Player 17 FW ISR Yarin Abuhatzera 18 MF ISR Omri Shamir 21 FW UKR Oleksiy Talpa
+              22 GK POR Samu 23 DF BEN Olivier Verdon 24 DF ISR Amit Cohen 25 MF FRA Wylan Cyprien 26 DF ISR
+              Karem Jaber (captain) 32 MF CIV Aziz Ouattara 40 DF GEO Saba Khvadagiani 44 DF ISR Benny Feldman
+              75 GK ISR Daniel Cohen 83 FW BRA Matheus Davó 98 MF ROU Gabriel Simion (on loan from
+              Universitatea Cluj)
+    years:
+      - 2026
+      - 2027
+  - id: 1068-coach
+    kind: coach
+    beats:
+      - en: The club profile checked on 7 December 2026 names Ronny Levy as coach.
+        he: בפרופיל המועדון שנבדק ב־7 בדצמבר 2026 מופיע רוני לוי כמאמן.
+        evidence:
+          - language: en
+            revision: 1388585130
+            entity: Q426513
+            anchor: Manager | Ronny Levy
+          - language: he
+            revision: 44259908
+            entity: Q426513
+            anchor: מאמן | רוני לוי
+    years:
+      - 2026
+      - 2027
+  - id: 1068-spiegler
+    kind: legend
+    beats:
+      - en: >-
+          Mordechai Spiegler is one of the names I associate with the first title. The Hebrew history lists 13
+          goals for him in 1970–71.
+        he: מרדכי שפיגלר הוא אחד השמות שאני מקשר לאליפות הראשונה. לפי הערך בעברית, הוא כבש 13 שערים ב־1970/71.
+        evidence:
+          - language: he
+            revision: 44259908
+            entity: Q426513
+            anchor: 1970/1971 | מרדכי שפיגלר
+      - en: That’s the part of Maccabi Netanya's story that makes this person stand out to me.
+        he: זה הפרק בסיפור של מכבי נתניה שהופך את הדמות הזאת למיוחדת בעיניי.
+        evidence:
+          - language: he
+            revision: 44259908
+            entity: Q426513
+            anchor: 1970/1971 | מרדכי שפיגלר
+    terms:
+      - Mordechai Spiegler
+      - מרדכי שפיגלר
+    years:
+      - 1970
+    opponents: []

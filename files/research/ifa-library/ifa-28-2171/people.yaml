@@ -1,0 +1,90 @@
+records:
+  - id: 2171-squad
+    kind: squad
+    beats:
+      - en: >-
+          The senior squad in the Wikipedia revision checked on 7 December 2026.
+
+          Goalkeepers: Ofir Marciano, Marco Wolff, Yonatan Shani
+
+          Defenders: Guy Mizrahi, Matan Baltaxa, Miguel Vítor (captain), Pedro Amador, Itay Rotman, Ofir
+          Davidzada, Idan Nachmias, Djibril Diop
+
+          Midfielders: Eliel Peretz, Mohammed Kna'an, Dan Bitton (Vice-captain), Amir Ganah, Amankwah Forson
+          (on loan from Norwich City), Lucas Ventura, Yoni Stoyanov, Niv Yehoshua
+
+          Forwards: Zahi Ahmed, Yonas Malede, Amit Ohana, Javon East, Muhammad Abu Rumi, Igor Zlatanović, João
+          Victor, Adrián Ugarriza
+        he: >-
+          סגל הבוגרים לפי גרסת ויקיפדיה שנבדקה ב־7 בדצמבר 2026. השמות באיות המקור.
+
+          שוערים: Ofir Marciano, Marco Wolff, Yonatan Shani
+
+          מגינים: Guy Mizrahi, Matan Baltaxa, Miguel Vítor (captain), Pedro Amador, Itay Rotman, Ofir
+          Davidzada, Idan Nachmias, Djibril Diop
+
+          קשרים: Eliel Peretz, Mohammed Kna'an, Dan Bitton (Vice-captain), Amir Ganah, Amankwah Forson (on
+          loan from Norwich City), Lucas Ventura, Yoni Stoyanov, Niv Yehoshua
+
+          חלוצים: Zahi Ahmed, Yonas Malede, Amit Ohana, Javon East, Muhammad Abu Rumi, Igor Zlatanović, João
+          Victor, Adrián Ugarriza
+        evidence:
+          - language: en
+            revision: 1389990475
+            entity: Q986529
+            anchor: >-
+              No. Pos. Nation Player 1 GK ISR Ofir Marciano 2 DF ISR Guy Mizrahi 3 DF ISR Matan Baltaxa 4 DF
+              ISR Miguel Vítor (captain) 5 DF POR Pedro Amador 7 MF ISR Eliel Peretz 8 MF ISR Mohammed Kna'an
+              9 FW ISR Zahi Ahmed 10 MF ISR Dan Bitton (Vice-captain) 11 MF ISR Amir Ganah 12 DF ISR Itay
+              Rotman 13 DF ISR Ofir Davidzada 14 FW ISR Yonas Malede 15 DF ISR Idan Nachmias | No. Pos. Nation
+              Player 17 MF GHA Amankwah Forson (on loan from Norwich City) 19 FW ISR Amit Ohana 20 FW JAM
+              Javon East 25 MF BRA Lucas Ventura 27 MF BUL Yoni Stoyanov 28 MF ISR Niv Yehoshua 34 GK ARG
+              Marco Wolff 36 GK ISR Yonatan Shani 44 DF SEN Djibril Diop 45 FW ISR Muhammad Abu Rumi 66 FW SRB
+              Igor Zlatanović 70 FW BRA João Victor 90 FW PER Adrián Ugarriza
+    years:
+      - 2026
+      - 2027
+  - id: 2171-coach
+    kind: coach
+    beats:
+      - en: The club profile checked on 7 December 2026 names Ran Kozuch as coach.
+        he: בפרופיל המועדון שנבדק ב־7 בדצמבר 2026 מופיע רן קוז'וך כמאמן.
+        evidence:
+          - language: en
+            revision: 1389990475
+            entity: Q986529
+            anchor: Head coach | Ran Kozuch
+          - language: he
+            revision: 44346602
+            entity: Q986529
+            anchor: מאמן | רן קוז'וך
+    years:
+      - 2026
+      - 2027
+  - id: 2171-avitan
+    kind: legend
+    beats:
+      - en: >-
+          Shalom Avitan is part of the story of Beer Sheva's early top-flight years. He joined in 1972–73 and
+          helped the team improve after a poor start.
+        he: >-
+          שלום אביטן הוא חלק מסיפור השנים הראשונות בליגה הבכירה. הוא הצטרף ב־1972/73 ועזר לקבוצה להשתפר אחרי
+          פתיחה קשה.
+        evidence:
+          - language: en
+            revision: 1389990475
+            entity: Q986529
+            anchor: joined by the pioneer Shalom Avitan
+      - en: That’s the part of Hapoel Beer Sheva's story that makes this person stand out to me.
+        he: זה הפרק בסיפור של הפועל באר שבע שהופך את הדמות הזאת למיוחדת בעיניי.
+        evidence:
+          - language: en
+            revision: 1389990475
+            entity: Q986529
+            anchor: joined by the pioneer Shalom Avitan
+    terms:
+      - Shalom Avitan
+      - שלום אביטן
+    years:
+      - 1972
+    opponents: []

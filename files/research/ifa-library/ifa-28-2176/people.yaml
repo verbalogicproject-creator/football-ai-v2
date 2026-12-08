@@ -1,0 +1,217 @@
+records:
+  - id: 2176-squad
+    kind: squad
+    years:
+      - 2026
+      - 2027
+    beats:
+      - en: >-
+          Senior squad as listed on 7 December 2026.
+
+          D. Benyamini, A. Tzur, Y. Bazdog, R. Baranes, Dušan Matović, Chico, F. Mayembo, D. Leidner, T.
+          Archel, O. Israelov, S. Piven, O. Gelbard, Y. Leliendal, A. Kraev, Y. Ferber, E. Kancepolsky, R.
+          Alkukin, I. Shavit, A. Lemkin, D. Owusu, Falcão, O. Levy, Roy Korine, Emmanuel Boateng, Alexandre
+          Silva, S. Turiel, Anas Mahamid, M. Buskila, D. Dappa, Omri Altman, Marcus Coco
+        he: >-
+          סגל הבוגרים כפי שנרשם ב־7 בדצמבר 2026. השמות להלן באיות המקור.
+
+          D. Benyamini, A. Tzur, Y. Bazdog, R. Baranes, Dušan Matović, Chico, F. Mayembo, D. Leidner, T.
+          Archel, O. Israelov, S. Piven, O. Gelbard, Y. Leliendal, A. Kraev, Y. Ferber, E. Kancepolsky, R.
+          Alkukin, I. Shavit, A. Lemkin, D. Owusu, Falcão, O. Levy, Roy Korine, Emmanuel Boateng, Alexandre
+          Silva, S. Turiel, Anas Mahamid, M. Buskila, D. Dappa, Omri Altman, Marcus Coco
+        evidence:
+          - capture: library-hta-squad.txt
+            url: https://www.uefa.com/nationalassociations/teams/59869--h-tel-aviv/squad/
+            title: Senior squad
+            publisher: UEFA
+            language: en
+            checked: '2026-12-07T12:35:01.072Z'
+            passage: "\
+              L18: ## Goalkeepers\n\
+              L19:\u0020\n\
+              L20: Nationality Age 1 D. Benyamini\n\
+              L21:\u0020\n\
+              L22: ISR\n\
+              L23:\u0020\n\
+              L24: ISR 21 22 A. Tzur\n\
+              L25:\u0020\n\
+              L26: ISR\n\
+              L27:\u0020\n\
+              L28: ISR 28 33 Y. Bazdog\n\
+              L29:\u0020\n\
+              L30: ISR\n\
+              L31:\u0020\n\
+              L32: ISR 17 99 R. Baranes\n\
+              L33:\u0020\n\
+              L34: ISR\n\
+              L35:\u0020\n\
+              L36: ISR 25\n\
+              L37: ## Defenders\n\
+              L38:\u0020\n\
+              L39: Nationality Age Dušan Matović Matović\n\
+              L40:\u0020\n\
+              L41: SRB\n\
+              L42:\u0020\n\
+              L43: SRB 43 4 Chico\n\
+              L44:\u0020\n\
+              L45: BRA\n\
+              L46:\u0020\n\
+              L47: BRA 28 5 F. Mayembo\n\
+              L48:\u0020\n\
+              L49: CGO\n\
+              L50:\u0020\n\
+              L51: CGO 30 16 D. Leidner\n\
+              L52:\u0020\n\
+              L53: ISR\n\
+              L54:\u0020\n\
+              L55: ISR 24 18 T. Archel\n\
+              L56:\u0020\n\
+              L57: ISR\n\
+              L58:\u0020\n\
+              L59: ISR 23 20 O. Israelov\n\
+              L60:\u0020\n\
+              L61: ISR\n\
+              L62:\u0020\n\
+              L63: ISR 22 21 S. Piven\n\
+              L64:\u0020\n\
+              L65: ISR\n\
+              L66:\u0020\n\
+              L67: ISR 31 24 O. Gelbard\n\
+              L68:\u0020\n\
+              L69: ISR\n\
+              L70:\u0020\n\
+              L71: ISR 20 32 Y. Leliendal\n\
+              L72:\u0020\n\
+              L73: SUR\n\
+              L74:\u0020\n\
+              L75: SUR 24\n\
+              L76: ## Midfielders\n\
+              L77:\u0020\n\
+              L78: Nationality Age 6 A. Kraev\n\
+              L79:\u0020\n\
+              L80: BUL\n\
+              L81:\u0020\n\
+              L82: BUL 27 8 Y. Ferber\n\
+              L83:\u0020\n\
+              L84: ISR\n\
+              L85:\u0020\n\
+              L86: ISR 25 14 E. Kancepolsky\n\
+              L87:\u0020\n\
+              L88: ISR\n\
+              L89:\u0020\n\
+              L90: ISR 22 15 R. Alkukin\n\
+              L91:\u0020\n\
+              L92: ISR\n\
+              L93:\u0020\n\
+              L94: ISR 22 17 I. Shavit\n\
+              L95:\u0020\n\
+              L96: ISR\n\
+              L97:\u0020\n\
+              L98: ISR 19 23 A. Lemkin\n\
+              L99:\u0020\n\
+              L100: ISR\n\
+              L101:\u0020\n\
+              L102: ISR 21 35 D. Owusu\n\
+              L103:\u0020\n\
+              L104: GHA\n\
+              L105:\u0020\n\
+              L106: GHA 20 98 Falcão\n\
+              L107:\u0020\n\
+              L108: BRA\n\
+              L109:\u0020\n\
+              L110: BRA 28\n\
+              L111: ## Forwards\n\
+              L112:\u0020\n\
+              L113: Nationality Age O. Levy\n\
+              L114:\u0020\n\
+              L115: ISR\n\
+              L116:\u0020\n\
+              L117: ISR 18 7 Roy Korine Korine\n\
+              L118:\u0020\n\
+              L119: ISR\n\
+              L120:\u0020\n\
+              L121: ISR 24 9 Emmanuel Boateng Boateng\n\
+              L122:\u0020\n\
+              L123: GHA\n\
+              L124:\u0020\n\
+              L125: GHA 30 10 Alexandre Silva Alexandre Silva\n\
+              L126:\u0020\n\
+              L127: POR\n\
+              L128:\u0020\n\
+              L129: POR 29 11 S. Turiel\n\
+              L130:\u0020\n\
+              L131: ISR\n\
+              L132:\u0020\n\
+              L133: ISR 25 19 Anas Mahamid Mahamid\n\
+              L134:\u0020\n\
+              L135: ISR\n\
+              L136:\u0020\n\
+              L137: ISR 28 27 M. Buskila\n\
+              L138:\u0020\n\
+              L139: ISR\n\
+              L140:\u0020\n\
+              L141: ISR 22 44 D. Dappa\n\
+              L142:\u0020\n\
+              L143: ISR\n\
+              L144:\u0020\n\
+              L145: ISR 19 51 Omri Altman Altman\n\
+              L146:\u0020\n\
+              L147: ISR\n\
+              L148:\u0020\n\
+              L149: ISR 32 97 Marcus Coco Coco\n\
+              L150:\u0020\n\
+              L151: GLP\n\
+              L152:\u0020\n\
+              L153: GLP 30\n\
+              L154: ## Coach\n\
+              L155:\u0020\n\
+              L156: Elyaniv Barda\n\
+              L157:\u0020\n\
+              L158: ISR\n\
+              L159:"
+  - id: 2176-coach
+    kind: coach
+    years:
+      - 2026
+      - 2027
+    beats:
+      - en: The IFA lists Elyaniv BARDA as team coach, checked 7 December 2026.
+        he: לפי ההתאחדות, המאמן הוא אליניב ברדה. נבדק ב־7 בדצמבר 2026.
+        evidence:
+          - capture: library-coaches.txt
+            url: >-
+              https://www.football.org.il/en/team-details/?itemid=%7B866EB40E-3546-4B11-B638-A7A19D5EE42A%7D&season_id=28&team_id=2176
+            title: Team officials
+            publisher: Israel Football Association
+            language: en
+            checked: '2026-12-07T12:35:01.072Z'
+            passage: Elyaniv BARDA Team coach
+  - id: 2176-kashtan
+    kind: legend
+    terms:
+      - Dror Kashtan
+      - דרור קשטן
+    years:
+      - 2011
+      - 2012
+    beats:
+      - en: >-
+          Dror Kashtan is one of the coaches I'd tell a new Hapoel fan about. He returned at the start of
+          2011–12 after Eli Guttman left.
+        he: דרור קשטן הוא אחד המאמנים שהייתי מספר עליהם לאוהד חדש. הוא חזר בתחילת 2011/12 אחרי שאלי גוטמן עזב.
+        evidence:
+          - language: en
+            revision: 1387968954
+            entity: Q206585
+            anchor: The club's legendary coach, Dror Kashtan, returned
+      - en: >-
+          His return came during a change of ownership and a period when several players had left. For me it
+          captures how quickly the mood around the club can change.
+        he: >-
+          החזרה שלו באה בתקופה של חילופי בעלות ועזיבת שחקנים. בעיניי זה ממחיש כמה מהר האווירה במועדון יכולה
+          להשתנות.
+        evidence:
+          - language: en
+            revision: 1387968954
+            entity: Q206585
+            anchor: The club's legendary coach, Dror Kashtan, returned

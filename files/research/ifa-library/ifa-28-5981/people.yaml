@@ -1,0 +1,87 @@
+records:
+  - id: 5981-squad
+    kind: squad
+    beats:
+      - en: >-
+          The senior squad in the Wikipedia revision checked on 7 December 2026.
+
+          Goalkeepers: Ben Gordin (on loan from Hapoel Be'er Sheva), Guy Bar, Nadav Zamir, Ilay Tovim
+
+          Defenders: Noam Malmoud, Yonathan Laish, Omer Agvadish, Li On Mizrahi, Ofek Nadir, Tamir Haimovich,
+          Idan Cohen, Zuberu Sharani
+
+          Midfielders: Ilay Madmon, Edward Chilufya (on loan from Midtjylland), Yanai Distelfeld, Omer Abuhav,
+          Ayano Preda, Netanel Shiferaw, Christ Tiéhi
+
+          Forwards: Vitalie Damascan, Sani Abdulsalam, Andrew Idoko, Mohamed Diab, Israel Dappa, Ohad Almagor
+        he: >-
+          סגל הבוגרים לפי גרסת ויקיפדיה שנבדקה ב־7 בדצמבר 2026. השמות באיות המקור.
+
+          שוערים: Ben Gordin (on loan from Hapoel Be'er Sheva), Guy Bar, Nadav Zamir, Ilay Tovim
+
+          מגינים: Noam Malmoud, Yonathan Laish, Omer Agvadish, Li On Mizrahi, Ofek Nadir, Tamir Haimovich,
+          Idan Cohen, Zuberu Sharani
+
+          קשרים: Ilay Madmon, Edward Chilufya (on loan from Midtjylland), Yanai Distelfeld, Omer Abuhav, Ayano
+          Preda, Netanel Shiferaw, Christ Tiéhi
+
+          חלוצים: Vitalie Damascan, Sani Abdulsalam, Andrew Idoko, Mohamed Diab, Israel Dappa, Ohad Almagor
+        evidence:
+          - language: en
+            revision: 1388572893
+            entity: Q2259417
+            anchor: >-
+              No. Pos. Nation Player 1 GK ISR Ben Gordin (on loan from Hapoel Be'er Sheva) 3 DF ISR Noam
+              Malmoud 4 DF ISR Yonathan Laish 8 MF ISR Ilay Madmon 9 MF ZAM Edward Chilufya (on loan from
+              Midtjylland) 10 FW MDA Vitalie Damascan 11 MF ISR Yanai Distelfeld 13 GK USA Guy Bar 14 MF ISR
+              Omer Abuhav 16 DF ISR Omer Agvadish 17 FW NGA Sani Abdulsalam 18 DF ISR Li On Mizrahi 20 DF ISR
+              Ofek Nadir | No. Pos. Nation Player 21 MF ISR Ayano Preda 22 DF ISR Tamir Haimovich 23 MF ISR
+              Netanel Shiferaw 25 FW NGA Andrew Idoko 26 DF ISR Idan Cohen 27 FW ISR Mohamed Diab 33 FW ISR
+              Israel Dappa 55 GK ISR Nadav Zamir 70 DF TOG Zuberu Sharani 77 FW ISR Ohad Almagor 91 MF CIV
+              Christ Tiéhi 95 GK ISR Ilay Tovim
+    years:
+      - 2026
+      - 2027
+  - id: 5981-coach
+    kind: coach
+    beats:
+      - en: The club profile checked on 7 December 2026 names Lior Zada as coach.
+        he: בפרופיל המועדון שנבדק ב־7 בדצמבר 2026 מופיע ליאור זדה כמאמן.
+        evidence:
+          - language: en
+            revision: 1388572893
+            entity: Q2259417
+            anchor: Manager | Lior Zada
+          - language: he
+            revision: 44324164
+            entity: Q2259417
+            anchor: מאמן | ישראל ליאור זדה
+    years:
+      - 2026
+      - 2027
+  - id: 5981-rimoz
+    kind: legend
+    beats:
+      - en: >-
+          Eli Ben Rimoz is one of the symbols of the club’s earlier history. The Hebrew club history names him
+          as its all-time leading scorer.
+        he: >-
+          אלי בן רימוז׳ הוא אחד מסמלי ההיסטוריה של המועדון. הערך בעברית מציין אותו כמלך השערים של המועדון בכל
+          הזמנים.
+        evidence:
+          - language: he
+            revision: 44324164
+            entity: Q2259417
+            anchor: אלי בן רימוז', מלך השערים
+      - en: That’s the part of Hapoel Jerusalem's story that makes this person stand out to me.
+        he: זה הפרק בסיפור של הפועל ירושלים שהופך את הדמות הזאת למיוחדת בעיניי.
+        evidence:
+          - language: he
+            revision: 44324164
+            entity: Q2259417
+            anchor: אלי בן רימוז', מלך השערים
+    terms:
+      - Eli Ben Rimoz
+      - אלי בן רימוז
+    years: []
+    opponents: []

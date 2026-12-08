@@ -1,0 +1,91 @@
+records:
+  - id: 1005-squad
+    kind: squad
+    beats:
+      - en: >-
+          The senior squad in the Wikipedia revision checked on 7 December 2026.
+
+          Goalkeepers: Omer Nir'on (on loan from Maccabi Netanya), Shareef Keouf, Omri Glazer (vice-captain),
+          Glenn Alvin
+
+          Defenders: Eli Dasa, Sean Goldberg, Yinon Feingezicht, Nigel Lonwijk, Zohar Zasno, Jelle Bataille,
+          Pierre Cornud, Noam Sztejfman, Elad Amir, Arad Gaist, Pedrão, Wenderson Tsunami
+
+          Midfielders: Ali Mohamed (3rd captain), Yair Mordechai, Yarin Levi, Bruninho, Kenny Saief, Ethan
+          Azoulay, Eyad Khalaily, Pedro Brazão, Amit Arazi, Navot Ratner
+
+          Forwards: Andrija Novakovich, Kenji Gorré (captain), Guy Melamed, Silva Kani, Adam Grimberg, Liam
+          Luski, Cédric Don
+        he: >-
+          סגל הבוגרים לפי גרסת ויקיפדיה שנבדקה ב־7 בדצמבר 2026. השמות באיות המקור.
+
+          שוערים: Omer Nir'on (on loan from Maccabi Netanya), Shareef Keouf, Omri Glazer (vice-captain), Glenn
+          Alvin
+
+          מגינים: Eli Dasa, Sean Goldberg, Yinon Feingezicht, Nigel Lonwijk, Zohar Zasno, Jelle Bataille,
+          Pierre Cornud, Noam Sztejfman, Elad Amir, Arad Gaist, Pedrão, Wenderson Tsunami
+
+          קשרים: Ali Mohamed (3rd captain), Yair Mordechai, Yarin Levi, Bruninho, Kenny Saief, Ethan Azoulay,
+          Eyad Khalaily, Pedro Brazão, Amit Arazi, Navot Ratner
+
+          חלוצים: Andrija Novakovich, Kenji Gorré (captain), Guy Melamed, Silva Kani, Adam Grimberg, Liam
+          Luski, Cédric Don
+        evidence:
+          - language: en
+            revision: 1389381589
+            entity: Q2129100
+            anchor: >-
+              No. Pos. Nation Player 1 GK ISR Omer Nir'on (on loan from Maccabi Netanya) 2 DF ISR Eli Dasa 3
+              DF ISR Sean Goldberg 4 MF NIG Ali Mohamed (3rd captain) 7 MF ISR Yair Mordechai 8 MF ISR Yarin
+              Levi 9 FW USA Andrija Novakovich 10 MF BRA Bruninho 11 FW CUW Kenji Gorré (captain) 16 MF USA
+              Kenny Saief 17 DF ISR Yinon Feingezicht 18 FW ISR Guy Melamed 19 MF ISR Ethan Azoulay 21 DF SUR
+              Nigel Lonwijk 22 DF ISR Zohar Zasno 25 DF BEL Jelle Bataille 26 FW TOG Silva Kani | No. Pos.
+              Nation Player 27 DF FRA Pierre Cornud 29 MF ISR Eyad Khalaily 30 MF POR Pedro Brazão 31 MF ISR
+              Amit Arazi 35 DF ISR Noam Sztejfman 36 MF ISR Navot Ratner 37 DF ISR Elad Amir 38 FW ISR Adam
+              Grimberg 39 DF ISR Arad Gaist 40 GK ISR Shareef Keouf 42 FW ISR Liam Luski 44 DF BRA Pedrão 45
+              FW CIV Cédric Don 55 GK ISR Omri Glazer (vice-captain) 66 DF BRA Wenderson Tsunami 90 GK ISR
+              Glenn Alvin
+    years:
+      - 2026
+      - 2027
+  - id: 1005-coach
+    kind: coach
+    beats:
+      - en: The club profile checked on 7 December 2026 names Ran Ben-Shimon as coach.
+        he: בפרופיל המועדון שנבדק ב־7 בדצמבר 2026 מופיע רן בן שמעון כמאמן.
+        evidence:
+          - language: en
+            revision: 1389381589
+            entity: Q2129100
+            anchor: Head coach | Ran Ben-Shimon
+          - language: he
+            revision: 44260527
+            entity: Q2129100
+            anchor: מאמן | ישראל רן בן שמעון
+    years:
+      - 2026
+      - 2027
+  - id: 1005-legend
+    kind: legend
+    beats:
+      - en: >-
+          Avi Ran is a goalkeeper I’d start with. Shlomo Sharf built the defence around him even though the
+          team lined up with four strikers.
+        he: אבי רן הוא שוער שהייתי מתחיל איתו. שלמה שרף בנה סביבו את ההגנה גם כשהקבוצה שיחקה עם ארבעה חלוצים.
+        evidence:
+          - language: en
+            revision: 1389381589
+            entity: Q2129100
+            anchor: Sharf's team played with 4 strikers
+      - en: That’s the part of Maccabi Haifa's story that makes this person stand out to me.
+        he: זה הפרק בסיפור של מכבי חיפה שהופך את הדמות הזאת למיוחדת בעיניי.
+        evidence:
+          - language: en
+            revision: 1389381589
+            entity: Q2129100
+            anchor: Sharf's team played with 4 strikers
+    terms:
+      - Avi Ran
+      - אבי רן
+    years: []
+    opponents: []

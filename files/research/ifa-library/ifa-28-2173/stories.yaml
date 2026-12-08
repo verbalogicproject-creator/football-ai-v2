@@ -1,0 +1,76 @@
+records:
+  - id: 2173-title
+    kind: glory
+    beats:
+      - en: >-
+          Hapoel Petah Tikva won its first championship in 1955 and became the first title winner from outside
+          Tel Aviv.
+        he: הפועל פתח תקווה זכתה באליפות הראשונה ב־1955 והייתה לאלופה הראשונה מחוץ לתל אביב.
+        evidence:
+          - language: en
+            revision: 1388575983
+            entity: Q1130537
+            anchor: won its first championship in 1955
+    terms: []
+    years:
+      - 1955
+    opponents: []
+  - id: 2173-cup
+    kind: glory
+    beats:
+      - en: Our first State Cup came in 1957, beating Maccabi Jaffa 2–1 in the final.
+        he: גביע המדינה הראשון שלנו הגיע ב־1957, עם ניצחון 2–1 על מכבי יפו בגמר.
+        evidence:
+          - language: en
+            revision: 1388575983
+            entity: Q1130537
+            anchor: won its first state cup after beating Maccabi Jaffa
+    terms: []
+    years:
+      - 1957
+    opponents: []
+  - id: 2173-end
+    kind: hardship
+    beats:
+      - en: >-
+          The title streak ended in 1964. In 1968 we were runners-up in the league and lost the cup final to
+          Bnei Yehuda.
+        he: רצף האליפויות הסתיים ב־1964. ב־1968 סיימנו כסגני האלופה והפסדנו לבני יהודה בגמר הגביע.
+        evidence:
+          - language: en
+            revision: 1388575983
+            entity: Q1130537
+            anchor: The streak ended in 1964
+    terms: []
+    years:
+      - 1964
+      - 1968
+    opponents: []
+  - id: 2173-lower
+    kind: hardship
+    beats:
+      - en: In 1969 Hapoel found itself in the lower part of the table after leading players had retired.
+        he: ב־1969 הפועל מצאה את עצמה בחלק התחתון של הטבלה אחרי פרישת שחקנים מובילים.
+        evidence:
+          - language: en
+            revision: 1388575983
+            entity: Q1130537
+            anchor: In 1969, Hapoel Petah Tikva found itself
+    terms: []
+    years:
+      - 1969
+    opponents: []
+  - id: 2173-city
+    kind: city
+    beats:
+      - en: HaMoshava opened at the end of 2011 and replaced the old municipal stadium as our home.
+        he: אצטדיון המושבה נפתח בסוף 2011 והחליף את האצטדיון העירוני הישן כמגרש הביתי שלנו.
+        evidence:
+          - language: en
+            revision: 1388575983
+            entity: Q1130537
+            anchor: which opened at the end of 2011
+    terms: []
+    years:
+      - 2011
+    opponents: []

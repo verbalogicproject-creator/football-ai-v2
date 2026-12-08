@@ -1,0 +1,74 @@
+records:
+  - id: 1064-first-cup
+    kind: glory
+    beats:
+      - en: The first trophy was the 1935 cup. We beat Hakoah Tel Aviv 1–0 in the final.
+        he: התואר הראשון היה הגביע ב־1935. ניצחנו את הכח תל אביב 1–0 בגמר.
+        evidence:
+          - language: en
+            revision: 1388678466
+            entity: Q49711
+            anchor: In 1935 they won their first piece of silverware
+    terms: []
+    years:
+      - 1935
+    opponents: []
+  - id: 1064-cup-52
+    kind: glory
+    beats:
+      - en: >-
+          In 1951–52 we came second in the league and beat those champions, Maccabi Tel Aviv, 1–0 in the State
+          Cup final.
+        he: ב־1951/52 סיימנו במקום השני וניצחנו 1–0 את האלופה מכבי תל אביב בגמר גביע המדינה.
+        evidence:
+          - language: en
+            revision: 1388678466
+            entity: Q49711
+            anchor: In the next season (1951–52
+    terms: []
+    years:
+      - 1951
+    opponents: []
+  - id: 1064-cup-loss
+    kind: hardship
+    beats:
+      - en: We returned to the cup final in 1939 and lost 2–1 to Hapoel Tel Aviv.
+        he: ב־1939 חזרנו לגמר הגביע והפסדנו 2–1 להפועל תל אביב.
+        evidence:
+          - language: en
+            revision: 1388678466
+            entity: Q49711
+            anchor: In 1939 they reached the final again
+    terms: []
+    years:
+      - 1939
+    opponents: []
+  - id: 1064-drop
+    kind: hardship
+    beats:
+      - en: >-
+          After finishing second from bottom in 1970–71 we went down, then came straight back as Liga Alef
+          champions.
+        he: אחרי שסיימנו במקום הלפני אחרון ב־1970/71 ירדנו, ואז חזרנו מיד כאלופי ליגה א׳.
+        evidence:
+          - language: en
+            revision: 1388678466
+            entity: Q49711
+            anchor: At the end of the 1970–71 season
+    terms: []
+    years:
+      - 1970
+    opponents: []
+  - id: 1064-city
+    kind: city
+    beats:
+      - en: After leaving its old ground, Maccabi shared Petah Tikva Municipal Stadium with Hapoel.
+        he: אחרי שעזבה את המגרש הישן, מכבי חלקה עם הפועל את האצטדיון העירוני של פתח תקווה.
+        evidence:
+          - language: en
+            revision: 1388678466
+            entity: Q49711
+            anchor: they shared the 6,768-capacity Petah Tikva Municipal Stadium
+    terms: []
+    years: []
+    opponents: []

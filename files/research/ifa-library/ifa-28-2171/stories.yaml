@@ -1,0 +1,94 @@
+records:
+  - id: 2171-first-game
+    kind: glory
+    beats:
+      - en: The first match is a good story. Beer Sheva beat Hapoel Mefalsim 5–4 on 1 May 1950.
+        he: המשחק הראשון הוא סיפור טוב. באר שבע ניצחה את הפועל מפלסים 5–4 ב־1 במאי 1950.
+        evidence:
+          - language: en
+            revision: 1389990475
+            entity: Q986529
+            anchor: played for the first time on 1 May 1950
+    terms: []
+    years:
+      - 1950
+    opponents: []
+  - id: 2171-first-title
+    kind: glory
+    beats:
+      - en: The first league championship came in 1974–75 under Amazia Levkovich.
+        he: האליפות הראשונה הגיעה ב־1974/75 בהדרכת אמציה לבקוביץ׳.
+        evidence:
+          - language: en
+            revision: 1389990475
+            entity: Q986529
+            anchor: the first championship under Levkovich (1974–75)
+    terms: []
+    years:
+      - 1974
+    opponents: []
+  - id: 2171-afula
+    kind: hardship
+    beats:
+      - en: >-
+          In the 1958–59 promotion tests, Beer Sheva lost the opening match 5–0 to Hapoel Afula. Coach Lonia
+          Dvorin resigned.
+        he: במבחני העלייה של 1958/59 באר שבע הפסידה 5–0 להפועל עפולה במשחק הראשון. המאמן לוניה דבורין התפטר.
+        evidence:
+          - language: en
+            revision: 1389990475
+            entity: Q986529
+            anchor: lost 0–5 to Hapoel Afula
+    terms: []
+    years:
+      - 1958
+    opponents: []
+  - id: 2171-slow-start
+    kind: hardship
+    beats:
+      - en: >-
+          The 1961–62 season opened with five games and no points. The club replaced Rober Eryol with
+          returning coach Yechiel Mor.
+        he: עונת 1961/62 נפתחה בחמישה משחקים ללא נקודות. יחיאל מור חזר להחליף את רובר אריול.
+        evidence:
+          - language: en
+            revision: 1389990475
+            entity: Q986529
+            anchor: after five matches Be'er Sheva remained without points
+    terms: []
+    years:
+      - 1961
+    opponents: []
+  - id: 2171-city
+    kind: city
+    beats:
+      - en: An early home was in Beer Sheva’s Old City. The club moved to Vasermil in 1960.
+        he: המגרש הישן היה בעיר העתיקה של באר שבע. המועדון עבר לווסרמיל ב־1960.
+        evidence:
+          - language: en
+            revision: 1389990475
+            entity: Q986529
+            anchor: the old city of Be'er Sheva
+    terms: []
+    years:
+      - 1960
+    opponents: []
+  - id: 2171-title-rival
+    kind: derby
+    beats:
+      - en: >-
+          Beitar Jerusalem were our rivals in the 1975–76 title race. In the closing round, Beer Sheva faced
+          Maccabi Jaffa to decide the championship.
+        he: >-
+          בית״ר ירושלים הייתה היריבה שלנו במאבק האליפות של 1975/76. במחזור הנעילה באר שבע פגשה את מכבי יפו
+          למשחק מכריע.
+        evidence:
+          - language: en
+            revision: 1389990475
+            entity: Q986529
+            anchor: she fought for the first place against Beitar Jerusalem
+    terms: []
+    years:
+      - 1975
+    opponents:
+      - ifa-28-3595

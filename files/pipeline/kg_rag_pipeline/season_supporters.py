@@ -1,16 +1,32 @@
 """Offline supporters registered from provider-scoped season packs."""
 
 import json
+import os
 from pathlib import Path
 import re
 
-from . import supporter_history
+from . import ifa_edition, supporter_history
+
+PACKS = Path(__file__).parent / "packs/football"
+
+
+def ifa_pack_path(preview=None):
+    if not preview:
+        return PACKS / "season-ifa.json"
+    path = Path(preview).resolve(strict=True)
+    if path.is_dir():
+        path = (path / "season-ifa.json").resolve(strict=True)
+    if not path.is_file():
+        raise ValueError(f"IFA preview must point to a season pack file: {path}")
+    return path
+
 
 LEAGUES = []
 CLUBS = {}
-for filename in sorted(
-    (Path(__file__).parent / "packs/football").glob("season-*.json")
-):
+preview = os.environ.get("FOOTBALL_PREVIEW_IFA_PACK")
+for filename in sorted(PACKS.glob("season-*.json")):
+    if preview and filename.name == "season-ifa.json":
+        filename = ifa_pack_path(preview)
     pack = json.loads(filename.read_text(encoding="utf8"))
     supporter_history.EVIDENCE.update(pack["sources"])
     roster = []
@@ -41,11 +57,41 @@ QUESTIONS = {
     "sub": ("Which of our scorers came off the bench?", "מי מהמחליפים שלנו כבש?"),
 }
 
+CASUAL = (
+    (r"(?:hi|hello|hey|hiya|hey there|good (?:morning|afternoon|evening)|שלום|הי+|אהלן|בוקר טוב|ערב טוב)"
+     r"(?: (?:מה נשמע|מה קורה|מה שלומך|how are you|how s it going))?",
+     "Hey! Good to have you here. What’s on your mind?",
+     "היי! איזה כיף שבאת. על מה בא לך לדבר?"),
+    (r"how are you(?: doing)?|how s it going|what s up|מה נשמע|מה קורה|מה שלומך|איך הולך",
+     "Glad to talk football with you. How are you doing?",
+     "תמיד כיף לדבר כדורגל. מה שלומך?"),
+    (r"thanks(?: a lot)?|thank you(?: so much)?|cheers|תודה(?: רבה)?|תודה לך",
+     "Anytime. I’m here if you want to keep chatting.",
+     "בשמחה! אני פה אם בא לך להמשיך לדבר."),
+    (r"what (?:a|an) (?:match|game|result)|that was (?:fun|rough|brilliant|amazing|tough)|איזה (?:משחק|טירוף|כיף)|איזו (?:תוצאה|אכזבה)",
+     "That’s the kind of thing you want to talk through with another fan. How did it feel for you?",
+     "בשביל רגעים כאלה כיף לדבר עם עוד אוהדים. איך זה הרגיש לך?"),
+)
+
+
+def casual_answer(question, prior):
+    q = ifa_edition.normalize(question)
+    for pattern, en, he in CASUAL:
+        if re.fullmatch(pattern, q):
+            text = he if re.search("[א-ת]", q) else en
+            return dict(ifa_edition.reply(text, []), discussion=dict(prior))
+    return None
+
 
 def suggestions(member):
-    _, club = member
+    pack, club = member
+    m = pack["match"]
+    available = set(club["answers"])
+    if any(club["id"].endswith("-" + m[k]) for k in ("home", "away")):
+        available.update(("score", "half", "equaliser", "sub"))
     return [
-        q for topic, pair in QUESTIONS.items() if topic != "coach" for q in pair
+        q for topic, pair in QUESTIONS.items()
+        if topic != "coach" and topic in available for q in pair
     ] + [
         section_question(k, lang)
         for k, v in club["answers"].items()
@@ -66,19 +112,23 @@ def context(member):
         next(c for c in pack["clubs"] if c["id"].endswith("-" + m[k]))
         for k in ("home", "away")
     ]
-    at_home = club == home
-    fixture = dict(
-        home=home["name"],
-        away=away["name"],
-        at_home=at_home,
-        opponent=(away if at_home else home)["name"],
-        kickoff=m["kickoff"],
-        local_date=m["kickoff"][:10],
-        state="Archived result",
-        venue=m["venue"],
-        score=dict(zip(("home", "away"), m["score"])),
-        ref=m["score_ref"],
-    )
+    fixture = None
+    checked = None
+    if club in (home, away):
+        at_home = club == home
+        fixture = dict(
+            home=home["name"],
+            away=away["name"],
+            at_home=at_home,
+            opponent=(away if at_home else home)["name"],
+            kickoff=m["kickoff"],
+            local_date=m["kickoff"][:10],
+            state="Archived result",
+            venue=m["venue"],
+            score=dict(zip(("home", "away"), m["score"])),
+            ref=m["score_ref"],
+        )
+        checked = m["checked"]
     return dict(
         competition=pack["name"],
         season=pack["season"],
@@ -90,12 +140,33 @@ def context(member):
         ground=None,
         standing=None,
         rivalries=[],
-        observations={"matches": dict(checked=m["checked"], stale=True, error=None)},
+        observations={"matches": dict(checked=checked, stale=True, error=None)},
     )
+
+
+def opening(member, context):
+    game = context["featured"]
+    if game:
+        return [dict(
+            text=f"Archived match · {game['local_date']} · {game['home']} "
+            f"{game['score']['home']}–{game['score']['away']} {game['away']}",
+            refs=[game["ref"]],
+        )]
+    _, club = member
+    latest = next((fixture for fixture in club.get("fixtures", []) if fixture["score"] is not None), None)
+    return ifa_edition.fixture_reply(latest, "en")["facts"] if latest else []
 
 
 def answer(member, question, prior):
     pack, c = member
+    if "membership" in pack and c.get("standing"):
+        staged = ifa_edition.answer(pack, c, question, prior)
+        if staged is not None:
+            return staged
+    if ifa_edition.BEST_PLAYER.fullmatch(ifa_edition.normalize(question)):
+        text = ("אתה מתכוון לשחקן האהוב בכל הזמנים או למי שבכושר הכי טוב עכשיו?"
+                if re.search("[א-ת]", question) else "Do you mean an all-time favourite or the best player on current form?")
+        return dict(ifa_edition.reply(text, []), discussion=dict(prior))
     m = pack["match"]
     hebrew = bool(re.search("[א-ת]", question))
     lang = "he" if hebrew else "en"
@@ -128,6 +199,7 @@ def answer(member, question, prior):
     focus = c["entity"] + "/first-title"
     refs = []
     discussion = dict(prior)
+    unmatched = False
     if topic == "coach" and prior.get("research_focus") != focus:
         text = "לאיזו עונה הכוונה?" if hebrew else "Which season do you mean?"
     elif topic in answers and lang in answers[topic]:
@@ -139,7 +211,9 @@ def answer(member, question, prior):
                 else c["entity"] + "/" + topic
             )
         }
-    elif topic in ("score", "half", "equaliser", "sub"):
+    elif topic in ("score", "half", "equaliser", "sub") and any(
+        c["id"].endswith("-" + m[k]) for k in ("home", "away")
+    ):
         discussion = {"research_focus": f"{pack['code']}/match/{m['game']}"}
         side = "home" if c["id"].endswith("-" + m["home"]) else "away"
         if topic == "score":
@@ -187,6 +261,7 @@ def answer(member, question, prior):
                 )
                 refs = [e["ref"] for e in m["events"]]
     else:
+        unmatched = True
         text = (
             "אין לי מקור מאומת לשאלה הזאת. אפשר לבחור שאלה מההיסטוריה של המועדון."
             if hebrew
@@ -198,10 +273,11 @@ def answer(member, question, prior):
         discussion=discussion,
         mood="neutral",
         opponent=None,
+        unmatched=unmatched,
     )
 
 
-def researched_answer(member, question, previous, key):
+def researched_answer(member, question, previous, key, extra_refs=()):
     """Explicit research can select and translate a passage from the pinned club edition."""
     from . import fan_voice, supporter_guard
 
@@ -214,14 +290,15 @@ def researched_answer(member, question, previous, key):
             for values in club["answers"].values()
             for _, refs in values.values()
             for r in refs
-        }
+        }.union(extra_refs)
     )
     passages = [
         {
-            "section": pack["sources"][r]["source"]["section"],
-            "text": pack["sources"][r]["source"]["passage"],
+            "section": source.get("section", source.get("title", "Provider record")),
+            "text": source["passage"],
         }
         for r in candidates
+        for source in [(pack["sources"].get(r) or supporter_history.EVIDENCE[r])["source"]]
     ]
     language = "Hebrew" if re.search("[א-ת]", question) else "English"
     data = dict(

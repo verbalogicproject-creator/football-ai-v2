@@ -1,0 +1,90 @@
+records:
+  - id: 2173-squad
+    kind: squad
+    beats:
+      - en: >-
+          The senior squad in the Wikipedia revision checked on 7 December 2026.
+
+          Goalkeepers: Omer Katz, Amit Mashiah
+
+          Defenders: Avishay Cohen, Harel Shalom, Diego Arroyo (on loan from Shakhtar Donetsk), Alex
+          Moucketou-Moussounda, Stav Israeli, Or Israelov (on loan from Hapoel Tel Aviv), Moshe Meir, Yazen
+          Nassar
+
+          Midfielders: Itay Ehud (on loan from Maccabi Haifa), Roy Levy (on loan from Hapoel Be'er Sheva),
+          Tomer Altman, Edmond Asante (on loan from Ashdod), Roee David, Karim Kimvuidi, Noam Cohen, Boni
+          Amian
+
+          Forwards: Franck Rivollier, Hamidou Keyta, Guy Badash, Omri Cohen, Clé, Erick Bile (on loan from
+          Ludogorets)
+        he: >-
+          סגל הבוגרים לפי גרסת ויקיפדיה שנבדקה ב־7 בדצמבר 2026. השמות באיות המקור.
+
+          שוערים: Omer Katz, Amit Mashiah
+
+          מגינים: Avishay Cohen, Harel Shalom, Diego Arroyo (on loan from Shakhtar Donetsk), Alex
+          Moucketou-Moussounda, Stav Israeli, Or Israelov (on loan from Hapoel Tel Aviv), Moshe Meir, Yazen
+          Nassar
+
+          קשרים: Itay Ehud (on loan from Maccabi Haifa), Roy Levy (on loan from Hapoel Be'er Sheva), Tomer
+          Altman, Edmond Asante (on loan from Ashdod), Roee David, Karim Kimvuidi, Noam Cohen, Boni Amian
+
+          חלוצים: Franck Rivollier, Hamidou Keyta, Guy Badash, Omri Cohen, Clé, Erick Bile (on loan from
+          Ludogorets)
+        evidence:
+          - language: en
+            revision: 1388575983
+            entity: Q1130537
+            anchor: >-
+              No. Pos. Nation Player 1 GK ISR Omer Katz 2 DF ISR Avishay Cohen 3 DF ISR Harel Shalom 4 DF BOL
+              Diego Arroyo (on loan from Shakhtar Donetsk) 5 DF GAB Alex Moucketou-Moussounda 6 MF ISR Itay
+              Ehud (on loan from Maccabi Haifa) 7 MF ISR Roy Levy (on loan from Hapoel Be'er Sheva) 8 MF ISR
+              Tomer Altman 9 FW FRA Franck Rivollier 11 FW FRA Hamidou Keyta 12 DF ISR Stav Israeli 14 MF GHA
+              Edmond Asante (on loan from Ashdod) | No. Pos. Nation Player 16 MF ISR Roee David 18 GK ISR Amit
+              Mashiah 20 DF ISR Or Israelov (on loan from Hapoel Tel Aviv) 24 FW ISR Guy Badash 26 MF COD
+              Karim Kimvuidi 28 MF ISR Noam Cohen 29 MF CIV Boni Amian 34 FW ISR Omri Cohen 66 DF ISR Moshe
+              Meir 72 DF ISR Yazen Nassar 77 FW CPV Clé — FW CIV Erick Bile (on loan from Ludogorets)
+    years:
+      - 2026
+      - 2027
+  - id: 2173-coach
+    kind: coach
+    beats:
+      - en: The club profile checked on 7 December 2026 names Omer Peretz as coach.
+        he: בפרופיל המועדון שנבדק ב־7 בדצמבר 2026 מופיע עומר פרץ כמאמן.
+        evidence:
+          - language: en
+            revision: 1388575983
+            entity: Q1130537
+            anchor: Manager | Omer Peretz
+          - language: he
+            revision: 44276792
+            entity: Q1130537
+            anchor: מאמן | ישראל עומר פרץ
+    years:
+      - 2026
+      - 2027
+  - id: 2173-stelmach
+    kind: legend
+    beats:
+      - en: >-
+          Nahum Stelmach scored 28 goals in 26 games in our first championship campaign. That is a legend I’d
+          start with.
+        he: נחום סטלמך כבש 28 שערים ב־26 משחקים בעונת האליפות הראשונה שלנו. ממנו הייתי מתחיל לספר על האגדות.
+        evidence:
+          - language: en
+            revision: 1388575983
+            entity: Q1130537
+            anchor: with 28 goals in 26 games
+      - en: That’s the part of Hapoel Petah Tikva's story that makes this person stand out to me.
+        he: זה הפרק בסיפור של הפועל פתח תקווה שהופך את הדמות הזאת למיוחדת בעיניי.
+        evidence:
+          - language: en
+            revision: 1388575983
+            entity: Q1130537
+            anchor: with 28 goals in 26 games
+    terms:
+      - Nahum Stelmach
+      - נחום סטלמך
+    years: []
+    opponents: []

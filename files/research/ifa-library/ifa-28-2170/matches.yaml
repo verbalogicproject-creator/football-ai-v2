@@ -1,0 +1,180 @@
+records:
+  - id: 2170-match-2026-12-05
+    kind: derby
+    beats:
+      - en: >-
+          On 2026-12-05 the league schedule records Hapoel Haifa 0–2 Maccabi Haifa. The match header gives
+          2–0; the schedule and named scorers support 0–2.
+        he: >-
+          בלוח הליגה נרשם למשחק ב־2026-12-05: הפועל חיפה 0–2 מכבי חיפה. בכותרת המשחק מופיע 2–0. לוח המשחקים
+          ורשימת הכובשים תומכים בתוצאה 0–2.
+        evidence:
+          - history-1939ffa30f7b0afc458acb2f5b943c8e
+          - history-b0aa46133886b6eff393bf4787f3479d
+          - history-2672fd9dff0ffd9585d3d284bdfad260
+          - history-08d289e4565723477011946dc0a3293d
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-1005
+    fixture:
+      date: '2026-12-05'
+      competition: Israeli Premier League
+      season: 2026-27
+      home: Hapoel Haifa
+      away: Maccabi Haifa
+      score:
+        - 0
+        - 2
+      venue: Sami Ofer Stadium
+  - id: 2170-ifa-schedule-2026-08-30
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-2176
+    fixture:
+      date: '2026-08-30'
+      home: Hapoel Haifa
+      away: Hapoel Tel Aviv
+      home_id: ifa-28-2170
+      away_id: ifa-28-2176
+      score:
+        - 0
+        - 0
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: חיפה אצטדיון סמי עופר
+    beats:
+      - en: The IFA league schedule records Hapoel Haifa 0–0 Hapoel Tel Aviv on 2026-08-30.
+        he: 'לפי לוח ההתאחדות, ב־2026-08-30 נרשם: הפועל חיפה 0–0 הפועל תל אביב.'
+        evidence:
+          - capture: library-results-2176.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=2176
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 30/08/2026 משחק הפועל חיפה - הפועל ת"א אצטדיון חיפה אצטדיון סמי עופר שעה 20:17 תוצאה 0-0
+  - id: 2170-ifa-schedule-2026-09-07
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-1068
+    fixture:
+      date: '2026-09-07'
+      home: Maccabi Netanya
+      away: Hapoel Haifa
+      home_id: ifa-28-1068
+      away_id: ifa-28-2170
+      score:
+        - 1
+        - 1
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: נתניה אצטדיון מרים
+    beats:
+      - en: The IFA league schedule records Maccabi Netanya 1–1 Hapoel Haifa on 2026-09-07.
+        he: 'לפי לוח ההתאחדות, ב־2026-09-07 נרשם: מכבי נתניה 1–1 הפועל חיפה.'
+        evidence:
+          - capture: library-results-1068.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1068
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 07/09/2026 משחק מכבי נתניה - הפועל חיפה אצטדיון נתניה אצטדיון מרים שעה 19:45 תוצאה 1-1
+  - id: 2170-ifa-schedule-2026-10-10
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-1064
+    fixture:
+      date: '2026-10-10'
+      home: Hapoel Haifa
+      away: Maccabi Ironi Petah Tikva
+      home_id: ifa-28-2170
+      away_id: ifa-28-1064
+      score:
+        - 2
+        - 1
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: חיפה אצטדיון סמי עופר
+    beats:
+      - en: The IFA league schedule records Hapoel Haifa 2–1 Maccabi Ironi Petah Tikva on 2026-10-10.
+        he: 'לפי לוח ההתאחדות, ב־2026-10-10 נרשם: הפועל חיפה 2–1 מכבי פתח תקווה.'
+        evidence:
+          - capture: library-results-1064.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1064
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 10/10/2026 משחק הפועל חיפה - מכבי פ"ת אצטדיון חיפה אצטדיון סמי עופר שעה 19:03 תוצאה 1-2
+  - id: 2170-ifa-schedule-2026-10-24
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-1061
+    fixture:
+      date: '2026-10-24'
+      home: Maccabi Tel Aviv
+      away: Hapoel Haifa
+      home_id: ifa-28-1061
+      away_id: ifa-28-2170
+      score:
+        - 6
+        - 2
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: בלומפילד
+    beats:
+      - en: The IFA league schedule records Maccabi Tel Aviv 6–2 Hapoel Haifa on 2026-10-24.
+        he: 'לפי לוח ההתאחדות, ב־2026-10-24 נרשם: מכבי תל אביב 6–2 הפועל חיפה.'
+        evidence:
+          - capture: library-results-1061.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1061
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:18.710Z'
+            passage: תאריך 24/10/2026 משחק מכבי ת"א - הפועל חיפה אצטדיון בלומפילד שעה 19:30 תוצאה 2-6
+  - id: 2170-ifa-schedule-2026-12-01
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-5981
+    fixture:
+      date: '2026-12-01'
+      home: Hapoel Jerusalem
+      away: Hapoel Haifa
+      home_id: ifa-28-5981
+      away_id: ifa-28-2170
+      score:
+        - 1
+        - 2
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: ירושלים אצטדיון טדי
+    beats:
+      - en: The IFA league schedule records Hapoel Jerusalem 1–2 Hapoel Haifa on 2026-12-01.
+        he: 'לפי לוח ההתאחדות, ב־2026-12-01 נרשם: הפועל ירושלים 1–2 הפועל חיפה.'
+        evidence:
+          - capture: library-results-5981.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=5981
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 01/12/2026 משחק הפועל י-ם - הפועל חיפה אצטדיון ירושלים אצטדיון טדי שעה 19:45 תוצאה 2-1

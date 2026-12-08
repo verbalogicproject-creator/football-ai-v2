@@ -1,0 +1,115 @@
+records:
+  - id: 1061-squad
+    kind: squad
+    years:
+      - 2026
+      - 2027
+    beats:
+      - en: >-
+          Senior squad as listed on 7 December 2026.
+
+          Goalkeepers: Ofek Melika, Idan Trau, Shalev Saadya, Roi Mishpati
+
+          Defenders: James Tavernier, Mohamed Ali Camara, Tyrese Asante, Sagiv Jehezkel, Raz Shlomo, Denny
+          Gropper, Noam Ben Harush, Shachar Rosen, Itay Ben Hemo, Noam Levi
+
+          Midfielders: Gabi Kanichowsky, Kristijan Belic, Dan Glazer, Issouf Sissokho, Itamar Noy, Ido Shahar,
+          Dor Peretz
+
+          Forwards: Ester Sokler, Elad Madmon, Helio Varela, Hisham Layous, Ilay Ben Simon, Osher Davida, Ion
+          Nicolaescu
+        he: >-
+          סגל הבוגרים כפי שנרשם ב־7 בדצמבר 2026. השמות להלן באיות המקור.
+
+          Goalkeepers: Ofek Melika, Idan Trau, Shalev Saadya, Roi Mishpati
+
+          Defenders: James Tavernier, Mohamed Ali Camara, Tyrese Asante, Sagiv Jehezkel, Raz Shlomo, Denny
+          Gropper, Noam Ben Harush, Shachar Rosen, Itay Ben Hemo, Noam Levi
+
+          Midfielders: Gabi Kanichowsky, Kristijan Belic, Dan Glazer, Issouf Sissokho, Itamar Noy, Ido Shahar,
+          Dor Peretz
+
+          Forwards: Ester Sokler, Elad Madmon, Helio Varela, Hisham Layous, Ilay Ben Simon, Osher Davida, Ion
+          Nicolaescu
+        evidence:
+          - capture: library-mta-squad.txt
+            url: https://www.maccabi-tlv.co.il/en/maccabi-teams/first-team/team/
+            title: First-team squad
+            publisher: Maccabi Tel Aviv FC
+            language: en
+            checked: '2026-12-07T12:35:01.072Z'
+            passage: 【29†1Ofek Melika】 【30†50Idan Trau】 【31†51Shalev Saadya】 【32†90Roi Mishpati】
+          - capture: library-mta-squad.txt
+            url: https://www.maccabi-tlv.co.il/en/maccabi-teams/first-team/team/
+            title: First-team squad
+            publisher: Maccabi Tel Aviv FC
+            language: en
+            checked: '2026-12-07T12:35:01.072Z'
+            passage: >-
+              【33†2James Tavernier】 【34†5Mohamed Ali Camara】 【35†6Tyrese Asante】 【36†11Sagiv Jehezkel】
+              【37†13Raz Shlomo】 【38†14Denny Gropper】 【39†22Noam Ben Harush】 【40†25Shachar Rosen】 【41†41Itay
+              Ben Hemo】 【42†45Noam Levi】
+          - capture: library-mta-squad.txt
+            url: https://www.maccabi-tlv.co.il/en/maccabi-teams/first-team/team/
+            title: First-team squad
+            publisher: Maccabi Tel Aviv FC
+            language: en
+            checked: '2026-12-07T12:35:01.072Z'
+            passage: >-
+              【43†16Gabi Kanichowsky】 【44†17Kristijan Belic】 【45†18Dan Glazer】 【46†28Issouf Sissokho】
+              【47†30Itamar Noy】 【48†36Ido Shahar】 【49†42Dor Peretz】
+          - capture: library-mta-squad.txt
+            url: https://www.maccabi-tlv.co.il/en/maccabi-teams/first-team/team/
+            title: First-team squad
+            publisher: Maccabi Tel Aviv FC
+            language: en
+            checked: '2026-12-07T12:35:01.072Z'
+            passage: >-
+              【50†9Ester Sokler】 【51†19Elad Madmon】 【52†29Helio Varela】 【53†33Hisham Layous】 【54†60Ilay Ben
+              Simon】 【55†77Osher Davida】 【56†98Ion Nicolaescu】
+  - id: 1061-coach
+    kind: coach
+    years:
+      - 2026
+      - 2027
+    beats:
+      - en: The IFA lists Kenneth MILLER as team coach, checked 7 December 2026.
+        he: לפי ההתאחדות, המאמן הוא קנת׳ מילר. נבדק ב־7 בדצמבר 2026.
+        evidence:
+          - capture: library-coaches.txt
+            url: >-
+              https://www.football.org.il/en/team-details/?itemid=%7B866EB40E-3546-4B11-B638-A7A19D5EE42A%7D&season_id=28&team_id=1061
+            title: Team officials
+            publisher: Israel Football Association
+            language: en
+            checked: '2026-12-07T12:35:01.072Z'
+            passage: Kenneth MILLER Team coach
+  - id: 1061-nimni
+    kind: legend
+    terms:
+      - Avi Nimni
+      - אבי נמני
+    years:
+      - 1991
+      - 1992
+    beats:
+      - en: >-
+          For me, an all-time favourite is Avi Nimni. He was one of the young players who helped Maccabi end a
+          13-year league title drought in 1991–92.
+        he: >-
+          מבחינתי אבי נמני הוא בחירה של כל הזמנים. הוא היה מהצעירים שסייעו למכבי לסיים בצורת של 13 שנה באליפות
+          1991/92.
+        evidence:
+          - language: en
+            revision: 1389931139
+            entity: Q223728
+            anchor: and younger midfielders Avi Nimni and Itzik Zohar
+      - en: >-
+          That young group played alongside Uri Malmilyan. It is the mix of youth and experience that makes
+          the story memorable for me.
+        he: הצעירים שיחקו לצד אורי מלמיליאן. השילוב בין הניסיון לנעורים הוא מה שעושה את הסיפור הזה מיוחד בעיניי.
+        evidence:
+          - language: en
+            revision: 1389931139
+            entity: Q223728
+            anchor: Working alongside midfielder Uri Malmilyan

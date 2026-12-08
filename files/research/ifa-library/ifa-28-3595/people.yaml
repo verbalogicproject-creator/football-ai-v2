@@ -1,0 +1,89 @@
+records:
+  - id: 3595-squad
+    kind: squad
+    beats:
+      - en: >-
+          The senior squad in the Wikipedia revision checked on 7 December 2026.
+
+          Goalkeepers: Yehonathan Ozer, Dvir Nir, Miguel Silva
+
+          Defenders: Nana Antwi, Brayan Carabalí, Gil Cohen, Roey Elimelech, Yarden Cohen, Liel Deri, Luka
+          Gadrani, Nevo Shedo
+
+          Midfielders: Ziv Ben Shimol, Adi Yona, Noam Muche, Degats Worko, Tomer Yosefi, Boris Enow, Alexis
+          Serna
+
+          Forwards: Yarden Shua (captain), Johnbosco Kalu, Timothy Muzie, Eugene Ansah, Ravid Abergil, Shon
+          Weissman, Ori Azo (on loan from Maccabi Tel Aviv), Omer Atzili
+        he: >-
+          סגל הבוגרים לפי גרסת ויקיפדיה שנבדקה ב־7 בדצמבר 2026. השמות באיות המקור.
+
+          שוערים: Yehonathan Ozer, Dvir Nir, Miguel Silva
+
+          מגינים: Nana Antwi, Brayan Carabalí, Gil Cohen, Roey Elimelech, Yarden Cohen, Liel Deri, Luka
+          Gadrani, Nevo Shedo
+
+          קשרים: Ziv Ben Shimol, Adi Yona, Noam Muche, Degats Worko, Tomer Yosefi, Boris Enow, Alexis Serna
+
+          חלוצים: Yarden Shua (captain), Johnbosco Kalu, Timothy Muzie, Eugene Ansah, Ravid Abergil, Shon
+          Weissman, Ori Azo (on loan from Maccabi Tel Aviv), Omer Atzili
+        evidence:
+          - language: en
+            revision: 1389003625
+            entity: Q223727
+            anchor: >-
+              No. Pos. Nation Player 2 DF GHA Nana Antwi 4 DF COL Brayan Carabalí 5 DF ISR Gil Cohen 7 FW ISR
+              Yarden Shua (captain) 8 MF ISR Ziv Ben Shimol 9 FW NGA Johnbosco Kalu 10 MF ISR Adi Yona 11 FW
+              ISR Timothy Muzie 13 FW GHA Eugene Ansah 14 DF ISR Roey Elimelech 15 MF ISR Noam Muche 16 DF ISR
+              Yarden Cohen 18 FW ISR Ravid Abergil | No. Pos. Nation Player 19 FW ISR Shon Weissman 22 GK ISR
+              Yehonathan Ozer 23 FW ISR Ori Azo (on loan from Maccabi Tel Aviv) 25 DF ISR Liel Deri 26 MF ISR
+              Degats Worko 30 MF ISR Tomer Yosefi 33 GK ISR Dvir Nir 40 MF CMR Boris Enow 44 DF GEO Luka
+              Gadrani 55 GK POR Miguel Silva 77 FW ISR Omer Atzili 80 MF COL Alexis Serna 91 DF ISR Nevo Shedo
+    years:
+      - 2026
+      - 2027
+  - id: 3595-coach
+    kind: coach
+    beats:
+      - en: The club profile checked on 7 December 2026 names Almog Cohen as coach.
+        he: בפרופיל המועדון שנבדק ב־7 בדצמבר 2026 מופיע אלמוג כהן כמאמן.
+        evidence:
+          - language: en
+            revision: 1389003625
+            entity: Q223727
+            anchor: Head coach | Almog Cohen
+          - language: he
+            revision: 44296149
+            entity: Q223727
+            anchor: מאמן | ישראל אלמוג כהן
+    years:
+      - 2026
+      - 2027
+  - id: 3595-ohana
+    kind: legend
+    beats:
+      - en: >-
+          Eli Ohana is one of the names I turn to. He and Uri Malmilian each scored 15 league goals in
+          Beitar’s first title season.
+        he: >-
+          אלי אוחנה הוא אחד השמות הראשונים שלי. הוא ואורי מלמיליאן כבשו 15 שערי ליגה כל אחד בעונת האליפות
+          הראשונה של בית״ר.
+        evidence:
+          - language: en
+            revision: 1389003625
+            entity: Q223727
+            anchor: Both Uri Malmilian and Eli Ohana scored
+      - en: That’s the part of Beitar Jerusalem's story that makes this person stand out to me.
+        he: זה הפרק בסיפור של בית״ר ירושלים שהופך את הדמות הזאת למיוחדת בעיניי.
+        evidence:
+          - language: en
+            revision: 1389003625
+            entity: Q223727
+            anchor: Both Uri Malmilian and Eli Ohana scored
+    terms:
+      - Eli Ohana
+      - אלי אוחנה
+      - Uri Malmilian
+      - אורי מלמיליאן
+    years: []
+    opponents: []

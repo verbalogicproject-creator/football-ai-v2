@@ -1,0 +1,210 @@
+records:
+  - id: 3595-match-2026-12-06
+    kind: match
+    beats:
+      - en: >-
+          On 2026-12-06 the league schedule records Beitar Jerusalem 0–2 Hapoel Beer Sheva. The match header
+          gives 2–0; the schedule and named scorers support 0–2.
+        he: >-
+          בלוח הליגה נרשם למשחק ב־2026-12-06: בית״ר ירושלים 0–2 הפועל באר שבע. בכותרת המשחק מופיע 2–0. לוח
+          המשחקים ורשימת הכובשים תומכים בתוצאה 0–2.
+        evidence:
+          - history-866849aba74da6e08333ba715ab7dfc8
+          - history-d8c15a0f2d92da02567ccb6a7615c0f5
+          - history-820277c79142f5387979dc59efbccc78
+          - history-a3dedb9813b4ea397efc78ad3cff237e
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-2171
+    fixture:
+      date: '2026-12-06'
+      competition: Israeli Premier League
+      season: 2026-27
+      home: Beitar Jerusalem
+      away: Hapoel Beer Sheva
+      score:
+        - 0
+        - 2
+      venue: Teddy Stadium
+  - id: 3595-ifa-schedule-2026-08-29
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-1068
+    fixture:
+      date: '2026-08-29'
+      home: Beitar Jerusalem
+      away: Maccabi Netanya
+      home_id: ifa-28-3595
+      away_id: ifa-28-1068
+      score:
+        - 1
+        - 4
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: בלומפילד
+    beats:
+      - en: The IFA league schedule records Beitar Jerusalem 1–4 Maccabi Netanya on 2026-08-29.
+        he: 'לפי לוח ההתאחדות, ב־2026-08-29 נרשם: בית״ר ירושלים 1–4 מכבי נתניה.'
+        evidence:
+          - capture: library-results-1068.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1068
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 29/08/2026 משחק בית"ר י-ם - מכבי נתניה אצטדיון בלומפילד שעה 20:30 תוצאה 4-1
+  - id: 3595-ifa-schedule-2026-09-03
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-2176
+    fixture:
+      date: '2026-09-03'
+      home: Hapoel Tel Aviv
+      away: Beitar Jerusalem
+      home_id: ifa-28-2176
+      away_id: ifa-28-3595
+      score:
+        - 3
+        - 0
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: בלומפילד
+    beats:
+      - en: The IFA league schedule records Hapoel Tel Aviv 3–0 Beitar Jerusalem on 2026-09-03.
+        he: 'לפי לוח ההתאחדות, ב־2026-09-03 נרשם: הפועל תל אביב 3–0 בית״ר ירושלים.'
+        evidence:
+          - capture: library-results-2176.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=2176
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 03/09/2026 משחק הפועל ת"א - בית"ר י-ם אצטדיון בלומפילד שעה 20:36 תוצאה 0-3
+  - id: 3595-ifa-schedule-2026-09-15
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-1064
+    fixture:
+      date: '2026-09-15'
+      home: Beitar Jerusalem
+      away: Maccabi Ironi Petah Tikva
+      home_id: ifa-28-3595
+      away_id: ifa-28-1064
+      score:
+        - 3
+        - 1
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: בלומפילד
+    beats:
+      - en: The IFA league schedule records Beitar Jerusalem 3–1 Maccabi Ironi Petah Tikva on 2026-09-15.
+        he: 'לפי לוח ההתאחדות, ב־2026-09-15 נרשם: בית״ר ירושלים 3–1 מכבי פתח תקווה.'
+        evidence:
+          - capture: library-results-1064.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1064
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 15/09/2026 משחק בית"ר י-ם - מכבי פ"ת אצטדיון בלומפילד שעה 20:00 תוצאה 1-3
+  - id: 3595-ifa-schedule-2026-10-19
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-1061
+    fixture:
+      date: '2026-10-19'
+      home: Beitar Jerusalem
+      away: Maccabi Tel Aviv
+      home_id: ifa-28-3595
+      away_id: ifa-28-1061
+      score:
+        - 0
+        - 0
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: ירושלים אצטדיון טדי
+    beats:
+      - en: The IFA league schedule records Beitar Jerusalem 0–0 Maccabi Tel Aviv on 2026-10-19.
+        he: 'לפי לוח ההתאחדות, ב־2026-10-19 נרשם: בית״ר ירושלים 0–0 מכבי תל אביב.'
+        evidence:
+          - capture: library-results-1061.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1061
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:18.710Z'
+            passage: תאריך 19/10/2026 משחק בית"ר י-ם - מכבי ת"א אצטדיון ירושלים אצטדיון טדי שעה 20:30 תוצאה 0-0
+  - id: 3595-ifa-schedule-2026-11-28
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-5981
+    fixture:
+      date: '2026-11-28'
+      home: Beitar Jerusalem
+      away: Hapoel Jerusalem
+      home_id: ifa-28-3595
+      away_id: ifa-28-5981
+      score:
+        - 3
+        - 1
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: ירושלים אצטדיון טדי
+    beats:
+      - en: The IFA league schedule records Beitar Jerusalem 3–1 Hapoel Jerusalem on 2026-11-28.
+        he: 'לפי לוח ההתאחדות, ב־2026-11-28 נרשם: בית״ר ירושלים 3–1 הפועל ירושלים.'
+        evidence:
+          - capture: library-results-5981.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=5981
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 28/11/2026 משחק בית"ר י-ם - הפועל י-ם אצטדיון ירושלים אצטדיון טדי שעה 20:17 תוצאה 1-3
+  - id: 3595-ifa-schedule-2026-12-02
+    kind: match
+    years:
+      - 2026
+      - 2027
+    opponents:
+      - ifa-28-1005
+    fixture:
+      date: '2026-12-02'
+      home: Maccabi Haifa
+      away: Beitar Jerusalem
+      home_id: ifa-28-1005
+      away_id: ifa-28-3595
+      score:
+        - 2
+        - 2
+      competition: Israeli Premier League
+      season: 2026-27
+      venue: חיפה אצטדיון סמי עופר
+    beats:
+      - en: The IFA league schedule records Maccabi Haifa 2–2 Beitar Jerusalem on 2026-12-02.
+        he: 'לפי לוח ההתאחדות, ב־2026-12-02 נרשם: מכבי חיפה 2–2 בית״ר ירושלים.'
+        evidence:
+          - capture: library-results-1005.txt
+            url: https://www.football.org.il/team-details/team-games/?season_id=28&team_id=1005
+            publisher: Israel Football Association
+            title: Completed IFA Premier League schedule row
+            language: he
+            checked: '2026-12-07T12:46:01.562Z'
+            passage: תאריך 02/12/2026 משחק מכבי חיפה - בית"ר י-ם אצטדיון חיפה אצטדיון סמי עופר שעה 20:31 תוצאה 2-2

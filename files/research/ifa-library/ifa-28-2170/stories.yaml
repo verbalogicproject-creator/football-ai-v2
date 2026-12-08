@@ -1,0 +1,73 @@
+records:
+  - id: 2170-cup
+    kind: glory
+    beats:
+      - en: Hapoel Haifa lifted the State Cup again in 1974.
+        he: הפועל חיפה זכתה שוב בגביע המדינה ב־1974.
+        evidence:
+          - language: en
+            revision: 1387971518
+            entity: Q455991
+            anchor: In 1974 Hapoel Haifa won the Israeli cup again
+    terms: []
+    years:
+      - 1974
+    opponents: []
+  - id: 2170-title
+    kind: glory
+    beats:
+      - en: >-
+          Our first league title was sealed on 8 May 1999 with that 3–2 win against Maccabi Tel Aviv at Kiryat
+          Eliezer.
+        he: ב־8 במאי 1999 הבטחנו את האליפות הראשונה עם ניצחון 3–2 על מכבי תל אביב בקריית אליעזר.
+        evidence:
+          - language: en
+            revision: 1387971518
+            entity: Q455991
+            anchor: crowned as champion, for the first
+    terms: []
+    years:
+      - 1999
+    opponents: []
+  - id: 2170-drop
+    kind: hardship
+    beats:
+      - en: The first relegation was in 1981. The 1980s were hard years for Hapoel.
+        he: הירידה הראשונה הייתה ב־1981. שנות השמונים היו קשות להפועל.
+        evidence:
+          - language: en
+            revision: 1387971518
+            entity: Q455991
+            anchor: In 1981 the team relegated, for the first time
+    terms: []
+    years:
+      - 1981
+    opponents: []
+  - id: 2170-follow
+    kind: hardship
+    beats:
+      - en: >-
+          After the title, Hapoel Haifa finished seventh the following season. Liron Basis and Najwan Ghrayib
+          had left.
+        he: בעונה שאחרי האליפות הפועל חיפה סיימה שביעית. לירון בסיס ונג׳ואן גרייב כבר עזבו.
+        evidence:
+          - language: en
+            revision: 1387971518
+            entity: Q455991
+            anchor: the team finished a disappointing 7th
+    terms: []
+    years: []
+    opponents: []
+  - id: 2170-city
+    kind: city
+    beats:
+      - en: Sammy Ofer Stadium is at the southern entrance to Haifa. It became Hapoel's home ground.
+        he: אצטדיון סמי עופר נמצא בכניסה הדרומית לחיפה והפך למגרש הביתי של הפועל.
+        evidence:
+          - language: en
+            revision: 1387971518
+            entity: Q455991
+            anchor: land for a stadium at the southern entrance to the city
+    terms: []
+    years: []
+    opponents: []

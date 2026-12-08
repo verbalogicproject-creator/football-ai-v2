@@ -1,0 +1,92 @@
+records:
+  - id: 1061-1992
+    kind: glory
+    years:
+      - 1991
+      - 1992
+    beats:
+      - en: The 1991–92 championship ended a 13-year wait. That's the kind of title I go back to.
+        he: אליפות 1991/92 סיימה המתנה של 13 שנה. זאת אליפות שכיף לחזור אליה.
+        evidence:
+          - language: en
+            revision: 1389931139
+            entity: Q223728
+            anchor: first league championship in 13 years
+      - en: >-
+          The squad blended new signings Alexander Ubarov and Alexander Polukarov with younger midfielders Avi
+          Nimni and Itzik Zohar.
+        he: בסגל השתלבו המצטרפים אלכסנדר אובארוב ואלכסנדר פולוקארוב עם הצעירים אבי נמני ואיציק זוהר.
+        evidence:
+          - language: en
+            revision: 1389931139
+            entity: Q223728
+            anchor: the signings of Russian national goalkeeper Alexander Ubarov
+  - id: 1061-2013
+    kind: glory
+    years:
+      - 2012
+      - 2013
+    beats:
+      - en: >-
+          In 2012–13 Maccabi won the league after a decade without a title, finishing 13 points clear under
+          Óscar García.
+        he: ב־2012/13 מכבי זכתה באליפות אחרי עשור, בפער 13 נקודות תחת אוסקר גרסיה.
+        evidence:
+          - language: en
+            revision: 1389931139
+            entity: Q223728
+            anchor: The 2012–13 season finally put an end
+  - id: 1061-2015
+    kind: hardship
+    years:
+      - 2015
+      - 2016
+    beats:
+      - en: The 2015–16 Champions League group was rough. We lost all six games.
+        he: שלב הבתים של ליגת האלופות ב־2015/16 היה קשה. הפסדנו בכל ששת המשחקים.
+        evidence:
+          - language: en
+            revision: 1389931139
+            entity: Q223728
+            anchor: they lost all 6 of their group stage matches
+      - en: Chelsea, Porto and Dynamo Kyiv were in the group. Maccabi scored once and conceded 16.
+        he: צ׳לסי, פורטו ודינמו קייב היו בבית. מכבי כבשה פעם אחת וספגה 16 שערים.
+        evidence:
+          - language: en
+            revision: 1389931139
+            entity: Q223728
+            anchor: they lost all 6 of their group stage matches
+  - id: 1061-drought
+    kind: hardship
+    years:
+      - 1991
+      - 1992
+    beats:
+      - en: >-
+          Before the 1991–92 title, Maccabi went 13 years without winning the league. That's a long time to
+          keep hoping as a supporter.
+        he: לפני אליפות 1991/92 מכבי חיכתה 13 שנה לאליפות. כאוהד, זו המתנה ארוכה.
+        evidence:
+          - language: en
+            revision: 1389931139
+            entity: Q223728
+            anchor: first league championship in 13 years
+  - id: 1061-city
+    kind: city
+    beats:
+      - en: >-
+          I start with Bloomfield when we talk about football in Tel Aviv. For Maccabi, Gate 11 is the main
+          supporters’ gate.
+        he: כשמדברים על כדורגל בתל אביב אני מתחיל בבלומפילד. שער 11 הוא שער האוהדים המרכזי של מכבי.
+        evidence:
+          - language: en
+            revision: 1389931139
+            entity: Q223728
+            anchor: Maccabi's main fans gate is gate 11
+      - en: There’s an older ground in the story too. Maccabiah Stadium was near the Yarkon River.
+        he: יש בעיר גם פרק מוקדם יותר בסיפור. אצטדיון המכביה היה ליד הירקון.
+        evidence:
+          - language: en
+            revision: 1389931139
+            entity: Q223728
+            anchor: located near Yarkon River

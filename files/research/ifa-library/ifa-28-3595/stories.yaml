@@ -1,0 +1,85 @@
+records:
+  - id: 3595-first-cup
+    kind: glory
+    beats:
+      - en: The first major trophy was the 1976 State Cup. Beitar beat Maccabi Tel Aviv 2–1 in the final.
+        he: התואר הגדול הראשון היה גביע המדינה ב־1976. בית״ר ניצחה את מכבי תל אביב 2–1 בגמר.
+        evidence:
+          - language: en
+            revision: 1389003625
+            entity: Q223727
+            anchor: claim their first piece of major silverware
+    terms: []
+    years:
+      - 1976
+    opponents: []
+  - id: 3595-title
+    kind: glory
+    beats:
+      - en: >-
+          The 1986–87 title is special. Beitar won the league for the first time while hosting home games at
+          Bloomfield.
+        he: אליפות 1986/87 מיוחדת. בית״ר זכתה באליפות לראשונה כאשר אירחה את משחקי הבית בבלומפילד.
+        evidence:
+          - language: en
+            revision: 1389003625
+            entity: Q223727
+            anchor: Despite having to play all home matches at Bloomfield Stadium
+    terms: []
+    years:
+      - 1986
+    opponents: []
+  - id: 3595-survival
+    kind: hardship
+    beats:
+      - en: >-
+          The 1989–90 league season came down to survival. A 3–2 win over Maccabi Netanya in the final league
+          game saved the season.
+        he: עונת 1989/90 הייתה מאבק הישרדות. ניצחון 3–2 על מכבי נתניה במחזור האחרון הכריע לטובתנו.
+        evidence:
+          - language: en
+            revision: 1389003625
+            entity: Q223727
+            anchor: The 1989–90 was a survival struggle
+    terms: []
+    years:
+      - 1989
+    opponents: []
+  - id: 3595-rough
+    kind: hardship
+    beats:
+      - en: Beitar finished eighth in a difficult 2022–23 league season, with 16 losses.
+        he: בית״ר סיימה במקום השמיני בעונת ליגה קשה ב־2022/23, עם 16 הפסדים.
+        evidence:
+          - language: en
+            revision: 1389003625
+            entity: Q223727
+            anchor: Beitar had a hard league season with 13 wins
+    terms: []
+    years:
+      - 2022
+    opponents: []
+  - id: 3595-jerusalem
+    kind: derby
+    beats:
+      - en: >-
+          The Jerusalem derby is against Hapoel Jerusalem. That rivalry matters even when the clubs' paths
+          through the divisions differ.
+        he: הדרבי הירושלמי הוא מול הפועל ירושלים. היריבות חשובה גם כשהמועדונים נמצאים בליגות שונות.
+        evidence:
+          - language: en
+            revision: 1388572893
+            entity: Q2259417
+            anchor: All this played out to create the Jerusalem derby
+    terms: []
+    years: []
+    opponents:
+      - ifa-28-5981
+  - id: 3595-city
+    kind: city
+    beats:
+      - en: For me, a football conversation about our city starts at Teddy Stadium, Jerusalem, Israel.
+        he: 'בשבילי, שיחה על כדורגל בעיר שלנו מתחילה באצטדיון טדי, ירושלים (תכולה: 31,733).'
+        evidence:
+          - history-f166750815715c387b31c5bc4d9626b2
+          - history-bd5e4e4dd13adcf5b3391488d8e3e2b3

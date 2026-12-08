@@ -142,7 +142,8 @@ def register(app, workspace, envfile, snapshots, editions, rosters):
         archived = season_supporters.CLUBS.get(key)
         if archived:
             context = season_supporters.context(archived)
-            return {**context, "club": archived[1]["name"], "fixtures": [context["featured"]], "as_of": now}
+            featured = context["featured"]
+            return {**context, "club": archived[1]["name"], "fixtures": [featured] if featured else [], "as_of": now}
         bilingual = editions.clubs.get(key)
         member = bilingual["member"] if bilingual else matchday.membership(key)
         if not member:

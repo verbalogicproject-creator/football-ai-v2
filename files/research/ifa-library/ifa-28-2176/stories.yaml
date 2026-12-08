@@ -1,0 +1,103 @@
+records:
+  - id: 2176-asia
+    kind: glory
+    terms:
+      - Selangor
+      - סלנגור
+    years:
+      - 1965
+      - 1966
+      - 1967
+    beats:
+      - en: >-
+          I’d start with 1967. Hapoel beat Selangor 2–1 in the final and became the first Asian club
+          champions.
+        he: אני הייתי מתחיל ב־1967. הפועל ניצחה 2–1 את סלנגור בגמר והייתה אלופת אסיה הראשונה למועדונים.
+        evidence:
+          - language: en
+            revision: 1387968954
+            entity: Q206585
+            anchor: they beat Selangor 2–1 to become Asia's first club champions
+      - en: The road there started with the 1965–66 league title, which qualified the club for the tournament.
+        he: הדרך התחילה באליפות הליגה של 1965/66, שהעניקה להפועל את המקום בטורניר.
+        evidence:
+          - language: en
+            revision: 1387968954
+            entity: Q206585
+            anchor: In the 1965–66 season Hapoel won the title
+  - id: 2176-double
+    kind: glory
+    years:
+      - 1999
+      - 2000
+    beats:
+      - en: >-
+          In 1999–2000 Hapoel won the double. It was the club’s first league title in over a decade, and the
+          cup final against Beitar was decided on penalties.
+        he: >-
+          ב־1999/2000 הפועל זכתה בדאבל. זאת הייתה האליפות הראשונה אחרי יותר מעשור וגמר הגביע מול בית״ר הוכרע
+          בפנדלים.
+        evidence:
+          - language: en
+            revision: 1387968954
+            entity: Q206585
+            anchor: The 1999–2000 season saw Hapoel win the double
+  - id: 2176-drop
+    kind: hardship
+    years:
+      - 1987
+      - 1988
+      - 1989
+    beats:
+      - en: >-
+          The first relegation came the season after the 1987–88 title. Hapoel finished bottom. As a
+          supporter, that swing is hard to take.
+        he: הירידה הראשונה באה בעונה שאחרי אליפות 1987/88. הפועל סיימה אחרונה. כאוהד, קשה לעכל נפילה כזאת.
+        evidence:
+          - language: en
+            revision: 1387968954
+            entity: Q206585
+            anchor: were relegated to the second tier for the first time
+      - en: >-
+          There was a four-point deduction for breaking budget rules. That's part of the record of that
+          season.
+        he: הייתה גם הפחתה של ארבע נקודות בשל הפרת כללי התקציב. זה חלק מסיפור העונה ההיא.
+        evidence:
+          - language: en
+            revision: 1387968954
+            entity: Q206585
+            anchor: with a four-point deduction for breaking budget rules
+  - id: 2176-graz
+    kind: hardship
+    years:
+      - 1999
+      - 2000
+    beats:
+      - en: >-
+          After the 1999–2000 double, we missed the Champions League group stage. Sturm Graz won the
+          qualifying tie 5–1 on aggregate.
+        he: אחרי הדאבל של 1999/2000 לא הגענו לשלב הבתים של ליגת האלופות. שטורם גראץ ניצחה 5–1 בסיכום המפגשים.
+        evidence:
+          - language: en
+            revision: 1387968954
+            entity: Q206585
+            anchor: after being beaten 5–1 on aggregate by Sturm Graz
+  - id: 2176-city
+    kind: city
+    beats:
+      - en: For a Hapoel supporter, Bloomfield is the traditional home in Tel Aviv.
+        he: בשביל אוהד הפועל, בלומפילד הוא הבית המסורתי בתל אביב.
+        evidence:
+          - language: en
+            revision: 1387968954
+            entity: Q206585
+            anchor: The club's traditional home ground is Bloomfield Stadium
+      - en: >-
+          Both clubs have their own view of the same city. For me, the Tel Aviv derby makes that especially
+          clear.
+        he: לכל מועדון יש את נקודת המבט שלו על העיר הזאת. בשבילי הדרבי של תל אביב ממחיש את זה במיוחד.
+        evidence:
+          - language: en
+            revision: 1387968954
+            entity: Q206585
+            anchor: Hapoel's main rivals are Maccabi Tel Aviv
