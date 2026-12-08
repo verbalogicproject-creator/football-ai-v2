@@ -1,6 +1,7 @@
 ﻿from kg_rag_pipeline import football_data, supporter_history
 from test_bilingual_supporters import NOW, ask, client_for
 from kg_rag_pipeline import bilingual_supporters
+from kg_rag_pipeline.pack_store import journal
 
 import json
 import pytest
@@ -79,6 +80,103 @@ def test_dutch_dated_match_margin_binds_one_oriented_archive_row(tmp_path, monke
     )
     away = ask(client, club, "Met hoeveel doelpunten verschil eindigde de uitwedstrijd tegen NAC Breda in 2013/14?")
     assert "NAC Breda 0–0 Ajax" in away["response"] and "Het verschil was 0 doelpunten." in away["response"]
+
+
+def test_dutch_final_score_can_be_verified_by_a_later_feed(tmp_path, monkeypatch):
+    monkeypatch.setattr(football_data, "utc", lambda: NOW)
+    client = client_for(tmp_path)
+    club = "DED-2026-678"
+    match = {
+        "id": 12345,
+        "utcDate": "2026-12-04T19:00:00Z",
+        "status": "FINISHED",
+        "competition": {"code": "DED"},
+        "season": {"id": 2026, "startDate": "2026-08-01"},
+        "homeTeam": {"id": 678, "name": "Ajax", "shortName": "Ajax"},
+        "awayTeam": {"id": 674, "name": "PSV", "shortName": "PSV"},
+        "score": {"fullTime": {"home": 1, "away": 1}},
+    }
+    with journal(tmp_path, "europe", True) as db:
+        football_data.initialize(db)
+        football_data.store(
+            db, "matchday-DED-2026-matches", {"competition": {"code": "DED"}, "matches": [match]}, NOW
+        )
+    result = ask(client, club, "Hoe liep het duel tegen PSV af op 4 december 2026? Wat was de eindstand?")
+    assert result["response"] == "Uitslag · 2026-12-04 · Ajax 1–1 PSV"
+    [source] = result["sources"]
+    evidence = client.get(source["url"]).json()
+    match = evidence["original"]
+    assert match["competition"]["code"] == "DED"
+    assert match["status"] == "FINISHED"
+    assert match["score"]["fullTime"] == {"home": 1, "away": 1}
+    follow = ask(client, club, "Is de uitslag van de eerstvolgende competitiewedstrijd na PSV op 4 december 2026 bekend?")
+    assert follow["response"].startswith("Ik heb geen geverifieerde uitslag")
+    assert "Laatste uitslag · 2026-12-04 · Ajax 1–1 PSV" in follow["response"]
+    assert follow["sources"] == result["sources"]
+    english = ask(client, club, "Do we know the outcome of the next league match after the 4 December 2026 draw?")
+    assert english["response"].startswith("I have no verified result")
+    assert "Last result · 2026-12-04 · Ajax 1–1 PSV" in english["response"]
+    assert english["sources"] == result["sources"]
+    for question in (
+        "Wat was de eindstand tegen Feyenoord op 4 december 2026?",
+        "Wat was de eindstand tegen PSV in de KNVB Beker op 4 december 2026?",
+    ):
+        other = ask(client, club, question)
+        assert "Ajax 1–1 PSV" not in other["response"]
+        assert source["ref"] not in [row["ref"] for row in other["sources"]]
+
+
+def test_qualified_english_identity_question_rejects_incompatible_clues(tmp_path):
+    client = client_for(tmp_path)
+    result = ask(client, "SA-2026-107", "Which Genoese club has blue and white colours and is nicknamed the Aquile?")
+    assert result["response"] == "I need another verified passage for that detail."
+    assert result["sources"] == []
+
+
+def test_dutch_source_request_verifies_the_figure_and_reopens_the_passage(tmp_path):
+    client = client_for(tmp_path)
+    club = "DED-2026-678"
+    template = "Geef een bronlink voor de bewering dat Piet van Reenen {} officiële doelpunten voor Ajax maakte."
+    supported = ask(client, club, template.format(273))
+    assert "273 treffers" in supported["response"]
+    [source] = supported["sources"]
+    passage = client.get(source["url"]).json()["citation"]["passage"]
+    assert "273 treffers" in passage and "officiële wedstrijden" in passage
+    contradicted = ask(client, club, template.format(274), supported["conversation_id"])
+    assert "een andere geverifieerde bron" in contradicted["response"]
+    assert contradicted["sources"] == []
+
+
+def test_reviewed_cup_provenance_keeps_the_score_and_competition_together():
+    story = {
+        "claim_evidence": True,
+        "answer": {"nl": "AZ versloeg PSV met 2-1 in de finale van de KNVB Beker van 2012/13."},
+        "followup": {"nl": "AZ won daarmee de beker."},
+    }
+    pilot = {"stories": {"cup-final": story}}
+    request = "Geef een bronlink voor de bewering dat AZ de KNVB Bekerfinale van 2013 met {} van PSV won."
+    assert bilingual_supporters.reviewed_provenance(pilot, request.format("2-1"), "nl") == (True, story)
+    assert bilingual_supporters.reviewed_provenance(pilot, request.format("3-1"), "nl") == (True, None)
+
+
+@pytest.mark.parametrize(
+    "question, gap, played",
+    [
+        ("Do the standings establish where Ajax will finish this league season?", "not known yet", "Played 14"),
+        ("Is de eindklassering van Ajax dit seizoen al bekend?", "nog niet vastgesteld", "Gespeeld 14"),
+    ],
+)
+def test_season_finish_uses_the_verified_interim_table(tmp_path, monkeypatch, question, gap, played):
+    monkeypatch.setattr(football_data, "utc", lambda: NOW)
+    client = client_for(tmp_path)
+    club = "DED-2026-678"
+    response = ask(client, club, question)
+    assert gap in response["response"] and played in response["response"]
+    [source] = response["sources"]
+    original = client.get(source["url"]).json()["original"]
+    assert original["team"]["id"] == 678 and original["playedGames"] == 14
+    other = ask(client, club, "Wat is de eindpositie van Ajax in het seizoen 2028/29?")
+    assert other["sources"] == []
 
 
 def test_singular_fixture_margin_does_not_pick_between_season_meetings(tmp_path):

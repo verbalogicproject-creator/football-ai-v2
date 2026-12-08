@@ -594,9 +594,9 @@ def outlook(pilot, context, lang):
 # Only map a question to a narrative when its subject or requested type is supported.
 TOPIC_WORDS = {
     "identity": r"identity|identita|identidad|identiteit|nickname|soprannom\w*|apodo|bijnam\w*|roepnam\w*|bekend als|founded|fondazion\w*|fundacion|opgericht|ontstaan",
-    "ground": r"stadium|ground|venue|stadio|estadio|stadion|play at home|giochiamo in casa|jugamos en casa|spelen we thuis",
+    "ground": r"stadium|ground|venue|stadio|estadio|(?:thuis)?stadion|play at home|giochiamo in casa|jugamos en casa|spelen we thuis",
     "tradition": r"tradition\w*|tradizion\w*|tradicion\w*|traditie\w*|chants?|songs?|cori|canto\w*|lied\w*|ritual\w*|rituel\w*|supporterslied\w*|supportersverenig\w*|fanclub\w*|buitenland|overzee|costumbr\w*|canticos?|grada|hinchada|usanze|gebruik\w*",
-    "rivalry": r"rival\w*|streekgenoot|streekrivaal\w*|strijd om (?:de )?(?:eer|rivaliteit)|regionale rivaliteit|derb[yi]\w*|klassieker|streekderby|twentse derby|derby van het oosten|stracittadin\w*|avversari storici|arcirrival\w*|aartsriva\w*|archrival\w*|grudge match",
+    "rivalry": r"rival\w*|rivaal|streekgenoot|streekrivaal\w*|strijd om (?:de )?(?:eer|rivaliteit)|regionale rivaliteit|derb[yi]\w*|klassieker|streekderby|twentse derby|derby van het oosten|stracittadin\w*|avversari storici|arcirrival\w*|aartsriva\w*|archrival\w*|grudge match",
     "legend": r"clubico\w*|icoon|iconen|grootheid|oud[ -]?speler\w*|voormalig\w* (?:voetbal)?speler\w*|fuoriclasse|beniamin\w*|coryfee\w*|crack|favourite player|favorite player|(?:club)?legend\w*|leggend\w*|leyend\w*|icon\w*|bandier[ae]|hero(?:es)?|ero[ei]|idolo\w*|(?:club)?held\w*|historic player|jugador historico|storico giocatore",
     "defining_victory": r"victor\w*|vittori\w*|vittorios\w*|overwinning\w*|wins?|trionf\w*|triunf\w*|zege\w*|gewonnen|bekerwinst|bekerzege|bekerfinale|bekerwedstrijd|won de beker|titelwinst|trofee\w*|prijs\w*|kampioen\w*|hoogtepunt\w*",
     "painful_defeat": r"defeats?|loss|sconfitt\w*|derrota\w*|nederla\w*|verlies",
@@ -636,7 +636,7 @@ def language(question, local, previous, profiles=None):
         question,
     ):
         return "en"
-    if local == "nl" and re.match(r"(?:klopt het dat|is het zo dat|was het|waren het)\b", question):
+    if local == "nl" and re.match(r"(?:klopt het dat|is het zo dat|was het|waren het|welke|welk)\b", question):
         return local
     cues = {
         "it": r"gioc\w*|campionat\w*|tifos\w*|calcio|stadio|quale|nome|squadr\w*|ultim[ao]|per|del|dei|sul|un|nostr\w*|raccont\w*|umore|bollettin\w*",
@@ -714,11 +714,13 @@ def inferred_intent(q):
 def narrative_topic(q):
     if bilingual_intents.mentions(q, r"(?:andere|welke|officiele|korte) (?:club)?na(?:am|men)|bijnam\w*|roepnam\w*") and bilingual_intents.mentions(q, r"gebruiken|noemen"):
         return "identity"
-    if bilingual_intents.mentions(q, TOPIC_WORDS["rivalry"]):
+    if (bilingual_intents.mentions(q, TOPIC_WORDS["rivalry"])
+            or bilingual_intents.mentions(q, r"opponent\w*")
+            and bilingual_intents.mentions(q, r"fixture .*charged|supporters .*worked up")):
         return "rivalry"
     if bilingual_intents.mentions(q, TOPIC_WORDS["tradition"]) and bilingual_intents.mentions(q, r"supporters?|fans?|tifos\w*|aficion\w*|hincha\w*|aanhang"):
         return "tradition"
-    if bilingual_intents.mentions(q, r"victor\w*|vittori\w*|overwinning\w*|zege\w*|hoogtepunt\w*|un successo|un impresa|tripletta|hat trick|salire di categoria"):
+    if bilingual_intents.mentions(q, r"victor\w*|vittori\w*|overwinning\w*|[a-z]*zege\w*|hoogtepunt\w*|un successo|un impresa|tripletta|hat trick|salire di categoria"):
         return "defining_victory"
     if bilingual_intents.player_is_subject(q):
         return "legend"
@@ -1183,9 +1185,9 @@ NO_SNAPSHOT = {
     "nl": "Ik heb voor die datum geen geverifieerde competitiegegevens.",
 }
 TABLE_FIELDS = {
-    "points": ("points?", "punti", "puntos?", "punten"),
+    "points": ("points?", "punti", "puntos?", "(?:competitie)?punten"),
     "position": (
-        "position|place|rank|standing",
+        "position|place|rank|standing|rung",
         "posizione|posto",
         "posicion|puesto",
         "positie|plaats|plek",
@@ -1312,6 +1314,64 @@ def source_labels(pilot, context, facts, prior, bulletin_source=None):
     return labels
 
 
+def reviewed_provenance(pilot, question, lang):
+    """Bind a concrete source request to a reviewed account of the same event."""
+    claim = re.search(r"\b(?:claim that|(?:bewering|vermeldt|terugvinden|nalezen) dat) ([^!?]+)", question, re.I)
+    if not claim:
+        return False, None
+    figures = set(re.findall(r"\b\d+\b", claim[1]))
+    names = {normal(word) for word in bilingual_archive.CAP.findall(claim[1])}
+    if "bekerfinale" in names:
+        names = names - {"bekerfinale"} | {"finale"}
+    scores = [tuple(re.findall(r"\d+", score[0])) for score in bilingual_archive.SCORELINE.finditer(claim[1])]
+    if not figures or not names:
+        return False, None
+    same_subject = False
+    for story in pilot["stories"].values():
+        if not story.get("claim_evidence"):
+            continue
+        text = story["answer"][lang] + " " + story["followup"][lang]
+        supplied = set(normal(text).split())
+        if not names <= supplied:
+            continue
+        same_subject = True
+        for start, end in re.findall(r"\b((?:18|19|20)\d{2})[/-](\d{2})\b", text):
+            if (int(start) + 1) % 100 == int(end):
+                supplied.add(str(int(start) + 1))
+        cited_scores = [tuple(re.findall(r"\d+", score[0])) for score in bilingual_archive.SCORELINE.finditer(text)]
+        if figures <= supplied and all(score in cited_scores for score in scores):
+            return True, story
+    return same_subject, None
+
+
+def reviewed_victory(pilot, question, lang):
+    """Select an editorial example only for a request that leaves the event open."""
+    q = normal(question)
+    mentions = bilingual_intents.mentions
+    if not (
+        mentions(q, r"win|victor\w*|overwinning\w*|zege\w*|bekerfinale .*gewonnen")
+        and mentions(q, r"which|welke|tell me|noem")
+        and mentions(q, r"opponent|tegenstander|who did .*beat")
+        and mentions(q, r"score|uitslag")
+    ):
+        return None
+    years = set(re.findall(r"\b(?:18|19|20)\d{2}\b", q))
+    scope = {term for term in ("uefa cup", "knvb beker", "knvb cup", "league") if mentions(q, term)}
+    if mentions(q, r"bekerfinale"):
+        scope.add(r"bekerfinale|finale")
+    names = {
+        normal(match[0])
+        for match in bilingual_archive.CAP.finditer(question)
+        if match.start() and question[:match.start()].rstrip()[-1:] not in ".!?:"
+    }
+    for story in pilot["stories"].values():
+        if story["topic"] == "defining_victory" and story.get("overview"):
+            text = normal(story["answer"][lang] + " " + story["followup"][lang])
+            if years | names <= set(text.split()) and all(mentions(text, term) for term in scope):
+                return story
+    return None
+
+
 def citation_facts(labels, lang):
     documents = {}
     for ref, meta in labels.items():
@@ -1375,7 +1435,82 @@ def answer(pilot, question, previous, context, *, resolved=None):
     lang, intent = resolved or (None, None)
     source_request = bilingual_intents.asks_for_sources(q)
     receipt = previous.get("claim", {})
-    for candidate in (() if resolved else langs):
+    relative = bilingual_intents.mentions(
+        q, r"eerstvolgende|next league (?:game|match) after|partita (?:di campionato )?successiva"
+    )
+    dutch_league = pilot["member"][0] == "DED"
+    dutch_relative = dutch_league and bilingual_intents.mentions(q, r"eerstvolgende .*?\bna")
+    anchor_day = bilingual_intents.observation_day(
+        question, context.get("season") if dutch_relative else None
+    ) if relative else None
+    last = context.get("last")
+    last_is_anchor = bool(anchor_day and last and last["local_date"] == str(anchor_day))
+    last_is_named_anchor = (
+        dutch_relative and not anchor_day and last
+        and context.get("named_opponent") == last["opponent"]
+    )
+    result_after_anchor = (
+        dutch_league and (last_is_anchor or last_is_named_anchor)
+        and bilingual_intents.mentions(q, r"result|outcome|score|uitslag|eindstand")
+    )
+    if (not resolved and bilingual_intents.mentions(q, r"stadium|venue|ground|stadio|stadion")
+            and bilingual_intents.mentions(q, r"club record|team record|season roster|provider listing|registered venue")
+            and not bilingual_intents.mentions(q, r"former|old|previous|before|(?:18|19|20)\d{2}")):
+        lang = language(q, local, previous, pilot.get("profiles"))
+        # Use the venue in the requested record even when the archive names a sponsor.
+        intent = "ground"
+        resolved = lang, intent
+    if not resolved and dutch_league:
+        mentions = bilingual_intents.mentions
+        if (mentions(q, r"season|seizoen") and (
+                mentions(q, r"eindklassering|eindpositie|final (?:league )?(?:position|place)")
+                or mentions(q, r"position|place|where|plek|positie")
+                and mentions(q, r"finish\w*|end of|afslui\w*|eindig\w*|eindstand")
+        )):
+            lang, intent = language(q, local, previous, pilot.get("profiles")), "season_finish"
+        elif (mentions(q, r"(?:aangeleverde|meegeleverde|supplied|provided) (?:archief|archive|excerpts|passages)")
+              and mentions(q, r"[a-z]*zege\w*|overwinning\w*|victor\w*|win")
+              and mentions(q, r"tegenstander|opponent") and mentions(q, r"uitslag|score")):
+            coverage = next((s for s in pilot["stories"].values() if s["topic"] == "archive_win_coverage"), None)
+            if coverage:
+                story = coverage
+                lang, intent = language(q, local, previous, pilot.get("profiles")), "story"
+        elif (mentions(q, r"(?:dit|this|aangeleverde|meegeleverde|supplied|provided) (?:archief|archive|excerpts|passages)")
+              and mentions(q, r"rival\w*|rivaal|derb[yi]\w*")):
+            coverage = next((s for s in pilot["stories"].values() if s["topic"] == "archive_rivalry_coverage"), None)
+            if coverage:
+                story = coverage
+                lang, intent = language(q, local, previous, pilot.get("profiles")), "story"
+        elif (mentions(q, r"stadium|venue|ground|home games|(?:thuis)?stadion")
+              and mentions(q, r"currently|current|now|these days|nu|tegenwoordig|speelt .*thuis\w*")
+              and not mentions(q, r"capacity|capienza|capacit\w*|architect|when|wanneer|former|old|vroeger|(?:18|19|20)\d{2}")):
+            venue = next((s for s in pilot["stories"].values() if s["topic"] == "ground" and s.get("overview")), None)
+            if venue:
+                story = venue
+                lang, intent = language(q, local, previous, pilot.get("profiles")), "story"
+        elif (mentions(q, r"stadium|stadion") and mentions(q, r"name|naam")
+              and mentions(q, r"prefer\w*|different name|voorkeur|unofficial|onofficieel")):
+            alternate = next((s for s in pilot["stories"].values() if s.get("venue_name_history")), None)
+            if alternate:
+                story = alternate
+                lang, intent = language(q, local, previous, pilot.get("profiles")), "story"
+        elif mentions(q, r"roof collapse|roof collapsed|ingestort\w* (?:stadion)?dak|instorten van het (?:stadion)?dak"):
+            disruption = next((s for s in pilot["stories"].values() if s.get("home_disruption")), None)
+            if disruption:
+                story = disruption
+                lang, intent = language(q, local, previous, pilot.get("profiles")), "story"
+        elif (mentions(q, r"setback|tegenslag") and mentions(q, r"begin deze eeuw|after .*top.flight spell")
+              and not re.search(r"\b(?:18|19|20)\d{2}\b", q)):
+            setback = next((s for s in pilot["stories"].values() if s["topic"] == "painful_defeat" and s.get("overview")), None)
+            if setback:
+                story = setback
+                lang, intent = language(q, local, previous, pilot.get("profiles")), "story"
+        if not intent:
+            candidate_language = language(q, local, previous, pilot.get("profiles"))
+            victory = reviewed_victory(pilot, question, candidate_language)
+            if victory:
+                story, lang, intent = victory, candidate_language, "story"
+    for candidate in (() if intent else langs):
         for key in (
             "follow",
             "repeat",
@@ -1422,9 +1557,7 @@ def answer(pilot, question, previous, context, *, resolved=None):
             if re.search(r"\b(?:19|20)\d{2}\b", temporal) and not asks_table
             else None
         )
-        relative = bilingual_intents.mentions(q, r"eerstvolgende|next league (?:game|match) after|partita (?:di campionato )?successiva")
-        anchor_day = bilingual_intents.observation_day(question) if relative else None
-        if anchor_day and context.get("last") and context["last"]["local_date"] == str(anchor_day) and context.get("next"):
+        if result_after_anchor or (last_is_anchor and context.get("next")):
             intent = "forecast"
             context = {k:v for k,v in context.items() if k not in ("dated_observation","dated_result")}
         elif historical_results:
@@ -1450,11 +1583,13 @@ def answer(pilot, question, previous, context, *, resolved=None):
             intent = "explain_previous"
         directed = narrative_topic(q)
         if (directed == "rivalry" and intent in {"ground", "aliases", "identity"}
-                and bilingual_intents.mentions(q, r"come from|arose|origin\w*|arise|begin|began|stem\w*|nasc\w*|nacque|scatur\w*")
+                and (dutch_league or bilingual_intents.mentions(
+                    q, r"come from|arose|origin\w*|arise|begin|began|stem\w*|nasc\w*|nacque|scatur\w*"
+                ))
                 and not bilingual_intents.mentions(q, r"stadium|ground|stadio|impianto|venue")):
             intent = None
         restricted_fixture = (lang == "it" or lang == "en" and pilot["member"][0] == "SA") and bilingual_intents.restricted_fixture(q)
-        if ("dated_result" in context and lang in {"it", "en"}
+        if ("dated_result" in context and lang in {"it", "en", "nl"}
                 and not restricted_fixture and not bilingual_intents.predictive(q)):
             intent = "last"
             directed = None
@@ -1503,25 +1638,24 @@ def answer(pilot, question, previous, context, *, resolved=None):
                 intent = "aliases"
         if intent not in {"follow", "repeat", "explain_previous", "forecast"} and not historical_results:
             mentions = bilingual_intents.mentions
-            if (intent in {"identity", "aliases"} or pilot["member"][0] == "DED" and intent is None) and directed == "rivalry" and not mentions(q, r"segn\w*|scored|quando|when|stagione|season|\d{4}|punteggio|score"):
+            background = mentions(q, r"why|origine\w*|perche|per quale motivo|waarom|waar .*vandaan")
+            if (intent in {"identity", "aliases"} or pilot["member"][0] == "DED" and intent is None
+                    or intent in {None, "mood"} and background
+                ) and directed == "rivalry" and not mentions(q, r"segn\w*|scored|quando|when|stagione|season|\d{4}|punteggio|score"):
                 rivalries = [s for s in pilot["stories"].values() if s["topic"] == "rivalry"]
-                if rivalries and mentions(q, r"chi|quale|che squadra|contro|rivale|rivali|rivalita|derby|stracittadina|who|which|rival|tegen|met wie"):
+                if rivalries and mentions(q, r"chi|quale|che squadra|contro|rivale|rivali|rivalita|derby|stracittadina|who|which|rival|rivaal|tegen|met wie"):
                     named = []
                     _, group, team = pilot["member"]
+                    opposing = [
+                        club for club in group["clubs"] if club["id"] != team["id"]
+                        and any(f" {normal(club[key])} " in f" {q} " for key in ("name", "short"))
+                    ]
                     for story_candidate in rivalries:
                         text = normal(
                             " ".join(story_candidate["answer"].values())
                             + " "
                             + " ".join(story_candidate["followup"].values())
                         )
-                        opposing = [
-                            club
-                            for club in group["clubs"]
-                            if club["id"] != team["id"]
-                            and normal(club["name"]) in q
-                            or club["id"] != team["id"]
-                            and normal(club["short"]) in q
-                        ]
                         if opposing and all(
                             normal(club["name"]) in text or normal(club["short"]) in text
                             for club in opposing
@@ -1529,7 +1663,7 @@ def answer(pilot, question, previous, context, *, resolved=None):
                             named.append(story_candidate)
                     if len(named) == 1:
                         story, intent = named[0], "story"
-                    elif not named and (overview := [s for s in rivalries if s.get("overview")]):
+                    elif not opposing and (overview := [s for s in rivalries if s.get("overview")] or rivalries):
                         if len(overview) == 1:
                             story, intent = overview[0], "story"
                     elif len(rivalries) == 1:
@@ -1547,9 +1681,12 @@ def answer(pilot, question, previous, context, *, resolved=None):
                 pilot["member"][0] == "DED"
                 and lang == "nl"
                 and directed == "defining_victory"
-                and intent in {None, "aliases", "identity", "ground", "story", "gap"}
+                and (intent in {None, "aliases", "identity", "ground", "story", "gap"}
+                     or intent == "last" and mentions(q, r"schiet\w* .*te binnen|vergeet\w* .*niet"))
                 and not re.search(r"\b(?:18|19|20)\d{2}\b", q)
-                and not mentions(q, r"score|uitslag|segn\w*|doelpuntenmaker|tegen (?!wie\b)[a-z]+")
+                and not mentions(q, r"segn\w*|doelpuntenmaker|tegen (?!wie\b)[a-z]+")
+                and (not mentions(q, r"score|uitslag")
+                     or mentions(q, r"historisch|springt.*uit|het belang|schiet\w* .*te binnen|vergeet\w* .*niet"))
             ):
                 _, group, team = pilot["member"]
                 named_opponents = [
@@ -1567,7 +1704,7 @@ def answer(pilot, question, previous, context, *, resolved=None):
                     if victories:
                         story, intent = min(
                             victories,
-                            key=lambda s: (s.get("era", 9999), s["id"]),
+                            key=lambda s: (not s.get("overview"), s.get("era", 9999), s["id"]),
                         ), "story"
             elif (lang == "it" and intent in {None, "identity", "aliases", "ground"}
                   and bilingual_intents.asks_club_identity(q)
@@ -1776,13 +1913,49 @@ def answer(pilot, question, previous, context, *, resolved=None):
                     intent = "archive"
                 elif story:
                     intent = "story"
+    # A concrete source request can name a different fact from the last turn.
+    # Verify the figure against the selected passage before returning its link.
+    proof_scope, proof = False, None
+    if dutch_league and source_request and not exact_story:
+        proof_scope, proof = reviewed_provenance(pilot, question, lang)
+    if proof_scope:
+        story, intent = proof, "story" if proof else "gap"
+        archive_hit = historical_results = indexed_field = None
+        historical_table_gap = False
+    elif dutch_league and lang == "nl" and source_request and not exact_story:
+        claim = re.search(
+            r"\b(?:bewering|bewijs|vermeldt|terugvinden) dat ([^.!?]+)",
+            question, re.I,
+        )
+        figures = set(re.findall(r"\b\d+\b", claim[1])) if claim else set()
+        current = (archive_hit or {}).get("quote", "")
+        if story and not archive_hit:
+            current = story["answer"][lang] + " " + story["followup"][lang]
+        if figures - set(re.findall(r"\b\d+\b", current)):
+            detail = bilingual_archive.search(pilot, claim[1], lang) or {}
+            quote_figures = set(re.findall(r"\b\d+\b", detail.get("quote", "")))
+            archive_hit = detail if figures <= quote_figures else None
+            story, intent = None, "archive" if archive_hit else "gap"
+    elif dutch_league and lang == "en" and source_request and not exact_story:
+        claim = re.search(r"\bclaim that ([^.!?]+)", question, re.I)
+        if claim and bilingual_intents.mentions(normal(claim[1]), r"colou?rs?|shirts?|jersey"):
+            figures = set(re.findall(r"\b(?:18|19|20)\d{2}\b", claim[1]))
+            names = {normal(word) for word in bilingual_archive.CAP.findall(claim[1])}
+            colours = set(normal(claim[1]).split()) & {"red", "white", "blue", "yellow", "green", "black", "orange", "purple"}
+            if figures and names and colours:
+                required = figures | names | colours
+                story = next((
+                    s for s in pilot["stories"].values() if s["topic"] == "identity"
+                    and required <= set(normal(s["answer"][lang] + " " + s["followup"][lang]).split())
+                ), None)
+                archive_hit, intent = None, "story" if story else "gap"
     if (not exact_story and intent != "historical_results" and lang in {"en", "it"}
             and intent not in {"explain_previous", "follow", "repeat", "forecast", "identified_club"}
             and bilingual_archive.archival_detail_request(question)):
         detail = bilingual_archive.search(pilot, question, lang)
         if detail and "quote" in detail:
             story, intent, archive_hit = None, "archive", detail
-    if story and not exact_story:
+    if story and not exact_story and not proof:
         query_decade = bilingual_archive.historical_decade(question)
         text = story[indexed_field or "answer"][lang]
         unsupported_score = bilingual_archive.needs_score(
@@ -1849,8 +2022,8 @@ def answer(pilot, question, previous, context, *, resolved=None):
             for f in (("answer", "followup") if field == "both" else (field,))
         ]
         rivalry_background = story["topic"] == "rivalry" and bilingual_intents.mentions(
-            q, r"why|background|tension\w*|origine?\w*|history|arose|behind|matter\w*|"
-               r"perche|nasce|nacque|radici|ragion\w*|waarom|achtergrond|spanning\w*|"
+            q, r"why|what makes .* (?:special|distinctive|significant)|background|tension\w*|origine?\w*|history|arose|behind|matter\w*|"
+               r"perche|per quale motivo|nasce|nacque|radici|ragion\w*|waarom|achtergrond|spanning\w*|"
                r"ontstaan|beteken\w*|waar .*vandaan")
         if not exact_story and intent == "story" and (rivalry_background or story["topic"] in {
             "turning_point", "painful_defeat", "defining_victory", "tradition", "legend"
@@ -1865,6 +2038,7 @@ def answer(pilot, question, previous, context, *, resolved=None):
         if (
             story["topic"] == "identity"
             and not exact_story
+            and not (dutch_league and lang == "en" and source_request)
             and intent not in {"repeat", "follow"}
         ):
             team = pilot["member"][2]
@@ -1959,6 +2133,31 @@ def answer(pilot, question, previous, context, *, resolved=None):
         elif intent == "mood":
             facts.append(dict(text=copy[mood], refs=[], opinion=True))
             facts.extend(dict(text=item["text"], refs=item["refs"]) for item in inputs)
+        elif intent == "season_finish":
+            years = {int(y) for y in re.findall(r"\b(?:18|19|20)\d{2}\b", q)}
+            row = context.get("table_row")
+            season = pilot["member"][1]["year"]
+            if not row or years - {season, season + 1}:
+                facts = [dict(text=NO_SNAPSHOT[lang], refs=[])]
+            else:
+                standings = table_fact(context, "position played", lang)
+                facts = [standings]
+                if row["playedGames"] < 2 * (len(pilot["member"][1]["clubs"]) - 1):
+                    gap = (
+                        "De eindpositie van dit seizoen is nog niet vastgesteld."
+                        if lang == "nl" else "The final league position for this season is not known yet."
+                    )
+                    facts.insert(0, dict(text=gap, refs=standings["refs"]))
+        elif intent == "forecast" and result_after_anchor:
+            opponent_matches = context.get("named_opponent", last["opponent"]) == last["opponent"]
+            gap = (
+                "Ik heb geen geverifieerde uitslag voor de competitiewedstrijd daarna."
+                if lang == "nl" else
+                "I have no verified result for the league match after that one."
+            )
+            facts = [dict(text=gap, refs=[last["ref"]] if opponent_matches else [])]
+            if opponent_matches:
+                facts.append(fixture_fact(last, copy["last_label"]))
         elif intent in {"next", "forecast"}:
             game = context.get("next")
             if game and game["state"] == "Pre-match":
@@ -2022,7 +2221,8 @@ def answer(pilot, question, previous, context, *, resolved=None):
                     facts = [fact]
             if intent == "last" and "dated_result" in context:
                 game = context["dated_result"]
-                facts = ([fixture_fact(game, "Risultato" if lang == "it" else "Result")] if game
+                label = {"it": "Risultato", "nl": "Uitslag"}.get(lang, "Result")
+                facts = ([fixture_fact(game, label)] if game
                          else [dict(text=NO_SNAPSHOT[lang], refs=[])])
                 if game and bilingual_intents.mentions(q, r"chi segn\w*|marcator\w*"):
                     facts.append(dict(text=bilingual_results.NO_SCORERS[lang], refs=[game["ref"]]))
@@ -2156,6 +2356,7 @@ def answer(pilot, question, previous, context, *, resolved=None):
                 "identity",
                 "aliases",
                 "historical_results",
+                "season_finish",
             }:
                 other_lang = local if lang == "en" else "en"
                 other = answer(

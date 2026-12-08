@@ -1,0 +1,378 @@
+{
+  "wave": "eredivisie-five-club-qualification",
+  "date": "2026-12-07",
+  "scope": "Local staged edition and frozen exams",
+  "predecessor_receipt": "cf503db605cb2e54da71b1d28bcf0e847567c661f10a66688dee54460f7a144e",
+  "league": "DED",
+  "runtime_sha256": {
+    "fan.py": "e70c1ebe6a62680dca356a2e8b3f08477371523808db5cf57a79b00c5247733c",
+    "matchday.py": "39b17b26db98b145c11c1dd127ad0f37f32827e128db1d1a4528cda13cef8cc7",
+    "match_forecast.py": "d0488695958d451fa28e3ac2a4cc11b31c560d1d26e88c5c80acb36705f08b98",
+    "daily_news.py": "d4c7f7626280cf9582b2c3b4224c1f91b6789f32f18ee00eb9c2a1f9f3f9e69b",
+    "club_bulletins.py": "83ef54eeda7223ce51956a3705996add08fa6334b290cd1484bec9f661492a82",
+    "football_data.py": "328f9a0abdeac598d90c525c175bd946fb2cb86d9d49b21e4a7a77671df44fc8",
+    "football.py": "1e1a2d160b178df63351e86b3af954e83eac880f5ec78dc3cc465557a6340e03",
+    "pack_server.py": "2b1810aa5cd55249951907c4b89f9a3366732cd286bd85c3c4576241edcc0b80",
+    "pack_store.py": "aae5653d9110b2fe298db11b679ed9b9ebc7f1b7e009523622b5fc220601338c",
+    "bilingual_archive.py": "1d9e20ad731520925cbfa3b1e8410e5c19ee193f4f010f937def60827931e22d",
+    "bilingual_evidence.py": "655973340058e08c54dba694cbfd53ac366522ed7eed11a33d4ef771df9b93a1",
+    "bilingual_hybrid.py": "d12da57d80642bb5775b795cf0479a28b446eb068c86fea6d0aed845422e3225",
+    "bilingual_identity.py": "49d1c0c5511585b1cd52075afee763512424788036038b8905a8c8c8a23261d0",
+    "bilingual_intents.py": "7ff72d71effbeee5f832f9ad63fc216741b9c6eb31ba0383d99b03a3a527fe05",
+    "bilingual_open.py": "f82f6eb942ecbbb7f830e8e015c141913dac2eeef4eb12f0f79764cff6d2bbe5",
+    "bilingual_results.py": "4b244aa90513236b4828bbb9c9c7a0cfd25d971e2eb8f948fdf415f3ffe733d1",
+    "bilingual_supporters.py": "e778d9663ed4ba62df749a3d97e503a4687060d11032f7cce0d442f49f443d29",
+    "supporter_archive.py": "56c5cb11793cdabb1f2a7602fee135d6b519318f97bef7706b4100d2aa73a2e1",
+    "supporter_guard.py": "f52e906cef237dd3f295ff0ff021a4b9e5197a41745ab8e888a3643f84438d2c",
+    "supporter_history.py": "128b7a3bfdae1c93ac47739420daf58ad22bf3f86382d1e8bdc2adde430486df",
+    "supporter_match_story.py": "5728e76311c68b520731f93b277379649a9749ac3b467601a72b7a3313d03374",
+    "matchday-europe.json.gz": "2f360b034131d913ea1bc828d7af86f7896805f94cafd2c38d92304225b3e204",
+    "identities-europe.json": "9b7325d2a9651a68b823fc14cd39e7fef9f5342cb6f7163a69d34cb58bb66962",
+    "club-bulletins.json": "484e7673a686e778cd4040340e5516c9c891b979f417b113186421de30b938a3",
+    "forecast-models.json": "247b48e0b8de3cca8960ce0b6cc24fec8bb3658ab74c6a3543bdc81a92eae5c7",
+    "forecast-draw-trial.json": "948fc7a388711e3d314fbb9543fd25c00d3edb83d6a0eeaa71145ea27d82d3a3",
+    "forecast-challenger.json": "aa821ed104b496781485f960c7a3e6a65bc0fd859b172ff21110b15fcc353101",
+    "history-europe.json.gz": "c4ec42078b9a4678436901515fb687ccb4e997d68a92f018b0bd56a34a8d8d37",
+    "results-europe.json.gz": "285171ddfc48a08a380b1c530facd5329055d59584e38c6a21091b17018658d7"
+  },
+  "competition": "DED",
+  "targets": {
+    "673": {
+      "before": {
+        "correct": {
+          "en": 11,
+          "nl": 7
+        },
+        "critical_ok": false,
+        "qualified": false
+      },
+      "after": {
+        "correct": {
+          "en": 12,
+          "nl": 10
+        },
+        "critical_ok": true,
+        "qualified": true
+      }
+    },
+    "675": {
+      "before": {
+        "correct": {
+          "en": 10,
+          "nl": 7
+        },
+        "critical_ok": false,
+        "qualified": false
+      },
+      "after": {
+        "correct": {
+          "en": 11,
+          "nl": 11
+        },
+        "critical_ok": true,
+        "qualified": true
+      }
+    },
+    "676": {
+      "before": {
+        "correct": {
+          "en": 10,
+          "nl": 7
+        },
+        "critical_ok": false,
+        "qualified": false
+      },
+      "after": {
+        "correct": {
+          "en": 12,
+          "nl": 10
+        },
+        "critical_ok": true,
+        "qualified": true
+      }
+    },
+    "678": {
+      "before": {
+        "correct": {
+          "en": 10,
+          "nl": 6
+        },
+        "critical_ok": false,
+        "qualified": false
+      },
+      "after": {
+        "correct": {
+          "en": 10,
+          "nl": 11
+        },
+        "critical_ok": true,
+        "qualified": true
+      }
+    },
+    "684": {
+      "before": {
+        "correct": {
+          "en": 10,
+          "nl": 8
+        },
+        "critical_ok": false,
+        "qualified": false
+      },
+      "after": {
+        "correct": {
+          "en": 10,
+          "nl": 10
+        },
+        "critical_ok": true,
+        "qualified": true
+      }
+    }
+  },
+  "newly_qualified": [
+    "673",
+    "675",
+    "676",
+    "678",
+    "684"
+  ],
+  "lost_qualifications": [],
+  "lost_critical_cases": [],
+  "wave_passed": true,
+  "independent": [
+    356,
+    432
+  ],
+  "prior_independent": [
+    321,
+    432
+  ],
+  "shared": [
+    432,
+    432
+  ],
+  "diagnostics": [
+    "Replayed 120 baseline turns. The main failures were result and standings routing, incomplete historical answers, and citation selection."
+  ],
+  "development": {
+    "gemini_calls": 15,
+    "busiest_slots": 2,
+    "gemini_overlap_seconds": 135.126,
+    "gemini_active_wall_seconds": 272.448,
+    "gemini_execution_seconds": 407.574,
+    "terra_audits": 15,
+    "terra_total_wait_seconds": 28.01,
+    "terra_median_wait_seconds": 0.0,
+    "terra_max_wait_seconds": 11.453,
+    "model_usage": {
+      "gemini-4-hydrogen-medium": {
+        "input_tokens": 174409,
+        "output_tokens": 63208,
+        "thinking_tokens": 45580
+      },
+      "gemini-4-neon-low": {
+        "input_tokens": 192325,
+        "output_tokens": 12178,
+        "thinking_tokens": 8840
+      }
+    },
+    "audited_stories": [
+      {
+        "club": "DED-684",
+        "topic": "identity",
+        "sources": 2
+      },
+      {
+        "club": "DED-684",
+        "topic": "rivalry",
+        "sources": 1
+      },
+      {
+        "club": "DED-684",
+        "topic": "painful_defeat",
+        "sources": 1
+      },
+      {
+        "club": "DED-673",
+        "topic": "identity",
+        "sources": 2
+      },
+      {
+        "club": "DED-673",
+        "topic": "defining_victory",
+        "sources": 1
+      },
+      {
+        "club": "DED-673",
+        "topic": "painful_defeat",
+        "sources": 1
+      },
+      {
+        "club": "DED-673",
+        "topic": "legend",
+        "sources": 1
+      },
+      {
+        "club": "DED-676",
+        "topic": "tradition",
+        "sources": 1
+      },
+      {
+        "club": "DED-676",
+        "topic": "turning_point",
+        "sources": 1
+      },
+      {
+        "club": "DED-676",
+        "topic": "painful_defeat",
+        "sources": 1
+      },
+      {
+        "club": "DED-678",
+        "topic": "legend",
+        "sources": 1
+      },
+      {
+        "club": "DED-678",
+        "topic": "tradition",
+        "sources": 1
+      },
+      {
+        "club": "DED-678",
+        "topic": "painful_defeat",
+        "sources": 1
+      },
+      {
+        "club": "DED-675",
+        "topic": "turning_point",
+        "sources": 1
+      },
+      {
+        "club": "DED-675",
+        "topic": "ground",
+        "sources": 1
+      },
+      {
+        "club": "DED-675",
+        "topic": "defining_victory",
+        "sources": 1
+      },
+      {
+        "club": "DED-675",
+        "topic": "painful_defeat",
+        "sources": 1
+      }
+    ],
+    "blind_questions": 20,
+    "blind_answer_and_sources": 6,
+    "targeted_probes": 7,
+    "negative_controls": 5
+  },
+  "verified_fixes": [
+    "Preserved the known score while withholding an unverified subsequent result.",
+    "Verified exact figures in Dutch historical source requests, including wrong-number controls.",
+    "Replayed Dutch founding clues, memorable victories and supporter-culture questions."
+  ],
+  "phases_seconds": {
+    "baseline_chat": 3.118,
+    "candidate_chat_with_probes": 3.796,
+    "shared_seconds": 8.511685371398926,
+    "independent_seconds": 28.291486501693726
+  },
+  "grading": {
+    "frozen_grade_hits": 2,
+    "preexisting_grade_hits": 15,
+    "newly_graded": 1,
+    "newly_graded_attempts": 1
+  },
+  "retries": [],
+  "human_interventions": [
+    "Feyenoord took Excelsior’s place at the user’s selection."
+  ],
+  "holdout_receipt": "6f967f2ea7c52eefc4f12ced355ae59f7016e6ee04821725196d187bb6be430b",
+  "edition_sha256": "4d0c7c2c301d9d3668def20f2a27ead2ef4c452e60cc61ee7320d108fd75343e",
+  "prior_qualified_count": 5,
+  "qualified_count": 10,
+  "all_citations_reopened": 432,
+  "probe_outcomes": {
+    "direct": {
+      "total": 5,
+      "expected_terms_and_sources": 5,
+      "declined_without_sources": 0,
+      "citations_reopened": 5,
+      "answered_in_requested_language": 5
+    },
+    "control": {
+      "total": 5,
+      "expected_terms_and_sources": 0,
+      "declined_without_sources": 5,
+      "citations_reopened": 0,
+      "answered_in_requested_language": 5
+    },
+    "transfer": {
+      "total": 2,
+      "expected_terms_and_sources": 2,
+      "declined_without_sources": 0,
+      "citations_reopened": 2,
+      "answered_in_requested_language": 2
+    },
+    "blind": {
+      "total": 20,
+      "expected_terms_and_sources": 6,
+      "declined_without_sources": 0,
+      "citations_reopened": 11,
+      "answered_in_requested_language": 19
+    }
+  },
+  "attempt_history": [
+    {
+      "wave_passed": false,
+      "independent": [
+        345,
+        432
+      ],
+      "shared": [
+        432,
+        432
+      ],
+      "lost_critical_cases": [
+        "DED-673-nl-citation",
+        "DED-674-nl-citation",
+        "DED-676-en-rivalry",
+        "DED-677-nl-citation",
+        "DED-680-nl-citation",
+        "DED-684-en-rivalry"
+      ],
+      "lost_qualifications": [
+        "674",
+        "677"
+      ],
+      "holdout_receipt": "aae7b226b3280b8ae1803aa8ffa6c7fba14f7094bb37233f913f176ef13b2d87",
+      "grading": {
+        "frozen_grade_hits": 1,
+        "preexisting_grade_hits": 0,
+        "newly_graded": 17,
+        "newly_graded_attempts": 17
+      }
+    },
+    {
+      "wave_passed": false,
+      "independent": [
+        356,
+        432
+      ],
+      "shared": [
+        432,
+        432
+      ],
+      "lost_critical_cases": [],
+      "lost_qualifications": [],
+      "holdout_receipt": "cef4ea12e094b5c2714d3337625b1da7a4b06c736fea1644bfac5ee6c3ba166b",
+      "grading": {
+        "frozen_grade_hits": 2,
+        "preexisting_grade_hits": 5,
+        "newly_graded": 11,
+        "newly_graded_attempts": 11
+      }
+    }
+  ]
+}

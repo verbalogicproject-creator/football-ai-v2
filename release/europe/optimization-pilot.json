@@ -1,0 +1,243 @@
+{
+  "wave": "club-optimization-pilot",
+  "date": "2026-12-07",
+  "scope": "Isolated qualification. The release and publication settings were unchanged.",
+  "leagues": {
+    "SA": {
+      "competition": "SA",
+      "targets": {
+        "102": {
+          "before": {
+            "correct": {
+              "en": 8,
+              "it": 10
+            },
+            "critical_ok": true,
+            "qualified": false
+          },
+          "after": {
+            "correct": {
+              "en": 10,
+              "it": 10
+            },
+            "critical_ok": true,
+            "qualified": true
+          }
+        }
+      },
+      "newly_qualified": [
+        "102"
+      ],
+      "lost_qualifications": [],
+      "lost_critical_cases": [],
+      "wave_passed": true,
+      "independent": [
+        414,
+        480
+      ],
+      "prior_independent": [
+        412,
+        480
+      ],
+      "shared": [
+        480,
+        480
+      ],
+      "diagnostics": [
+        {
+          "case": "SA-102-en-ground",
+          "topic": "ground",
+          "finding": "retrieved evidence misused: sponsor profile shown instead of requested team record"
+        },
+        {
+          "case": "SA-102-en-legend",
+          "topic": "legend",
+          "finding": "available evidence unused: standings route"
+        },
+        {
+          "case": "SA-102-en-setback",
+          "topic": "setback",
+          "finding": "available evidence unused: standings route"
+        },
+        {
+          "case": "SA-102-en-change",
+          "topic": "change",
+          "finding": "evidence misused: decline quoted instead of recovery"
+        },
+        {
+          "case": "SA-102-it-setback",
+          "topic": "setback",
+          "finding": "evidence misused: wrong decade"
+        },
+        {
+          "case": "SA-102-it-change",
+          "topic": "change",
+          "finding": "evidence misused: scorer profile instead of promotion"
+        }
+      ],
+      "development": {
+        "reopened_matching_blind_questions": [
+          "blind-1",
+          "blind-2",
+          "blind-4"
+        ],
+        "total": 4,
+        "transfer_probe": "transfer-venue",
+        "sample_receipt": "39f5e664ebfb689bb2e5827df5e45d74bcd6960323054aac2816f95594f3131c"
+      },
+      "verified_fixes": [
+        "Venue from the requested roster record",
+        "Open question about a person and their historical achievement"
+      ],
+      "phases_seconds": {
+        "baseline_diagnosis": 5.637,
+        "development_chat_replay": 3.111,
+        "blind-questions": 39.081,
+        "builders": 43.294,
+        "shared_seconds": 25.711,
+        "independent_seconds": 63.27
+      },
+      "grading": {
+        "frozen_grade_hits": 19,
+        "preexisting_grade_hits": 1,
+        "newly_graded": 0,
+        "newly_graded_attempts": 0
+      },
+      "retries": [],
+      "human_interventions": [],
+      "holdout_receipt": "05e6f3470302a3737582e659a69fc30714c7a0d88243b57d5680beda146cd477",
+      "edition_sha256": "11432311b8403df8314b631d30214d763f9454e9b4f2ca82f8261e23cf83497e",
+      "predecessor_receipt": "0556716432d28033aca10ce3273fb1701d3767c60154d465db5016248239d02c",
+      "previously_qualified": 10,
+      "qualified": 11,
+      "verified_sources_reopened": 480,
+      "prior_pair_seconds": {
+        "shared_seconds": 29.397,
+        "independent_seconds": 84.336
+      },
+      "predecessor_preexisting_grades": 16,
+      "predecessor_new_grade_attempts": 4,
+      "target_sample_grade_attempts": [
+        1
+      ],
+      "index_vectors_recomputed": 0
+    },
+    "DED": {
+      "competition": "DED",
+      "targets": {
+        "718": {
+          "before": {
+            "correct": {
+              "en": 11,
+              "nl": 8
+            },
+            "critical_ok": false,
+            "qualified": false
+          },
+          "after": {
+            "correct": {
+              "en": 12,
+              "nl": 10
+            },
+            "critical_ok": true,
+            "qualified": true
+          }
+        }
+      },
+      "newly_qualified": [
+        "718"
+      ],
+      "lost_qualifications": [],
+      "lost_critical_cases": [],
+      "wave_passed": true,
+      "independent": [
+        309,
+        432
+      ],
+      "prior_independent": [
+        303,
+        432
+      ],
+      "shared": [
+        432,
+        432
+      ],
+      "diagnostics": [
+        {
+          "case": "DED-718-en-legend",
+          "topic": "legend",
+          "finding": "evidence misused: club victory instead of a person"
+        },
+        {
+          "case": "DED-718-nl-rivalry",
+          "topic": "rivalry",
+          "finding": "evidence misused: supported answer in the wrong language"
+        },
+        {
+          "case": "DED-718-nl-legend",
+          "topic": "legend",
+          "finding": "evidence misused: club victory instead of a person"
+        },
+        {
+          "case": "DED-718-nl-supporters",
+          "topic": "supporters",
+          "finding": "evidence misused: nickname instead of fan practice"
+        },
+        {
+          "case": "DED-718-nl-change",
+          "topic": "change",
+          "finding": "evidence misused: rivalry instead of promotion"
+        }
+      ],
+      "development": {
+        "reopened_matching_blind_questions": [
+          "blind-2",
+          "blind-4"
+        ],
+        "total": 4,
+        "transfer_probe": "transfer-rivalry",
+        "sample_receipt": "16fe79c1de25eac523c6391100c687d8ae011756adca57712e1d3582cbdd3371"
+      },
+      "verified_fixes": [
+        "Leading Dutch question words preserve the requested language",
+        "Open questions about a historical person select a sourced contribution"
+      ],
+      "phases_seconds": {
+        "baseline_diagnosis": 0.839,
+        "development_chat_replay": 0.518,
+        "blind-questions": 31.114,
+        "builders": 39.894,
+        "shared_seconds": 9.771,
+        "independent_seconds": 28.461
+      },
+      "grading": {
+        "frozen_grade_hits": 15,
+        "preexisting_grade_hits": 1,
+        "newly_graded": 2,
+        "newly_graded_attempts": 2
+      },
+      "retries": [
+        "Repeated the target sample after the first candidate reached 9/12 Dutch."
+      ],
+      "human_interventions": [],
+      "holdout_receipt": "3b6ac418aa3e596867dfdc989b821c732ae115b075b32b49d3dd177799a9e6ea",
+      "edition_sha256": "c73b5cdd864dc0e8f201a4eea4664dfd306dab871e39bf12cbee4e3d56efa79e",
+      "predecessor_receipt": "44ec34c3834470e50af4025b32e96d2e33a83c70cb26b3cba0296c116e83f8fe",
+      "previously_qualified": 1,
+      "qualified": 2,
+      "verified_sources_reopened": 432,
+      "prior_pair_seconds": {
+        "shared_seconds": 11.358,
+        "independent_seconds": 15.584
+      },
+      "predecessor_preexisting_grades": 18,
+      "predecessor_new_grade_attempts": 0,
+      "target_sample_grade_attempts": [
+        1,
+        1
+      ],
+      "index_vectors_recomputed": null
+    }
+  },
+  "comparison_limit": "The predecessor used a different mix of cached and fresh grading. These timings are observations rather than a matched speed comparison. Blind checks counted matching answer terms, language and reopened citations."
+}

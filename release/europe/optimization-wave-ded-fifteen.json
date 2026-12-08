@@ -1,0 +1,334 @@
+{
+  "wave": "eredivisie-fifteen-club-qualification",
+  "date": "2026-12-07",
+  "scope": "Local staged edition and frozen exams",
+  "predecessor_receipt": "6f967f2ea7c52eefc4f12ced355ae59f7016e6ee04821725196d187bb6be430b",
+  "league": "DED",
+  "runtime_sha256": {
+    "fan.py": "e70c1ebe6a62680dca356a2e8b3f08477371523808db5cf57a79b00c5247733c",
+    "matchday.py": "39b17b26db98b145c11c1dd127ad0f37f32827e128db1d1a4528cda13cef8cc7",
+    "match_forecast.py": "d0488695958d451fa28e3ac2a4cc11b31c560d1d26e88c5c80acb36705f08b98",
+    "daily_news.py": "d4c7f7626280cf9582b2c3b4224c1f91b6789f32f18ee00eb9c2a1f9f3f9e69b",
+    "club_bulletins.py": "83ef54eeda7223ce51956a3705996add08fa6334b290cd1484bec9f661492a82",
+    "football_data.py": "328f9a0abdeac598d90c525c175bd946fb2cb86d9d49b21e4a7a77671df44fc8",
+    "football.py": "1e1a2d160b178df63351e86b3af954e83eac880f5ec78dc3cc465557a6340e03",
+    "pack_server.py": "2b1810aa5cd55249951907c4b89f9a3366732cd286bd85c3c4576241edcc0b80",
+    "pack_store.py": "aae5653d9110b2fe298db11b679ed9b9ebc7f1b7e009523622b5fc220601338c",
+    "bilingual_archive.py": "1d9e20ad731520925cbfa3b1e8410e5c19ee193f4f010f937def60827931e22d",
+    "bilingual_evidence.py": "655973340058e08c54dba694cbfd53ac366522ed7eed11a33d4ef771df9b93a1",
+    "bilingual_hybrid.py": "d12da57d80642bb5775b795cf0479a28b446eb068c86fea6d0aed845422e3225",
+    "bilingual_identity.py": "312d3a747f126cc8e47a472f45d5a48bf162eabf6cbdd145eb7a6ac9b2d3fdfb",
+    "bilingual_intents.py": "7ff72d71effbeee5f832f9ad63fc216741b9c6eb31ba0383d99b03a3a527fe05",
+    "bilingual_open.py": "a1c76f95c8bac65f201cdb16b4f13e22f1c5cffbd719149c29af1bbcc17c961b",
+    "bilingual_results.py": "4b244aa90513236b4828bbb9c9c7a0cfd25d971e2eb8f948fdf415f3ffe733d1",
+    "bilingual_supporters.py": "6359c86389682c57ea5d9f4b6eb4b3bd64e7ff5f1b6c3476fad0617d12c2a1e1",
+    "supporter_archive.py": "56c5cb11793cdabb1f2a7602fee135d6b519318f97bef7706b4100d2aa73a2e1",
+    "supporter_guard.py": "f52e906cef237dd3f295ff0ff021a4b9e5197a41745ab8e888a3643f84438d2c",
+    "supporter_history.py": "128b7a3bfdae1c93ac47739420daf58ad22bf3f86382d1e8bdc2adde430486df",
+    "supporter_match_story.py": "5728e76311c68b520731f93b277379649a9749ac3b467601a72b7a3313d03374",
+    "matchday-europe.json.gz": "2f360b034131d913ea1bc828d7af86f7896805f94cafd2c38d92304225b3e204",
+    "identities-europe.json": "9b7325d2a9651a68b823fc14cd39e7fef9f5342cb6f7163a69d34cb58bb66962",
+    "club-bulletins.json": "484e7673a686e778cd4040340e5516c9c891b979f417b113186421de30b938a3",
+    "forecast-models.json": "247b48e0b8de3cca8960ce0b6cc24fec8bb3658ab74c6a3543bdc81a92eae5c7",
+    "forecast-draw-trial.json": "948fc7a388711e3d314fbb9543fd25c00d3edb83d6a0eeaa71145ea27d82d3a3",
+    "forecast-challenger.json": "aa821ed104b496781485f960c7a3e6a65bc0fd859b172ff21110b15fcc353101",
+    "history-europe.json.gz": "c4ec42078b9a4678436901515fb687ccb4e997d68a92f018b0bd56a34a8d8d37",
+    "results-europe.json.gz": "285171ddfc48a08a380b1c530facd5329055d59584e38c6a21091b17018658d7"
+  },
+  "competition": "DED",
+  "targets": {
+    "1909": {
+      "before": {
+        "correct": {
+          "en": 10,
+          "nl": 9
+        },
+        "critical_ok": false,
+        "qualified": false
+      },
+      "after": {
+        "correct": {
+          "en": 12,
+          "nl": 11
+        },
+        "critical_ok": true,
+        "qualified": true
+      }
+    },
+    "1912": {
+      "before": {
+        "correct": {
+          "en": 8,
+          "nl": 9
+        },
+        "critical_ok": false,
+        "qualified": false
+      },
+      "after": {
+        "correct": {
+          "en": 12,
+          "nl": 10
+        },
+        "critical_ok": true,
+        "qualified": true
+      }
+    },
+    "670": {
+      "before": {
+        "correct": {
+          "en": 10,
+          "nl": 9
+        },
+        "critical_ok": false,
+        "qualified": false
+      },
+      "after": {
+        "correct": {
+          "en": 12,
+          "nl": 11
+        },
+        "critical_ok": true,
+        "qualified": true
+      }
+    },
+    "680": {
+      "before": {
+        "correct": {
+          "en": 10,
+          "nl": 10
+        },
+        "critical_ok": false,
+        "qualified": false
+      },
+      "after": {
+        "correct": {
+          "en": 11,
+          "nl": 12
+        },
+        "critical_ok": true,
+        "qualified": true
+      }
+    },
+    "6806": {
+      "before": {
+        "correct": {
+          "en": 8,
+          "nl": 8
+        },
+        "critical_ok": false,
+        "qualified": false
+      },
+      "after": {
+        "correct": {
+          "en": 11,
+          "nl": 11
+        },
+        "critical_ok": true,
+        "qualified": true
+      }
+    }
+  },
+  "newly_qualified": [
+    "1909",
+    "1912",
+    "670",
+    "680",
+    "6806"
+  ],
+  "lost_qualifications": [],
+  "lost_critical_cases": [],
+  "wave_passed": true,
+  "independent": [
+    378,
+    432
+  ],
+  "prior_independent": [
+    356,
+    432
+  ],
+  "shared": [
+    432,
+    432
+  ],
+  "diagnostics": [
+    "Replayed 120 baseline turns. The failures included venue names from older rosters, incomplete historical answers, a specific citation, and a future league position."
+  ],
+  "development": {
+    "gemini_calls": 16,
+    "busiest_slots": 2,
+    "gemini_overlap_seconds": 130.719,
+    "gemini_active_wall_seconds": 299.695,
+    "gemini_execution_seconds": 430.414,
+    "terra_audits": 16,
+    "terra_total_wait_seconds": 25.634,
+    "terra_median_wait_seconds": 0.0,
+    "terra_max_wait_seconds": 11.383,
+    "model_usage": {
+      "gemini-4-hydrogen-medium": {
+        "input_tokens": 162280,
+        "output_tokens": 63071,
+        "thinking_tokens": 46667
+      },
+      "gemini-4-neon-low": {
+        "input_tokens": 132591,
+        "output_tokens": 12300,
+        "thinking_tokens": 8666
+      }
+    },
+    "audited_stories": [
+      {
+        "club": "DED-680",
+        "topic": "identity",
+        "sources": 2
+      },
+      {
+        "club": "DED-680",
+        "topic": "ground",
+        "sources": 2
+      },
+      {
+        "club": "DED-1912",
+        "topic": "rivalry",
+        "sources": 1
+      },
+      {
+        "club": "DED-1912",
+        "topic": "legend",
+        "sources": 2
+      },
+      {
+        "club": "DED-1912",
+        "topic": "turning_point",
+        "sources": 1
+      },
+      {
+        "club": "DED-1912",
+        "topic": "ground",
+        "sources": 2
+      },
+      {
+        "club": "DED-1912",
+        "topic": "tradition",
+        "sources": 1
+      },
+      {
+        "club": "DED-1912",
+        "topic": "painful_defeat",
+        "sources": 2
+      },
+      {
+        "club": "DED-6806",
+        "topic": "identity",
+        "sources": 1
+      },
+      {
+        "club": "DED-6806",
+        "topic": "legend",
+        "sources": 1
+      },
+      {
+        "club": "DED-6806",
+        "topic": "tradition",
+        "sources": 1
+      },
+      {
+        "club": "DED-6806",
+        "topic": "turning_point",
+        "sources": 1
+      },
+      {
+        "club": "DED-6806",
+        "topic": "ground",
+        "sources": 2
+      },
+      {
+        "club": "DED-1909",
+        "topic": "identity",
+        "sources": 2
+      },
+      {
+        "club": "DED-1909",
+        "topic": "ground",
+        "sources": 2
+      },
+      {
+        "club": "DED-1909",
+        "topic": "tradition",
+        "sources": 2
+      },
+      {
+        "club": "DED-670",
+        "topic": "painful_defeat",
+        "sources": 1
+      },
+      {
+        "club": "DED-670",
+        "topic": "tradition",
+        "sources": 2
+      }
+    ],
+    "blind_questions": 20,
+    "blind_answer_and_sources": 12,
+    "targeted_probes": 9,
+    "negative_controls": 5,
+    "bound_probes_at_full_exam": 19
+  },
+  "verified_fixes": [
+    "For a final table question, distinguish the eventual position from the verified standings after 14 games.",
+    "Bind the Sparta Sunderland colours claim to the year and original passage.",
+    "Verify the documented venue and founding clues, preserve the selected archive scope, and ground the Visserderby rivalry."
+  ],
+  "phases_seconds": {
+    "baseline_chat": 3.167,
+    "candidate_chat_with_probes": 3.807,
+    "shared_seconds": 8.296060562133789,
+    "independent_seconds": 54.57744288444519
+  },
+  "grading": {
+    "frozen_grade_hits": 12,
+    "preexisting_grade_hits": 0,
+    "newly_graded": 6,
+    "newly_graded_attempts": 6
+  },
+  "retries": [],
+  "human_interventions": [
+    "Feyenoord took Excelsior’s place at the user’s selection."
+  ],
+  "holdout_receipt": "0ecdaa3810c079f528e87affc94efa84f544065734b8376cfe79074566dfc973",
+  "edition_sha256": "0e5d47deb09ec5b1050e9106b3fb62038a0662c86c54c172696b4ef1746f8e14",
+  "prior_qualified_count": 10,
+  "qualified_count": 15,
+  "all_citations_reopened": 432,
+  "probe_outcomes": {
+    "direct": {
+      "total": 7,
+      "expected_terms_and_sources": 7,
+      "declined_without_sources": 0,
+      "citations_reopened": 7,
+      "answered_in_requested_language": 7
+    },
+    "control": {
+      "total": 5,
+      "expected_terms_and_sources": 0,
+      "declined_without_sources": 5,
+      "citations_reopened": 0,
+      "answered_in_requested_language": 5
+    },
+    "transfer": {
+      "total": 2,
+      "expected_terms_and_sources": 2,
+      "declined_without_sources": 0,
+      "citations_reopened": 2,
+      "answered_in_requested_language": 2
+    },
+    "blind": {
+      "total": 20,
+      "expected_terms_and_sources": 12,
+      "declined_without_sources": 0,
+      "citations_reopened": 16,
+      "answered_in_requested_language": 20
+    }
+  },
+  "attempt_history": [],
+  "supplemental_blind_replay": "Terra rejected one initial Cambuur question. Neon supplied one separately reviewed replacement after the frozen full exam, with the candidate edition and runtime held constant."
+}

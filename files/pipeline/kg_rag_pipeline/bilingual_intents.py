@@ -263,7 +263,7 @@ def asks_for_sources(q):
         r"where (?:did|does|is).*(?:come|from)|how do you know|what backs|backs? (?:that|this|it) up|show.*evidence|where did you (?:get|read)|which record|who published|"
         r"font[ei]|citazion\w*|referenz\w*|riferiment\w*|editore|chi (?:lo )?pubblica\w*|revision\w*|da dove (?:hai|viene la notizia)|"
         r"fuentes?|cita(?:r|s)?|referencia\w*|enlace|editorial|quien (?:lo )?public\w*|de donde (?:sacas|sale esa informacion)|como (?:lo )?sabes|"
-        r"bron(?:nen)?|bronvermelding|verwijs\w*|verwijzing|uitgever|wie publiceer\w*|revisie|bewijs|waar heb je.*vandaan",
+        r"bron(?:nen)?|bronlink\w*|bronvermelding|verwijs\w*|verwijzing|uitgever|wie publiceer\w*|revisie|bewijs|waar heb je.*vandaan",
     )
 
 
@@ -291,9 +291,9 @@ def fixture_and_table(q):
         r"standings?|rank(?:ing|ed)?|placements?|points?|league position|place in|table|"
         r"classific\w*|piazzament\w*|piazzat\w*|piazzars\w*|punti|posizion\w*|graduatoria|"
         r"clasific\w*|puestos?|puntos|posicion\w*|tabla|"
-        r"ranglijst|rangorde|rangschikk\w*|plaats\w*|positie\w*|punten|klassement|competitiestand",
+        r"ranglijst|rangorde|rangschikk\w*|plaats\w*|positie\w*|(?:competitie)?punten|klassement|competitiestand",
     )
-    if table:
+    if table or mentions(q, r"rung") and mentions(q, r"league ladder|eredivisie ladder"):
         return "table"
     recent = mentions(
         q,

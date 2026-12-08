@@ -26,7 +26,7 @@ TOPICS = {
     "defining_victory": r"victor(?:y|ies|ious)|wins?|won|triumph\w*|winning|success(?:es)?|silverware|high point|famous result|giorno di gloria|notte di gloria|troph(?:y|ies)|title|vittori\w*|success[oi]|trionf\w*|vint[aoei]|vincente|trofe\w*|impresa|bekerwinst|bekerzege|bekerfinale|bekerwedstrijd|wonnen|zege\w*|overwinning\w*|prijs\w*|kampioen\w*|hoogtepunt\w*",
     "turning_point": r"turning point|watershed|transition|chang\w*|transformation|rise|climb|journey|progression|lower tiers|top flight|top-flight|reached the top|path to serie a|svolta|cambiament\w*|passaggio decisivo|trasformazion\w*|keerpunt|ommekeer|omslag|terugkeer|promotie|degradatie",
     "legend": r"legends?|icons?|heroes|hero|folklore|club greats?|greats?|figura|protagonist[ai]|former favo(?:u)?rite|players?|footballers?|captain|coaches?|managers?|head coach|goal scorers?|top scorers?|leading scorer|record scorer|allenator\w*|leggend\w*|bandier[ae]|fuoriclasse|giocator\w*|calciator\w*|beniamin\w*|campione simbolo|clubicoon\w*|held\w*|legende\w*|speler\w*|voetballer\w*",
-    "tradition": r"tradit\w*|culture|ritual\w*|practice|rit[oi]|usanze?|tifoseri\w*|fan culture|supporters? club culture|supporters? culture|club culture|matchday culture|customs?|chants?|anthem|cultura|abitudin\w*|cori|inno|supporterscultuur|supporterslied|clublied|aanhang|spandoeken|sfeer",
+    "tradition": r"tradit\w*|culture|ritual\w*|practice|rit[oi]|usanze?|tifoseri\w*|fan culture|supporters? club culture|supporters? culture|club culture|matchday culture|customs?|chants?|anthem|cultura|abitudin\w*|cori|inno|supporterscultuur|clubcultuur|supporterslied|clublied|aanhang|spandoeken|sfeer",
 }
 CURRENT = r"today|currently|just played|(?:last|latest|upcoming|next|recent) (?:league |serie a |competitive )?(?:match|fixture|game|win|defeat|result)|this season|last season|this week|at the moment|oggi|attual\w*|adesso|prossim\w*|ultima (?:gara|partita|vittoria)|ultimo (?:incontro|risultato)|questa stagione|quest anno|in questo momento"
 SPECIFIC = r"first|maiden|primo titolo|primo successo|prima coppa|earliest|biggest|largest|record margin|highest.scoring|all time (?:top|leading)|first ever|first time|longest|unbeaten run|record di|primo in assoluto|prima volta|prima vittoria|maggior\w*|piu larg\w*|capocannoniere|maglia numero|leading scorer|top scorer"
@@ -209,11 +209,15 @@ def english_open_story_hint(q):
     positive_victory = mentions(q, r"\b(?:beat|defeated|won|victory|win)\b") and not mentions(
         q, r"\b(?:lost|loss|defeat|knocked out|eliminat\w*|fell short)\b"
     )
-    person = (mentions(q, r"captain|coach\w*|manager\w*|player|footballer|figure|leader|goal scorers?|top scorers?|leading scorer|record scorer|icon|legend|newcomer|greats?|who .*remember|someone")
-              and mentions(q, r"impact|legacy|significance|role|shaped|led|guided|matter\w*|era|period|remember\w*|importance|tenure|career|spell|milestone|achievement|record"))
+    person = (mentions(q, r"captain|coach\w*|manager\w*|player|footballer|figure|leader|goal scorers?|top scorers?|leading scorer|record scorer|icon|legend|newcomer|greats?|who .*remember|someone|person")
+              and mentions(q, r"impact|legacy|significance|role|shaped|led|guided|matter\w*|era|period|remember\w*|importance|tenure|career|spell|milestone|achiev\w*|contribut\w*|record|earn (?:that|their|a) place"))
+    person = person or (
+        q.startswith("who ") and mentions(q, r"past|club history")
+        and mentions(q, r"achiev\w*|contribut\w*|accomplish\w*|earn (?:that|their|a) place")
+    )
     culture = (mentions(q, r"supporters?|fans|crowd|terrace|team'?s fans")
                and mentions(q, r"culture|tradit\w*|chant|anthem|song|matchday|ritual|ties|friendship|twinning|customs?|custom|customary"))
-    trajectory = mentions(q, r"lower tiers|lower divisions|top.flight|top flight|rise|climb|journey|progression|reached the top|go from .* to")
+    trajectory = mentions(q, r"lower tiers|lower divisions|top.flight|top flight|rise|climb|journey|progression|reached the top|go from .* to|(?:what|which) moment chang\w* .*course")
     def position(pattern):
         match = re.search(r"\b(?:" + pattern + r")\b", q)
         return match.start() if match else len(q)
@@ -334,7 +338,15 @@ def choose(pilot, question, lang):
     if code == "SA" and lang == "it" and "legend" in topics and mentions(q, r"ricord\w*|merit\w*") and not re.search(r"\b(?:18|19|20)\d\d", q):
         topics=["legend"]
     english_open = any(english_hint.get(key, False) for key in ("setback", "person", "culture", "trajectory"))
-    if not mentions(q, CHOICE) and not english_open:
+    dutch_person = (lang == "nl" and mentions(q, r"^wie|^welke (?:persoon|oud|speler|trainer)")
+                    and mentions(q, r"verleden|(?:club)?geschiedenis|vroeger")
+                    and mentions(q, r"betekend|betekent|betekenis|bijgedragen|bijdrage|verdien\w*"))
+    dutch_culture = lang == "nl" and mentions(q, r"supporterscultuur|clubcultuur") and mentions(
+        q, r"^hoe|noem|beschrijf|^welke (?:gewoonte|traditie|vereniging)"
+    )
+    if dutch_person and "legend" not in topics:
+        topics.append("legend")
+    if not mentions(q, CHOICE) and not (english_open or dutch_person or dutch_culture):
         return None
     if not topics or re.search(r"\b(?:exactly|precisamente|esattamente) \d+", q):
         return None
@@ -347,7 +359,11 @@ def choose(pilot, question, lang):
                                                ("legend", english_hint.get("person")),
                                                ("tradition", english_hint.get("culture")),
                                                ("turning_point", english_hint.get("trajectory"))) if flag]
-    if active_hints:
+    if dutch_person:
+        topic = "legend"
+    elif dutch_culture:
+        topic = "tradition"
+    elif active_hints:
         topic = min(active_hints, key=lambda candidate: (english_hint["position"][candidate], active_hints.index(candidate)))
     else:
         positions = []
@@ -368,7 +384,7 @@ def choose(pilot, question, lang):
     open_subject = re.search(r"\b(?:an?|one|un|una|uno)\s+(?:(?:particularly|really|famous|great|important|former|beloved|historic|painful|major|notable|our|nostr[oa]|brutt[oa]|bell[ao])\s+){0,2}(?:" + TOPICS[topic] + r")\b", q)
     if lang == "nl" and topic == "defining_victory" and mentions(q, r"bijgebleven|memorab\w*|hoogtepunt\w*"):
         opened = True
-    if not (opened or open_subject):
+    if not (opened or open_subject or dutch_person or dutch_culture):
         return None
     team = pilot["member"][2]
     group = pilot["member"][1]
@@ -386,6 +402,8 @@ def choose(pilot, question, lang):
         word = archive.words(token[0])[0]
         before = question[:token.start()].rstrip()
         if word in ignored or word == first or before and before[-1] in ".?!:;":
+            continue
+        if dutch_person and before.casefold().endswith("oud-"):
             continue
         if decade and archive.historical_decade("anni " + word) == decade:
             continue

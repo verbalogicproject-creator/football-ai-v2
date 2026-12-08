@@ -29,12 +29,17 @@ def sha(p):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("league", nargs="+", choices=["SA", "PD", "DED"])
-    codes = parser.parse_args().league
+    parser.add_argument("--staging", type=Path, default=ROOT / "release/europe/staging")
+    parser.add_argument("--pl-batch", type=Path, nargs="+", default=[
+        ROOT / "release/enrichment/sol.json", ROOT / "release/enrichment/terra.json"
+    ], help="Reviewed Premier League replay batches")
+    args = parser.parse_args()
+    codes = args.league
     with tempfile.TemporaryDirectory() as tmp, ExitStack() as ctx:
         root = Path(tmp)
         for code in bilingual_supporters.LANGUAGES:
             source = (
-                (ROOT / "release/europe/staging" / code / "edition.json")
+                (args.staging / code / "edition.json")
                 if code in codes
                 else PACKS / f"bilingual-{code}.json"
             )
@@ -82,8 +87,7 @@ def main():
                 "--edition",
                 str(PACKS / "stories-PL.json.gz"),
                 "--batch",
-                str(ROOT / "release/enrichment/sol.json"),
-                str(ROOT / "release/enrichment/terra.json"),
+                *(str(batch.resolve()) for batch in args.pl_batch),
                 "--output",
                 str(output),
             ],
@@ -95,7 +99,7 @@ def main():
         if len(rows) != 240 or exact != 240:
             raise ValueError("Premier League compatibility regression")
         for code in codes:
-            stage = ROOT / "release/europe/staging" / code
+            stage = args.staging / code
             report = dict(
                 edition_sha256=sha(root / f"bilingual-{code}.json"),
                 feed_sha256=sha(root / "matchday-europe.json.gz"),
@@ -110,6 +114,7 @@ def main():
                 ),
                 pl_exact=exact,
                 pl_total=len(rows),
+                pl_batch_sha256={batch.name: sha(batch) for batch in args.pl_batch},
                 cases={
                     k: True
                     for k in (

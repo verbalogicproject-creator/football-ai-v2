@@ -428,9 +428,14 @@ def match_context(
         # A result played on a date is a durable event. A later feed can verify it.
         # As-of questions still use only observations available by their cutoff below.
         query = question.casefold()
-        if (code == "SA" and day and group["year"] <= day.year <= group["year"] + 1
-                and (bilingual_intents.italian_score_request(query) or bilingual_intents.english_score_request(query) or bilingual_intents.mentions(query, r"chi segn\w*|marcator\w*"))
-                and not bilingual_intents.mentions(query, r"as of|through|by|standings|latest|most recent|alla data|fino|al momento|classifica|ultim\w*|più recent\w*|piu recent\w*|coppa|derby|champions|uefa")):
+        direct_score = (
+            code == "SA" and (bilingual_intents.italian_score_request(query)
+                              or bilingual_intents.english_score_request(query)
+                              or bilingual_intents.mentions(query, r"chi segn\w*|marcator\w*"))
+            or code == "DED" and bilingual_intents.mentions(query, r"eindstand|uitslag|final score|full time")
+        )
+        if (direct_score and day and group["year"] <= day.year <= group["year"] + 1
+                and not bilingual_intents.mentions(query, r"as of|through|by|standings|latest|most recent|alla data|fino|al momento|classifica|ultim\w*|più recent\w*|piu recent\w*|tot en met|laatste|ranglijst|coppa|derby|beker|champions|uefa")):
             played = [
                 game for game in fixtures
                 if game["local_date"] == str(day) and game["state"] == "Full time"

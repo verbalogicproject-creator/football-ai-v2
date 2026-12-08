@@ -879,6 +879,18 @@ def behavior_ok(turn, receipt, opened):
     )
 
 
+def validate_grade_baseline(grade_baseline, exam_hash):
+    if grade_baseline and (
+        grade_baseline.get("scope") != "full_league"
+        or grade_baseline.get("holdout_sha256") != exam_hash
+        or grade_baseline.get("grader_contract_sha256") != sha(GRADER.encode())
+        or grade_baseline.get("receipt_sha256") != signature(
+            {key: value for key, value in grade_baseline.items() if key != "receipt_sha256"}
+        )
+    ):
+        raise ValueError("Frozen grading receipt does not match this holdout")
+
+
 def replay(code, timeout, sample=None, grade_baseline=None):
     seal_sources()
     stage = STAGING / code
@@ -887,15 +899,7 @@ def replay(code, timeout, sample=None, grade_baseline=None):
     ehash = sha((DATA / f"holdout-{code}.json").read_bytes())
     if freeze_doc["editions"].get(code) != ehash:
         raise ValueError("Holdout seal mismatch")
-    if grade_baseline and (
-        grade_baseline["scope"] != "full_league"
-        or grade_baseline["holdout_sha256"] != ehash
-        or grade_baseline["grader_contract_sha256"] != sha(GRADER.encode())
-        or grade_baseline["receipt_sha256"] != signature(
-            {key: value for key, value in grade_baseline.items() if key != "receipt_sha256"}
-        )
-    ):
-        raise ValueError("Frozen grading receipt does not match this holdout")
+    validate_grade_baseline(grade_baseline, ehash)
     selected = set(map(str, sample)) if sample else set(exam["clubs"])
     if not selected <= set(exam["clubs"]):
         raise ValueError("Unknown holdout club requested")

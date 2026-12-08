@@ -18,7 +18,7 @@ club squadra societa formazione chiami chiamano chiama colore colori chiamata de
 soprannomi prende nascita fondata fondato nata nato oggi detta come quale parlando tratta sai sapresti
 sono qual dire nome calcio suoi sue portano appartiene chiamare rappresenti anche nome era origini originario questi indizi sta sto stai descrivo descrivendo pensando parlo riconosci vecchio detto anche tua
 """))
-EN_ID = re.compile(r"\b(?:which|what) (?:is (?:the )?)?(?:football |italian |serie a |professional )?(?:club|team|side)\b|\b(?:identify|name|guess) (?:the |this |that |our |my )?(?:football )?(?:team|side|club)\b|\bwho (?:are (?:they|we)|is (?:it|that)|am i (?:thinking|talking)|could (?:it|that) be)\b|\bwhat s (?:the |this )?(?:football )?club called")
+EN_ID = re.compile(r"\b(?:which|what) (?:is (?:the )?)?(?:serie a |[a-z]{3,} )?(?:club|team|side)\b|\b(?:identify|name|guess) (?:the |this |that |our |my )?(?:football )?(?:team|side|club)\b|\bwho (?:are (?:they|we)|is (?:it|that)|am i (?:thinking|talking)|could (?:it|that) be)\b|\bwhat s (?:the |this )?(?:football )?club called")
 IT_ID = re.compile(r"\b(?:quale|che) (?:societa|club|squadra|formazione)\b|\bqual e (?:il|la) (?:squadra|club|societa)\b|\b(?:di chi|di quale) si tratta\b|\b(?:come si chiama|nome de(?:l|lla)) (?:la |il )?(?:squadra|club|societa)\b|\b(?:indovina|identifica) (?:il|la) (?:squadra|club|societa)\b")
 # These forms identify a club by clues without an explicit “which club?”.
 EN_RIDDLE = re.compile(
@@ -27,12 +27,13 @@ EN_RIDDLE = re.compile(
     r"which (?:side|team) am i describing|who are (?:we|they)|what team are we)\b"
 )
 NL_ID = re.compile(
-    r"\b(?:welke|wat is|wat voor) (?:voetbal)?(?:club|ploeg|team)\b|"
+    r"\b(?:welke|wat is|wat voor) (?:[a-z]{3,} )?(?:voetbal)?(?:club|ploeg|team)\b|"
     r"\bvan welke (?:club|ploeg|team)\b|\bvoor welke club\b"
 )
 NL_RIDDLE = re.compile(
     r"\b(?:ik denk aan|ik beschrijf|wie beschrijf ik|mijn aanwijzingen zijn|"
-    r"welke club bedoel ik|over welke club heb ik het|van welke club zijn deze kenmerken)\b"
+    r"welke club bedoel ik|over welke club heb(?:ben)? (?:ik|we|wij) het|"
+    r"welke club zijn (?:we|wij)|van welke club zijn deze kenmerken)\b"
 )
 IT_RIDDLE = re.compile(
     r"\b(?:ti (?:sto descrivendo|descrivo)|sto pensando (?:a|ai|alla)|chi sto descrivendo|"
@@ -89,9 +90,10 @@ def is_dutch_clue(question, lang):
     q = norm(question)
     framing = EN_ID if lang == "en" else NL_ID
     riddle = EN_RIDDLE if lang == "en" else NL_RIDDLE
-    dutch_origin = r"opgericht|ontstaan|fusie|samengegaan|bijnam\w*|kleuren|tenue|geschiedenis"
+    dutch_origin = (r"opricht\w*|opgericht|ontsta\w*|ontstond|voortgekom\w*|voortkomen|fusie|fuseer\w*|samengegaan|"
+                    r"begon onder|heette|bijnam\w*|kleuren|tenue|geschiedenis")
     return bool(
-        (riddle.search(q) or framing.search(q) and bilingual_intents.asks_club_identity(q))
+        (riddle.search(q) or framing.search(q) and (lang == "nl" or bilingual_intents.asks_club_identity(q)))
         and re.search(ORIGIN.pattern + "|" + dutch_origin, q)
     )
 
@@ -166,7 +168,9 @@ def resolve(pilot, question, lang):
     years = {w for w in requested if re.fullmatch(r"(?:1[5-9]|20)\d\d", w)}
     if not requested - years:
         return None
-    named = {norm(w) for w in archive.CAP.findall(question)} & requested - {q.split()[0], "which", "what", "who", "quale", "che", "quali", "chi"}
+    named = {norm(w) for w in archive.CAP.findall(question)} & requested - {
+        q.split()[0], "which", "what", "who", "quale", "che", "quali", "chi", "welke", "onze",
+    }
     # Preserve the legacy multi-source foundation account, including the named
     # predecessors or distinct dates in refounding questions.
     origin = re.search(r"\b(?:founded|refounded|formed|born|founding|established|fondat\w*|nasc\w*|nacqu\w*|nat[oa]|costituit\w*)\b", q)
@@ -215,7 +219,8 @@ def resolve(pilot, question, lang):
         heading = norm(section)
         leading = section == "Lead"
         identity_section = re.search(r"nickname|soprannom|colour|colors|colori|names?\b|denominazion|simbol|symbols|fondazion|foundation|founding|origini|crest|stemma", heading)
-        history = heading.startswith(("history", "storia", "infobox founded", "infobox fondazione"))
+        history = heading.startswith(("history", "storia", "historie", "geschiedenis", "infobox founded",
+                                      "infobox fondazione", "infobox opgericht"))
         if not (leading or identity_section or history):
             continue
         for sentence in re.split(r"(?<![A-Z]\.[A-Z]\.)(?<=[.!?])\s+(?=[A-ZÀ-Þ0-9“‘«])", body):
@@ -233,6 +238,9 @@ def resolve(pilot, question, lang):
         hits = words & requested
         if lang == "en":
             hits.update(w for w in requested if len(w) > 3 and w + "s" in words)
+        elif lang == "nl":
+            # Dutch place adjectives can add -se to the name of the place.
+            hits.update(w for w in named if len(w) > 5 and w.endswith("se") and w[:-2] in words)
         entries.append((text, ref, weight, hits))
     counts = Counter(t for _,_,_,hits in entries for t in hits)
     distinctive = {t for t in requested if counts[t]}
